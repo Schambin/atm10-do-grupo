@@ -1,6 +1,61 @@
 # ATM10 do Grupo
 
-Pack em formato [packwiz](https://packwiz.infra.link/). Não precisa mexer aqui:
-o Prism Launcher dos jogadores lê este repositório e se atualiza sozinho ao abrir o jogo.
+Pack do grupo: ATM10 8.6 (Minecraft 1.21.1, NeoForge 21.1.266) mais os nossos extras.
+Ele está no formato [packwiz](https://packwiz.infra.link/), e o [Prism Launcher](https://prismlauncher.org/)
+de cada jogador lê este repositório e se atualiza sozinho ao abrir o jogo.
 
-Gerado por `pack/montar_packwiz.py` a partir da instância do CurseForge.
+## Pra jogar (só na primeira vez)
+
+1. Instale o [Prism Launcher](https://prismlauncher.org/) e entre com a conta Microsoft.
+2. Arraste o `ATM10-do-Grupo-Prism.zip` (enviado no grupo) para dentro da janela do Prism
+   (ou use **Adicionar Instância → Importar**).
+3. Clique em **Jogar**. Na primeira vez ele baixa uns 2 GB; depois, só o que mudou.
+
+Ninguém precisa de conta no GitHub, nem clonar ou baixar nada daqui.
+
+## Como funcionam as atualizações
+
+**Pra quem joga:** não precisa fazer nada. Ao clicar em **Jogar**, aparece uma janelinha que
+confere este repositório e baixa só o que mudou. Se nada mudou, ela some em 1–2 segundos.
+
+**Pra quem mantém o pack:**
+
+1. Mudar a instância do CurseForge, que é a fonte do pack (de preferência pelo `instalar_extras.py`).
+2. Gerar o pack de novo:
+   ```powershell
+   python pack/montar_packwiz.py "$env:USERPROFILE\curseforge\minecraft\Instances\All the Mods 10 - ATM10"
+   ```
+3. Subir:
+   ```powershell
+   cd packwiz-pack; git add -A; git commit -m "o que mudou"; git push
+   ```
+
+### O que acontece em cada tipo de mudança
+
+| Mudança | No PC de cada jogador |
+|---|---|
+| Mod novo | Baixado ao abrir o jogo |
+| Mod removido | Apagado da pasta automaticamente |
+| Versão nova de um mod | A antiga é trocada pela nova |
+| Config, quest ou script alterado | O arquivo é substituído pelo do pack. Se o jogador tinha mexido nesse mesmo arquivo, a mudança dele se perde |
+| `options.txt` | Só vem na primeira instalação e depois nunca é mexido |
+| Smart Moving Reborn | Exceção: vem dentro do zip do Prism (veja abaixo). Se a versão mudar, mande o zip de novo |
+
+### Cuidados
+
+- **Todo mundo precisa estar na mesma versão pra entrar no LAN.** Se o pack for atualizado com alguém
+  já jogando, essa pessoa fecha e abre o jogo de novo. Com a modlist diferente, o jogo recusa a conexão.
+- **A atualização pode levar até 5 minutos pra aparecer** depois do push, por causa do cache do GitHub.
+  Se não vier nada, feche e abra de novo.
+- **Tirar um mod com o mundo em andamento apaga os blocos e itens desse mod no mundo.** Faça um backup
+  (Simple Backups) antes.
+- **Sem internet ou com o GitHub fora do ar**, o jogo abre com a versão que já estava instalada.
+
+## De onde vem cada mod
+
+- **CurseForge**, quando o autor permite download por outros programas (a grande maioria).
+- **Modrinth**, quando o autor bloqueia no CurseForge, mas o mesmo arquivo existe lá.
+- **Dentro deste repositório**, no caso dos nossos mods (Tidy Structures e ThreadWatch).
+- **Dentro do zip do Prism**: o Smart Moving Reborn, que o autor bloqueou pra download por outros
+  programas e não está no Modrinth. Se ficasse no pack online, o instalador cancelaria a instalação inteira.
+- **Shaders** ficam de fora: cada um coloca o seu em `shaderpacks/`.
