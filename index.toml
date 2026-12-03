@@ -23424,11 +23424,6 @@ hash = "64faee9ca0fb7655cf90fde3e5abc93f38f43faf4fb3c6dd328ca90ce764c247"
 metafile = true
 
 [[files]]
-file = "mods/smartmovingreborn-neoforge-1.0.3-1.21.1.pw.toml"
-hash = "bdf8043b402f63785c9fdebd02a379f5e134b5d8d8a10a80908bddee91e6dc6c"
-metafile = true
-
-[[files]]
 file = "mods/smithingtemplateviewer-1.0.4.pw.toml"
 hash = "795add4311193a40605f4664f0f165630715d8498d199850c792fe5d09ce53c1"
 metafile = true
