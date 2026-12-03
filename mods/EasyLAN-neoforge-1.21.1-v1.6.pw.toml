@@ -1,0 +1,13 @@
+name = "EasyLAN"
+filename = "EasyLAN-neoforge-1.21.1-v1.6.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "81c3a83e52c3b03254671a99f860145a3384b292"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9776988
+project-id = 886326

@@ -1,0 +1,13 @@
+name = "Legendary Survival Overhaul"
+filename = "legendarysurvivaloverhaul-1.21.1-2.4.7.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "4b81bd13ba47f378d43829565cd0418165a15e7f"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8597620
+project-id = 840254

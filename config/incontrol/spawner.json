@@ -1,0 +1,31 @@
+[
+  {
+    "phase": "noite",
+    "mobsfrombiome": "monster",
+    "persecond": 0.5,
+    "attempts": 20,
+    "amount": { "minimum": 1, "maximum": 3 },
+    "conditions": {
+      "dimension": "minecraft:overworld",
+      "mindist": 24,
+      "maxdist": 64,
+      "maxhostile": 120,
+      "maxlocal": 35
+    }
+  },
+  {
+    "phase": "dia",
+    "mobsfrombiome": "creature",
+    "persecond": 0.2,
+    "attempts": 20,
+    "amount": { "minimum": 2, "maximum": 4 },
+    "conditions": {
+      "dimension": "minecraft:overworld",
+      "mindist": 24,
+      "maxdist": 80,
+      "minheight": 50,
+      "maxpeaceful": 300,
+      "maxlocal": 25
+    }
+  }
+]

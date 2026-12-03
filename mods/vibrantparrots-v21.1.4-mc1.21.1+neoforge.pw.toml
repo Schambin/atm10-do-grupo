@@ -1,0 +1,13 @@
+name = "vibrantparrots-v21.1.4-mc1.21.1+neoforge"
+filename = "vibrantparrots-v21.1.4-mc1.21.1+neoforge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/v7w63Mwj/versions/b6AKB9De/vibrantparrots-v21.1.4-mc1.21.1%2Bneoforge.jar"
+hash-format = "sha512"
+hash = "b88094f6e1f6e19aa2965887bf2d9481329f880f41dafcf4434b5a7272eade38f1c81f2fe579f498032936e35a0cc7f54825b8e22d06f8c4a9987577ed1f5d3a"
+
+[update]
+[update.modrinth]
+mod-id = "v7w63Mwj"
+version = "b6AKB9De"

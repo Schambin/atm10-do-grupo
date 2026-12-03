@@ -1,0 +1,323 @@
+#Seconds needed to butcher a corpse (SHIFT + hold LMB)
+# Default: 12
+# Range: 1 ~ 600
+butcherSeconds = 12
+#Seconds a knife of another mod needs by its material, while butcherSeconds is 12 (another value
+#there changes these in proportion). Stone is also flint; a material of a mod counts as the one
+#that adds the same damage. The blades of this mod do not go by these.
+# Default: 24.0
+# Range: 0.5 ~ 600.0
+knifeSecondsWood = 24.0
+# Default: 11.0
+# Range: 0.5 ~ 600.0
+knifeSecondsGold = 11.0
+# Default: 17.0
+# Range: 0.5 ~ 600.0
+knifeSecondsStone = 17.0
+# Default: 13.5
+# Range: 0.5 ~ 600.0
+knifeSecondsIron = 13.5
+# Default: 9.6
+# Range: 0.5 ~ 600.0
+knifeSecondsDiamond = 9.6
+# Default: 8.0
+# Range: 0.5 ~ 600.0
+knifeSecondsNetherite = 8.0
+#Seconds needed to search a corpse (SHIFT + hold RMB)
+# Default: 7
+# Range: 1 ~ 600
+inspectSeconds = 7
+#An untouched corpse disappears after this many seconds (butchering removes it at once). 0 = never.
+#While bodies rot (rotting) this is only for those that do not rot (skeletons): the others last
+#until they have rotted away.
+# Default: 120
+# Range: 0 ~ 86400
+corpseLifetimeSeconds = 120
+#Bodies that nobody butchers rot: not fresh, rotting, rotten through, until they fall apart and only
+#a few bones are left. They look it (the skin, flies, a stench), and butchering one late gives less
+#meat: stale meat, then rotting meat, at last rotten flesh. How fast depends on the biome: heat and
+#damp speed it up, frost nearly stops it. Skeletons do not rot.
+rotting = true
+#Minutes until a body has rotted away in plains (one game day is 20). Hot and damp biomes take
+#about half as long, cold ones twice as long and more, frozen ones nearly forever.
+# Default: 30
+# Range: 1 ~ 100000
+rotMinutes = 30
+#Comma separated biome=speed pairs that replace the speed worked out from a biome's climate
+#(1 = as in plains, 2 = twice as fast, 0 = never), e.g. minecraft:mushroom_fields=0.5
+rotBiomes = "minecraft:the_void=0"
+#A body that has rotted away leaves a few bones on the ground
+rotLeavesBones = true
+#Bodies can be carried in both arms: SHIFT + middle mouse button on a body (with nothing in the main
+#hand) picks it up, the same again puts it down. The hands are full meanwhile (no blows, no items, no
+#Carry On) and the player walks slower.
+carryBodies = true
+#How much slower a player carrying a body walks (0.25 = a quarter slower)
+# Default: 0.25
+# Range: 0.0 ~ 0.9
+carrySlowdown = 0.25
+#How much slower a player walks while dragging a small body on a lead (sizes as for carrying:
+#carrySmallSize, carryMaxSize; 0.2 = a fifth slower)
+# Default: 0.0
+# Range: 0.0 ~ 0.9
+dragSmallSlowdown = 0.0
+#How much slower a player walks while dragging a medium body on a lead
+# Default: 0.2
+# Range: 0.0 ~ 0.9
+dragMediumSlowdown = 0.2
+#How much slower a player walks while dragging a body too big to carry on a lead
+# Default: 0.45
+# Range: 0.0 ~ 0.9
+dragLargeSlowdown = 0.45
+#Bodies are sized by the box of their mob against a player's (0.6 x 0.6 x 1.8 = 1). Up to this size a
+#body is small: it is carried with the plain carrySlowdown (a chicken 0.28, a wolf 0.48, a cat 0.39)
+# Default: 0.6
+# Range: 0.0 ~ 100.0
+carrySmallSize = 0.6
+#Bodies bigger than this (same measure) are too big to carry; between carrySmallSize and this they are
+#medium (a zombie 1, a pig 1.13, a sheep 1.63, a cow 1.75, a llama 2.31, a spider 2.72, a horse 4.8)
+# Default: 1.5
+# Range: 0.0 ~ 100.0
+carryMaxSize = 1.5
+#How much slower a player carrying a medium body walks (0.5 = half as fast)
+# Default: 0.5
+# Range: 0.0 ~ 0.9
+carryMediumSlowdown = 0.5
+#How fast a body rots under a roof, out of the daylight (a house, a cave), against in the open
+# Default: 0.75
+# Range: 0.0 ~ 1.0
+rotIndoors = 0.75
+#How much frost one snowball thrown at a body puts on it (1 = frozen through). While a body has
+#frost on it, it keeps as in a snowy biome; on ice and in snowy biomes bodies freeze by themselves
+#and stay frozen. 0 = snowballs do nothing
+# Default: 0.25
+# Range: 0.0 ~ 1.0
+snowballFrost = 0.25
+#Minutes until a body lying on ice (any ice block) freezes through. It keeps the better the more
+#frost it has. In a snowy biome away from ice it takes two minutes.
+# Default: 10.0
+# Range: 0.1 ~ 10000.0
+iceFreezeMinutes = 10.0
+#Minutes until a body frozen through thaws out in the open in plains (hot biomes: quicker)
+# Default: 3.0
+# Range: 0.1 ~ 10000.0
+frostOpenMinutes = 3.0
+#The same under a roof, out of the daylight
+# Default: 8.0
+# Range: 0.1 ~ 10000.0
+frostIndoorsMinutes = 8.0
+#A player who dies leaves a body with their skin. The things they had (inventory, armour, second
+#hand) stay in it instead of falling out: searching the body (SHIFT + RMB) gives them out, butchering
+#it (like a zombie) gives rotten flesh and bones, and what nobody took falls out when it disappears.
+#With the game rule keepInventory the player keeps their things and the body holds nothing.
+playerCorpses = true
+#A player's body disappears after this many seconds; the things still in it fall to the ground. 0 = never
+# Default: 180
+# Range: 0 ~ 86400
+playerCorpseSeconds = 180
+#A corpse disappears this many seconds after it has been searched
+# Default: 60
+# Range: 1 ~ 3600
+searchedCorpseSeconds = 60
+#Most bodies that lie in the loaded worlds at once. Past it the oldest body disappears.
+# Default: 80
+# Range: 1 ~ 2000
+maxCorpses = 80
+#If the mod Ragdollified is installed, show its ragdoll instead of this mod's own lying body
+ragdollifiedCompat = true
+#Width/length of the interaction box (blocks) when Ragdollified draws the body.
+#The physics ragdoll can come to rest a bit away from the death spot, so the box is larger.
+# Default: 2.2
+# Range: 0.5 ~ 6.0
+ragdollHitboxSize = 2.2
+#Fresh meat from butchering an animal = its vanilla meat drop * this value (a cow about 8 beef).
+#The longer the body has lain, the less of it is fresh: see rotting.
+# Default: 4.0
+# Range: 1.0 ~ 20.0
+freshMeatMultiplier = 4.0
+#Bones, rotten flesh, leather, hides, fur, feathers and wool from butchering = the usual amount * this
+#value (which items: the item tag #shs_remains:butchery_byproducts; the bone and flesh amounts below
+#are the usual ones). Saddles, armour and other things the mob had are never multiplied.
+# Default: 3.0
+# Range: 1.0 ~ 20.0
+byproductMultiplier = 3.0
+# Default: 1
+# Range: 0 ~ 64
+animalBonesMin = 1
+# Default: 2
+# Range: 0 ~ 64
+animalBonesMax = 2
+# Default: 1
+# Range: 0 ~ 64
+zombieRottenFleshMin = 1
+# Default: 3
+# Range: 0 ~ 64
+zombieRottenFleshMax = 3
+# Default: 1
+# Range: 0 ~ 64
+zombieBonesMin = 1
+# Default: 2
+# Range: 0 ~ 64
+zombieBonesMax = 2
+# Default: 1
+# Range: 0 ~ 64
+humanoidBonesMin = 1
+# Default: 2
+# Range: 0 ~ 64
+humanoidBonesMax = 2
+# Default: 2
+# Range: 0 ~ 64
+skeletonBonesMin = 2
+# Default: 4
+# Range: 0 ~ 64
+skeletonBonesMax = 4
+#Also give the other vanilla drops (wool, leather, feathers, zombie armor...) when butchering.
+#Mobs that are neither animals, zombies nor villagers always give their vanilla drops.
+keepOtherDrops = true
+#Butchering gives the loot bit by bit: every time a part comes off the body (an arm, a leg, the
+#head...) a share of it falls out, the rest with the torso at the end. Off: all of it at the end.
+lootPerPart = true
+#If the mod Butchery is installed, butchering a mob it has a skin for (a cow, a pig, a horse of
+#each colour, a cat of each breed, a wolf, a creeper...) gives that skin, one per body, instead of
+#vanilla leather. Off: vanilla leather as without Butchery.
+butcherySkins = true
+#A creeper killed before it blows up still carries its charge: butchering it gives TNT instead of
+#gunpowder. A creeper that blew itself up (or was killed by a blast) leaves a body with gunpowder.
+creeperCharge = true
+#Every mob leaves a body (except the excluded ones). Off: only the mobs in the lists below.
+allMobs = true
+#Comma separated entity ids that never leave a body
+excludedMobs = "minecraft:ender_dragon,minecraft:wither,minecraft:slime,minecraft:magma_cube"
+#Comma separated entity ids that leave an animal corpse (meat and bones).
+#With allMobs every animal, fish and other creature counts as one too.
+animals = "minecraft:cow,minecraft:mooshroom,minecraft:pig,minecraft:sheep,minecraft:chicken,minecraft:rabbit"
+#Mobs of Mowzie's Mobs leave a body of this mod (lying as their own death animation left them) to
+#butcher. Off: they die as Mowzie's Mobs means them to (some leave only a mask, a boss its own
+#remains) and drop their loot the usual way.
+mowziesMobsBodies = false
+#Comma separated mod ids of animal mods. Their mobs leave bodies even with allMobs off, and the
+#bodies fall over whole with the simple death animation, with or without the ragdoll on: their
+#models are not built for it. The entity tag #shs_remains:no_body keeps their small bugs and the
+#segments of long mobs from leaving a body; those die and drop their loot as usual.
+animalMods = "naturalist,alexsmobs"
+#Comma separated entity ids that leave a zombie corpse (rotten flesh and bones)
+zombies = "minecraft:zombie,minecraft:husk,minecraft:drowned,minecraft:zombie_villager,minecraft:zombified_piglin,minecraft:zoglin"
+#Comma separated entity ids of villagers and their evil kin: butchering gives bones and their drops
+humanoids = "minecraft:villager,minecraft:wandering_trader,minecraft:pillager,minecraft:vindicator,minecraft:evoker,minecraft:illusioner,minecraft:witch"
+#Comma separated entity ids of mobs that are nothing but bones: only a bone cleaver or a knife in the
+#item tag #shs_remains:bone_knives (the netherite knife of Farmer's Delight) butchers them, for bones
+#and their drops. Every mob in the entity tag #minecraft:skeletons counts too.
+skeletons = "minecraft:skeleton,minecraft:stray,minecraft:wither_skeleton,minecraft:bogged,minecraft:skeleton_horse"
+#Comma separated entity ids whose body can be searched for loot (SHIFT + RMB).
+#Every one of them has its own loot table (key K in game, or config/shs_remains_search_loot.json).
+inspectable = "minecraft:zombie,minecraft:husk,minecraft:drowned,minecraft:zombie_villager,minecraft:zombified_piglin,minecraft:villager,minecraft:wandering_trader,minecraft:pillager,minecraft:vindicator,minecraft:evoker,minecraft:illusioner,minecraft:witch"
+#Comma separated words: an item of any mod that has durability and one of them in its id butchers
+#flesh like the small knife (and cuts when it hits). Empty = off. Items in the item tag
+##shs_remains:knives always do; it holds #c:tools/knife and #farmersdelight:tools/knives.
+#On a server its setting decides; the icons and hints of a player follow their own config, while
+#the tag reaches everyone.
+knifeWords = "knife,dagger,machete"
+#The same for blades that butcher bones like the bone cleaver (item tag #shs_remains:bone_cleavers)
+cleaverWords = "cleaver"
+#Tell the players where mobs are hit, so they see wounds and blood (each player can still turn them
+#off for himself). Off: no wounds and no blood for anyone, and no packets for it.
+hitEffects = true
+#Zombies (and their kin) and skeletons lose arms, legs and heads to blows: now and then, more often
+#with a blade or a gun, and always after enough hits in the same part. A lost head kills.
+limbLoss = true
+#Hits in the same arm, leg or head after which it always comes off
+# Default: 3
+# Range: 1 ~ 20
+limbHits = 3
+#A zombie or a skeleton that lost a leg (and lived) falls down and crawls on, pulling itself along
+#with its arms: slowly, low to the ground (a low hitbox). Its body lies where it crawled.
+crawling = true
+#Mobs on two legs (zombies, skeletons, villagers, illagers, piglins, endermen, golems...) are not
+#knocked back the vanilla way: the blow shows on their body instead, where it struck (the head
+#snaps back, the torso twists, the arm or the leg is flung, the body sways and catches itself).
+#Each player can turn the animation off for himself (client config hitReactions).
+hitReactions = true
+#A mob on two legs that is hit (with hitReactions on) staggers: it stops short for a moment and goes
+#on slowed for a while, the longer the harder the blow
+hitStagger = true
+#How much of the vanilla knockback mobs on two legs still get while hitReactions is on: 0 = none,
+#1 = all of it
+# Default: 0.0
+# Range: 0.0 ~ 1.0
+bipedKnockback = 0.0
+#A player who goes about with blood on the hands (from butchering, from punching with bare fists)
+#for too long gets sick: nausea, again and again, until the hands are washed in water. The blood
+#then stays on the hands until it is washed off (it no longer fades by itself).
+bloodyHandsNausea = true
+#How long the hands may stay bloody before the nausea starts (ticks; 24000 = one game day)
+# Default: 24000
+# Range: 200 ~ 2400000
+bloodyHandsNauseaTicks = 24000
+#How long a player must stand in water for the bloody hands to count as washed (seconds)
+# Default: 5
+# Range: 1 ~ 120
+handWashSeconds = 5
+#How long washing fully bloody hands at a cauldron or a sink takes (seconds; less blood, less time)
+# Default: 12
+# Range: 2 ~ 120
+washAtBasinSeconds = 12
+#Washing the hands at a cauldron of water (middle mouse button, up to a block away): the cauldron
+#loses one level of water for every this many seconds of washing bloody hands. When it is empty
+#the washing stops.
+# Default: 5
+# Range: 1 ~ 120
+washSecondsPerCauldronLevel = 5
+#Washing at a sink or basin of another mod that keeps its water in a tank (Refurbished Furniture,
+#Create): how much water (mB) goes each time a cauldron would lose a level
+# Default: 250
+# Range: 1 ~ 100000
+washSinkWaterMb = 250
+#Besides the blocks in the tag shs_remains:wash_basins, any block of another mod whose name says
+#"sink" or "basin" (or washstand) is a place to wash the hands at, while it has water in it.
+washAtSinksByName = true
+#Grazing animals (cows, sheep, pigs, chickens, goats, horses...) that see a dead body of their own
+#kind take fright: they call out and run, the herd with them, and keep away from that place for a
+#few minutes while the body lies there
+animalsFearCorpses = true
+#How far away (blocks) a grazing animal sees a dead body of its own kind
+# Default: 10
+# Range: 3 ~ 32
+corpseFearRange = 10
+#The smell of blood: wild wolves and foxes come to fresh bodies and stalk a bloody or wounded player
+#(they do not attack for it), zombies smell such a player through walls and come for them, and
+#grazing animals keep away from fresh bodies and from a bloody player
+bloodScent = true
+#How far away (blocks) wolves, foxes and zombies smell fresh blood
+# Default: 24
+# Range: 4 ~ 64
+bloodScentRange = 24
+#Wild wolves and foxes eat the bodies of animals left lying about: bite by bite the body comes
+#apart (less meat is left on it), and at the end only bones are left. Only fresh bodies: once
+#one has begun to spoil, they leave it.
+scavengers = true
+#Seconds between two bites of a wolf or a fox at a body (a whole body takes about 25 bites)
+# Default: 1.5
+# Range: 0.25 ~ 30.0
+scavengeBiteSeconds = 1.5
+#A grazing animal hurt below woundedHealth limps (walks and runs slower), leaves a trail of blood
+#drops on the ground that can be followed, and once its fright is over it hides: under trees, in
+#tall grass, under a roof, away from players. It slowly heals once it stops bleeding.
+woundedAnimals = true
+#Below this share of its health an animal counts as wounded (0.5 = half)
+# Default: 0.5
+# Range: 0.05 ~ 1.0
+woundedHealth = 0.5
+#How long a wounded animal bleeds (leaves a trail) after its last wound (seconds)
+# Default: 180
+# Range: 0 ~ 3600
+woundedBleedSeconds = 180
+#How long the drops of a blood trail stay on the ground (seconds)
+# Default: 300
+# Range: 10 ~ 3600
+bloodTrailSeconds = 300
+#Chance (0..1) that a grazing animal (cow, pig, sheep, chicken, horse...) a player hits first
+#turns on them and strikes back once before it runs: a peck, a butt, a kick, harder the bigger it is
+#(1 to 4 half hearts). 0: never.
+# Default: 0.55
+# Range: 0.0 ~ 1.0
+retaliateChance = 0.55

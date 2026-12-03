@@ -1,0 +1,13 @@
+name = "[Let's Do] WilderNature"
+filename = "letsdo-wildernature-neoforge-1.1.9.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "7b04156119db8d21a18bc98e4c38297ace35ccb2"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9747476
+project-id = 1071657

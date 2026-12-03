@@ -1,0 +1,308 @@
+{
+  "minecraft:zombie": [
+    {
+      "item": "minecraft:iron_nugget",
+      "min": 1,
+      "max": 3,
+      "chance": 0.3
+    },
+    {
+      "item": "minecraft:coal",
+      "min": 1,
+      "max": 2,
+      "chance": 0.15
+    },
+    {
+      "item": "minecraft:carrot",
+      "min": 1,
+      "max": 1,
+      "chance": 0.1
+    },
+    {
+      "item": "minecraft:potato",
+      "min": 1,
+      "max": 1,
+      "chance": 0.1
+    }
+  ],
+  "minecraft:husk": [
+    {
+      "item": "minecraft:iron_nugget",
+      "min": 1,
+      "max": 3,
+      "chance": 0.25
+    },
+    {
+      "item": "minecraft:gold_nugget",
+      "min": 1,
+      "max": 2,
+      "chance": 0.12
+    },
+    {
+      "item": "minecraft:potato",
+      "min": 1,
+      "max": 1,
+      "chance": 0.1
+    },
+    {
+      "item": "minecraft:dead_bush",
+      "min": 1,
+      "max": 1,
+      "chance": 0.08
+    }
+  ],
+  "minecraft:drowned": [
+    {
+      "item": "minecraft:copper_ingot",
+      "min": 1,
+      "max": 2,
+      "chance": 0.25
+    },
+    {
+      "item": "minecraft:kelp",
+      "min": 1,
+      "max": 3,
+      "chance": 0.2
+    },
+    {
+      "item": "minecraft:prismarine_shard",
+      "min": 1,
+      "max": 1,
+      "chance": 0.1
+    },
+    {
+      "item": "minecraft:nautilus_shell",
+      "min": 1,
+      "max": 1,
+      "chance": 0.03
+    }
+  ],
+  "minecraft:zombie_villager": [
+    {
+      "item": "minecraft:iron_nugget",
+      "min": 1,
+      "max": 3,
+      "chance": 0.25
+    },
+    {
+      "item": "minecraft:wheat",
+      "min": 1,
+      "max": 2,
+      "chance": 0.15
+    },
+    {
+      "item": "minecraft:bread",
+      "min": 1,
+      "max": 1,
+      "chance": 0.1
+    },
+    {
+      "item": "minecraft:emerald",
+      "min": 1,
+      "max": 1,
+      "chance": 0.06
+    }
+  ],
+  "minecraft:zombified_piglin": [
+    {
+      "item": "minecraft:gold_nugget",
+      "min": 1,
+      "max": 4,
+      "chance": 0.4
+    },
+    {
+      "item": "minecraft:gold_ingot",
+      "min": 1,
+      "max": 1,
+      "chance": 0.05
+    }
+  ],
+  "minecraft:villager": [
+    {
+      "item": "minecraft:emerald",
+      "min": 1,
+      "max": 2,
+      "chance": 0.2
+    },
+    {
+      "item": "minecraft:bread",
+      "min": 1,
+      "max": 2,
+      "chance": 0.25
+    },
+    {
+      "item": "minecraft:wheat",
+      "min": 1,
+      "max": 3,
+      "chance": 0.15
+    },
+    {
+      "item": "minecraft:paper",
+      "min": 1,
+      "max": 2,
+      "chance": 0.1
+    },
+    {
+      "item": "minecraft:book",
+      "min": 1,
+      "max": 1,
+      "chance": 0.05
+    }
+  ],
+  "minecraft:wandering_trader": [
+    {
+      "item": "minecraft:emerald",
+      "min": 1,
+      "max": 4,
+      "chance": 0.4
+    },
+    {
+      "item": "minecraft:lead",
+      "min": 1,
+      "max": 1,
+      "chance": 0.2
+    },
+    {
+      "item": "minecraft:bread",
+      "min": 1,
+      "max": 2,
+      "chance": 0.2
+    }
+  ],
+  "minecraft:pillager": [
+    {
+      "item": "minecraft:arrow",
+      "min": 2,
+      "max": 6,
+      "chance": 0.4
+    },
+    {
+      "item": "minecraft:iron_nugget",
+      "min": 1,
+      "max": 3,
+      "chance": 0.2
+    },
+    {
+      "item": "minecraft:string",
+      "min": 1,
+      "max": 2,
+      "chance": 0.1
+    },
+    {
+      "item": "minecraft:emerald",
+      "min": 1,
+      "max": 1,
+      "chance": 0.1
+    }
+  ],
+  "minecraft:vindicator": [
+    {
+      "item": "minecraft:iron_nugget",
+      "min": 1,
+      "max": 4,
+      "chance": 0.3
+    },
+    {
+      "item": "minecraft:emerald",
+      "min": 1,
+      "max": 2,
+      "chance": 0.15
+    },
+    {
+      "item": "minecraft:bread",
+      "min": 1,
+      "max": 1,
+      "chance": 0.1
+    },
+    {
+      "item": "minecraft:iron_ingot",
+      "min": 1,
+      "max": 1,
+      "chance": 0.05
+    }
+  ],
+  "minecraft:evoker": [
+    {
+      "item": "minecraft:emerald",
+      "min": 1,
+      "max": 3,
+      "chance": 0.3
+    },
+    {
+      "item": "minecraft:book",
+      "min": 1,
+      "max": 1,
+      "chance": 0.15
+    },
+    {
+      "item": "minecraft:lapis_lazuli",
+      "min": 1,
+      "max": 3,
+      "chance": 0.15
+    },
+    {
+      "item": "minecraft:paper",
+      "min": 1,
+      "max": 3,
+      "chance": 0.15
+    }
+  ],
+  "minecraft:illusioner": [
+    {
+      "item": "minecraft:arrow",
+      "min": 2,
+      "max": 5,
+      "chance": 0.3
+    },
+    {
+      "item": "minecraft:emerald",
+      "min": 1,
+      "max": 2,
+      "chance": 0.2
+    },
+    {
+      "item": "minecraft:lapis_lazuli",
+      "min": 1,
+      "max": 2,
+      "chance": 0.1
+    }
+  ],
+  "minecraft:witch": [
+    {
+      "item": "minecraft:glass_bottle",
+      "min": 1,
+      "max": 2,
+      "chance": 0.3
+    },
+    {
+      "item": "minecraft:redstone",
+      "min": 1,
+      "max": 3,
+      "chance": 0.2
+    },
+    {
+      "item": "minecraft:glowstone_dust",
+      "min": 1,
+      "max": 2,
+      "chance": 0.15
+    },
+    {
+      "item": "minecraft:sugar",
+      "min": 1,
+      "max": 2,
+      "chance": 0.15
+    },
+    {
+      "item": "minecraft:stick",
+      "min": 1,
+      "max": 2,
+      "chance": 0.15
+    },
+    {
+      "item": "minecraft:spider_eye",
+      "min": 1,
+      "max": 1,
+      "chance": 0.1
+    }
+  ]
+}

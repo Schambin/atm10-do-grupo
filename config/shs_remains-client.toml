@@ -1,0 +1,164 @@
+[wounds]
+	#Show where mobs are hit: bullet holes, cuts, stab wounds and bruises on their model
+	showWounds = true
+	#REALISTIC: detailed wounds turned any way. VANILLA: pixel art on the model's own pixels.
+	#Allowed Values: REALISTIC, VANILLA
+	woundStyle = "REALISTIC"
+	#How long a wound stays on a living mob (seconds). Wounds on a dead body stay as long as the body.
+	# Default: 450
+	# Range: 5 ~ 3600
+	woundSeconds = 450
+	#Most wounds on one mob; past it the oldest one disappears
+	# Default: 24
+	# Range: 1 ~ 128
+	maxWounds = 24
+	#Blood runs down from some of the wounds
+	bloodRuns = true
+
+[bones]
+	#Bones where a zombie lost a part: torn flesh and a broken bone stick out where an arm, a leg or the
+	#head came off, on the zombie, on its body and on the piece that flew off. Off: none at all
+	showBones = true
+	#Bones also on a zombie's body that comes apart while it is butchered (needs showBones)
+	butcherBones = true
+
+[blood]
+	#Blood particles where mobs are hit (and while a body is butchered)
+	showBlood = true
+	#Butchering a body and punching mobs with bare hands leaves their blood on your hands (in first
+	#and third person, on other players too). It dries, fades after a while and washes off in water
+	handBlood = true
+	#How long blood stays on the hands before it starts to fade (seconds)
+	# Default: 60
+	# Range: 5 ~ 1200
+	handBloodSeconds = 60
+	#How fast the hands get bloody while butchering and punching: 1 = normal (about two thirds of the
+	#way while one body is butchered), 2 = twice as fast, 0.5 = half as fast
+	# Default: 1.0
+	# Range: 0.1 ~ 5.0
+	handBloodBuildUp = 1.0
+	#How long fully bloody hands take to wash clean in water (seconds)
+	# Default: 10
+	# Range: 1 ~ 120
+	handBloodWashSeconds = 10
+	#How much blood: 1 = normal, 0.5 = half the particles, 2 = twice as many
+	# Default: 1.0
+	# Range: 0.1 ~ 4.0
+	bloodAmount = 1.0
+	#If a blood mod is installed, use its blood: its own particles for hits on living mobs, and its
+	#particle types for shots at dead bodies and for butchering
+	bloodModCompat = true
+	#Mod ids of blood mods that already spawn blood when a mob is hurt (then this mod adds none of its
+	#own for those hits). Their particle types (any registered particle with 'blood' in its name) are
+	#used for dead bodies.
+	bloodMods = "bloodyparticles,bloody_particles,bloodybits,bloody_bits,bnbloodparticles,bn_blood_particles,blood_particles,bloodandgore,gore"
+
+[rot]
+	#Bodies that lie long enough to rot look it: their skin goes pale and green, then brown and dark,
+	#with spots, bones and maggots showing at the end (rotting is turned on in the world's config)
+	rotVisuals = true
+	#Flies buzz about rotting bodies, and a faint haze rises off the ones that are rotting
+	rotFlies = true
+	#The flies about rotting bodies are heard buzzing close by
+	flySounds = true
+
+[ragdoll]
+	#Dead bodies are ragdolls: every limb moves on its own, with physics. Off: a simple death
+	#animation instead (the body falls over away from the side it was hit from, a little differently
+	#every time) and then lies still. Much cheaper with many bodies.
+	ragdollPhysics = true
+	#A dying mob lets go of what it holds, and a helmet or a block on its head falls off
+	dropEquipment = true
+	#Dying bodies twitch, animals kick, birds beat their wings a last time
+	twitching = true
+	#How long a piece that came off a mob (an arm, a leg, a head; a weapon or a helmet without the
+	#ragdoll) lies on the ground before it disappears (seconds)
+	# Default: 30
+	# Range: 3 ~ 600
+	pieceSeconds = 30
+	#Players that walk into a dead body push it along
+	pushBodies = true
+	#Pieces that came off a mob behave like the bodies: whoever walks into one kicks it along, bullets,
+	#arrows and blows send it flying, it falls when the ground is dug away from under it and drifts in
+	#water. Off: a piece only falls once and then lies still.
+	piecePhysics = true
+	#Bullets and arrows that hit a dead body jerk it
+	shotsMoveBodies = true
+	#A body being butchered comes apart: its legs, arms, tail and head disappear one after the other
+	#as the knife goes on, until only the torso is left
+	dismember = true
+	#Living mobs on two legs take every blow with their body, where it struck: the head snaps back, the
+	#torso twists, an arm or a leg is flung, the whole body sways and catches itself (the server must
+	#have hitReactions on too; it then knocks them back no more)
+	hitReactions = true
+	#How far the blows move them: 1 = normal, 0.5 = half as far, 2 = twice as far
+	# Default: 1.0
+	# Range: 0.1 ~ 3.0
+	hitReactionStrength = 1.0
+	#Time all moving bodies together may take per frame (tenths of a millisecond). Past it, a body
+	#waits for the next frame: lower it if many bodies at once cost frame rate.
+	# Default: 30
+	# Range: 2 ~ 200
+	physicsBudget = 30
+
+[ragdollTuning]
+	#How strongly bodies are pulled down: 1 = normal, below 1 they float down slowly like on the
+	#moon, above 1 they drop like stones
+	# Default: 1.0
+	# Range: 0.2 ~ 3.0
+	gravity = 1.0
+	#Friction against the ground: 0 = bodies slide like on ice, 1 = normal, 3 = they stick where they land
+	# Default: 1.0
+	# Range: 0.0 ~ 3.0
+	friction = 1.0
+	#How much a body bounces off the ground when it hits it hard: 0 = not at all, 0.15 = normal,
+	#0.9 = like a rubber ball
+	# Default: 0.15
+	# Range: 0.0 ~ 0.9
+	bounciness = 0.15
+	#How far the joints bend: 1 = like a real body, below 1 stiffer, above 1 limbs twist further
+	#than they should
+	# Default: 1.0
+	# Range: 0.5 ~ 1.5
+	jointFlexibility = 1.0
+	#How quickly the swinging of the limbs dies down: 0 = they keep flopping about, 3 = normal,
+	#15 = they barely swing
+	# Default: 3.0
+	# Range: 0.0 ~ 15.0
+	jointFriction = 3.0
+	#Air resistance: how much flying bodies and spinning limbs slow down in the air. 1 = normal
+	# Default: 1.0
+	# Range: 0.0 ~ 5.0
+	airDrag = 1.0
+	#How long the muscles still hold the limbs a little after death (seconds). 0 = the body goes
+	#limp at once, 0.45 = normal
+	# Default: 0.45
+	# Range: 0.0 ~ 3.0
+	muscleToneSeconds = 0.45
+	#How hard the deadly blow throws the body: 0 = it just drops, 1 = normal, 3 = it flies
+	# Default: 1.0
+	# Range: 0.0 ~ 3.0
+	deathHitStrength = 1.0
+	#How hard bullets and arrows jerk a dead body (needs shotsMoveBodies): 1 = normal
+	# Default: 1.0
+	# Range: 0.0 ~ 3.0
+	shotStrength = 1.0
+	#How fast a body is pushed by someone walking into it (needs pushBodies): 1 = normal
+	# Default: 1.0
+	# Range: 0.0 ~ 3.0
+	pushStrength = 1.0
+	#A body that still moves this long after it was last disturbed stops anyway (seconds).
+	#Lower: bodies come to rest sooner and cost less
+	# Default: 12
+	# Range: 2 ~ 60
+	maxMoveSeconds = 12
+
+[interface]
+	#Icons over a dead body you stand near: what can be done with it
+	icons = true
+	#A short text at the crosshair when you look at a dead body
+	hints = true
+	#How the progress of butchering and searching a body is shown. BAR: a thin bar under the crosshair.
+	#SQUARE: a square around the crosshair. CIRCLE: a ring around the crosshair.
+	#Allowed Values: BAR, SQUARE, CIRCLE
+	progressStyle = "BAR"

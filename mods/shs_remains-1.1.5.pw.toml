@@ -1,0 +1,13 @@
+name = "sH's Remains"
+filename = "shs_remains-1.1.5.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "cda39e091daeb2a81136b7a354dd0ba8898815c1"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9915982
+project-id = 1781754

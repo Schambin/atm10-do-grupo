@@ -1,0 +1,11 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"bhc:red_heart"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"farmersdelight:iron_knife"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"sophisticatedstorage:netherite_barrel","components":"{\"sophisticatedstorage:wood_type\":\"acacia\"}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"sophisticatedstorage:diamond_barrel","components":"{\"sophisticatedstorage:wood_type\":\"acacia\"}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"sophisticatedstorage:gold_barrel","components":"{\"sophisticatedstorage:wood_type\":\"acacia\"}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"sophisticatedstorage:iron_barrel","components":"{\"sophisticatedstorage:wood_type\":\"acacia\"}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"sophisticatedstorage:iron_chest","components":"{\"sophisticatedstorage:wood_type\":\"acacia\"}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"relics:chef_hat","components":"{\"relics:data\":{abilities:{abilities:{satiety:{lock:{breaks:5},points:0,stats:{chance:{initialQuality:2},healing:{initialQuality:1}}}},synergies:{}},leveling:{},statistic:{}}}"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

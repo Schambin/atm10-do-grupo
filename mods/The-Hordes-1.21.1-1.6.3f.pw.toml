@@ -1,0 +1,13 @@
+name = "The Hordes"
+filename = "The-Hordes-1.21.1-1.6.3f.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "bc3cdd74ff52a03e60fdf93ec1e20156ff0d3201"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8846595
+project-id = 485779

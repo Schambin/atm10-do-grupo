@@ -1,0 +1,13 @@
+name = "Goety - The Dark Arts"
+filename = "goety-3.2.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "607dbe55a0aaca21e6632abdf487845a228a4f48"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9668015
+project-id = 586095

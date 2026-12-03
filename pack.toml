@@ -1,0 +1,13 @@
+name = "ATM10 do Grupo"
+author = "Schambin"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "a0f902ceee46732b3b69ec0cff0ad3b3afee7150aeeb823c17b15327f296d415"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.266"

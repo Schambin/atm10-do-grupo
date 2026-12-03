@@ -1,0 +1,4 @@
+[
+  { "name": "dia", "conditions": { "mintime": 0, "maxtime": 12500 } },
+  { "name": "noite", "conditions": { "mintime": 13000, "maxtime": 23000 } }
+]

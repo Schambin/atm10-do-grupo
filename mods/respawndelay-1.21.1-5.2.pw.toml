@@ -1,0 +1,13 @@
+name = "Respawn Delay"
+filename = "respawndelay-1.21.1-5.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "59c696eb14980ef9faf3b9c5c23f95ee8616dbe1"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9383923
+project-id = 410778
