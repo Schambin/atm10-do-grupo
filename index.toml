@@ -23750,7 +23750,6 @@ metafile = true
 file = "options.txt"
 hash = "dc629cea2161a9fb0a12dd14e117ec1f6896abbfd14ee3398f77725b417af548"
 preserve = true
-preserve = true
 
 [[files]]
 file = "resourcepacks/FreshAnimations_v1.11.2_1.20+.pw.toml"
