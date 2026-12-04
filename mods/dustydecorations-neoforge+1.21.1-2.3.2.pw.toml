@@ -1,0 +1,13 @@
+name = "Dusty Decorations"
+filename = "dustydecorations-neoforge+1.21.1-2.3.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "d75a1c9166b8d41309e591acbf5dadc7d21c68b6"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9298777
+project-id = 843344

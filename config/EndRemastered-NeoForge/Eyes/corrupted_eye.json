@@ -1,0 +1,20 @@
+{
+  "id": "corrupted_eye",
+  "rarity": "common",
+  "loot_to_inject_id": "endrem:minecraft/chests/pillager_outpost",
+  "loot_tables_id": [
+    "minecraft:chests/pillager_outpost",
+    "repurposed_structures:chests/outposts/badlands",
+    "repurposed_structures:chests/outposts/birch",
+    "repurposed_structures:chests/outposts/desert",
+    "repurposed_structures:chests/outposts/giant_tree_taiga",
+    "repurposed_structures:chests/outposts/icy",
+    "repurposed_structures:chests/outposts/jungle",
+    "repurposed_structures:chests/outposts/mangrove",
+    "repurposed_structures:chests/outposts/oak",
+    "repurposed_structures:chests/outposts/ocean",
+    "repurposed_structures:chests/outposts/savanna",
+    "repurposed_structures:chests/outposts/snowy",
+    "repurposed_structures:chests/outposts/taiga"
+  ]
+}

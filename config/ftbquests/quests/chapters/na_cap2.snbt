@@ -1,0 +1,1208 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "na_cap2"
+	group: "6FF33BA7F41B8566"
+	icon: { id: "naturescompass:naturescompass" }
+	id: "2184FD7D24293E78"
+	images: [
+		{
+			height: 0.82d
+			id: "4C58F5AC679FD220"
+			image: "atm:textures/questpics/helper_arrow.png"
+			rotation: 0.0d
+			width: 1.2d
+			x: -12.72d
+			y: 0.0d
+		}
+		{
+			height: 2d
+			id: "7BB04B5E35D1030C"
+			image: "minecraft:textures/item/leather_boots.png"
+			rotation: 0.0d
+			width: 2d
+			x: -15.42d
+			y: 0.0d
+		}
+		{
+			height: 2.5d
+			id: "5D263286059AA03E"
+			image: "minecraft:textures/item/filled_map.png"
+			rotation: 0.0d
+			width: 2.5d
+			x: 13.87d
+			y: 0.0d
+		}
+	]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["1DECAA183B851372"]
+			id: "22241B4DDCFE06F0"
+			rewards: [
+				{
+					id: "79A89DC1CAC4FFDA"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "1EF062DA66262AEA"
+					table_id: 2197774102638703061L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				id: "119FCBBAB879B5CE"
+				advancement: "biomesoplenty:biomesoplenty/root"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: -11.02d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5E331763D48C0B10", "22241B4DDCFE06F0"]
+			id: "7C95249F88436A3B"
+			optional: true
+			rewards: [
+				{
+					id: "2FF049F91EC48786"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "6B1F88F675BE94B1"
+					table_id: 2197774102638703061L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			size: 0.9d
+			tasks: [{
+				id: "295167D05DABAB07"
+				structure: "#nova_structures:taverns"
+				type: "structure"
+			}]
+			x: -12.52d
+			y: 1.75d
+		}
+		{
+			dependencies: ["5B55B82DFAD179C4", "6134F8DAD4162B43"]
+			id: "2862076AF043BDEB"
+			rewards: [
+				{
+					id: "218E6107653F8867"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "280533BDE6B3CA97"
+					table_id: 2197774102638703061L
+					type: "random"
+				}
+				{
+					id: "27C2AC59E9DA6AB5"
+					table_id: 2197774102638703061L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "7FEC1BC8D1EC531F"
+				item: { count: 1, id: "immersive_aircraft:airship" }
+				type: "item"
+			}]
+			x: -3.82d
+			y: 1.75d
+		}
+		{
+			dependencies: ["5B55B82DFAD179C4", "6134F8DAD4162B43"]
+			id: "2929F447E05461D6"
+			rewards: [
+				{
+					id: "35EB6C35A74C3D4E"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "69E252819062F198"
+					table_id: 2197774102638703061L
+					type: "random"
+				}
+				{
+					id: "24E0C4C5BD48C065"
+					table_id: 2197774102638703061L
+					type: "random"
+				}
+			]
+			shape: "pentagon"
+			tasks: [{
+				id: "44EC87DDF9196F33"
+				item: { count: 1, id: "automobility:automobile" }
+				type: "item"
+			}]
+			x: -6.6d
+			y: -1.75d
+		}
+		{
+			dependencies: ["6462EE4A65980992", "6134F8DAD4162B43"]
+			id: "20097C604DB28C7E"
+			rewards: [
+				{
+					id: "425294ECE50DC4E7"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "43F45A17EE8F25E4"
+					table_id: 2197774102638703061L
+					type: "random"
+				}
+				{
+					id: "1A60C66E3A1933BE"
+					table_id: 2197774102638703061L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "4EF554AE757B66E1"
+				advancement: "brewinandchewin:main/ferment_cheese"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: -2.32d
+			y: 1.75d
+		}
+		{
+			dependencies: ["5B55B82DFAD179C4", "6134F8DAD4162B43"]
+			id: "3824EFF109F5969C"
+			rewards: [
+				{
+					id: "4D81ECFBFE821CE5"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "4C565AE3B362F0E5"
+					table_id: 2197774102638703061L
+					type: "random"
+				}
+				{
+					id: "133F1E37BF8074AB"
+					table_id: 2197774102638703061L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "6AB7724EADF1B4AC"
+				item: { count: 1, id: "crittersandcompanions:grappling_hook" }
+				type: "item"
+			}]
+			x: -6.82d
+			y: 3.25d
+		}
+		{
+			dependencies: ["5B55B82DFAD179C4", "6134F8DAD4162B43"]
+			id: "2E5BA487AA3BFE5B"
+			rewards: [
+				{
+					id: "37376A8105029A44"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "5B21655E8EA6760D"
+					table_id: 2197774102638703061L
+					type: "random"
+				}
+				{
+					id: "1D8242A68C8B5A1C"
+					table_id: 2197774102638703061L
+					type: "random"
+				}
+			]
+			shape: "pentagon"
+			tasks: [{
+				id: "1A271419AB6B4EC2"
+				item: { count: 1, id: "toms_storage:storage_terminal" }
+				type: "item"
+			}]
+			x: -4.58d
+			y: -1.75d
+		}
+		{
+			dependencies: ["2E5BA487AA3BFE5B"]
+			id: "4B4BED00443A5091"
+			rewards: [
+				{
+					id: "3D173F3AA83FA236"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "7BBFE62984C2950D"
+					table_id: 2197774102638703061L
+					type: "random"
+				}
+				{
+					id: "1731EF8EBEC72AFE"
+					table_id: 2197774102638703061L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "60814E9B02F4DABC"
+				item: { count: 1, id: "toms_storage:crafting_terminal" }
+				type: "item"
+			}]
+			x: -4.58d
+			y: -3.25d
+		}
+		{
+			dependencies: ["5B55B82DFAD179C4", "6134F8DAD4162B43"]
+			id: "4541B22E41DCB412"
+			rewards: [
+				{
+					id: "212CDADFE8BF270C"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "2AB7FFA84645ECED"
+					table_id: 2197774102638703061L
+					type: "random"
+				}
+				{
+					id: "1DB042B5B4575148"
+					table_id: 2197774102638703061L
+					type: "random"
+				}
+			]
+			shape: "pentagon"
+			tasks: [{
+				id: "2A3359807D21ED6B"
+				item: { count: 1, id: "simpleradio:walkie_talkie" }
+				type: "item"
+			}]
+			x: -2.55d
+			y: -1.75d
+		}
+		{
+			dependencies: ["4541B22E41DCB412"]
+			id: "14D5A9C764B4C179"
+			optional: true
+			rewards: [
+				{
+					id: "381BA4099DD370B5"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "7B63973B9F76C086"
+					table_id: 2197774102638703061L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			size: 0.9d
+			tasks: [{
+				id: "6BB715A73F05F18F"
+				item: { count: 1, id: "simpleradio:radio" }
+				type: "item"
+			}]
+			x: -2.55d
+			y: -3.25d
+		}
+		{
+			dependencies: ["5B55B82DFAD179C4", "6134F8DAD4162B43"]
+			id: "728275D128DC329D"
+			rewards: [
+				{
+					id: "614010D85C2BCB17"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "5C813A18291DE0CD"
+					table_id: 2197774102638703061L
+					type: "random"
+				}
+				{
+					id: "326A4B1D721EF443"
+					table_id: 2197774102638703061L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "4A84E90C9DB0ED35"
+				item: { count: 1, id: "irons_jewelry:jewelcrafting_station" }
+				type: "item"
+			}]
+			x: -5.32d
+			y: 3.25d
+		}
+		{
+			dependencies: ["5B55B82DFAD179C4", "6134F8DAD4162B43"]
+			id: "1F56FD4874458623"
+			rewards: [
+				{
+					id: "6DB4801B5210BD8B"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "21847DA340586343"
+					table_id: 2197774102638703061L
+					type: "random"
+				}
+				{
+					id: "13FD34ECC9F78C36"
+					table_id: 2197774102638703061L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "1639197916CB16AC"
+				item: { count: 1, id: "immersive_aircraft:gyrodyne" }
+				type: "item"
+			}]
+			x: -3.82d
+			y: 3.25d
+		}
+		{
+			dependencies: ["2929F447E05461D6"]
+			id: "2828C18491EB9C16"
+			optional: true
+			rewards: [
+				{
+					id: "1060EB89E1A7E818"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "355EE7F507F422BB"
+					table_id: 2197774102638703061L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			size: 0.9d
+			tasks: [{
+				id: "10BBB71A9F6D30B7"
+				item: { count: 1, id: "automobility:launch_gel" }
+				type: "item"
+			}]
+			x: -6.6d
+			y: -3.25d
+		}
+		{
+			dependencies: ["21515CE58A9357BF", "6134F8DAD4162B43"]
+			id: "51C2540585CE9997"
+			rewards: [
+				{
+					id: "441DC687B5AA3453"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "7660D8524B1430A9"
+					table_id: 2197774102638703061L
+					type: "random"
+				}
+				{
+					id: "1C4044D6AA4EAFB8"
+					table_id: 2197774102638703061L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "223C016DBB576090"
+				item: { count: 1, id: "wildernature:blunderbuss" }
+				type: "item"
+			}]
+			x: -2.32d
+			y: 3.25d
+		}
+		{
+			dependencies: ["22241B4DDCFE06F0"]
+			id: "6134F8DAD4162B43"
+			rewards: [
+				{
+					id: "48A013DAF61F9EEE"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "1711AE0C07148A67"
+					table_id: 2197774102638703061L
+					type: "random"
+				}
+				{
+					id: "33F23FAE6F265F6D"
+					item: { count: 1, id: "explorerscompass:explorerscompass" }
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [{
+				id: "15F1225C55EFC994"
+				advancement: "lootr:1chest"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: -4.57d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6134F8DAD4162B43"]
+			id: "3FE3B63D98B928FD"
+			rewards: [
+				{
+					id: "6B763798BB827E6E"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "462CAF34EF0AC011"
+					table_id: 2197774102638703061L
+					type: "random"
+				}
+				{
+					id: "49F4F0679C72D621"
+					table_id: 2197774102638703061L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "4B812CFAD948289E"
+				advancement: "betterdeserttemples:temple_entry"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: -6.82d
+			y: 4.75d
+		}
+		{
+			dependencies: ["6134F8DAD4162B43"]
+			id: "3EC1351AEB4955F0"
+			optional: true
+			rewards: [
+				{
+					id: "3BC50A9EFFBAA351"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "4CA37AC48E4FC19B"
+					table_id: 2197774102638703061L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			size: 0.9d
+			tasks: [{
+				id: "6DCF6D164B457B07"
+				advancement: "irons_spellbooks:irons_spellbooks/steal_from_wizard"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: -6.82d
+			y: 1.75d
+		}
+		{
+			dependencies: ["6134F8DAD4162B43"]
+			id: "2D6B100385CAA096"
+			rewards: [
+				{
+					id: "506D06BD43F0E6A4"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "57CEBE167965A7C8"
+					table_id: 2197774102638703061L
+					type: "random"
+				}
+				{
+					id: "770538A310BB2CEC"
+					table_id: 2197774102638703061L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "2BC6CDD1100A9ACC"
+				advancement: "artifacts:amateur_archaeologist"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: -5.32d
+			y: 4.75d
+		}
+		{
+			dependencies: ["6134F8DAD4162B43"]
+			id: "630CF5CE3FB231E3"
+			rewards: [
+				{
+					id: "436A678C39AF202D"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "40B71C595B2ECF31"
+					table_id: 2197774102638703061L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [{
+				id: "2EA82EA285D77F08"
+				advancement: "dungeons_arise:wda_root"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: 1.88d
+			y: 0.0d
+		}
+		{
+			dependencies: ["630CF5CE3FB231E3"]
+			id: "5A3B449D1DDCE773"
+			rewards: [
+				{
+					id: "57CB9C950DCD01E0"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "201E00999035E551"
+					table_id: 2197774102638703061L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "41DA2821B23787FC"
+				advancement: "dungeons_arise:find_greenwood_pub"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: 0.38d
+			y: 1.75d
+		}
+		{
+			dependencies: ["630CF5CE3FB231E3"]
+			id: "39CE4CE9E58BC5E4"
+			rewards: [
+				{
+					id: "6F167EE1EC7D72CA"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "4B1E40D981BF7FDB"
+					table_id: 2197774102638703061L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "51961E35BC142291"
+				advancement: "dungeons_arise:find_lighthouse"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: 1.88d
+			y: 1.75d
+		}
+		{
+			dependencies: ["630CF5CE3FB231E3"]
+			id: "6744DD79D5428DE0"
+			rewards: [
+				{
+					id: "6E37720342ACDACC"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "338B38DBE3862A22"
+					table_id: 2197774102638703061L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "6AFF7DA56AB9C397"
+				advancement: "dungeons_arise:find_mushroom_village"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: 3.38d
+			y: 1.75d
+		}
+		{
+			dependencies: ["630CF5CE3FB231E3"]
+			id: "2EED79CE437D743D"
+			rewards: [
+				{
+					id: "674EA0097E04439C"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "1C1AED82F42FAD2E"
+					table_id: 2197774102638703061L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "3020ABF1EF6D51B4"
+				advancement: "dungeons_arise:find_illager_campsite"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: 0.38d
+			y: 3.25d
+		}
+		{
+			dependencies: ["630CF5CE3FB231E3"]
+			id: "6322701393356A7E"
+			rewards: [
+				{
+					id: "2290BCBF0C6ACB30"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "1A6CC15E6FF19468"
+					table_id: 2197774102638703061L
+					type: "random"
+				}
+				{
+					id: "12EA37C4C8F83A47"
+					table_id: 2197774102638703061L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "7863ACA702FB38E5"
+				advancement: "dungeons_arise:find_bandit_village"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: 1.88d
+			y: 3.25d
+		}
+		{
+			dependencies: ["630CF5CE3FB231E3"]
+			id: "6D5FF891A88E004A"
+			rewards: [
+				{
+					id: "67F06F3E0489F63E"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "7AEBA1F485416C76"
+					table_id: 2197774102638703061L
+					type: "random"
+				}
+				{
+					id: "11D4CC51095AB4EB"
+					table_id: 2197774102638703061L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "624DBE54886A71C1"
+				advancement: "dungeons_arise:find_small_blimp"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: 3.38d
+			y: 3.25d
+		}
+		{
+			dependencies: ["6134F8DAD4162B43"]
+			id: "4E6AC8D4605FA7B3"
+			rewards: [
+				{
+					id: "16AEAF5088593346"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "1BEFC566DD30F3BD"
+					table_id: 2197774102638703061L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "6746DACE09ADB691"
+				advancement: "repurposed_structures:root"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: -5.32d
+			y: 1.75d
+		}
+		{
+			dependencies: ["630CF5CE3FB231E3"]
+			id: "3A513C2C5FB0566C"
+			rewards: [
+				{
+					id: "4AB7C7818593107C"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "6E29832B367EBB7F"
+					table_id: 2197774102638703061L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [{
+				id: "3D7875DBC6C4757D"
+				advancement: "lootr:10loot"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: 5.32d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3A513C2C5FB0566C"]
+			id: "69F7C2BAE12B31C3"
+			rewards: [
+				{
+					id: "5654D956EBC8E92D"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "2B50C6C6A795B82D"
+					table_id: 2197774102638703061L
+					type: "random"
+				}
+				{
+					id: "56406A61F830F1AD"
+					table_id: 2197774102638703061L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [{
+				id: "76F98DAF14616826"
+				advancement: "lootr:50loot"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: 7.88d
+			y: 0.0d
+		}
+		{
+			dependencies: ["69F7C2BAE12B31C3"]
+			icon: { id: "naturescompass:naturescompass" }
+			id: "36BB4F3B5F1E95D2"
+			rewards: [
+				{
+					id: "4B2F48547AABD9A3"
+					type: "xp"
+					xp: 600
+				}
+				{
+					id: "4D39126E2CC64013"
+					table_id: 2197774102638703061L
+					type: "random"
+				}
+				{
+					id: "70B47912A48759BB"
+					table_id: 8248774985729283721L
+					type: "random"
+				}
+				{
+					id: "16954895C1C6CFA4"
+					table_id: 8248774985729283721L
+					type: "random"
+				}
+				{
+					id: "5661911CF7A19886"
+					item: { count: 1, id: "sophisticatedbackpacks:gold_backpack" }
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					id: "52B8D6D5F405BC24"
+					biome: "#c:is_desert"
+					type: "biome"
+				}
+				{
+					id: "662DB3788DAF57D5"
+					biome: "#c:is_snowy"
+					type: "biome"
+				}
+				{
+					id: "7BE162CB504D5665"
+					biome: "#minecraft:is_jungle"
+					type: "biome"
+				}
+				{
+					id: "2F1682DAAB7AE90F"
+					biome: "#c:is_swamp"
+					type: "biome"
+				}
+				{
+					id: "141F7BB867A110C1"
+					biome: "#minecraft:is_badlands"
+					type: "biome"
+				}
+				{
+					id: "55899962CEEE2658"
+					biome: "#c:is_mushroom"
+					type: "biome"
+				}
+			]
+			x: 11.02d
+			y: 0.0d
+		}
+		{
+			dependencies: ["22241B4DDCFE06F0"]
+			id: "15294DDDEF51C269"
+			rewards: [
+				{
+					id: "783EDE7914FFA190"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "515D8AC143C21689"
+					table_id: 2197774102638703061L
+					type: "random"
+				}
+			]
+			shape: "pentagon"
+			tasks: [{
+				id: "3C26FF3D652EDD92"
+				advancement: "regions_unexplored:parent"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: -11.02d
+			y: -1.75d
+		}
+		{
+			dependencies: ["15294DDDEF51C269"]
+			id: "58C0EC5A8B6BC243"
+			rewards: [
+				{
+					id: "6DA7E92831C637BE"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "6EC1633BC424F4F1"
+					table_id: 2197774102638703061L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "78D716D72E0387F2"
+				advancement: "regions_unexplored:from_the_tree_tops"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: -12.52d
+			y: -3.25d
+		}
+		{
+			dependencies: ["15294DDDEF51C269"]
+			id: "17E0DC171838D231"
+			rewards: [
+				{
+					id: "6693D3FF6CF3604C"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "474F14BBEF150105"
+					table_id: 2197774102638703061L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "7C667C1064A1E9EF"
+				advancement: "regions_unexplored:light_as_a_frog"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: -11.02d
+			y: -3.25d
+		}
+		{
+			dependencies: ["15294DDDEF51C269"]
+			id: "1DBEF17B3CCFFF6F"
+			rewards: [
+				{
+					id: "6F9C79AB1B8A7862"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "6D36D73361BB34EE"
+					table_id: 2197774102638703061L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "274E6ED75EA74669"
+				advancement: "regions_unexplored:this_tree_bleeds_red"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: -9.52d
+			y: -3.25d
+		}
+		{
+			dependencies: ["15294DDDEF51C269"]
+			id: "6923037CFDFB5AFE"
+			rewards: [
+				{
+					id: "5E1EF5C2AAC405CD"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "108ABB017F654F30"
+					table_id: 2197774102638703061L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "1443648B43E8EAD5"
+				advancement: "regions_unexplored:blind_as_a_bat"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: -12.52d
+			y: -4.75d
+		}
+		{
+			dependencies: ["15294DDDEF51C269"]
+			id: "6F7051E6C2FC8D95"
+			optional: true
+			rewards: [
+				{
+					id: "4A3E9C4AC81FE210"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "77CF649FABB1B633"
+					table_id: 2197774102638703061L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			size: 0.9d
+			tasks: [{
+				id: "12634A73CFF71B24"
+				advancement: "regions_unexplored:downer"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: -11.02d
+			y: -4.75d
+		}
+		{
+			dependencies: ["15294DDDEF51C269"]
+			id: "355D2F8F05F607C0"
+			rewards: [
+				{
+					id: "23C12C8E78298C4D"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "21503E323955F661"
+					table_id: 2197774102638703061L
+					type: "random"
+				}
+				{
+					id: "65F3470CEBFBCA9B"
+					table_id: 2197774102638703061L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "43BCFE29B257C361"
+				advancement: "regions_unexplored:mycologist"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: -9.52d
+			y: -4.75d
+		}
+		{
+			dependencies: ["22241B4DDCFE06F0"]
+			id: "28D0CC8896406FFB"
+			rewards: [
+				{
+					id: "7F9E7B98BFD4A71E"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "37E8B496CD582DAC"
+					table_id: 2197774102638703061L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "3F5E45BB90AF571D"
+				advancement: "promenade:husbandry/harvest_maple_syrup"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: -11.02d
+			y: 1.75d
+		}
+		{
+			dependencies: ["22241B4DDCFE06F0"]
+			id: "7C022A2E2DE9CD29"
+			rewards: [
+				{
+					id: "54FC169F83F225E1"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "229885E0E0C622BF"
+					table_id: 2197774102638703061L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "758311401B09DB59"
+				advancement: "ecologics:husbandry/place_spile"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: -9.52d
+			y: 1.75d
+		}
+		{
+			dependencies: ["22241B4DDCFE06F0"]
+			id: "1EAB06E02A8F23E4"
+			rewards: [
+				{
+					id: "1C2DF5364E16D521"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "596B9EB149928C37"
+					table_id: 2197774102638703061L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "1F4262B0974C1D29"
+				advancement: "ecologics:husbandry/sandcastle"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: -12.52d
+			y: 3.25d
+		}
+		{
+			dependencies: ["22241B4DDCFE06F0"]
+			id: "4DDECC065156DD6D"
+			rewards: [
+				{
+					id: "33E88567D867530D"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "1A858BE914A1D6EC"
+					table_id: 2197774102638703061L
+					type: "random"
+				}
+				{
+					id: "26140772D5EF0733"
+					table_id: 2197774102638703061L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "1D17DF4B3D0E3BBF"
+				advancement: "promenade:adventure/kill_sunken_outside_water"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: -9.52d
+			y: 3.25d
+		}
+		{
+			dependencies: ["22241B4DDCFE06F0"]
+			id: "677E49BCE23EB7DB"
+			rewards: [
+				{
+					id: "49A74146B4C5143C"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "57ED39F2C234FB83"
+					table_id: 2197774102638703061L
+					type: "random"
+				}
+				{
+					id: "1DB524D0FEDA1F7D"
+					table_id: 2197774102638703061L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "1DDECAAC0D4DA6CD"
+				advancement: "spawn:adventure/find_cold_island"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: -12.52d
+			y: 4.75d
+		}
+		{
+			dependencies: ["22241B4DDCFE06F0"]
+			id: "4966B5C039ED6BD1"
+			optional: true
+			rewards: [
+				{
+					id: "37B146A632C75CDE"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "2ECC841B09981742"
+					table_id: 2197774102638703061L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			size: 0.9d
+			tasks: [{
+				id: "6350AE2DDCCECCC4"
+				advancement: "spawn:adventure/play_jukebox_in_seagrass_meadows"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: -11.02d
+			y: 3.25d
+		}
+	]
+}

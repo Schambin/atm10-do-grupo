@@ -1,0 +1,13 @@
+name = "Explorations"
+filename = "explorations-neoforge-1.21.1-1.6.5.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "86b1c2405c36e896bc4b5018cc0a7903dc8bda5f"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9302052
+project-id = 550247

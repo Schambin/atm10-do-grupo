@@ -1,0 +1,16 @@
+{
+	icon: { id: "aether:ambrosium_shard" }
+	id: "143A7446F5E6D34C"
+	loot_size: 1
+	order_index: 913
+	rewards: [
+		{ count: 8, id: "1AB3D380457DADB3", item: { count: 1, id: "aether:ambrosium_shard" }, random_bonus: 4, weight: 8.0f }
+		{ count: 4, id: "3FDD90C4F05692A2", item: { count: 1, id: "aether:zanite_gemstone" }, random_bonus: 2, weight: 7.0f }
+		{ count: 8, id: "394D4871785BA466", item: { count: 1, id: "aether:blue_berry" }, random_bonus: 4, weight: 6.0f }
+		{ count: 2, id: "7654DF1A50318CF9", item: { count: 1, id: "aether:white_apple" }, random_bonus: 1, weight: 5.0f }
+		{ count: 16, id: "467987EB8AD819F8", item: { count: 1, id: "aether:skyroot_log" }, random_bonus: 8, weight: 6.0f }
+		{ count: 4, id: "785BD92AD2EB599E", item: { count: 1, id: "aether:golden_amber" }, random_bonus: 2, weight: 5.0f }
+		{ count: 8, id: "21F318915E652474", item: { count: 1, id: "minecraft:feather" }, random_bonus: 4, weight: 4.0f }
+		{ id: "23ED21C6C9CCC060", item: { components: { "minecraft:potion_contents": { potion: "minecraft:long_slow_falling" } }, count: 1, id: "minecraft:potion" }, weight: 5.0f }
+	]
+}

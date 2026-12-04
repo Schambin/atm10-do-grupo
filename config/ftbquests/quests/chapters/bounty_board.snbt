@@ -402,10 +402,7 @@
 		}
 		{
 			icon: {
-				components: {
-					"ftbquests:icon": "minecraft:textures/entity_icon/enderdragon/dragon.png"
-				}
-				id: "ftbquests:custom_icon"
+				id: "minecraft:dragon_head"
 			}
 			id: "728BE1816DA23DC0"
 			rewards: [
@@ -439,10 +436,7 @@
 		}
 		{
 			icon: {
-				components: {
-					"ftbquests:icon": "minecraft:textures/entity_icon/wither/wither.png"
-				}
-				id: "ftbquests:custom_icon"
+				id: "minecraft:wither_skeleton_skull"
 			}
 			id: "09C82CDDA800D8C9"
 			rewards: [
@@ -476,10 +470,7 @@
 		}
 		{
 			icon: {
-				components: {
-					"ftbquests:icon": "minecraft:textures/entity_icon/guardian_elder.png"
-				}
-				id: "ftbquests:custom_icon"
+				id: "minecraft:elder_guardian_spawn_egg"
 			}
 			id: "08D1CC753F6B4283"
 			rewards: [
@@ -541,10 +532,7 @@
 		}
 		{
 			icon: {
-				components: {
-					"ftbquests:icon": "minecraft:textures/entity_icon/wandering_trader.png"
-				}
-				id: "ftbquests:custom_icon"
+				id: "minecraft:wandering_trader_spawn_egg"
 			}
 			id: "0F55D0B4D5094EDB"
 			optional: true
@@ -1222,10 +1210,7 @@
 		}
 		{
 			icon: {
-				components: {
-					"ftbquests:icon": "minecraft:textures/entity_icon/warden/warden.png"
-				}
-				id: "ftbquests:custom_icon"
+				id: "minecraft:warden_spawn_egg"
 			}
 			id: "0E20A9B79D1C6637"
 			rewards: [
@@ -1734,10 +1719,7 @@
 		}
 		{
 			icon: {
-				components: {
-					"ftbquests:icon": "minecraft:textures/entity_icon/illager/ravager.png"
-				}
-				id: "ftbquests:custom_icon"
+				id: "minecraft:ravager_spawn_egg"
 			}
 			id: "734411D931A8CDBF"
 			rewards: [
@@ -1765,10 +1747,7 @@
 		}
 		{
 			icon: {
-				components: {
-					"ftbquests:icon": "minecraft:textures/entity_icon/piglin/piglin_brute.png"
-				}
-				id: "ftbquests:custom_icon"
+				id: "minecraft:piglin_brute_spawn_egg"
 			}
 			id: "3813F5C1760C3A79"
 			rewards: [

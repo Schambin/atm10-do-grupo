@@ -1,0 +1,13 @@
+name = "Promenade"
+filename = "promenade-neoforge-6.0.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "17b2f49fd946bf4e58c9528cd550bbe41f5e6c54"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9128732
+project-id = 399648

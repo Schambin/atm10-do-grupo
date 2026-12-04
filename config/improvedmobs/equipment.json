@@ -1658,11 +1658,6 @@
       "quality": 1.1096937656402588
     },
     {
-      "value": "the_bumblezone:stinger_spear",
-      "weight": 888.0,
-      "quality": 2.241166830062866
-    },
-    {
       "value": "tide:blazing_fishing_rod",
       "weight": 691.0,
       "quality": 2.4367973804473877
@@ -1811,56 +1806,6 @@
       "value": "twilightforest:steeleaf_sword",
       "weight": 5327.0,
       "quality": 1.2335705757141113
-    },
-    {
-      "value": "undergarden:cloggrum_axe",
-      "weight": 3786.0,
-      "quality": 1.3822851181030273
-    },
-    {
-      "value": "undergarden:cloggrum_battleaxe",
-      "weight": 3786.0,
-      "quality": 1.3823027610778809
-    },
-    {
-      "value": "undergarden:cloggrum_sword",
-      "weight": 3786.0,
-      "quality": 1.382271409034729
-    },
-    {
-      "value": "undergarden:forgotten_axe",
-      "weight": 1586.0,
-      "quality": 1.8470951318740845
-    },
-    {
-      "value": "undergarden:forgotten_battleaxe",
-      "weight": 1586.0,
-      "quality": 1.8471049070358276
-    },
-    {
-      "value": "undergarden:forgotten_sword",
-      "weight": 1586.0,
-      "quality": 1.8470873832702637
-    },
-    {
-      "value": "undergarden:froststeel_axe",
-      "weight": 2524.0,
-      "quality": 1.5822614431381226
-    },
-    {
-      "value": "undergarden:froststeel_sword",
-      "weight": 2524.0,
-      "quality": 1.5822468996047974
-    },
-    {
-      "value": "undergarden:utherium_axe",
-      "weight": 1789.0,
-      "quality": 1.7744500637054443
-    },
-    {
-      "value": "undergarden:utherium_sword",
-      "weight": 1789.0,
-      "quality": 1.774441123008728
     },
     {
       "value": "vampirism:basic_crossbow",
@@ -2276,11 +2221,6 @@
       "quality": 4.8924641609191895
     },
     {
-      "value": "the_bumblezone:honey_crystal_shield",
-      "weight": 827.0,
-      "quality": 2.29471492767334
-    },
-    {
       "value": "tide:starlight_bow",
       "weight": 962.0,
       "quality": 2.1821491718292236
@@ -2309,11 +2249,6 @@
       "value": "twilightforest:triple_bow",
       "weight": 1170.0,
       "quality": 2.044278144836426
-    },
-    {
-      "value": "undergarden:cloggrum_shield",
-      "weight": 593.0,
-      "quality": 2.5642623901367188
     }
   ],
   "FEET": [
@@ -3318,16 +3253,6 @@
       "quality": 1.7899843454360962
     },
     {
-      "value": "the_bumblezone:carpenter_bee_boots_1",
-      "weight": 1712.0,
-      "quality": 1.8008437156677246
-    },
-    {
-      "value": "the_bumblezone:carpenter_bee_boots_2",
-      "weight": 1712.0,
-      "quality": 1.8008437156677246
-    },
-    {
       "value": "tide:dragonfin_boots",
       "weight": 565.0,
       "quality": 2.6058764457702637
@@ -3366,21 +3291,6 @@
       "value": "twilightforest:yeti_boots",
       "weight": 994.0,
       "quality": 2.158444404602051
-    },
-    {
-      "value": "undergarden:cloggrum_boots",
-      "weight": 1860.0,
-      "quality": 1.751769781112671
-    },
-    {
-      "value": "undergarden:froststeel_boots",
-      "weight": 922.0,
-      "quality": 2.2128469944000244
-    },
-    {
-      "value": "undergarden:utherium_boots",
-      "weight": 927.0,
-      "quality": 2.2093966007232666
     },
     {
       "value": "vampirism:armor_of_swiftness_feet_enhanced",
@@ -4365,16 +4275,6 @@
       "quality": 1.276440143585205
     },
     {
-      "value": "the_bumblezone:honey_bee_leggings_1",
-      "weight": 1289.0,
-      "quality": 1.9792238473892212
-    },
-    {
-      "value": "the_bumblezone:honey_bee_leggings_2",
-      "weight": 1289.0,
-      "quality": 1.9792238473892212
-    },
-    {
       "value": "twilightforest:arctic_leggings",
       "weight": 953.0,
       "quality": 2.188602924346924
@@ -4418,26 +4318,6 @@
       "value": "twilightforest:yeti_leggings",
       "weight": 653.0,
       "quality": 2.482335329055786
-    },
-    {
-      "value": "undergarden:ancient_leggings",
-      "weight": 1035.0,
-      "quality": 2.1294777393341064
-    },
-    {
-      "value": "undergarden:cloggrum_leggings",
-      "weight": 936.0,
-      "quality": 2.2019145488739014
-    },
-    {
-      "value": "undergarden:froststeel_leggings",
-      "weight": 567.0,
-      "quality": 2.601745367050171
-    },
-    {
-      "value": "undergarden:utherium_leggings",
-      "weight": 621.0,
-      "quality": 2.5243258476257324
     },
     {
       "value": "vampirism:armor_of_swiftness_legs_enhanced",
@@ -5632,26 +5512,6 @@
       "quality": 0.3375532031059265
     },
     {
-      "value": "the_bumblezone:bumble_bee_chestplate_1",
-      "weight": 1173.0,
-      "quality": 2.0423288345336914
-    },
-    {
-      "value": "the_bumblezone:bumble_bee_chestplate_2",
-      "weight": 1173.0,
-      "quality": 2.0423288345336914
-    },
-    {
-      "value": "the_bumblezone:bumble_bee_chestplate_trans_1",
-      "weight": 1173.0,
-      "quality": 2.0423288345336914
-    },
-    {
-      "value": "the_bumblezone:bumble_bee_chestplate_trans_2",
-      "weight": 1173.0,
-      "quality": 2.0423288345336914
-    },
-    {
       "value": "twilightforest:arctic_chestplate",
       "weight": 767.0,
       "quality": 2.35353946685791
@@ -5700,26 +5560,6 @@
       "value": "twilightforest:yeti_chestplate",
       "weight": 643.0,
       "quality": 2.4954826831817627
-    },
-    {
-      "value": "undergarden:ancient_chestplate",
-      "weight": 982.0,
-      "quality": 2.166799545288086
-    },
-    {
-      "value": "undergarden:cloggrum_chestplate",
-      "weight": 892.0,
-      "quality": 2.237260103225708
-    },
-    {
-      "value": "undergarden:froststeel_chestplate",
-      "weight": 559.0,
-      "quality": 2.6144559383392334
-    },
-    {
-      "value": "undergarden:utherium_chestplate",
-      "weight": 533.0,
-      "quality": 2.6564064025878906
     },
     {
       "value": "vampirism:armor_of_swiftness_chest_enhanced",
@@ -7879,21 +7719,6 @@
       "quality": 0.2154434621334076
     },
     {
-      "value": "the_bumblezone:flower_headwear",
-      "weight": 5493.0,
-      "quality": 1.22102689743042
-    },
-    {
-      "value": "the_bumblezone:stingless_bee_helmet_1",
-      "weight": 1958.0,
-      "quality": 1.7219514846801758
-    },
-    {
-      "value": "the_bumblezone:stingless_bee_helmet_2",
-      "weight": 1958.0,
-      "quality": 1.7219514846801758
-    },
-    {
       "value": "tombstone:christmas_hat",
       "weight": 26666.0,
       "quality": 0.7211247682571411
@@ -7972,31 +7797,6 @@
       "value": "twilightforest:zombie_skull_candle",
       "weight": 1000000.0,
       "quality": 0.2154434621334076
-    },
-    {
-      "value": "undergarden:ancient_helmet",
-      "weight": 2075.0,
-      "quality": 1.6889771223068237
-    },
-    {
-      "value": "undergarden:cloggrum_helmet",
-      "weight": 1985.0,
-      "quality": 1.7140038013458252
-    },
-    {
-      "value": "undergarden:denizen_mask",
-      "weight": 1000000.0,
-      "quality": 0.2154434621334076
-    },
-    {
-      "value": "undergarden:froststeel_helmet",
-      "weight": 1026.0,
-      "quality": 2.1360385417938232
-    },
-    {
-      "value": "undergarden:utherium_helmet",
-      "weight": 1186.0,
-      "quality": 2.0351622104644775
     },
     {
       "value": "vampirism:armor_of_swiftness_head_enhanced",

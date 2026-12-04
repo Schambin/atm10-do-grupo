@@ -1,0 +1,18 @@
+{
+  "allowMovement": {
+    "dev.corgitaco.enhancedcelestials.client.gui.EC2AnnouncementScreen": true,
+    "dev.ftb.mods.ftblibrary.ui.ScreenWrapper": true,
+    "com.aetherteam.aether.client.gui.screen.inventory.AetherAccessoriesScreen": true,
+    "top.theillusivec4.curios.client.gui.CuriosScreen": true,
+    "io.wispforest.accessories.client.gui.AccessoriesScreen": true,
+    "mezz.jei.gui.recipes.RecipesGui": true,
+    "net.minecraft.client.gui.screens.PauseScreen": true
+  },
+  "hideBackground": {
+    "dev.ftb.mods.ftblibrary.ui.ScreenWrapper": true,
+    "com.aetherteam.aether.client.gui.screen.inventory.AetherAccessoriesScreen": true,
+    "top.theillusivec4.curios.client.gui.CuriosScreen": true,
+    "io.wispforest.accessories.client.gui.AccessoriesScreen": true,
+    "mezz.jei.gui.recipes.RecipesGui": true
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "lost_eye",
+  "rarity": "common",
+  "loot_to_inject_id": "endrem:minecraft/chests/abandoned_mineshaft",
+  "loot_tables_id": [
+    "minecraft:chests/abandoned_mineshaft",
+    "repurposed_structures:chests/mineshafts/birch",
+    "repurposed_structures:chests/mineshafts/dark_forest",
+    "repurposed_structures:chests/mineshafts/desert",
+    "repurposed_structures:chests/mineshafts/icy",
+    "repurposed_structures:chests/mineshafts/jungle",
+    "repurposed_structures:chests/mineshafts/ocean",
+    "repurposed_structures:chests/mineshafts/savanna",
+    "repurposed_structures:chests/mineshafts/stone"
+  ]
+}

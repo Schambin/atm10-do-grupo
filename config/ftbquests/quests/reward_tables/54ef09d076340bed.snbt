@@ -1,0 +1,16 @@
+{
+	icon: { id: "minecraft:ender_pearl" }
+	id: "54EF09D076340BED"
+	loot_size: 1
+	order_index: 915
+	rewards: [
+		{ count: 4, id: "64C0E88DFE693E73", item: { count: 1, id: "minecraft:ender_pearl" }, random_bonus: 2, weight: 8.0f }
+		{ count: 8, id: "7AFFBC99DC8C589C", item: { count: 1, id: "minecraft:chorus_fruit" }, random_bonus: 4, weight: 6.0f }
+		{ id: "104B16F4643E06AD", item: { components: { "minecraft:potion_contents": { potion: "minecraft:long_slow_falling" } }, count: 1, id: "minecraft:potion" }, weight: 6.0f }
+		{ count: 8, id: "38C296FDAEF8C435", item: { count: 1, id: "minecraft:obsidian" }, random_bonus: 4, weight: 5.0f }
+		{ id: "356E5E1B8C1899BA", item: { count: 1, id: "minecraft:golden_apple" }, weight: 5.0f }
+		{ count: 8, id: "10A2C3D5B8E963C0", item: { count: 1, id: "minecraft:experience_bottle" }, random_bonus: 4, weight: 6.0f }
+		{ id: "1440BCB60C0FC489", item: { count: 1, id: "minecraft:shulker_shell" }, weight: 2.0f }
+		{ count: 32, id: "5F53A825065C373C", item: { count: 1, id: "minecraft:arrow" }, random_bonus: 16, weight: 5.0f }
+	]
+}

@@ -1,0 +1,20 @@
+{
+	icon: { id: "minecraft:bread" }
+	id: "7A3F4D6FD15B9A59"
+	loot_size: 1
+	order_index: 901
+	rewards: [
+		{ count: 8, id: "53E86FC2B1D12AFA", item: { count: 1, id: "minecraft:bread" }, random_bonus: 4, weight: 10.0f }
+		{ count: 3, id: "15A563D73DA5D8AA", item: { count: 1, id: "farmersdelight:bacon_sandwich" }, random_bonus: 1, weight: 6.0f }
+		{ count: 16, id: "466D2C7482B995DE", item: { count: 1, id: "minecraft:torch" }, random_bonus: 8, weight: 10.0f }
+		{ count: 4, id: "13529BD34C303542", item: { count: 1, id: "minecraft:iron_ingot" }, random_bonus: 2, weight: 8.0f }
+		{ count: 8, id: "450835CBEE801960", item: { count: 1, id: "minecraft:coal" }, random_bonus: 4, weight: 8.0f }
+		{ count: 16, id: "684756A064D28899", item: { count: 1, id: "minecraft:arrow" }, random_bonus: 8, weight: 6.0f }
+		{ count: 16, id: "3C71191F6DB8BF85", item: { count: 1, id: "minecraft:oak_log" }, random_bonus: 8, weight: 6.0f }
+		{ count: 8, id: "73969B2A7E2B6458", item: { count: 1, id: "aquaculture:worm" }, random_bonus: 4, weight: 5.0f }
+		{ count: 2, id: "49940078B520F3BF", item: { count: 1, id: "waystones:return_scroll" }, random_bonus: 1, weight: 4.0f }
+		{ id: "1155BB97D4251296", item: { count: 1, id: "sophisticatedbackpacks:backpack" }, weight: 2.0f }
+		{ id: "1B9489F6143816EB", item: { count: 1, id: "minecraft:saddle" }, weight: 2.0f }
+		{ id: "53650BC25AB40FC8", item: { count: 1, id: "minecraft:name_tag" }, weight: 2.0f }
+	]
+}

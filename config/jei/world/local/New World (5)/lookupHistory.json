@@ -1,0 +1,5 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"transmog:void_fragment"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"transmog:transmogrification_table"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

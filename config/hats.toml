@@ -1,0 +1,98 @@
+# =============================================================
+# Hats-renewed configuration
+# Edit values and restart the game (or reload the world) for
+# changes to apply. Lines starting with # are comments.
+# =============================================================
+
+[server]
+
+# Hats that will never roll as a random mob hat. Use the hat's
+# display name as shown in the hat menu, e.g. ["Top Hat", "Garland"].
+hat_blacklist = []
+
+# Entities that will never spawn wearing a hat (an entity blacklist).
+# Use a full entity ID to exclude a single mob, e.g. "minecraft:zombie",
+# or a namespace on its own to exclude every entity from that mod,
+# e.g. "minecraft" blocks all vanilla mobs. Example:
+# ["minecraft:creeper", "minecraft:zombie"].
+disabled_entities = [
+    # Aldeões e NPCs de troca: já usam chapéu da profissão, e matar um pra ganhar chapéu é incentivo errado
+    "minecraft:villager", "minecraft:wandering_trader",
+    "shiny:shiny_villager", "shiny:shiny_wandering_trader",
+    "ad_astra:lunarian", "ad_astra:lunarian_wandering_trader",
+    "farmingforblockheads:merchant", "supplementaries:red_merchant", "forbidden_arcanus:dark_trader",
+    "occultism:wondering_trader", "irons_spellbooks:priest",
+    "vampirism:villager_converted", "vampirism:villager_angry", "vampirism:villager_hunter_faction",
+    "vampirism:villager_vampire_faction", "vampirism:hunter_trainer", "vampirism:hunter_trainer_dummy",
+    # Bruxas: já têm chapéu de bruxa (ficaria chapéu em cima de chapéu)
+    "minecraft:witch", "shiny:shiny_witch", "enderzoology:wither_witch", "occultism:possessed_witch", "goety:witch_servant",
+    # Bosses (mesma lista do bosses_sem_buff.js + #c:bosses aberta, porque aqui não aceita tag)
+    "minecraft:ender_dragon", "minecraft:wither", "minecraft:warden", "minecraft:elder_guardian",
+    "aether:slider", "aether:sun_spirit", "aether:valkyrie_queen", "deep_aether:eots_controller", "deep_aether:eots_segment",
+    "alexscaves:luxtructosaurus", "alexsmobs:void_worm", "ars_nouveau:wilden_boss",
+    "aquamirae:captain_cornelia", "aquamirae:maze_mother", "draconicevolution:draconic_guardian",
+    "cataclysm:ancient_remnant", "cataclysm:ender_guardian", "cataclysm:ignis", "cataclysm:maledictus",
+    "cataclysm:netherite_monstrosity", "cataclysm:scylla", "cataclysm:the_harbinger", "cataclysm:the_leviathan",
+    "eternal_starlight:lunar_monstrosity", "eternal_starlight:solar_creeper", "eternal_starlight:starlight_golem", "eternal_starlight:the_gatekeeper",
+    "goety:apostle", "goety:ender_keeper", "goety:hostile_redstone_monstrosity", "goety:vizier",
+    "irons_spellbooks:dead_king", "irons_spellbooks:fire_boss",
+    "mowziesmobs:ferrous_wroughtnaut", "mowziesmobs:frostmaw", "mowziesmobs:sculptor", "mowziesmobs:umvuthi",
+    "twilightforest:alpha_yeti", "twilightforest:hydra", "twilightforest:knight_phantom", "twilightforest:lich",
+    "twilightforest:minoshroom", "twilightforest:naga", "twilightforest:plateau_boss", "twilightforest:snow_queen", "twilightforest:ur_ghast",
+    "iceandfire:fire_dragon", "iceandfire:ice_dragon", "iceandfire:lightning_dragon", "iceandfire:black_frost_dragon",
+    "iceandfire:sea_serpent", "iceandfire:cyclops", "iceandfire:hydra", "iceandfire:gorgon", "iceandfire:dread_lich", "iceandfire:dread_queen",
+    "born_in_chaos_v1:lord_pumpkinhead", "born_in_chaos_v1:lord_pumpkinhead_withouta_horse", "born_in_chaos_v1:lord_pumpkinhead_head",
+    "born_in_chaos_v1:lord_the_headless", "born_in_chaos_v1:sir_pumpkinhead", "born_in_chaos_v1:sir_pumpkinhead_without_horse",
+    "born_in_chaos_v1:sir_the_headless", "born_in_chaos_v1:supreme_bonescaller", "born_in_chaos_v1:supreme_bonescaller_not_despawn",
+    "born_in_chaos_v1:supreme_bonescaller_stage_2", "born_in_chaos_v1:krampus", "born_in_chaos_v1:missioner",
+    "born_in_chaos_v1:lifestealer_true_form", "illagerinvasion:invoker",
+    # Pedaços de mob (cada segmento é um mob separado e ganharia chapéu próprio)
+    "alexsmobs:centipede_body", "alexsmobs:centipede_tail", "alexscaves:boundroid_winch"
+]
+
+# If true, hats stay visible even when the wearing entity is invisible
+# (invisibility potion, spectator, etc). Default: false.
+hats_show_when_invisible = false
+
+# If true, undead mobs (zombies, skeletons, drowned, husks, etc)
+# that are wearing a hat will not burn in sunlight. Other fire
+# sources (lava, fire blocks, flame arrows, etc) still harm them.
+# Default: false.
+hats_prevent_undead_fire = false
+
+# If true, hats marked as contributor hats (the cyan-colored '(C)'
+# hats submitted by community contributors) are completely removed
+# from the registry: they won't spawn on mobs and won't show in the
+# hat menu. Default: false.
+disable_contributor_hats = false
+
+# If true, a chat message is broadcast to all players whenever one
+# of them unlocks a new hat for the first time. The hat name is
+# colored by rarity and hovering shows its info. Default: false.
+hat_unlock_chat_announcement = false
+
+# Per-rarity hat spawn chance. Each mob rolls once; the rarity is
+# picked by cumulative probability from common -> legendary. The sum
+# of all values is the overall chance a mob receives any hat.
+# Values are fractions in 0.0-1.0 (0.10 = 10%). Accepts '10%' too.
+[server.spawn_chance]
+common    = 0.1
+uncommon  = 0.08
+rare      = 0.05
+epic      = 0.03
+legendary = 0.02
+
+[client]
+
+# Maximum number of hats that may be rendered in a single frame.
+# Lower this if you see FPS drops in crowded areas. Default: 64.
+max_hats_on_screen = 250
+
+# If true, show the 'New Hat Unlocked!' toast popup when you pick
+# up a hat you didn't own. Default: true.
+display_hat_unlock_toast = true
+
+# If true, a 'Hats' button is shown next to 'Done' on the Options
+# screen. It is the only way to open the Hat Placement Editor, so
+# turn it back on if you need the editor. Default: true.
+display_options_button = true

@@ -1,0 +1,13 @@
+name = "WebDisplays [2.0] REMASTER"
+filename = "WebDisplays-REMASTER-2.1.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "3b06b2832c5086436c38f6d3fe2ff26cdb545591"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8314333
+project-id = 1423527

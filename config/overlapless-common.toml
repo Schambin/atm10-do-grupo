@@ -47,8 +47,6 @@ UnskippableStructures = [
 	"irons_spellbooks:catacombs",
 	"irons_spellbooks:citadel",
 	"deeperdarker:ancient_temple",
-	"undergarden:catacombs",
-	"undergarden:forgotten_vestige",
 	"aether:bronze_dungeon",
 	"aether:silver_dungeon",
 	"aether:gold_dungeon",
@@ -59,12 +57,6 @@ UnskippableStructures = [
 	"twilightforest:dark_tower",
 	"twilightforest:yeti_cave",
 	"twilightforest:aurora_palace",
-	"the_bumblezone:sempiternal_sanctum_red",
-	"the_bumblezone:sempiternal_sanctum_purple",
-	"the_bumblezone:sempiternal_sanctum_blue",
-	"the_bumblezone:sempiternal_sanctum_green",
-	"the_bumblezone:sempiternal_sanctum_yellow",
-	"the_bumblezone:sempiternal_sanctum_white",
 ]
 #If you still find overlapping generated structures in your world, they are most likely Features rather than Structures. For example, Desert Well and Amethyst Geode
 #You can write down the features' registry names here so they will not get overlapped with existing structures.

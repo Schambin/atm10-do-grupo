@@ -1,0 +1,13 @@
+name = "EclipseUI"
+filename = "EclipseUI-neoforge-1.0.5-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "1e6456824ef77913232da657c123038235d2a934"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9375282
+project-id = 1509307

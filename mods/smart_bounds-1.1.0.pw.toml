@@ -1,0 +1,13 @@
+name = "Create: Smart Bounds"
+filename = "smart_bounds-1.1.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "315a85b3996c9bff38ae974ff79164b3f60d0881"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9928627
+project-id = 1300292

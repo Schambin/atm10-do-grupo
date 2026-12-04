@@ -1,0 +1,16 @@
+{
+	icon: { id: "ad_astra:steel_ingot" }
+	id: "180EBFD302D3C809"
+	loot_size: 1
+	order_index: 917
+	rewards: [
+		{ count: 8, id: "1FAF8DEDEAF1431E", item: { count: 1, id: "ad_astra:steel_ingot" }, random_bonus: 4, weight: 8.0f }
+		{ count: 4, id: "1BB0C6624A18A2EE", item: { count: 1, id: "ad_astra:desh_ingot" }, random_bonus: 2, weight: 6.0f }
+		{ count: 8, id: "2D54B6A0374F39E4", item: { count: 1, id: "ad_astra:cheese" }, random_bonus: 4, weight: 5.0f }
+		{ id: "51B5E951F1D33353", item: { count: 1, id: "ad_astra:fuel_bucket" }, weight: 5.0f }
+		{ count: 2, id: "2B9972161CA21880", item: { count: 1, id: "minecraft:iron_block" }, random_bonus: 1, weight: 6.0f }
+		{ count: 2, id: "11C9F8C918E59CC6", item: { count: 1, id: "minecraft:redstone_block" }, random_bonus: 1, weight: 5.0f }
+		{ count: 8, id: "3A0437D69AB2C440", item: { count: 1, id: "minecraft:glowstone" }, random_bonus: 4, weight: 4.0f }
+		{ count: 8, id: "361C07640DF4E6A3", item: { count: 1, id: "minecraft:experience_bottle" }, random_bonus: 4, weight: 5.0f }
+	]
+}

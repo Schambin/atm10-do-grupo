@@ -1,0 +1,20 @@
+{
+	icon: { id: "minecraft:golden_carrot" }
+	id: "1E800FE6EC5531D5"
+	loot_size: 1
+	order_index: 903
+	rewards: [
+		{ count: 6, id: "79BE5AC389E27986", item: { count: 1, id: "minecraft:golden_carrot" }, random_bonus: 3, weight: 8.0f }
+		{ count: 3, id: "2B1264F49E6E09A8", item: { count: 1, id: "farmersdelight:hamburger" }, random_bonus: 1, weight: 7.0f }
+		{ count: 4, id: "76AB6773FAC393FA", item: { count: 1, id: "alexsmobs:banana" }, random_bonus: 2, weight: 5.0f }
+		{ count: 6, id: "6F7E30E835B60DA0", item: { count: 1, id: "aquaculture:fish_fillet_cooked" }, random_bonus: 3, weight: 6.0f }
+		{ count: 2, id: "12D43E6EE30524F8", item: { count: 1, id: "minecraft:lead" }, random_bonus: 1, weight: 6.0f }
+		{ id: "297AF883DF2912B9", item: { count: 1, id: "minecraft:saddle" }, weight: 4.0f }
+		{ id: "16ABED3E3BE4F81D", item: { count: 1, id: "minecraft:name_tag" }, weight: 4.0f }
+		{ count: 4, id: "3483E2AF620C9E6A", item: { count: 1, id: "minecraft:emerald" }, random_bonus: 2, weight: 6.0f }
+		{ count: 16, id: "2937AAC37FD86922", item: { count: 1, id: "supplementaries:rope" }, random_bonus: 8, weight: 5.0f }
+		{ count: 2, id: "1540D1745A5952E8", item: { count: 1, id: "waystones:return_scroll" }, random_bonus: 1, weight: 3.0f }
+		{ id: "3016B686A4EA9FCB", item: { count: 1, id: "waystones:warp_scroll" }, weight: 2.0f }
+		{ count: 8, id: "22FBB2E88299628B", item: { count: 1, id: "aquaculture:worm" }, random_bonus: 4, weight: 4.0f }
+	]
+}

@@ -1,0 +1,868 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "na_cap8"
+	group: "6FF33BA7F41B8566"
+	icon: { id: "endrem:witch_eye" }
+	id: "1A4AC06A4C7EA8BC"
+	images: [
+		{
+			height: 0.82d
+			id: "49F6663B40C19AEA"
+			image: "atm:textures/questpics/helper_arrow.png"
+			rotation: 0.0d
+			width: 1.2d
+			x: -9.48d
+			y: -0.75d
+		}
+		{
+			height: 2d
+			id: "129BA7BCA04F296A"
+			image: "minecraft:textures/item/ender_eye.png"
+			rotation: 0.0d
+			width: 2d
+			x: -12.29d
+			y: -0.75d
+		}
+		{
+			height: 5d
+			id: "1B1918D229CD0FDE"
+			image: "atm:textures/questpics/enderdragon.png"
+			rotation: 0.0d
+			width: 5d
+			x: 11.88d
+			y: -0.75d
+		}
+	]
+	order_index: 10
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["488D83653D3B5A48"]
+			id: "1549F570C9508E84"
+			rewards: [
+				{
+					id: "52506A9921CF8D41"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "697461448ABD9C9E"
+					table_id: 6120121209560763373L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				id: "353329A6314BC6A8"
+				advancement: "endrem:main/root"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: -7.78d
+			y: -0.75d
+		}
+		{
+			dependencies: ["74F966915BF192E7"]
+			id: "14D19DE44B78A60F"
+			rewards: [
+				{
+					id: "65958E8BF65E9F54"
+					type: "xp"
+					xp: 1000
+				}
+				{
+					id: "7E23079295D7D296"
+					table_id: 3298269829509841765L
+					type: "random"
+				}
+				{
+					id: "47559627F484B76E"
+					table_id: 3298269829509841765L
+					type: "random"
+				}
+				{
+					id: "1A8912B7BAAFE926"
+					table_id: 3298269829509841765L
+					type: "random"
+				}
+				{
+					id: "6AF30B33B7CDE1F3"
+					item: { count: 1, id: "minecraft:shulker_box" }
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				id: "4B18C4AD250CB259"
+				advancement: "minecraft:end/elytra"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: 7.78d
+			y: -0.75d
+		}
+		{
+			dependencies: ["29A04C06405D854F", "1473BCED592C0854", "333158F254924660"]
+			dependency_requirement: "one_completed"
+			id: "14ABE717EC229250"
+			rewards: [
+				{
+					id: "4700804DEBA36893"
+					type: "xp"
+					xp: 1000
+				}
+				{
+					id: "1B5750A21E6A7E83"
+					table_id: 3298269829509841765L
+					type: "random"
+				}
+				{
+					id: "335D725ADF5BB0F2"
+					table_id: 3298269829509841765L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.15d
+			tasks: [{
+				id: "2C7F42CB58346496"
+				advancement: "alexsmobs:alexsmobs/void_worm_kill"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: 2.16d
+			y: 1.0d
+		}
+		{
+			dependencies: ["603C514B27D9F09C", "333158F254924660"]
+			id: "50259A022E9DF441"
+			rewards: [
+				{
+					id: "4EE63C855F046582"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "783A02E37CD5A36B"
+					table_id: 6120121209560763373L
+					type: "random"
+				}
+				{
+					id: "1BB7BCD8BC31CE29"
+					table_id: 6120121209560763373L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "691A16907296D25B"
+				advancement: "alexsmobs:alexsmobs/tame_cosmaw"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: -0.84d
+			y: 1.0d
+		}
+		{
+			dependencies: ["29A04C06405D854F", "1473BCED592C0854", "333158F254924660"]
+			dependency_requirement: "one_completed"
+			id: "40B94DFD238155E2"
+			rewards: [
+				{
+					id: "4CC239D4EAAEEA46"
+					type: "xp"
+					xp: 600
+				}
+				{
+					id: "11648FB6DD07E417"
+					table_id: 6120121209560763373L
+					type: "random"
+				}
+				{
+					id: "161B36E36D4180D5"
+					table_id: 3298269829509841765L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.15d
+			tasks: [{
+				id: "3D2E2847542B9698"
+				advancement: "alexsmobs:alexsmobs/void_worm_summon"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: 0.66d
+			y: 1.0d
+		}
+		{
+			dependencies: ["7E675047FA77F76D", "333158F254924660"]
+			icon: { id: "livingthings:baby_ender_dragon_spawn_egg" }
+			id: "5D1860147DE28D4A"
+			rewards: [
+				{
+					id: "78C6E883CE1A8E79"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "36EAE62B543F9955"
+					table_id: 6120121209560763373L
+					type: "random"
+				}
+				{
+					id: "6F27D94C60317094"
+					table_id: 6120121209560763373L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "611A692A533EAE11"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 20L
+				to_observe: "livingthings:baby_ender_dragon"
+				type: "observation"
+			}]
+			x: -1.37d
+			y: -2.5d
+		}
+		{
+			dependencies: ["6F24D6D7ECB807C0", "333158F254924660"]
+			id: "7CCECBDF59482283"
+			rewards: [
+				{
+					id: "386B68AB1725367C"
+					type: "xp"
+					xp: 600
+				}
+				{
+					id: "45B2251F38FC6B28"
+					table_id: 6120121209560763373L
+					type: "random"
+				}
+				{
+					id: "13343522FA959D05"
+					table_id: 3298269829509841765L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.15d
+			tasks: [{
+				id: "429DE5DB4638D2D0"
+				advancement: "tide:fish_in_void"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: 0.66d
+			y: -2.5d
+		}
+		{
+			dependencies: ["6F24D6D7ECB807C0", "333158F254924660"]
+			id: "3E3A046212A34FFA"
+			rewards: [
+				{
+					id: "3418B8C850643F1A"
+					type: "xp"
+					xp: 600
+				}
+				{
+					id: "5C173B40CC2FAA87"
+					table_id: 6120121209560763373L
+					type: "random"
+				}
+				{
+					id: "448B22857AE23AC5"
+					table_id: 3298269829509841765L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.15d
+			tasks: [{
+				id: "473DCBC3C58DA7E0"
+				advancement: "tide:all_fishing_rods"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: 2.68d
+			y: -2.5d
+		}
+		{
+			dependencies: ["1549F570C9508E84"]
+			id: "116358441947AAAC"
+			rewards: [
+				{
+					id: "1A009F7015C06A9B"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "7E37C405CAB936FC"
+					table_id: 6120121209560763373L
+					type: "random"
+				}
+				{
+					id: "3F17E3B3B6B12425"
+					table_id: 6120121209560763373L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "75C1449F3B0B284C"
+				advancement: "endrem:main/old_eye"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: -10.29d
+			y: 1.0d
+		}
+		{
+			dependencies: ["1549F570C9508E84"]
+			id: "2532E999C8B847C7"
+			rewards: [
+				{
+					id: "6A4EE70CBC886EAB"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "1A18D49BB59DCA2D"
+					table_id: 6120121209560763373L
+					type: "random"
+				}
+				{
+					id: "706CF7D0486F18D2"
+					table_id: 6120121209560763373L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "4529E1C1B81A6A8E"
+				advancement: "endrem:main/rogue_eye"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: -8.79d
+			y: 1.0d
+		}
+		{
+			dependencies: ["1549F570C9508E84"]
+			id: "412621910B9A9738"
+			rewards: [
+				{
+					id: "24A6DA9C4BE735A2"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "5BD8A2D304B6EE85"
+					table_id: 6120121209560763373L
+					type: "random"
+				}
+				{
+					id: "5930226E0605F2C1"
+					table_id: 6120121209560763373L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "1D9B7532177DC824"
+				advancement: "endrem:main/lost_eye"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: -7.29d
+			y: 1.0d
+		}
+		{
+			dependencies: ["1549F570C9508E84"]
+			id: "7832ECB3B5B930A0"
+			rewards: [
+				{
+					id: "1E4C181D01682DDA"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "39A77E8231DA4A9E"
+					table_id: 6120121209560763373L
+					type: "random"
+				}
+				{
+					id: "6AE6E1A9A79D0F39"
+					table_id: 6120121209560763373L
+					type: "random"
+				}
+			]
+			shape: "pentagon"
+			tasks: [{
+				id: "5F0D0E6CCFC961E7"
+				advancement: "endrem:main/black_eye"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: -9.81d
+			y: -2.5d
+		}
+		{
+			dependencies: ["1549F570C9508E84"]
+			id: "25BA5C5BE7665929"
+			rewards: [
+				{
+					id: "128205AA1C825C3F"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "3EC3B7EDC5075E3D"
+					table_id: 6120121209560763373L
+					type: "random"
+				}
+				{
+					id: "3FE330DCB014C88B"
+					table_id: 6120121209560763373L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "5430A1EF9C36DB42"
+				advancement: "endrem:main/cold_eye"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: -10.29d
+			y: 2.5d
+		}
+		{
+			dependencies: ["1549F570C9508E84"]
+			id: "7E75CE6863335603"
+			rewards: [
+				{
+					id: "2D8A93D43B7D9F59"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "102AA7F5520A2A90"
+					table_id: 6120121209560763373L
+					type: "random"
+				}
+				{
+					id: "438AB16AF8D43C13"
+					table_id: 6120121209560763373L
+					type: "random"
+				}
+			]
+			shape: "pentagon"
+			tasks: [{
+				id: "20BDD0C9392D7250"
+				advancement: "endrem:main/corrupted_eye"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: -5.27d
+			y: 1.0d
+		}
+		{
+			dependencies: ["1549F570C9508E84"]
+			id: "12369B2A5722BD10"
+			rewards: [
+				{
+					id: "28AC3D2112A66E17"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "57C80348B0E70795"
+					table_id: 6120121209560763373L
+					type: "random"
+				}
+				{
+					id: "16292020161B61EF"
+					table_id: 6120121209560763373L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "2A7AB042DDC9BB15"
+				advancement: "endrem:main/witch_eye"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: -8.79d
+			y: 2.5d
+		}
+		{
+			dependencies: ["1549F570C9508E84"]
+			id: "5D7C5FC0A37140AF"
+			rewards: [
+				{
+					id: "6210D3C9FF174F29"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "1A717F41C9C19FD0"
+					table_id: 6120121209560763373L
+					type: "random"
+				}
+				{
+					id: "13A0C9053BAC14F0"
+					table_id: 6120121209560763373L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "15F82691F3F0AD45"
+				advancement: "endrem:main/undead_eye"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: -7.29d
+			y: 2.5d
+		}
+		{
+			dependencies: ["1549F570C9508E84"]
+			id: "3A4EE9466323EDC3"
+			rewards: [
+				{
+					id: "627FF32B1744D1AB"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "11781FB70387C71F"
+					table_id: 6120121209560763373L
+					type: "random"
+				}
+				{
+					id: "1AAD6E45C7687DFA"
+					table_id: 6120121209560763373L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "1244B94B4935270E"
+				advancement: "endrem:main/evil_eye"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: -10.29d
+			y: 4.0d
+		}
+		{
+			dependencies: ["1549F570C9508E84"]
+			id: "109DECD0E3DAF505"
+			rewards: [
+				{
+					id: "629347C078BD216E"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "7E0EDE5468E8B60B"
+					table_id: 6120121209560763373L
+					type: "random"
+				}
+				{
+					id: "783A9D5B4735C4F8"
+					table_id: 6120121209560763373L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "42E090ED186845DF"
+				advancement: "endrem:main/cryptic_eye"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: -8.79d
+			y: 4.0d
+		}
+		{
+			dependencies: ["1549F570C9508E84"]
+			id: "5AA20E157A3A5ADD"
+			rewards: [
+				{
+					id: "12EFBC65E060F3F4"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "45A49E12A01C705B"
+					table_id: 6120121209560763373L
+					type: "random"
+				}
+				{
+					id: "1ECCF3A85C261789"
+					table_id: 6120121209560763373L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "3DDA088C0C1327BF"
+				advancement: "endrem:main/exotic_eye"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: -7.29d
+			y: 4.0d
+		}
+		{
+			dependencies: ["7832ECB3B5B930A0", "5AA20E157A3A5ADD"]
+			dependency_requirement: "one_completed"
+			id: "2808C7F1ABF6C8AF"
+			rewards: [
+				{
+					id: "3B63EF629F46D31E"
+					type: "xp"
+					xp: 600
+				}
+				{
+					id: "17EB9089457D8BF3"
+					table_id: 6120121209560763373L
+					type: "random"
+				}
+				{
+					id: "1451212C6B06BF6C"
+					table_id: 3298269829509841765L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.15d
+			tasks: [{
+				id: "1A683BF1C18E12FA"
+				advancement: "endrem:main/guardian_eye"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: -9.81d
+			y: -4.0d
+		}
+		{
+			dependencies: ["7E75CE6863335603"]
+			id: "25C75B911A779FB3"
+			rewards: [
+				{
+					id: "6CB0074A95599E0A"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "1B2D628BDFBC584D"
+					table_id: 6120121209560763373L
+					type: "random"
+				}
+				{
+					id: "707A10F645CD260B"
+					table_id: 6120121209560763373L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "1F82B08CB68AE683"
+				advancement: "endrem:main/magical_eye"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: -5.27d
+			y: 2.5d
+		}
+		{
+			dependencies: ["1549F570C9508E84"]
+			id: "22232B5E3A906B77"
+			rewards: [
+				{
+					id: "3E1AE31FD4F6F2C3"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "3C6584252DC9A636"
+					table_id: 6120121209560763373L
+					type: "random"
+				}
+				{
+					id: "137FC24FB961B0A9"
+					table_id: 6120121209560763373L
+					type: "random"
+				}
+			]
+			shape: "pentagon"
+			tasks: [{
+				id: "14CCA68DB0B58DD2"
+				advancement: "endrem:main/nether_eye"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: -6.77d
+			y: -2.5d
+		}
+		{
+			dependencies: ["22232B5E3A906B77"]
+			id: "6C8755EF6EB74716"
+			rewards: [
+				{
+					id: "195DB94AF7B2A94D"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "10526ECE8905D93F"
+					table_id: 6120121209560763373L
+					type: "random"
+				}
+				{
+					id: "76F3F3B18A893FFA"
+					table_id: 6120121209560763373L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "3F3C6D85A9D272EE"
+				advancement: "endrem:main/cursed_eye"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: -7.78d
+			y: -4.0d
+		}
+		{
+			dependencies: ["22232B5E3A906B77"]
+			id: "696DA1252CDEF1A8"
+			rewards: [
+				{
+					id: "2AD2630966E8739E"
+					type: "xp"
+					xp: 600
+				}
+				{
+					id: "1E6EBE69E54511CE"
+					table_id: 6120121209560763373L
+					type: "random"
+				}
+				{
+					id: "47476F5E442F5870"
+					table_id: 3298269829509841765L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.15d
+			tasks: [{
+				id: "1C284662BF28B581"
+				advancement: "endrem:main/wither_eye"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: -5.76d
+			y: -4.0d
+		}
+		{
+			dependencies: ["1549F570C9508E84"]
+			id: "346C99F9D0E7DDAE"
+			rewards: [
+				{
+					id: "4B0332055508150E"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "526FE3A1F6A0C04B"
+					table_id: 6120121209560763373L
+					type: "random"
+				}
+				{
+					id: "2EB9F601680F3A94"
+					table_id: 6120121209560763373L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [{
+				id: "40E9385AE7BDF28D"
+				structure: "minecraft:stronghold"
+				type: "structure"
+			}]
+			x: -3.32d
+			y: -0.75d
+		}
+		{
+			dependencies: ["346C99F9D0E7DDAE"]
+			id: "333158F254924660"
+			rewards: [
+				{
+					id: "5B42CA63A39EA475"
+					type: "xp"
+					xp: 1000
+				}
+				{
+					id: "2A041A2A584F7B9C"
+					table_id: 3298269829509841765L
+					type: "random"
+				}
+				{
+					id: "537FB2D7C2FB35A9"
+					table_id: 3298269829509841765L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			tasks: [{
+				id: "5E1EC74761F77641"
+				dimension: "minecraft:the_end"
+				type: "dimension"
+			}]
+			x: 0.66d
+			y: -0.75d
+		}
+		{
+			dependencies: ["333158F254924660"]
+			id: "74F966915BF192E7"
+			rewards: [
+				{
+					id: "6FD0D907AD15C28B"
+					type: "xp"
+					xp: 1000
+				}
+				{
+					id: "4704AEA83B1B2710"
+					table_id: 3298269829509841765L
+					type: "random"
+				}
+				{
+					id: "2E49ED5079FF3598"
+					table_id: 3298269829509841765L
+					type: "random"
+				}
+				{
+					id: "3F998E78980C6643"
+					table_id: 3298269829509841765L
+					type: "random"
+				}
+				{
+					id: "61D952DC0034455B"
+					item: { count: 1, id: "minecraft:shulker_box" }
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				id: "74A495A73B303808"
+				advancement: "minecraft:end/kill_dragon"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: 4.63d
+			y: -0.75d
+		}
+	]
+}

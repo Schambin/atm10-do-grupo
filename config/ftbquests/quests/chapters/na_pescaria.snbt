@@ -1,0 +1,1038 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "na_pescaria"
+	group: "6FF33BA7F41B8566"
+	icon: { id: "minecraft:fishing_rod" }
+	id: "7F906FBD8593E0E4"
+	images: [
+		{
+			height: 0.82d
+			id: "7F30D14297BEBF55"
+			image: "atm:textures/questpics/helper_arrow.png"
+			rotation: 0.0d
+			width: 1.2d
+			x: -15.29d
+			y: 0.0d
+		}
+		{
+			height: 2d
+			id: "10D99161E6F33B4B"
+			image: "minecraft:textures/item/fishing_rod.png"
+			rotation: 0.0d
+			width: 2d
+			x: -20.13d
+			y: 0.0d
+		}
+		{
+			height: 2.5d
+			id: "56DCB8C0EC015BEE"
+			image: "minecraft:textures/item/nautilus_shell.png"
+			rotation: 0.0d
+			width: 2.5d
+			x: 16.44d
+			y: 0.0d
+		}
+	]
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["45F881F154E994F3"]
+			id: "288D0F53E95A7319"
+			rewards: [
+				{
+					id: "2B2F821BD0EFC275"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "73142D94574D30F8"
+					table_id: 2197774102638703061L
+					type: "random"
+				}
+				{
+					id: "434C4DAE3F06B9B9"
+					table_id: 2197774102638703061L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				id: "13A79F325371746C"
+				advancement: "hybrid_aquatic:bigger_boat"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: -13.59d
+			y: 0.0d
+		}
+		{
+			dependencies: ["467CAE786D818A47", "288D0F53E95A7319"]
+			id: "7373BD6696B46318"
+			rewards: [
+				{
+					id: "12AFFCF8C2D5E8B2"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "77265615AC5F3D9E"
+					table_id: 1331980134006256250L
+					type: "random"
+				}
+				{
+					id: "7F19A6D07884C685"
+					table_id: 1331980134006256250L
+					type: "random"
+				}
+			]
+			shape: "pentagon"
+			tasks: [{
+				id: "5FA4A0487E67A1A2"
+				advancement: "tide:journal_halfway_completed"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: -16.11d
+			y: -1.75d
+		}
+		{
+			dependencies: ["7373BD6696B46318"]
+			id: "2EF209F1248528E8"
+			rewards: [
+				{
+					id: "37B89623799D111D"
+					type: "xp"
+					xp: 600
+				}
+				{
+					id: "56C7552D850CAA2F"
+					table_id: 1331980134006256250L
+					type: "random"
+				}
+				{
+					id: "38A14323D5E6122D"
+					table_id: 6637308053530122162L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.15d
+			tasks: [{
+				id: "50E4BE7199090DA8"
+				advancement: "tide:catch_legendary"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: -17.12d
+			y: -3.25d
+		}
+		{
+			dependencies: ["45F881F154E994F3", "288D0F53E95A7319"]
+			id: "7BBCC6F46483FE52"
+			rewards: [
+				{
+					id: "102B6EDA83DCC2DC"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "1828EE28BDDB19A1"
+					table_id: 2197774102638703061L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "7135241894A15CBB"
+				advancement: "spawn:adventure/interact_with_angler_fish"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: -12.06d
+			y: -1.75d
+		}
+		{
+			dependencies: ["45F881F154E994F3", "288D0F53E95A7319"]
+			id: "5F307B95E39F612A"
+			rewards: [
+				{
+					id: "149D65E995C4D4E9"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "25E6662343B443BA"
+					table_id: 2197774102638703061L
+					type: "random"
+				}
+				{
+					id: "7983DFCDC3C7AE4B"
+					table_id: 2197774102638703061L
+					type: "random"
+				}
+			]
+			shape: "pentagon"
+			tasks: [{
+				id: "5BD991AB9BDDDB42"
+				advancement: "hybrid_aquatic:diving_suit"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: -13.59d
+			y: 1.75d
+		}
+		{
+			dependencies: ["5F307B95E39F612A"]
+			id: "4690A66E20F51E6E"
+			rewards: [
+				{
+					id: "561AB4840737CEF7"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "1BCCA9B7C66E3A28"
+					table_id: 2197774102638703061L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "49A22F5FE0569531"
+				advancement: "hybrid_aquatic:glowing_diving_suit"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: -17.12d
+			y: 3.25d
+		}
+		{
+			dependencies: ["5F307B95E39F612A"]
+			id: "28AA334C3F2F6758"
+			rewards: [
+				{
+					id: "7A4ABE5CDE73D963"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "1964A275939D7FEA"
+					table_id: 1331980134006256250L
+					type: "random"
+				}
+				{
+					id: "5580F189954E6970"
+					table_id: 1331980134006256250L
+					type: "random"
+				}
+			]
+			shape: "pentagon"
+			tasks: [{
+				id: "1D68B8AA0248285D"
+				advancement: "hybrid_aquatic:kill_karkinos"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: -11.08d
+			y: 3.25d
+		}
+		{
+			dependencies: ["5F307B95E39F612A"]
+			id: "23739AD286756965"
+			rewards: [
+				{
+					id: "25C816AA99FAD962"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "61566C0B2C486192"
+					table_id: 2197774102638703061L
+					type: "random"
+				}
+				{
+					id: "2B2DC529E4E44023"
+					table_id: 2197774102638703061L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "60559C1D433C5CFA"
+				advancement: "hybrid_aquatic:argonaut"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: -14.12d
+			y: 3.25d
+		}
+		{
+			dependencies: ["28AA334C3F2F6758"]
+			id: "477E861B54EE41D8"
+			rewards: [
+				{
+					id: "3DE44774C50A13FD"
+					type: "xp"
+					xp: 600
+				}
+				{
+					id: "40AA62EE2FD0DF67"
+					table_id: 1331980134006256250L
+					type: "random"
+				}
+				{
+					id: "5D5F5A82F0062C5F"
+					table_id: 6637308053530122162L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.15d
+			tasks: [{
+				id: "79DFEB0386A7D592"
+				advancement: "hybrid_aquatic:shell_beast"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: -12.09d
+			y: 4.75d
+		}
+		{
+			dependencies: ["288D0F53E95A7319"]
+			id: "2AAA9BDE366AAF73"
+			rewards: [
+				{
+					id: "398528F5A6B1F0AE"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "61D5041C7DAD54EE"
+					table_id: 2197774102638703061L
+					type: "random"
+				}
+				{
+					id: "120B5F45FFEDCA53"
+					table_id: 2197774102638703061L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [{
+				id: "7CDA9C8817845147"
+				advancement: "aquamirae:adventure/root"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: -6.36d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2AAA9BDE366AAF73"]
+			id: "2067235A178AA17F"
+			rewards: [
+				{
+					id: "625FD9F23CEE8173"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "23B74D01B890CD25"
+					table_id: 2197774102638703061L
+					type: "random"
+				}
+				{
+					id: "14C54747575C449F"
+					table_id: 2197774102638703061L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [{
+				id: "328A2074DFA5B93A"
+				advancement: "aquamirae:adventure/find_ice_maze"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: -1.41d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2067235A178AA17F"]
+			id: "7850D531A474BEC1"
+			rewards: [
+				{
+					id: "33C1F2EB51D0A6A3"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "6A68E63D69DD2CC3"
+					table_id: 2197774102638703061L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "158AA276473830C9"
+				advancement: "aquamirae:adventure/obtain_pirate_pouch"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: -3.66d
+			y: 1.75d
+		}
+		{
+			dependencies: ["2067235A178AA17F"]
+			id: "2C79222B91FCD0FB"
+			rewards: [
+				{
+					id: "59402613C01B69C8"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "578187F94C661C74"
+					table_id: 2197774102638703061L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "70D73640F6E5A677"
+				advancement: "aquamirae:adventure/obtain_shell_horn"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: -2.16d
+			y: 1.75d
+		}
+		{
+			dependencies: ["2AAA9BDE366AAF73"]
+			id: "668E83A8459745D2"
+			rewards: [
+				{
+					id: "2E13723B0A878379"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "55A3772A36B0A295"
+					table_id: 1331980134006256250L
+					type: "random"
+				}
+				{
+					id: "46F2D3B69F2D6D39"
+					table_id: 1331980134006256250L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "2956E5C2C404855B"
+				advancement: "aquamirae:adventure/tame_shellback"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: -6.36d
+			y: 1.75d
+		}
+		{
+			dependencies: ["2067235A178AA17F"]
+			id: "4EB2F2880A8FF846"
+			rewards: [
+				{
+					id: "729AF7DA6CFA56D5"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "6C1FCC581A47CB61"
+					table_id: 1331980134006256250L
+					type: "random"
+				}
+				{
+					id: "42686E4A4E1396B3"
+					table_id: 1331980134006256250L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "47983B270900647C"
+				entity: "aquamirae:maze_mother"
+				type: "kill"
+				value: 1L
+			}]
+			x: 0.84d
+			y: 1.75d
+		}
+		{
+			dependencies: ["2067235A178AA17F"]
+			id: "4B59084A7E614EF8"
+			rewards: [
+				{
+					id: "102C56B59C7E64E6"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "1B2C1F292B44DF0C"
+					table_id: 1331980134006256250L
+					type: "random"
+				}
+				{
+					id: "584D1D3B05E609BD"
+					table_id: 1331980134006256250L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [{
+				id: "28C971AF728B430F"
+				advancement: "aquamirae:adventure/survive_the_shipbreaker"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: 2.79d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2067235A178AA17F"]
+			id: "6059FDBFA79001AE"
+			rewards: [
+				{
+					id: "4ED3CEB96C61C77F"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "2CF38F1231A80260"
+					table_id: 2197774102638703061L
+					type: "random"
+				}
+				{
+					id: "13C20626E8040F0A"
+					table_id: 2197774102638703061L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "18DBF63D167455D3"
+				advancement: "aquamirae:adventure/obtain_frozen_key"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: -0.66d
+			y: 1.75d
+		}
+		{
+			dependencies: ["6059FDBFA79001AE", "4B59084A7E614EF8"]
+			id: "294D0713AA7F3BDE"
+			rewards: [
+				{
+					id: "647DC34CA78684DB"
+					type: "xp"
+					xp: 600
+				}
+				{
+					id: "697B9062623925C4"
+					table_id: 1331980134006256250L
+					type: "random"
+				}
+				{
+					id: "2B6597AA29A5074E"
+					table_id: 6637308053530122162L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				id: "31F4E091795ADC54"
+				entity: "aquamirae:captain_cornelia"
+				type: "kill"
+				value: 1L
+			}]
+			x: 5.34d
+			y: 0.0d
+		}
+		{
+			dependencies: ["294D0713AA7F3BDE"]
+			id: "12659F4B34EED50A"
+			rewards: [
+				{
+					id: "7DEDF634868678B3"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "4F3A819012480EB3"
+					table_id: 1331980134006256250L
+					type: "random"
+				}
+				{
+					id: "22BF7E584840F98A"
+					table_id: 1331980134006256250L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [{
+				id: "1CE99FB0EEF893DA"
+				advancement: "aquamirae:adventure/obtain_rune_of_the_storm"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: 7.89d
+			y: 0.0d
+		}
+		{
+			dependencies: ["12659F4B34EED50A"]
+			id: "12A9079E2D522A91"
+			rewards: [
+				{
+					id: "7022BF808C2E1EFB"
+					type: "xp"
+					xp: 600
+				}
+				{
+					id: "5FA3664555A410B9"
+					table_id: 1331980134006256250L
+					type: "random"
+				}
+				{
+					id: "35EF362ADA761F1C"
+					table_id: 6637308053530122162L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				id: "1C2655557DC7736C"
+				advancement: "aquamirae:adventure/obtain_all_terrible_armor"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: 10.44d
+			y: 0.0d
+		}
+		{
+			dependencies: ["12A9079E2D522A91"]
+			id: "1C30A47F6FC77A6A"
+			rewards: [
+				{
+					id: "6A8384C8F18DF1BA"
+					type: "xp"
+					xp: 1000
+				}
+				{
+					id: "4C8EC10C671057B5"
+					table_id: 6637308053530122162L
+					type: "random"
+				}
+				{
+					id: "5001AE44A1BD6006"
+					table_id: 6637308053530122162L
+					type: "random"
+				}
+				{
+					id: "3B6BCA7312D435DD"
+					table_id: 6637308053530122162L
+					type: "random"
+				}
+				{
+					id: "381716DD3EC9B3B7"
+					item: { count: 1, id: "minecraft:trident" }
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				id: "106504B14F4FD503"
+				advancement: "aquamirae:adventure/obtain_all_abyssal_armor"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: 13.59d
+			y: 0.0d
+		}
+		{
+			dependencies: ["294D0713AA7F3BDE"]
+			id: "6E6C52D74A3BB3B5"
+			rewards: [
+				{
+					id: "485D4CD3D576A21C"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "1258BE14437FBD41"
+					table_id: 1331980134006256250L
+					type: "random"
+				}
+				{
+					id: "1274B0822E88BFB8"
+					table_id: 1331980134006256250L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "4CE84A2BBCD88558"
+				advancement: "aquamirae:adventure/obtain_tidepiercer"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: 5.34d
+			y: 1.75d
+		}
+		{
+			dependencies: ["7373BD6696B46318"]
+			id: "2A9E244A2FB03966"
+			rewards: [
+				{
+					id: "197329184A420FAE"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "344B9D9FA1047316"
+					table_id: 1331980134006256250L
+					type: "random"
+				}
+				{
+					id: "5FC02AF7CA14153F"
+					table_id: 1331980134006256250L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "35233DC5F3CFFF80"
+				advancement: "tide:freeze_coelacanth"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: -14.08d
+			y: -3.25d
+		}
+		{
+			dependencies: ["2EF209F1248528E8"]
+			id: "3ABC7FF0C06FFC4B"
+			rewards: [
+				{
+					id: "3DEBBD6B452FC262"
+					type: "xp"
+					xp: 600
+				}
+				{
+					id: "10328A05B55D5D4C"
+					table_id: 1331980134006256250L
+					type: "random"
+				}
+				{
+					id: "5123A5D89C8158F5"
+					table_id: 6637308053530122162L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.15d
+			tasks: [{
+				id: "1423D3E5AAF31624"
+				advancement: "tide:catch_midas_with_midas_rod"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: -18.13d
+			y: -4.75d
+		}
+		{
+			dependencies: ["2EF209F1248528E8"]
+			id: "1A679741FBC38F5F"
+			rewards: [
+				{
+					id: "6D6942A10888EBE9"
+					type: "xp"
+					xp: 1000
+				}
+				{
+					id: "6475F6A3A42F33D0"
+					table_id: 6637308053530122162L
+					type: "random"
+				}
+				{
+					id: "679E59BA1E069DBB"
+					table_id: 6637308053530122162L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.15d
+			tasks: [{
+				id: "14A422A54C66547F"
+				advancement: "tide:journal_completed"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: -16.11d
+			y: -4.75d
+		}
+		{
+			dependencies: ["5F307B95E39F612A"]
+			id: "6264CAC73F8921AD"
+			rewards: [
+				{
+					id: "786BADCEEFCB7FED"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "31036131C8068BD7"
+					table_id: 1331980134006256250L
+					type: "random"
+				}
+				{
+					id: "7E78A423A6527B41"
+					table_id: 1331980134006256250L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "578C6FC9CEDB1CAC"
+				advancement: "hybrid_aquatic:kill_sirenian"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: -15.62d
+			y: 4.75d
+		}
+		{
+			dependencies: ["5F307B95E39F612A"]
+			id: "19EB3AE4EA728C38"
+			rewards: [
+				{
+					id: "60FCF2DFB314B946"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "68053FA85239DA51"
+					table_id: 2197774102638703061L
+					type: "random"
+				}
+				{
+					id: "19FD4CF1CCDC3D3A"
+					table_id: 2197774102638703061L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "116A818563CEAA8A"
+				advancement: "hybrid_aquatic:black_pearl"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: -17.12d
+			y: 4.75d
+		}
+		{
+			dependencies: ["5F307B95E39F612A"]
+			id: "4B4832DC030735EA"
+			rewards: [
+				{
+					id: "12D27E748F547624"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "2393E7CFF1E2769D"
+					table_id: 1331980134006256250L
+					type: "random"
+				}
+				{
+					id: "1C95297FF11D0D0D"
+					table_id: 1331980134006256250L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "28FAC51D3B594DC8"
+				advancement: "hybrid_aquatic:reinforced_diving_suit"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: -14.12d
+			y: 4.75d
+		}
+		{
+			dependencies: ["5F307B95E39F612A"]
+			id: "6676A1780B9FDD72"
+			rewards: [
+				{
+					id: "63A3517457AD1D8E"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "3E7D7BF38106F3BC"
+					table_id: 2197774102638703061L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "71BB5BCF754404BF"
+				advancement: "hybrid_aquatic:depth_charge"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: -15.62d
+			y: 3.25d
+		}
+		{
+			dependencies: ["28AA334C3F2F6758"]
+			id: "669980E9735CAF7F"
+			rewards: [
+				{
+					id: "6BE4927DEBF8D1C7"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "67CF26563246F0F8"
+					table_id: 1331980134006256250L
+					type: "random"
+				}
+				{
+					id: "510768618AA2A833"
+					table_id: 1331980134006256250L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "14D1DC01E18627D8"
+				advancement: "hybrid_aquatic:ominous_conch"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: -10.07d
+			y: 4.75d
+		}
+		{
+			dependencies: ["4C684177A73AA023", "288D0F53E95A7319"]
+			id: "1BCED9961C94DD48"
+			rewards: [
+				{
+					id: "12FC8551DC067781"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "2F98230830D723FE"
+					table_id: 2197774102638703061L
+					type: "random"
+				}
+				{
+					id: "7B938D439C11F9A4"
+					table_id: 2197774102638703061L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "1106D92523543870"
+				advancement: "spawn:husbandry/catch_16_mobs_with_net"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: -10.56d
+			y: -1.75d
+		}
+		{
+			dependencies: ["45F881F154E994F3", "288D0F53E95A7319"]
+			id: "1CA5A31FF240EA3E"
+			rewards: [
+				{
+					id: "53737982A4645CC2"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "7D4BE88E9CC23765"
+					table_id: 2197774102638703061L
+					type: "random"
+				}
+				{
+					id: "1BACECAB935A86E7"
+					table_id: 2197774102638703061L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "76BE55EB95DB64F2"
+				advancement: "spawn:husbandry/breed_sunfish"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: -9.06d
+			y: -1.75d
+		}
+		{
+			dependencies: ["7FCC880B107BA301", "2AAA9BDE366AAF73"]
+			id: "670F0C46865D2547"
+			rewards: [
+				{
+					id: "2048B15BAFDE3DBD"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "4595D4DC503011DF"
+					table_id: 1331980134006256250L
+					type: "random"
+				}
+				{
+					id: "6D6DDB0B508AD59F"
+					table_id: 1331980134006256250L
+					type: "random"
+				}
+			]
+			shape: "pentagon"
+			tasks: [{
+				id: "22A3D8B3CC2157A6"
+				item: { count: 1, id: "aquaculture:neptunium_ingot" }
+				type: "item"
+			}]
+			x: -6.36d
+			y: -1.75d
+		}
+		{
+			dependencies: ["670F0C46865D2547"]
+			id: "1A89F46FF3E31B22"
+			rewards: [
+				{
+					id: "68EED31C0A27C6F0"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "23820E0395CD4BEE"
+					table_id: 1331980134006256250L
+					type: "random"
+				}
+				{
+					id: "38FB36394323ECE2"
+					table_id: 1331980134006256250L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "347C9409E63A94A2"
+				item: { count: 1, id: "aquaculture:neptunium_fishing_rod" }
+				type: "item"
+			}]
+			x: -6.36d
+			y: -3.25d
+		}
+	]
+}

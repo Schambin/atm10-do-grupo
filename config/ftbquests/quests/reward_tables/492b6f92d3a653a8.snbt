@@ -1,0 +1,17 @@
+{
+	icon: { id: "minecraft:blaze_powder" }
+	id: "492B6F92D3A653A8"
+	loot_size: 1
+	order_index: 911
+	rewards: [
+		{ id: "55369CB26C44210B", item: { components: { "minecraft:potion_contents": { potion: "minecraft:long_fire_resistance" } }, count: 1, id: "minecraft:potion" }, weight: 8.0f }
+		{ count: 8, id: "59F65EC24E1AC6DB", item: { count: 1, id: "minecraft:gold_ingot" }, random_bonus: 4, weight: 8.0f }
+		{ count: 16, id: "3A4D22B3EF0390F9", item: { count: 1, id: "minecraft:quartz" }, random_bonus: 8, weight: 6.0f }
+		{ count: 3, id: "4F0A8AD0B503797F", item: { count: 1, id: "minecraft:blaze_rod" }, random_bonus: 1, weight: 6.0f }
+		{ count: 4, id: "3ACCAA4CE6BBB35F", item: { count: 1, id: "minecraft:magma_cream" }, random_bonus: 2, weight: 5.0f }
+		{ count: 4, id: "4C875B41AAC84BCE", item: { count: 1, id: "minecraft:obsidian" }, random_bonus: 2, weight: 5.0f }
+		{ count: 2, id: "480B74605261DFF4", item: { count: 1, id: "minecraft:ghast_tear" }, random_bonus: 1, weight: 4.0f }
+		{ count: 8, id: "7271984F7F0E5F02", item: { count: 1, id: "minecraft:nether_wart" }, random_bonus: 4, weight: 5.0f }
+		{ count: 4, id: "6E4CCAE109AB40F1", item: { count: 1, id: "minecraft:crying_obsidian" }, random_bonus: 2, weight: 3.0f }
+	]
+}

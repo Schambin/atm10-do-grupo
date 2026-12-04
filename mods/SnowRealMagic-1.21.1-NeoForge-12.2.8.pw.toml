@@ -1,0 +1,13 @@
+name = "Snow! Real Magic! ⛄ (Neo/Forge)"
+filename = "SnowRealMagic-1.21.1-NeoForge-12.2.8.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "665b4e8130f906f66fbd95c9bc715ab69fc92b76"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9849448
+project-id = 308663

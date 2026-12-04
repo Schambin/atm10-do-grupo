@@ -1,0 +1,13 @@
+name = "Chunks fade in"
+filename = "chunksfadein-neoforge-3.0.26-1.21.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "2544c305a682f29fe170564582a77121365833fd"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8578813
+project-id = 720811

@@ -3,11 +3,11 @@
   "distance_from_spawn": 400,
   "alexscaves_rarity_offset": 0,
   "continentalness": [
-    0.6,
+    0.1,
     1.0
   ],
   "depth": [
-    0.2,
+    0.15,
     1.0
   ],
   "dimensions": [

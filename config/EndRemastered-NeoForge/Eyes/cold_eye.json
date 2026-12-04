@@ -1,0 +1,12 @@
+{
+  "id": "cold_eye",
+  "rarity": "rare",
+  "loot_to_inject_id": "endrem:minecraft/chests/igloo_chest",
+  "loot_tables_id": [
+    "minecraft:chests/igloo_chest",
+    "repurposed_structures:chests/igloos/grassy",
+    "repurposed_structures:chests/igloos/mangrove",
+    "repurposed_structures:chests/igloos/mushroom",
+    "repurposed_structures:chests/igloos/stone"
+  ]
+}

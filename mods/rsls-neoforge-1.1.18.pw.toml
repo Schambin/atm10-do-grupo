@@ -1,0 +1,13 @@
+name = "Raise Sound Limit Simplified"
+filename = "rsls-neoforge-1.1.18.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "c036f269da9f1b03356e7f5c3dad5d414175df22"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9696103
+project-id = 646146

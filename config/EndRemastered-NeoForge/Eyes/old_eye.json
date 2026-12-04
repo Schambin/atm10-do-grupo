@@ -1,0 +1,11 @@
+{
+  "id": "old_eye",
+  "rarity": "common",
+  "loot_to_inject_id": "endrem:minecraft/chests/desert_pyramid",
+  "loot_tables_id": [
+    "minecraft:chests/desert_pyramid",
+    "betterdeserttemples:chests/tomb",
+    "betterdeserttemples:chests/tomb_pharaoh",
+    "betterdeserttemples:chests/storage"
+  ]
+}

@@ -1,0 +1,13 @@
+name = "SeasonHud"
+filename = "seasonhud-neoforge-1.21.1-2.0.12.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "4812994d16ece2b52154b2491da9d74b3b37df01"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9594886
+project-id = 690971

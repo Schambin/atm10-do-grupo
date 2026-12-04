@@ -1,0 +1,13 @@
+name = "Simple Voice Radio"
+filename = "simpleradio-neoforge-1.21.1-4.6.7.10.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "05696145b97187c23ba42f3b403ab7f242f17fbc"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9340887
+project-id = 820070

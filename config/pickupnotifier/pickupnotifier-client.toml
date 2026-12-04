@@ -33,7 +33,7 @@
 	#Offset on y-axis from screen border.
 	# Default: 4
 	# Range: > 0
-	offset_y = 4
+	offset_y = 60
 	#Percentage of relative screen height entries are allowed to fill at max.
 	# Default: 0.5
 	# Range: 0.0 ~ 1.0

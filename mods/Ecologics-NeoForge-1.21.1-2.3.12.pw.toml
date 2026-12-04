@@ -1,0 +1,13 @@
+name = "Ecologics"
+filename = "Ecologics-NeoForge-1.21.1-2.3.12.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "b3ad68555801eb7d488cd4f9fff904f8e12bdf4f"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9819144
+project-id = 570463
