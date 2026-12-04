@@ -3476,6 +3476,14 @@
     "curseForgeHash": 2093242437,
     "modrinthHash": "5b8a0b43a474c066371b2e16f9bfb88622552a74"
   },
+  "semtravachunk-0.1.0.jar": {
+    "jarName": "semtravachunk-0.1.0.jar",
+    "modId": "semtravachunk",
+    "name": "Sem Trava de Chunk",
+    "version": "0.1.0",
+    "curseForgeHash": 3591902402,
+    "modrinthHash": "8bdf2bfd11993d8c2ea041b644ae7e78a0c8fbb5"
+  },
   "SereneSeasons-neoforge-1.21.1-10.1.0.9.jar": {
     "jarName": "SereneSeasons-neoforge-1.21.1-10.1.0.9.jar",
     "modId": "sereneseasons",
