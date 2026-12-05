@@ -3,9 +3,7 @@
 	default_quest_shape: ""
 	filename: "na_bestiario"
 	group: "6FF33BA7F41B8566"
-	icon: {
-		id: "minecraft:lead"
-	}
+	icon: { id: "minecraft:lead" }
 	id: "101E8DB3280A42F7"
 	images: [
 		{
@@ -38,11 +36,11 @@
 			y: -7.14d
 		}
 		{
-			height: 2.0d
+			height: 2d
 			id: "5F2E900C8143F30F"
 			image: "minecraft:textures/item/lead.png"
 			rotation: 0.0d
-			width: 2.0d
+			width: 2d
 			x: -26.09d
 			y: 0.0d
 		}
@@ -75,22 +73,17 @@
 				}
 				{
 					id: "1FD7965FA582A90A"
-					item: {
-						count: 1
-						id: "naturescompass:naturescompass"
-					}
+					item: { count: 1, id: "naturescompass:naturescompass" }
 					type: "item"
 				}
 			]
 			shape: "octagon"
 			size: 1.5d
 			tasks: [{
+				id: "535701A50FBF4E8D"
 				advancement: "alexsmobs:alexsmobs/root"
 				criterion: ""
-				icon: {
-					id: "alexsmobs:animal_dictionary"
-				}
-				id: "535701A50FBF4E8D"
+				icon: { id: "alexsmobs:animal_dictionary" }
 				type: "advancement"
 			}]
 			x: -20.57d
@@ -113,12 +106,10 @@
 			]
 			shape: "pentagon"
 			tasks: [{
+				id: "755C8901929B0941"
 				advancement: "alexsmobs:alexsmobs/tame_capuchin"
 				criterion: ""
-				icon: {
-					id: "alexsmobs:tab_icon"
-				}
-				id: "755C8901929B0941"
+				icon: { id: "alexsmobs:tab_icon" }
 				type: "advancement"
 			}]
 			x: -24.09d
@@ -146,12 +137,10 @@
 			]
 			shape: "pentagon"
 			tasks: [{
+				id: "68FF54970410F457"
 				advancement: "alexsmobs:alexsmobs/tame_elephant"
 				criterion: ""
-				icon: {
-					id: "alexsmobs:tab_icon"
-				}
-				id: "68FF54970410F457"
+				icon: { id: "alexsmobs:tab_icon" }
 				type: "advancement"
 			}]
 			x: 2.16d
@@ -173,12 +162,10 @@
 				}
 			]
 			tasks: [{
+				id: "26B480DBD344C688"
 				advancement: "alexsmobs:alexsmobs/elephant_swag"
 				criterion: ""
-				icon: {
-					id: "alexsmobs:tab_icon"
-				}
-				id: "26B480DBD344C688"
+				icon: { id: "alexsmobs:tab_icon" }
 				type: "advancement"
 			}]
 			x: 1.14d
@@ -205,12 +192,10 @@
 				}
 			]
 			tasks: [{
+				id: "6EF7F51FD68EFE74"
 				advancement: "alexsmobs:alexsmobs/tame_grizzly_bear"
 				criterion: ""
-				icon: {
-					id: "minecraft:salmon"
-				}
-				id: "6EF7F51FD68EFE74"
+				icon: { id: "minecraft:salmon" }
 				type: "advancement"
 			}]
 			x: 15.62d
@@ -232,12 +217,10 @@
 				}
 			]
 			tasks: [{
+				id: "1D971E73B3DCED28"
 				advancement: "alexsmobs:alexsmobs/tame_gorilla"
 				criterion: ""
-				icon: {
-					id: "alexsmobs:tab_icon"
-				}
-				id: "1D971E73B3DCED28"
+				icon: { id: "alexsmobs:tab_icon" }
 				type: "advancement"
 			}]
 			x: -23.83d
@@ -289,12 +272,10 @@
 			]
 			shape: "pentagon"
 			tasks: [{
+				id: "5CE0933E64A077CD"
 				advancement: "alexsmobs:alexsmobs/tame_bald_eagle"
 				criterion: ""
-				icon: {
-					id: "alexsmobs:tab_icon"
-				}
-				id: "5CE0933E64A077CD"
+				icon: { id: "alexsmobs:tab_icon" }
 				type: "advancement"
 			}]
 			x: -17.31d
@@ -316,12 +297,10 @@
 				}
 			]
 			tasks: [{
+				id: "134AA66CFBC11E88"
 				advancement: "alexsmobs:alexsmobs/seagull_steal"
 				criterion: ""
-				icon: {
-					id: "alexsmobs:tab_icon"
-				}
-				id: "134AA66CFBC11E88"
+				icon: { id: "alexsmobs:tab_icon" }
 				type: "advancement"
 			}]
 			x: -22.33d
@@ -346,12 +325,10 @@
 			shape: "diamond"
 			size: 0.9d
 			tasks: [{
+				id: "3C9ECFB19422BC9E"
 				advancement: "alexsmobs:alexsmobs/la_cucaracha"
 				criterion: ""
-				icon: {
-					id: "alexsmobs:tab_icon"
-				}
-				id: "3C9ECFB19422BC9E"
+				icon: { id: "alexsmobs:tab_icon" }
 				type: "advancement"
 			}]
 			x: -20.83d
@@ -376,12 +353,10 @@
 			shape: "diamond"
 			size: 0.9d
 			tasks: [{
+				id: "2A117C6629213885"
 				advancement: "alexsmobs:alexsmobs/skunk"
 				criterion: ""
-				icon: {
-					id: "alexsmobs:tab_icon"
-				}
-				id: "2A117C6629213885"
+				icon: { id: "alexsmobs:tab_icon" }
 				type: "advancement"
 			}]
 			x: -19.33d
@@ -406,12 +381,10 @@
 			shape: "diamond"
 			size: 0.9d
 			tasks: [{
+				id: "571B3C9F2C3E3037"
 				advancement: "alexsmobs:alexsmobs/emu_dodge"
 				criterion: ""
-				icon: {
-					id: "minecraft:blue_banner"
-				}
-				id: "571B3C9F2C3E3037"
+				icon: { id: "minecraft:blue_banner" }
 				type: "advancement"
 			}]
 			x: -23.83d
@@ -438,12 +411,10 @@
 				}
 			]
 			tasks: [{
+				id: "1B1C7A6B0C0CF68E"
 				advancement: "alexsmobs:alexsmobs/tame_mantis_shrimp"
 				criterion: ""
-				icon: {
-					id: "alexsmobs:tab_icon"
-				}
-				id: "1B1C7A6B0C0CF68E"
+				icon: { id: "alexsmobs:tab_icon" }
 				type: "advancement"
 			}]
 			x: 17.12d
@@ -466,12 +437,10 @@
 			]
 			shape: "pentagon"
 			tasks: [{
+				id: "166FA108B647F89E"
 				advancement: "alexsmobs:alexsmobs/orcas_might"
 				criterion: ""
-				icon: {
-					id: "alexsmobs:tab_icon"
-				}
-				id: "166FA108B647F89E"
+				icon: { id: "alexsmobs:tab_icon" }
 				type: "advancement"
 			}]
 			x: -22.07d
@@ -521,12 +490,10 @@
 				}
 			]
 			tasks: [{
+				id: "646414C1D0496D46"
 				advancement: "naturalist:husbandry/ride_giraffe_with_map"
 				criterion: ""
-				icon: {
-					id: "minecraft:filled_map"
-				}
-				id: "646414C1D0496D46"
+				icon: { id: "minecraft:filled_map" }
 				type: "advancement"
 			}]
 			x: -20.04d
@@ -548,12 +515,10 @@
 				}
 			]
 			tasks: [{
+				id: "662FA487BE7B1522"
 				advancement: "naturalist:husbandry/feed_hippo_melon"
 				criterion: ""
-				icon: {
-					id: "minecraft:melon"
-				}
-				id: "662FA487BE7B1522"
+				icon: { id: "minecraft:melon" }
 				type: "advancement"
 			}]
 			x: -18.54d
@@ -575,12 +540,10 @@
 				}
 			]
 			tasks: [{
+				id: "2E1277287F66F521"
 				advancement: "naturalist:husbandry/feed_bear_honeycomb"
 				criterion: ""
-				icon: {
-					id: "minecraft:honeycomb"
-				}
-				id: "2E1277287F66F521"
+				icon: { id: "minecraft:honeycomb" }
 				type: "advancement"
 			}]
 			x: -17.04d
@@ -588,9 +551,7 @@
 		}
 		{
 			dependencies: ["7E675047FA77F76D"]
-			icon: {
-				id: "crittersandcompanions:red_panda_spawn_egg"
-			}
+			icon: { id: "crittersandcompanions:red_panda_spawn_egg" }
 			id: "44D97FD50F73E571"
 			rewards: [
 				{
@@ -617,9 +578,7 @@
 		}
 		{
 			dependencies: ["7E675047FA77F76D"]
-			icon: {
-				id: "crittersandcompanions:otter_spawn_egg"
-			}
+			icon: { id: "crittersandcompanions:otter_spawn_egg" }
 			id: "295BA59452D1BD55"
 			rewards: [
 				{
@@ -646,9 +605,7 @@
 		}
 		{
 			dependencies: ["7E675047FA77F76D"]
-			icon: {
-				id: "crittersandcompanions:ferret_spawn_egg"
-			}
+			icon: { id: "crittersandcompanions:ferret_spawn_egg" }
 			id: "2F467CD4DE86387C"
 			rewards: [
 				{
@@ -675,9 +632,7 @@
 		}
 		{
 			dependencies: ["7E675047FA77F76D"]
-			icon: {
-				id: "crittersandcompanions:dumbo_octopus_spawn_egg"
-			}
+			icon: { id: "crittersandcompanions:dumbo_octopus_spawn_egg" }
 			id: "79BF220AD944AB57"
 			rewards: [
 				{
@@ -730,9 +685,7 @@
 		}
 		{
 			dependencies: ["10267FB239386898"]
-			icon: {
-				id: "wildernature:bison_spawn_egg"
-			}
+			icon: { id: "wildernature:bison_spawn_egg" }
 			id: "50109D27AEC1D824"
 			rewards: [
 				{
@@ -759,9 +712,7 @@
 		}
 		{
 			dependencies: ["10267FB239386898"]
-			icon: {
-				id: "wildernature:raccoon_spawn_egg"
-			}
+			icon: { id: "wildernature:raccoon_spawn_egg" }
 			id: "37E607A98A5EA6B6"
 			rewards: [
 				{
@@ -788,9 +739,7 @@
 		}
 		{
 			dependencies: ["10267FB239386898"]
-			icon: {
-				id: "wildernature:hedgehog_spawn_egg"
-			}
+			icon: { id: "wildernature:hedgehog_spawn_egg" }
 			id: "7B6339D18744C678"
 			rewards: [
 				{
@@ -831,12 +780,10 @@
 				}
 			]
 			tasks: [{
+				id: "1E58C4379B30EF72"
 				advancement: "friendsandfoes:adventure/summon_copper_golem"
 				criterion: ""
-				icon: {
-					id: "minecraft:copper_block"
-				}
-				id: "1E58C4379B30EF72"
+				icon: { id: "minecraft:copper_block" }
 				type: "advancement"
 			}]
 			x: -12.09d
@@ -858,12 +805,10 @@
 				}
 			]
 			tasks: [{
+				id: "182359904538BD81"
 				advancement: "friendsandfoes:husbandry/shear_a_moobloom"
 				criterion: ""
-				icon: {
-					id: "minecraft:shears"
-				}
-				id: "182359904538BD81"
+				icon: { id: "minecraft:shears" }
 				type: "advancement"
 			}]
 			x: -10.59d
@@ -885,12 +830,10 @@
 				}
 			]
 			tasks: [{
+				id: "639B70574759187E"
 				advancement: "friendsandfoes:adventure/complete_hide_and_seek_game"
 				criterion: ""
-				icon: {
-					id: "minecraft:bundle"
-				}
-				id: "639B70574759187E"
+				icon: { id: "minecraft:bundle" }
 				type: "advancement"
 			}]
 			x: -9.09d
@@ -913,12 +856,10 @@
 			]
 			shape: "pentagon"
 			tasks: [{
+				id: "1E9BA4632AF224CA"
 				advancement: "species:species/v1/hatch_wraptor"
 				criterion: ""
-				icon: {
-					id: "species:cracked_wraptor_egg"
-				}
-				id: "1E9BA4632AF224CA"
+				icon: { id: "species:cracked_wraptor_egg" }
 				type: "advancement"
 			}]
 			x: -14.12d
@@ -940,12 +881,10 @@
 				}
 			]
 			tasks: [{
+				id: "332154F94B0CEA45"
 				advancement: "species:species/v2/tame_trooper"
 				criterion: ""
-				icon: {
-					id: "species:ancient_pinecone"
-				}
-				id: "332154F94B0CEA45"
+				icon: { id: "species:ancient_pinecone" }
 				type: "advancement"
 			}]
 			x: 5.87d
@@ -967,12 +906,10 @@
 				}
 			]
 			tasks: [{
+				id: "6C64ED49D9BBAAA5"
 				advancement: "species:species/v2/feed_cruncher"
 				criterion: ""
-				icon: {
-					id: "minecraft:cake"
-				}
-				id: "6C64ED49D9BBAAA5"
+				icon: { id: "minecraft:cake" }
 				type: "advancement"
 			}]
 			x: 7.37d
@@ -994,12 +931,10 @@
 				}
 			]
 			tasks: [{
+				id: "6D4DA7EBFDDC480B"
 				advancement: "spawn:adventure/seal_clap"
 				criterion: ""
-				icon: {
-					id: "spawn:herring"
-				}
-				id: "6D4DA7EBFDDC480B"
+				icon: { id: "spawn:herring" }
 				type: "advancement"
 			}]
 			x: -14.61d
@@ -1022,12 +957,10 @@
 			]
 			shape: "pentagon"
 			tasks: [{
+				id: "6F4E59660C58E356"
 				advancement: "spawn:husbandry/hatch_ant"
 				criterion: ""
-				icon: {
-					id: "spawn:ant_pupa"
-				}
-				id: "6F4E59660C58E356"
+				icon: { id: "spawn:ant_pupa" }
 				type: "advancement"
 			}]
 			x: 2.16d
@@ -1049,12 +982,10 @@
 				}
 			]
 			tasks: [{
+				id: "4D5928991F0DDEFC"
 				advancement: "spawn:husbandry/open_hamster_inventory"
 				criterion: ""
-				icon: {
-					id: "spawn:sunflower_seeds"
-				}
-				id: "4D5928991F0DDEFC"
+				icon: { id: "spawn:sunflower_seeds" }
 				type: "advancement"
 			}]
 			x: -13.11d
@@ -1076,12 +1007,10 @@
 				}
 			]
 			tasks: [{
+				id: "5906351AC128EAEA"
 				advancement: "spawn:husbandry/catch_octopus_in_nautilus_shell"
 				criterion: ""
-				icon: {
-					id: "spawn:captured_octopus"
-				}
-				id: "5906351AC128EAEA"
+				icon: { id: "spawn:captured_octopus" }
 				type: "advancement"
 			}]
 			x: -7.07d
@@ -1103,12 +1032,10 @@
 				}
 			]
 			tasks: [{
+				id: "3A6C328EFA402177"
 				advancement: "alexsmobs:alexsmobs/kangaroo"
 				criterion: ""
-				icon: {
-					id: "alexsmobs:tab_icon"
-				}
-				id: "3A6C328EFA402177"
+				icon: { id: "alexsmobs:tab_icon" }
 				type: "advancement"
 			}]
 			x: -22.33d
@@ -1130,12 +1057,10 @@
 				}
 			]
 			tasks: [{
+				id: "793F2A49E3B3565A"
 				advancement: "alexsmobs:alexsmobs/crocodile"
 				criterion: ""
-				icon: {
-					id: "alexsmobs:tab_icon"
-				}
-				id: "793F2A49E3B3565A"
+				icon: { id: "alexsmobs:tab_icon" }
 				type: "advancement"
 			}]
 			x: -20.83d
@@ -1185,12 +1110,10 @@
 				}
 			]
 			tasks: [{
+				id: "4C6AAD54B1E7E85D"
 				advancement: "alexsmobs:alexsmobs/tame_flutter"
 				criterion: ""
-				icon: {
-					id: "alexsmobs:tab_icon"
-				}
-				id: "4C6AAD54B1E7E85D"
+				icon: { id: "alexsmobs:tab_icon" }
 				type: "advancement"
 			}]
 			x: 18.62d
@@ -1212,12 +1135,10 @@
 				}
 			]
 			tasks: [{
+				id: "66E38C4A819EF887"
 				advancement: "alexsmobs:alexsmobs/banana_slug"
 				criterion: ""
-				icon: {
-					id: "alexsmobs:tab_icon"
-				}
-				id: "66E38C4A819EF887"
+				icon: { id: "alexsmobs:tab_icon" }
 				type: "advancement"
 			}]
 			x: -23.83d
@@ -1239,12 +1160,10 @@
 				}
 			]
 			tasks: [{
+				id: "410BA14C83CCF300"
 				advancement: "alexsmobs:alexsmobs/maned_wolf_apple"
 				criterion: ""
-				icon: {
-					id: "alexsmobs:tab_icon"
-				}
-				id: "410BA14C83CCF300"
+				icon: { id: "alexsmobs:tab_icon" }
 				type: "advancement"
 			}]
 			x: -22.33d
@@ -1266,12 +1185,10 @@
 				}
 			]
 			tasks: [{
+				id: "4975277EBA4DA705"
 				advancement: "alexsmobs:alexsmobs/rocky_roller"
 				criterion: ""
-				icon: {
-					id: "alexsmobs:tab_icon"
-				}
-				id: "4975277EBA4DA705"
+				icon: { id: "alexsmobs:tab_icon" }
 				type: "advancement"
 			}]
 			x: -20.83d
@@ -1298,12 +1215,10 @@
 				}
 			]
 			tasks: [{
+				id: "4B4330ECFBDC2918"
 				advancement: "alexsmobs:alexsmobs/tame_tarantula_hawk"
 				criterion: ""
-				icon: {
-					id: "minecraft:spider_eye"
-				}
-				id: "4B4330ECFBDC2918"
+				icon: { id: "minecraft:spider_eye" }
 				type: "advancement"
 			}]
 			x: 18.62d
@@ -1330,12 +1245,10 @@
 				}
 			]
 			tasks: [{
+				id: "65C4B299D40C0C7D"
 				advancement: "alexsmobs:alexsmobs/tame_elephant_tusked"
 				criterion: ""
-				icon: {
-					id: "alexsmobs:tab_icon"
-				}
-				id: "65C4B299D40C0C7D"
+				icon: { id: "alexsmobs:tab_icon" }
 				type: "advancement"
 			}]
 			x: 3.17d
@@ -1385,12 +1298,10 @@
 				}
 			]
 			tasks: [{
+				id: "1A85256B0BDD1577"
 				advancement: "alexsmobs:alexsmobs/tigers_blessing"
 				criterion: ""
-				icon: {
-					id: "alexsmobs:tab_icon"
-				}
-				id: "1A85256B0BDD1577"
+				icon: { id: "alexsmobs:tab_icon" }
 				type: "advancement"
 			}]
 			x: 15.62d
@@ -1417,12 +1328,10 @@
 				}
 			]
 			tasks: [{
+				id: "4CFEAD4AC76B5890"
 				advancement: "alexsmobs:alexsmobs/sunbird_blessing"
 				criterion: ""
-				icon: {
-					id: "alexsmobs:tab_icon"
-				}
-				id: "4CFEAD4AC76B5890"
+				icon: { id: "alexsmobs:tab_icon" }
 				type: "advancement"
 			}]
 			x: 17.12d
@@ -1498,12 +1407,10 @@
 				}
 			]
 			tasks: [{
+				id: "65F8A850B2409909"
 				advancement: "alexsmobs:alexsmobs/skelewag"
 				criterion: ""
-				icon: {
-					id: "alexsmobs:tab_icon"
-				}
-				id: "65F8A850B2409909"
+				icon: { id: "alexsmobs:tab_icon" }
 				type: "advancement"
 			}]
 			x: 15.62d
@@ -1530,12 +1437,10 @@
 				}
 			]
 			tasks: [{
+				id: "2706F3442D35B685"
 				advancement: "alexsmobs:alexsmobs/murmur"
 				criterion: ""
-				icon: {
-					id: "alexsmobs:tab_icon"
-				}
-				id: "2706F3442D35B685"
+				icon: { id: "alexsmobs:tab_icon" }
 				type: "advancement"
 			}]
 			x: 17.12d
@@ -1568,9 +1473,7 @@
 		}
 		{
 			dependencies: ["10267FB239386898"]
-			icon: {
-				id: "livingthings:koala_spawn_egg"
-			}
+			icon: { id: "livingthings:koala_spawn_egg" }
 			id: "4305B00AEA4A443D"
 			rewards: [
 				{
@@ -1597,9 +1500,7 @@
 		}
 		{
 			dependencies: ["10267FB239386898"]
-			icon: {
-				id: "livingthings:peacock_spawn_egg"
-			}
+			icon: { id: "livingthings:peacock_spawn_egg" }
 			id: "45732C96C0CF7105"
 			rewards: [
 				{
@@ -1626,9 +1527,7 @@
 		}
 		{
 			dependencies: ["10267FB239386898"]
-			icon: {
-				id: "livingthings:flamingo_spawn_egg"
-			}
+			icon: { id: "livingthings:flamingo_spawn_egg" }
 			id: "2036B5FC3CB48CF2"
 			rewards: [
 				{
@@ -1655,9 +1554,7 @@
 		}
 		{
 			dependencies: ["10267FB239386898"]
-			icon: {
-				id: "livingthings:ostrich_spawn_egg"
-			}
+			icon: { id: "livingthings:ostrich_spawn_egg" }
 			id: "4AC1514D09F6A8A8"
 			rewards: [
 				{
@@ -1684,9 +1581,7 @@
 		}
 		{
 			dependencies: ["10267FB239386898"]
-			icon: {
-				id: "livingthings:seahorse_spawn_egg"
-			}
+			icon: { id: "livingthings:seahorse_spawn_egg" }
 			id: "7B74DBB2B918DE00"
 			rewards: [
 				{
@@ -1713,9 +1608,7 @@
 		}
 		{
 			dependencies: ["10267FB239386898"]
-			icon: {
-				id: "livingthings:mantaray_spawn_egg"
-			}
+			icon: { id: "livingthings:mantaray_spawn_egg" }
 			id: "722B7C9D958669C9"
 			rewards: [
 				{
@@ -1742,9 +1635,7 @@
 		}
 		{
 			dependencies: ["10267FB239386898"]
-			icon: {
-				id: "livingthings:shroomie_spawn_egg"
-			}
+			icon: { id: "livingthings:shroomie_spawn_egg" }
 			id: "1B6C20B1718CEAA7"
 			rewards: [
 				{
@@ -1802,9 +1693,7 @@
 		}
 		{
 			dependencies: ["791E20351C45ACC1"]
-			icon: {
-				id: "enderzoology:owl_spawn_egg"
-			}
+			icon: { id: "enderzoology:owl_spawn_egg" }
 			id: "26C76A1141AFEBF3"
 			rewards: [
 				{
@@ -1831,9 +1720,7 @@
 		}
 		{
 			dependencies: ["791E20351C45ACC1"]
-			icon: {
-				id: "ecologics:squirrel_spawn_egg"
-			}
+			icon: { id: "ecologics:squirrel_spawn_egg" }
 			id: "2E1B2401DFA6A35C"
 			rewards: [
 				{
@@ -1860,9 +1747,7 @@
 		}
 		{
 			dependencies: ["791E20351C45ACC1"]
-			icon: {
-				id: "promenade:capybara_spawn_egg"
-			}
+			icon: { id: "promenade:capybara_spawn_egg" }
 			id: "1C52574BC8247FA1"
 			rewards: [
 				{
@@ -1889,9 +1774,7 @@
 		}
 		{
 			dependencies: ["791E20351C45ACC1"]
-			icon: {
-				id: "promenade:duck_spawn_egg"
-			}
+			icon: { id: "promenade:duck_spawn_egg" }
 			id: "65CB77718F359238"
 			rewards: [
 				{
@@ -1937,12 +1820,10 @@
 				}
 			]
 			tasks: [{
+				id: "2F99D5079E085EE1"
 				advancement: "ecologics:husbandry/breed_penguin"
 				criterion: ""
-				icon: {
-					id: "ecologics:penguin_feather"
-				}
-				id: "2F99D5079E085EE1"
+				icon: { id: "ecologics:penguin_feather" }
 				type: "advancement"
 			}]
 			x: 8.87d
@@ -1950,9 +1831,7 @@
 		}
 		{
 			dependencies: ["791E20351C45ACC1"]
-			icon: {
-				id: "ecologics:coconut_crab_spawn_egg"
-			}
+			icon: { id: "ecologics:coconut_crab_spawn_egg" }
 			id: "6CA482954ACAEA6E"
 			rewards: [
 				{
@@ -1993,12 +1872,10 @@
 				}
 			]
 			tasks: [{
+				id: "41FF3B48087B36E4"
 				advancement: "spawn:adventure/discover_booby"
 				criterion: ""
-				icon: {
-					id: "spawn:booby_egg"
-				}
-				id: "41FF3B48087B36E4"
+				icon: { id: "spawn:booby_egg" }
 				type: "advancement"
 			}]
 			x: -11.61d
@@ -2020,12 +1897,10 @@
 				}
 			]
 			tasks: [{
+				id: "592C570979EBD2DC"
 				advancement: "spawn:husbandry/discover_stickbug"
 				criterion: ""
-				icon: {
-					id: "minecraft:stick"
-				}
-				id: "592C570979EBD2DC"
+				icon: { id: "minecraft:stick" }
 				type: "advancement"
 			}]
 			x: -14.61d
@@ -2098,12 +1973,10 @@
 				}
 			]
 			tasks: [{
+				id: "2FDB6B8C9D4249ED"
 				advancement: "spawn:husbandry/baby_mob_bucket"
 				criterion: ""
-				icon: {
-					id: "spawn:tuna_egg_bucket"
-				}
-				id: "2FDB6B8C9D4249ED"
+				icon: { id: "spawn:tuna_egg_bucket" }
 				type: "advancement"
 			}]
 			x: -11.61d
@@ -2127,12 +2000,10 @@
 			shape: "rsquare"
 			size: 1.25d
 			tasks: [{
+				id: "3250BEF9C4DC9CB0"
 				advancement: "species:species/root"
 				criterion: ""
-				icon: {
-					id: "species:tab"
-				}
-				id: "3250BEF9C4DC9CB0"
+				icon: { id: "species:tab" }
 				type: "advancement"
 			}]
 			x: 9.39d
@@ -2154,12 +2025,10 @@
 				}
 			]
 			tasks: [{
+				id: "262CE2FBF0A70522"
 				advancement: "species:species/v2/tickle_goober"
 				criterion: ""
-				icon: {
-					id: "minecraft:feather"
-				}
-				id: "262CE2FBF0A70522"
+				icon: { id: "minecraft:feather" }
 				type: "advancement"
 			}]
 			x: 8.87d
@@ -2181,12 +2050,10 @@
 				}
 			]
 			tasks: [{
+				id: "2751203F9F1526F8"
 				advancement: "species:species/v2/extend_springling_fully"
 				criterion: ""
-				icon: {
-					id: "minecraft:ladder"
-				}
-				id: "2751203F9F1526F8"
+				icon: { id: "minecraft:ladder" }
 				type: "advancement"
 			}]
 			x: 5.87d
@@ -2211,12 +2078,10 @@
 			shape: "diamond"
 			size: 0.9d
 			tasks: [{
+				id: "31E5CCE46D3490FA"
 				advancement: "species:species/v2/burn_treeper_into_place"
 				criterion: ""
-				icon: {
-					id: "minecraft:flint_and_steel"
-				}
-				id: "31E5CCE46D3490FA"
+				icon: { id: "minecraft:flint_and_steel" }
 				type: "advancement"
 			}]
 			x: 7.37d
@@ -2238,12 +2103,10 @@
 				}
 			]
 			tasks: [{
+				id: "28FCD1C5EC3B8B3A"
 				advancement: "species:species/v2/look_at_mammutilation"
 				criterion: ""
-				icon: {
-					id: "species:frozen_meat"
-				}
-				id: "28FCD1C5EC3B8B3A"
+				icon: { id: "species:frozen_meat" }
 				type: "advancement"
 			}]
 			x: 8.87d
@@ -2305,22 +2168,17 @@
 				}
 				{
 					id: "778A8C4334BE709B"
-					item: {
-						count: 1
-						id: "minecraft:sniffer_egg"
-					}
+					item: { count: 1, id: "minecraft:sniffer_egg" }
 					type: "item"
 				}
 			]
 			shape: "gear"
 			size: 2.0d
 			tasks: [{
+				id: "13C7C540976955C7"
 				advancement: "species:species/v2/ancient_eggs"
 				criterion: ""
-				icon: {
-					id: "minecraft:sniffer_egg"
-				}
-				id: "13C7C540976955C7"
+				icon: { id: "minecraft:sniffer_egg" }
 				type: "advancement"
 			}]
 			x: 20.57d
@@ -2342,12 +2200,10 @@
 				}
 			]
 			tasks: [{
+				id: "1FF7E16D74767D4A"
 				advancement: "species:species/v1/break_limpet"
 				criterion: ""
-				icon: {
-					id: "minecraft:iron_pickaxe"
-				}
-				id: "1FF7E16D74767D4A"
+				icon: { id: "minecraft:iron_pickaxe" }
 				type: "advancement"
 			}]
 			x: 5.87d
@@ -2369,12 +2225,10 @@
 				}
 			]
 			tasks: [{
+				id: "40D9CBA9BC7A107C"
 				advancement: "species:species/v1/shear_wraptor_completely"
 				criterion: ""
-				icon: {
-					id: "minecraft:feather"
-				}
-				id: "40D9CBA9BC7A107C"
+				icon: { id: "minecraft:feather" }
 				type: "advancement"
 			}]
 			x: -14.12d

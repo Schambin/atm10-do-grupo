@@ -341,9 +341,8 @@
   // no /reload: avisa já, porque o resto do reload (receitas) ainda leva ~1 min sem mostrar nada
   try {
     var srvAgora = Java.loadClass('net.neoforged.neoforge.server.ServerLifecycleHooks').getCurrentServer()
-    var agora = Date.now()
-    if (srvAgora && !(global.pregenAvisoReload && agora - global.pregenAvisoReload < 15000)) chat(srvAgora, 'script recarregado. O /reload ainda leva ~1 min (receitas); quando acabar aparece aqui se está funcionando.')
-    global.pregenAvisoReload = agora
+    // (o KubeJS 7 não deixa script de servidor gravar em `global`: isso derrubava o script inteiro)
+    if (srvAgora) chat(srvAgora, 'script recarregado. O /reload ainda leva ~1 min (receitas); quando acabar aparece aqui se está funcionando.')
   } catch (e) { }
 
   function passoTick(server) {

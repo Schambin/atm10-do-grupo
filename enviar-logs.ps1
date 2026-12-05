@@ -254,10 +254,26 @@ try {
     $pc['ram'] = "{0:N1} GB total, {1:N1} GB livre agora" -f ($cs.TotalPhysicalMemory / 1GB), ($os.FreePhysicalMemory * 1KB / 1GB)
     $gpus = @(Get-CimInstance Win32_VideoController | ForEach-Object { "$($_.Name) (driver $($_.DriverVersion))" })
     $pc['gpu'] = $gpus -join ' + '
+    $maxMB = $null
     $cfg = Join-Path (Split-Path $inst) 'instance.cfg'
     if (Test-Path $cfg) {
         $max = (Select-String -Path $cfg -Pattern '^MaxMemAlloc=(\d+)' -List).Matches.Groups[1].Value
-        if ($max) { $pc['ram do jogo'] = "{0:N1} GB (Prism)" -f ($max / 1024) }
+        if ($max) { $maxMB = [int]$max; $pc['ram do jogo'] = "{0:N1} GB (Prism)" -f ($max / 1024) }
+    }
+    $cfgCf = Join-Path $inst 'minecraftinstance.json'
+    if (-not $maxMB -and (Test-Path $cfgCf)) {
+        $max = (Select-String -Path $cfgCf -Pattern '"allocatedMemory":\s*(\d+)' -List).Matches.Groups[1].Value
+        if ($max) { $maxMB = [int]$max; $pc['ram do jogo'] = "{0:N1} GB (CurseForge)" -f ($max / 1024) }
+    }
+    if ($maxMB) {
+        # mesma tabela do aviso do jogo (config/memorysettings.json): até 16 GB no PC -> 8 GB, mais que isso -> 12 GB
+        $totalGB = $cs.TotalPhysicalMemory / 1GB
+        $recGB = if ($totalGB -le 16.5) { 8 } else { 12 }
+        $jogoGB = $maxMB / 1024
+        $sobra = $totalGB - $jogoGB
+        if ($jogoGB -gt 16 -or $jogoGB -gt $recGB * 1.4 -or $sobra -lt 6) {
+            $pc['ram do jogo'] += " :warning: demais pra esse PC (sobram {0:N1} GB pro Windows); o recomendado é {1} GB" -f $sobra, $recGB
+        }
     }
     if ($Java) {
         $pc['java'] = $Java

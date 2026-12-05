@@ -1,10 +1,10 @@
 {
-    "warning.32bit": "Você está usando Java 32-bit num sistema 64-bit; instale o Java 64-bit.",
-    "warning.toomuch": "Mais memória alocada (%s MB) do que o recomendado para este pack; o máximo é: %s MB.A quantidade recomendada para o seu sistema é: %s MB.\n",
-    "warning.toolow": "Menos memória alocada (%s MB) do que o recomendado para este pack; o mínimo é: %s MB. A quantidade recomendada para o seu sistema é:  %s MB.\n",
-    "warning.overrecommended": "Mais memória alocada (%s MB) do que o recomendado para o seu sistema; o recomendado é: %s MB.\n",
-    "warning.underrecommended": "Menos memória alocada (%s MB) do que o recomendado para o seu sistema; o recomendado é: %s MB.\n",
-    "warning.recommendedbelowmin": " O recomendado de %s para o seu sistema é menor que o mínimo exigido de %s MB para este pack. Você pode ter problemas como engasgos frequentes.\n",
-    "button.howto": "Abrir guia",
-    "button.stopremind": "Parar de Exibir"
+  "warning.32bit": "Você está usando o Java de 32 bits num sistema de 64 bits. Instale o Java de 64 bits.",
+  "warning.toomuch": "Tem mais memória pro jogo (%s MB) do que o pack aguenta bem: o máximo é %s MB. Pro seu PC, o recomendado é %s MB.\nRAM demais deixa o Windows sem memória e o jogo trava ou fecha do nada. No Prism: botão direito na instância > Editar > Configurações > Java > Memória.\n",
+  "warning.toolow": "Tem pouca memória pro jogo (%s MB): o mínimo do pack é %s MB. Pro seu PC, o recomendado é %s MB.\nNo Prism: botão direito na instância > Editar > Configurações > Java > Memória.\n",
+  "warning.overrecommended": "Tem mais memória pro jogo (%s MB) do que o recomendado pro seu PC: %s MB.\nRAM demais deixa o Windows sem memória e o jogo trava ou fecha do nada. No Prism: botão direito na instância > Editar > Configurações > Java > Memória.\n",
+  "warning.underrecommended": "Tem menos memória pro jogo (%s MB) do que o recomendado pro seu PC: %s MB.\nNo Prism: botão direito na instância > Editar > Configurações > Java > Memória.\n",
+  "warning.recommendedbelowmin": " O recomendado pro seu PC (%s) é menor que o mínimo do pack (%s MB). Pode travar bastante.\n",
+  "button.howto": "Abrir o guia",
+  "button.stopremind": "Não mostrar mais"
 }

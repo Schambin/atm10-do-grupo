@@ -39,7 +39,8 @@ O `pack.toml` (nome e versão) também, mas o hash do `[index]` é sempre o scri
    Modrinth. Hoje é só o **Smart Moving Reborn**. Não coloque esses jars neste repositório público:
    o autor não permite redistribuição. Se um mod desses ficar no `index.toml`, o
    packwiz-installer **cancela a instalação inteira** em vez de pular o mod.
-4. **Jar dentro do repositório**: só os nossos mods, sem fonte externa (`tidystructures`, `threadwatch`).
+4. **Jar dentro do repositório**: só os nossos mods, sem fonte externa (`tidystructures`, `threadwatch`, `consertos`,
+   `tfseguro`, `jeileve`, `semanuncio`, `semtravachunk`, `smartepic`; fonte em `extras/<id>/` na pasta do projeto).
 
 As shaderpacks ficam de fora. O `options.txt` leva `preserve = true` no index: ele só é instalado
 se o jogador ainda não tiver um.
@@ -95,6 +96,8 @@ O `enviar-logs.ps1` (fonte: `pack/raiz-extras/`) roda de dois jeitos:
 
 Vão para o Discord: o zip dos logs, os links do mclo.gs (crash-report e as últimas 20 mil linhas
 do log da sessão) e o resumo do PC (CPU, RAM, GPU, RAM do jogo, Java, bateria, programas pesados).
+Se a RAM do jogo passar do recomendado pro PC (mesma tabela do `config/memorysettings.json`: até
+16 GB de RAM -> 8 GB pro jogo, mais que isso -> 12 GB), a linha `ram do jogo` leva um aviso.
 Todo relatório tem o campo `jogador` (e o webhook posta como "Relatório de <nick>") e, se teve
 multiplayer na sessão, o campo `multiplayer (hospedando|entrando)`: porta da LAN, quem entrou e
 quando, por qual IP (Radmin `26.x` e rede local aparecem; IP público fica escondido), quem saiu e

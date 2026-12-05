@@ -3,9 +3,7 @@
 	default_quest_shape: ""
 	filename: "na_cap4"
 	group: "6FF33BA7F41B8566"
-	icon: {
-		id: "minecraft:wither_skeleton_skull"
-	}
+	icon: { id: "minecraft:wither_skeleton_skull" }
 	id: "1C487BBA1197A9AC"
 	images: [
 		{
@@ -38,11 +36,11 @@
 			y: -8.04d
 		}
 		{
-			height: 2.0d
+			height: 2d
 			id: "4A0FDD6195533CE4"
 			image: "minecraft:textures/item/iron_sword.png"
 			rotation: 0.0d
-			width: 2.0d
+			width: 2d
 			x: -19.01d
 			y: -0.75d
 		}
@@ -51,7 +49,7 @@
 			id: "5CA2F93A606892E1"
 			image: "atm:textures/questpics/iceandfire/iaf_firedragon.png"
 			rotation: 0.0d
-			width: 7.0d
+			width: 7d
 			x: 19.71d
 			y: -0.75d
 		}
@@ -60,7 +58,7 @@
 			id: "4951198DF28E3BD4"
 			image: "atm:textures/questpics/iceandfire/iaf_icedragon.png"
 			rotation: 0.0d
-			width: 7.0d
+			width: 7d
 			x: 27.31d
 			y: -0.75d
 		}
@@ -93,10 +91,7 @@
 			y: -0.75d
 		}
 		{
-			dependencies: [
-				"2CD8137BC8D64F69"
-				"1C330B45A16D4458"
-			]
+			dependencies: ["2CD8137BC8D64F69", "1C330B45A16D4458"]
 			id: "5AFE2455CF81C29B"
 			rewards: [
 				{
@@ -116,22 +111,17 @@
 				}
 			]
 			tasks: [{
+				id: "6C7834DB0D4FEA19"
 				advancement: "mowziesmobs:kill_ferrous_wroughtnaut"
 				criterion: ""
-				icon: {
-					id: "mowziesmobs:wrought_helmet"
-				}
-				id: "6C7834DB0D4FEA19"
+				icon: { id: "mowziesmobs:wrought_helmet" }
 				type: "advancement"
 			}]
 			x: -9.88d
 			y: -2.5d
 		}
 		{
-			dependencies: [
-				"6C55A287DE8B65A9"
-				"1C330B45A16D4458"
-			]
+			dependencies: ["6C55A287DE8B65A9", "1C330B45A16D4458"]
 			id: "2CA486BE1572B5F1"
 			rewards: [
 				{
@@ -151,18 +141,15 @@
 				}
 			]
 			tasks: [{
-				dimension: "twilightforest:twilight_forest"
 				id: "4579D96AAAE28611"
+				dimension: "twilightforest:twilight_forest"
 				type: "dimension"
 			}]
 			x: -7.86d
 			y: -2.5d
 		}
 		{
-			dependencies: [
-				"2255C16E2E8A65AA"
-				"502AB2AE22CB9D06"
-			]
+			dependencies: ["2255C16E2E8A65AA", "502AB2AE22CB9D06"]
 			id: "155A85A786C6D8CE"
 			rewards: [
 				{
@@ -187,32 +174,24 @@
 				}
 				{
 					id: "7A77894F66973814"
-					item: {
-						count: 1
-						id: "minecraft:enchanted_golden_apple"
-					}
+					item: { count: 1, id: "minecraft:enchanted_golden_apple" }
 					type: "item"
 				}
 			]
 			shape: "gear"
 			size: 2.0d
 			tasks: [{
+				id: "24181CC3B6361894"
 				advancement: "iceandfire:iceandfire/kill_if_dragon"
 				criterion: ""
-				icon: {
-					id: "iceandfire:dragonbone"
-				}
-				id: "24181CC3B6361894"
+				icon: { id: "iceandfire:dragonbone" }
 				type: "advancement"
 			}]
 			x: 14.61d
 			y: -0.75d
 		}
 		{
-			dependencies: [
-				"4A2C58C4E9D1B0E7"
-				"1C330B45A16D4458"
-			]
+			dependencies: ["4A2C58C4E9D1B0E7", "1C330B45A16D4458"]
 			id: "7F5F08ECABBBCC7C"
 			rewards: [
 				{
@@ -240,10 +219,7 @@
 			y: -2.5d
 		}
 		{
-			dependencies: [
-				"6C55A287DE8B65A9"
-				"1C330B45A16D4458"
-			]
+			dependencies: ["6C55A287DE8B65A9", "1C330B45A16D4458"]
 			id: "358E299B51D5B258"
 			rewards: [
 				{
@@ -263,12 +239,10 @@
 				}
 			]
 			tasks: [{
+				id: "38C9742FB600A7F5"
 				advancement: "eternal_starlight:enter_starlight"
 				criterion: ""
-				icon: {
-					id: "eternal_starlight:nightfall_grass_block"
-				}
-				id: "38C9742FB600A7F5"
+				icon: { id: "eternal_starlight:nightfall_grass_block" }
 				type: "advancement"
 			}]
 			x: -10.37d
@@ -292,12 +266,10 @@
 			shape: "rsquare"
 			size: 1.25d
 			tasks: [{
+				id: "47AD6A974FDAA8A9"
 				advancement: "graveyard:graveyard/root"
 				criterion: ""
-				icon: {
-					id: "minecraft:skeleton_skull"
-				}
-				id: "47AD6A974FDAA8A9"
+				icon: { id: "minecraft:skeleton_skull" }
 				type: "advancement"
 			}]
 			x: -6.84d
@@ -326,12 +298,10 @@
 			shape: "rsquare"
 			size: 1.25d
 			tasks: [{
+				id: "294D6028ED22BF64"
 				advancement: "graveyard:graveyard/kill_horde"
 				criterion: ""
-				icon: {
-					id: "minecraft:zombie_head"
-				}
-				id: "294D6028ED22BF64"
+				icon: { id: "minecraft:zombie_head" }
 				type: "advancement"
 			}]
 			x: 2.42d
@@ -360,12 +330,10 @@
 			shape: "hexagon"
 			size: 1.25d
 			tasks: [{
+				id: "11FE93BF8A1AEC50"
 				advancement: "graveyard:graveyard/summon_lich"
 				criterion: ""
-				icon: {
-					id: "minecraft:spawner"
-				}
-				id: "11FE93BF8A1AEC50"
+				icon: { id: "minecraft:spawner" }
 				type: "advancement"
 			}]
 			x: 10.41d
@@ -387,12 +355,10 @@
 				}
 			]
 			tasks: [{
+				id: "762EFF4AE5DAE028"
 				advancement: "mowziesmobs:kill_foliaath"
 				criterion: ""
-				icon: {
-					id: "mowziesmobs:foliaath_seed"
-				}
-				id: "762EFF4AE5DAE028"
+				icon: { id: "mowziesmobs:foliaath_seed" }
 				type: "advancement"
 			}]
 			x: -16.11d
@@ -415,12 +381,10 @@
 			]
 			shape: "pentagon"
 			tasks: [{
+				id: "432452C9296E9227"
 				advancement: "mowziesmobs:sneak_grove"
 				criterion: ""
-				icon: {
-					id: "mowziesmobs:umvuthana_mask_fear"
-				}
-				id: "432452C9296E9227"
+				icon: { id: "mowziesmobs:umvuthana_mask_fear" }
 				type: "advancement"
 			}]
 			x: -15.62d
@@ -449,12 +413,10 @@
 			shape: "hexagon"
 			size: 1.15d
 			tasks: [{
+				id: "5C2B8EF6C9E49076"
 				advancement: "mowziesmobs:kill_umvuthi"
 				criterion: ""
-				icon: {
-					id: "mowziesmobs:sol_visage"
-				}
-				id: "5C2B8EF6C9E49076"
+				icon: { id: "mowziesmobs:sol_visage" }
 				type: "advancement"
 			}]
 			x: -16.63d
@@ -483,12 +445,10 @@
 			shape: "hexagon"
 			size: 1.15d
 			tasks: [{
+				id: "101E80F354B2BFC6"
 				advancement: "mowziesmobs:kill_frostmaw"
 				criterion: ""
-				icon: {
-					id: "mowziesmobs:ice_crystal"
-				}
-				id: "101E80F354B2BFC6"
+				icon: { id: "mowziesmobs:ice_crystal" }
 				type: "advancement"
 			}]
 			x: -14.61d
@@ -516,12 +476,10 @@
 			]
 			shape: "pentagon"
 			tasks: [{
+				id: "478C602D2872FD1A"
 				advancement: "mowziesmobs:sculptor_challenge"
 				criterion: ""
-				icon: {
-					id: "mowziesmobs:earthrend_gauntlet"
-				}
-				id: "478C602D2872FD1A"
+				icon: { id: "mowziesmobs:earthrend_gauntlet" }
 				type: "advancement"
 			}]
 			x: -12.58d
@@ -548,12 +506,10 @@
 				}
 			]
 			tasks: [{
+				id: "74F279927391C1AE"
 				advancement: "graveyard:graveyard/haunted_house"
 				criterion: ""
-				icon: {
-					id: "minecraft:cobweb"
-				}
-				id: "74F279927391C1AE"
+				icon: { id: "minecraft:cobweb" }
 				type: "advancement"
 			}]
 			x: -8.34d
@@ -580,12 +536,10 @@
 				}
 			]
 			tasks: [{
+				id: "4B887B610FAF4886"
 				advancement: "graveyard:graveyard/large_graveyard"
 				criterion: ""
-				icon: {
-					id: "graveyard:deepslate_gravestone"
-				}
-				id: "4B887B610FAF4886"
+				icon: { id: "graveyard:deepslate_gravestone" }
 				type: "advancement"
 			}]
 			x: -6.84d
@@ -613,12 +567,10 @@
 			]
 			shape: "pentagon"
 			tasks: [{
+				id: "541359EDD9F76711"
 				advancement: "graveyard:graveyard/overrun_village"
 				criterion: ""
-				icon: {
-					id: "graveyard:charred_log"
-				}
-				id: "541359EDD9F76711"
+				icon: { id: "graveyard:charred_log" }
 				type: "advancement"
 			}]
 			x: -3.81d
@@ -641,12 +593,10 @@
 			]
 			shape: "pentagon"
 			tasks: [{
+				id: "1677EDF9D02E7134"
 				advancement: "graveyard:graveyard/redeem_tormented_villager"
 				criterion: ""
-				icon: {
-					id: "minecraft:bell"
-				}
-				id: "1677EDF9D02E7134"
+				icon: { id: "minecraft:bell" }
 				type: "advancement"
 			}]
 			x: -3.81d
@@ -673,12 +623,10 @@
 				}
 			]
 			tasks: [{
+				id: "3702B7E6B6F9161A"
 				advancement: "graveyard:graveyard/redeem_ten_tormented_villagers"
 				criterion: ""
-				icon: {
-					id: "minecraft:candle"
-				}
-				id: "3702B7E6B6F9161A"
+				icon: { id: "minecraft:candle" }
 				type: "advancement"
 			}]
 			x: -3.81d
@@ -705,12 +653,10 @@
 				}
 			]
 			tasks: [{
+				id: "1087D7D948BF380A"
 				advancement: "graveyard:graveyard/kill_wraith"
 				criterion: ""
-				icon: {
-					id: "minecraft:gold_ingot"
-				}
-				id: "1087D7D948BF380A"
+				icon: { id: "minecraft:gold_ingot" }
 				type: "advancement"
 			}]
 			x: -5.34d
@@ -790,12 +736,10 @@
 			]
 			shape: "pentagon"
 			tasks: [{
+				id: "2A05854AE4312759"
 				advancement: "graveyard:graveyard/first_chronicle_page"
 				criterion: ""
-				icon: {
-					id: "graveyard:diary_page"
-				}
-				id: "2A05854AE4312759"
+				icon: { id: "graveyard:diary_page" }
 				type: "advancement"
 			}]
 			x: -3.32d
@@ -822,12 +766,10 @@
 				}
 			]
 			tasks: [{
+				id: "38A449C0C16BDBB9"
 				advancement: "graveyard:graveyard/chronicle_act_two"
 				criterion: ""
-				icon: {
-					id: "minecraft:written_book"
-				}
-				id: "38A449C0C16BDBB9"
+				icon: { id: "minecraft:written_book" }
 				type: "advancement"
 			}]
 			x: -3.32d
@@ -854,12 +796,10 @@
 				}
 			]
 			tasks: [{
+				id: "317D1AC9E1EEB937"
 				advancement: "graveyard:graveyard/lich_prison"
 				criterion: ""
-				icon: {
-					id: "graveyard:altar"
-				}
-				id: "317D1AC9E1EEB937"
+				icon: { id: "graveyard:altar" }
 				type: "advancement"
 			}]
 			x: 8.16d
@@ -886,12 +826,10 @@
 				}
 			]
 			tasks: [{
+				id: "677A6171AAE7E4BE"
 				advancement: "mowziesmobs:kill_naga"
 				criterion: ""
-				icon: {
-					id: "mowziesmobs:naga_fang"
-				}
-				id: "677A6171AAE7E4BE"
+				icon: { id: "mowziesmobs:naga_fang" }
 				type: "advancement"
 			}]
 			x: -13.11d
@@ -918,12 +856,10 @@
 				}
 			]
 			tasks: [{
+				id: "6C1792E272D58B21"
 				advancement: "mowziesmobs:kill_grottol"
 				criterion: ""
-				icon: {
-					id: "minecraft:diamond"
-				}
-				id: "6C1792E272D58B21"
+				icon: { id: "minecraft:diamond" }
 				type: "advancement"
 			}]
 			x: -14.61d
@@ -945,12 +881,10 @@
 				}
 			]
 			tasks: [{
+				id: "1C7778FC5F979CBD"
 				advancement: "mowziesmobs:kill_bluff"
 				criterion: ""
-				icon: {
-					id: "mowziesmobs:bluff_rod"
-				}
-				id: "1C7778FC5F979CBD"
+				icon: { id: "mowziesmobs:bluff_rod" }
 				type: "advancement"
 			}]
 			x: -12.58d
@@ -977,12 +911,10 @@
 				}
 			]
 			tasks: [{
+				id: "7DA6FF577A8157EB"
 				advancement: "mowziesmobs:kill_umvuthana_raptor"
 				criterion: ""
-				icon: {
-					id: "mowziesmobs:umvuthana_mask_fury"
-				}
-				id: "7DA6FF577A8157EB"
+				icon: { id: "mowziesmobs:umvuthana_mask_fury" }
 				type: "advancement"
 			}]
 			x: -14.61d
@@ -1011,12 +943,10 @@
 			shape: "hexagon"
 			size: 1.15d
 			tasks: [{
+				id: "2409E4C30143740E"
 				advancement: "mowziesmobs:suns_blessing"
 				criterion: ""
-				icon: {
-					id: "mowziesmobs:grant_suns_blessing"
-				}
-				id: "2409E4C30143740E"
+				icon: { id: "mowziesmobs:grant_suns_blessing" }
 				type: "advancement"
 			}]
 			x: -16.63d
@@ -1043,22 +973,17 @@
 				}
 			]
 			tasks: [{
+				id: "11F1ED0DC237DB7B"
 				advancement: "mowziesmobs:steal_ice_crystal"
 				criterion: ""
-				icon: {
-					id: "minecraft:potion"
-				}
-				id: "11F1ED0DC237DB7B"
+				icon: { id: "minecraft:potion" }
 				type: "advancement"
 			}]
 			x: -16.11d
 			y: 2.5d
 		}
 		{
-			dependencies: [
-				"5B55B82DFAD179C4"
-				"2AF20C9B632D1CFE"
-			]
+			dependencies: ["5B55B82DFAD179C4", "2AF20C9B632D1CFE"]
 			id: "5E1B47BC77207FD4"
 			rewards: [
 				{
@@ -1087,10 +1012,7 @@
 			y: -2.5d
 		}
 		{
-			dependencies: [
-				"334602D8D9A82C80"
-				"2AF20C9B632D1CFE"
-			]
+			dependencies: ["334602D8D9A82C80", "2AF20C9B632D1CFE"]
 			id: "449BD29571BFC9AB"
 			rewards: [
 				{
@@ -1167,10 +1089,7 @@
 			y: -4.0d
 		}
 		{
-			dependencies: [
-				"1E17341DF35E64FE"
-				"502AB2AE22CB9D06"
-			]
+			dependencies: ["1E17341DF35E64FE", "502AB2AE22CB9D06"]
 			id: "520DC81505EF6B03"
 			rewards: [
 				{
@@ -1198,10 +1117,7 @@
 			y: 1.0d
 		}
 		{
-			dependencies: [
-				"4B4BED00443A5091"
-				"2AF20C9B632D1CFE"
-			]
+			dependencies: ["4B4BED00443A5091", "2AF20C9B632D1CFE"]
 			id: "1AC094342F236BF5"
 			rewards: [
 				{
@@ -1258,10 +1174,7 @@
 			y: -4.0d
 		}
 		{
-			dependencies: [
-				"2862076AF043BDEB"
-				"502AB2AE22CB9D06"
-			]
+			dependencies: ["2862076AF043BDEB", "502AB2AE22CB9D06"]
 			id: "796A950CA3B129FB"
 			rewards: [
 				{
@@ -1344,25 +1257,17 @@
 			shape: "gear"
 			size: 1.15d
 			tasks: [{
+				id: "1FAE056F07E464B6"
 				advancement: "tempad:he_who_remains"
 				criterion: ""
-				icon: {
-					components: {
-						"ftbquests:missing_item": "tempad:he_who_remains_tempad"
-					}
-					id: "ftbquests:missing_item"
-				}
-				id: "1FAE056F07E464B6"
+				icon: { id: "tempad:he_who_remains_tempad" }
 				type: "advancement"
 			}]
 			x: -0.62d
 			y: 4.0d
 		}
 		{
-			dependencies: [
-				"72904DF16319CCC1"
-				"502AB2AE22CB9D06"
-			]
+			dependencies: ["72904DF16319CCC1", "502AB2AE22CB9D06"]
 			id: "7DCB36ECF2BBC400"
 			rewards: [
 				{
@@ -1390,10 +1295,7 @@
 			y: 1.0d
 		}
 		{
-			dependencies: [
-				"5B55B82DFAD179C4"
-				"502AB2AE22CB9D06"
-			]
+			dependencies: ["5B55B82DFAD179C4", "502AB2AE22CB9D06"]
 			dependency_requirement: "one_completed"
 			id: "3739CCE521E197F9"
 			rewards: [
@@ -1416,37 +1318,37 @@
 			tasks: [
 				{
 					id: "56A492AD06B7BDDE"
-					item: { components: { "relics:data": { abilities: { abilities: { skating: { lock: { breaks: 5 }, points: 0, stats: { damage: { initialQuality: 7 }, ignite: { }, resistance: { initialQuality: 8 }, speed: { initialQuality: 8 }, step_height: { } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "relics:roller_skate" }
+					item: { count: 1, id: "relics:roller_skate" }
 					type: "item"
 				}
 				{
 					id: "2445B6FA5F5AB51A"
-					item: { components: { "relics:data": { abilities: { abilities: { camouflage: { lock: { breaks: 5 }, points: 0, stats: { absorption: { initialQuality: 4 }, cooldown: { initialQuality: 2 }, heal: { initialQuality: 6 } } }, revival: { lock: { breaks: 0 }, points: 0, stats: { damage: { initialQuality: 4 }, heal: { initialQuality: 10 }, paralysis: { initialQuality: 3 }, radius: { initialQuality: 5 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "relics:leafy_mantle" }
+					item: { count: 1, id: "relics:leafy_mantle" }
 					type: "item"
 				}
 				{
 					id: "1BAD484AAA4458E7"
-					item: { components: { "relics:data": { abilities: { abilities: { pack: { lock: { breaks: 5 }, points: 0, stats: { damage_modifier: { }, pet_radius: { initialQuality: 7 }, resistance_per_pet: { initialQuality: 7 }, revival_cost: { initialQuality: 9 } } }, slots: { lock: { breaks: 5 }, points: 0, stats: { amount: { initialQuality: 6 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "relics:hunting_belt" }
+					item: { count: 1, id: "relics:hunting_belt" }
 					type: "item"
 				}
 				{
 					id: "41997B9734FC8A2A"
-					item: { components: { "relics:data": { abilities: { abilities: { reflection: { lock: { breaks: 5 }, points: 0, stats: { bounces: { initialQuality: 4 }, chance: { initialQuality: 1 }, damage: { initialQuality: 8 }, lifetime: { initialQuality: 3 }, piercings: { initialQuality: 6 }, stun: { initialQuality: 4 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "relics:reflective_necklace" }
+					item: { count: 1, id: "relics:reflective_necklace" }
 					type: "item"
 				}
 				{
 					id: "1454610E56331A2F"
-					item: { components: { "relics:data": { abilities: { abilities: { regeneration: { lock: { breaks: 5 }, points: 0, stats: { max_health: { initialQuality: 8 }, regeneration: { initialQuality: 3 } } }, shock: { lock: { breaks: 5 }, points: 0, stats: { bounces: { initialQuality: 10 }, cooldown: { initialQuality: 9 }, damage: { initialQuality: 4 }, damage_modifier: { initialQuality: 6 }, distance: { initialQuality: 4 }, duration: { }, knockback: { initialQuality: 10 }, paralysis: { }, radius: { initialQuality: 9 }, rings: { initialQuality: 10 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "relics:jellyfish_necklace" }
+					item: { count: 1, id: "relics:jellyfish_necklace" }
 					type: "item"
 				}
 				{
 					id: "13950E5EDACFD17B"
-					item: { components: { "relics:data": { abilities: { abilities: { blink: { lock: { breaks: 5 }, points: 0, stats: { cooldown: { initialQuality: 1 }, distance: { initialQuality: 3 }, max_charge: { } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "relics:chorus_staff" }
+					item: { count: 1, id: "relics:chorus_staff" }
 					type: "item"
 				}
 				{
 					id: "19F6956E7EE883BE"
-					item: { components: { "relics:data": { abilities: { abilities: { stable: { lock: { breaks: 5 }, points: 0, stats: { heal: { initialQuality: 3 }, max_slots: { initialQuality: 8 }, resistance: { initialQuality: 9 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "relics:rider_flute" }
+					item: { count: 1, id: "relics:rider_flute" }
 					type: "item"
 				}
 				{
@@ -1456,12 +1358,12 @@
 				}
 				{
 					id: "3D933C7DB314D4DC"
-					item: { components: { "relics:data": { abilities: { abilities: { barter: { lock: { breaks: 5 }, points: 0, stats: { items_count: { initialQuality: 3 }, trades: { initialQuality: 6 } } }, looting: { lock: { breaks: 0 }, points: 0, stats: { attack_damage: { }, attack_speed: { initialQuality: 10 }, chance: { initialQuality: 4 }, duration: { initialQuality: 10 }, health: { initialQuality: 1 } } }, neutrality: { lock: { breaks: 5 }, points: 0, stats: { } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "relics:piglin_mask" }
+					item: { count: 1, id: "relics:piglin_mask" }
 					type: "item"
 				}
 				{
 					id: "5ACFFD373D40CAFC"
-					item: { components: { "relics:data": { abilities: { abilities: { satiety: { lock: { breaks: 5 }, points: 0, stats: { chance: { initialQuality: 6 }, healing: { initialQuality: 1 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "relics:chef_hat" }
+					item: { count: 1, id: "relics:chef_hat" }
 					type: "item"
 				}
 			]
@@ -1469,10 +1371,7 @@
 			y: 1.0d
 		}
 		{
-			dependencies: [
-				"3FE3B63D98B928FD"
-				"502AB2AE22CB9D06"
-			]
+			dependencies: ["3FE3B63D98B928FD", "502AB2AE22CB9D06"]
 			id: "74EF9EB09E263441"
 			rewards: [
 				{
@@ -1492,22 +1391,17 @@
 				}
 			]
 			tasks: [{
+				id: "401BDF9C2E556A2D"
 				advancement: "betterdeserttemples:temple_clear"
 				criterion: ""
-				icon: {
-					id: "minecraft:totem_of_undying"
-				}
-				id: "401BDF9C2E556A2D"
+				icon: { id: "minecraft:totem_of_undying" }
 				type: "advancement"
 			}]
 			x: 8.16d
 			y: 2.5d
 		}
 		{
-			dependencies: [
-				"2D6B100385CAA096"
-				"502AB2AE22CB9D06"
-			]
+			dependencies: ["2D6B100385CAA096", "502AB2AE22CB9D06"]
 			id: "79A198587B59B26B"
 			rewards: [
 				{
@@ -1527,22 +1421,17 @@
 				}
 			]
 			tasks: [{
+				id: "127CE7D45DB7FC3D"
 				advancement: "artifacts:chest_slayer"
 				criterion: ""
-				icon: {
-					id: "artifacts:mimic_spawn_egg"
-				}
-				id: "127CE7D45DB7FC3D"
+				icon: { id: "artifacts:mimic_spawn_egg" }
 				type: "advancement"
 			}]
 			x: 9.66d
 			y: 2.5d
 		}
 		{
-			dependencies: [
-				"2EED79CE437D743D"
-				"2AF20C9B632D1CFE"
-			]
+			dependencies: ["2EED79CE437D743D", "2AF20C9B632D1CFE"]
 			id: "408D3D07C783D752"
 			rewards: [
 				{
@@ -1563,22 +1452,17 @@
 			]
 			shape: "pentagon"
 			tasks: [{
+				id: "6DC2E0EE16E43F85"
 				advancement: "dungeons_arise:find_illager_fort"
 				criterion: ""
-				icon: {
-					id: "minecraft:snowball"
-				}
-				id: "6DC2E0EE16E43F85"
+				icon: { id: "minecraft:snowball" }
 				type: "advancement"
 			}]
 			x: 3.43d
 			y: 1.0d
 		}
 		{
-			dependencies: [
-				"2EED79CE437D743D"
-				"2AF20C9B632D1CFE"
-			]
+			dependencies: ["2EED79CE437D743D", "2AF20C9B632D1CFE"]
 			id: "1A5047BC69A5C33C"
 			rewards: [
 				{
@@ -1599,22 +1483,17 @@
 			]
 			shape: "pentagon"
 			tasks: [{
+				id: "1C7D8442A744738F"
 				advancement: "dungeons_arise:find_illager_corsair_or_illager_galley"
 				criterion: ""
-				icon: {
-					id: "minecraft:tropical_fish"
-				}
-				id: "1C7D8442A744738F"
+				icon: { id: "minecraft:tropical_fish" }
 				type: "advancement"
 			}]
 			x: 5.46d
 			y: -2.5d
 		}
 		{
-			dependencies: [
-				"6322701393356A7E"
-				"502AB2AE22CB9D06"
-			]
+			dependencies: ["6322701393356A7E", "502AB2AE22CB9D06"]
 			id: "29AACFC927E8452A"
 			rewards: [
 				{
@@ -1634,12 +1513,10 @@
 				}
 			]
 			tasks: [{
+				id: "1363AF292C0E2378"
 				advancement: "dungeons_arise:find_bandit_towers"
 				criterion: ""
-				icon: {
-					id: "minecraft:lantern"
-				}
-				id: "1363AF292C0E2378"
+				icon: { id: "minecraft:lantern" }
 				type: "advancement"
 			}]
 			x: 11.16d
@@ -1666,22 +1543,17 @@
 				}
 			]
 			tasks: [{
+				id: "6A4EC732EB4E2855"
 				advancement: "dungeons_arise:find_undead_pirate_ship"
 				criterion: ""
-				icon: {
-					id: "minecraft:gunpowder"
-				}
-				id: "6A4EC732EB4E2855"
+				icon: { id: "minecraft:gunpowder" }
 				type: "advancement"
 			}]
 			x: 5.46d
 			y: -4.0d
 		}
 		{
-			dependencies: [
-				"6D5FF891A88E004A"
-				"502AB2AE22CB9D06"
-			]
+			dependencies: ["6D5FF891A88E004A", "502AB2AE22CB9D06"]
 			id: "70EA74840A54690F"
 			rewards: [
 				{
@@ -1703,22 +1575,17 @@
 			shape: "hexagon"
 			size: 1.15d
 			tasks: [{
+				id: "18FFA85B18C2ACDB"
 				advancement: "dungeons_arise:find_heavenly_conqueror"
 				criterion: ""
-				icon: {
-					id: "minecraft:golden_chestplate"
-				}
-				id: "18FFA85B18C2ACDB"
+				icon: { id: "minecraft:golden_chestplate" }
 				type: "advancement"
 			}]
 			x: 12.66d
 			y: 4.0d
 		}
 		{
-			dependencies: [
-				"408D3D07C783D752"
-				"29AACFC927E8452A"
-			]
+			dependencies: ["408D3D07C783D752", "29AACFC927E8452A"]
 			dependency_requirement: "one_completed"
 			id: "51ACFC98072AA489"
 			rewards: [
@@ -1740,12 +1607,10 @@
 			]
 			shape: "pentagon"
 			tasks: [{
+				id: "52C577B7E0C1FC83"
 				advancement: "dungeons_arise:find_coliseum"
 				criterion: ""
-				icon: {
-					id: "minecraft:shield"
-				}
-				id: "52C577B7E0C1FC83"
+				icon: { id: "minecraft:shield" }
 				type: "advancement"
 			}]
 			x: 3.43d
@@ -1774,12 +1639,10 @@
 			shape: "hexagon"
 			size: 1.15d
 			tasks: [{
+				id: "7C276DC91BE551B1"
 				advancement: "dungeons_arise:find_mechanical_nest"
 				criterion: ""
-				icon: {
-					id: "minecraft:observer"
-				}
-				id: "7C276DC91BE551B1"
+				icon: { id: "minecraft:observer" }
 				type: "advancement"
 			}]
 			x: 1.41d
@@ -1808,22 +1671,17 @@
 			shape: "hexagon"
 			size: 1.15d
 			tasks: [{
+				id: "1DFE0458D59BE224"
 				advancement: "dungeons_arise:find_plague_asylum"
 				criterion: ""
-				icon: {
-					id: "minecraft:splash_potion"
-				}
-				id: "1DFE0458D59BE224"
+				icon: { id: "minecraft:splash_potion" }
 				type: "advancement"
 			}]
 			x: 3.43d
 			y: 4.0d
 		}
 		{
-			dependencies: [
-				"6072E9816D90A4CD"
-				"30D329C1D4B8A69A"
-			]
+			dependencies: ["6072E9816D90A4CD", "30D329C1D4B8A69A"]
 			dependency_requirement: "one_completed"
 			id: "1BB61BBE278BCDE8"
 			rewards: [
@@ -1846,22 +1704,17 @@
 			shape: "hexagon"
 			size: 1.15d
 			tasks: [{
+				id: "77BF12F08B52DAB5"
 				advancement: "dungeons_arise:find_thornborn_towers"
 				criterion: ""
-				icon: {
-					id: "minecraft:rose_bush"
-				}
-				id: "77BF12F08B52DAB5"
+				icon: { id: "minecraft:rose_bush" }
 				type: "advancement"
 			}]
 			x: 1.41d
 			y: 5.5d
 		}
 		{
-			dependencies: [
-				"74EF9EB09E263441"
-				"51ACFC98072AA489"
-			]
+			dependencies: ["74EF9EB09E263441", "51ACFC98072AA489"]
 			dependency_requirement: "one_completed"
 			id: "25BA8DE149ED6195"
 			rewards: [
@@ -1884,22 +1737,17 @@
 			shape: "hexagon"
 			size: 1.15d
 			tasks: [{
+				id: "665B7A3E2A503039"
 				advancement: "dungeons_arise:find_shiraz_palace"
 				criterion: ""
-				icon: {
-					id: "minecraft:totem_of_undying"
-				}
-				id: "665B7A3E2A503039"
+				icon: { id: "minecraft:totem_of_undying" }
 				type: "advancement"
 			}]
 			x: 5.46d
 			y: 4.0d
 		}
 		{
-			dependencies: [
-				"4E6AC8D4605FA7B3"
-				"502AB2AE22CB9D06"
-			]
+			dependencies: ["4E6AC8D4605FA7B3", "502AB2AE22CB9D06"]
 			id: "37F89730D485DA0A"
 			rewards: [
 				{
@@ -1919,22 +1767,17 @@
 				}
 			]
 			tasks: [{
+				id: "58F7EE3DD7B245F0"
 				advancement: "repurposed_structures:fortress_jungle"
 				criterion: ""
-				icon: {
-					id: "minecraft:mossy_stone_bricks"
-				}
-				id: "58F7EE3DD7B245F0"
+				icon: { id: "minecraft:mossy_stone_bricks" }
 				type: "advancement"
 			}]
 			x: 12.66d
 			y: 2.5d
 		}
 		{
-			dependencies: [
-				"69F7C2BAE12B31C3"
-				"502AB2AE22CB9D06"
-			]
+			dependencies: ["69F7C2BAE12B31C3", "502AB2AE22CB9D06"]
 			id: "1DA086014838A5F6"
 			rewards: [
 				{
@@ -1954,22 +1797,17 @@
 				}
 			]
 			tasks: [{
+				id: "74F8B9B67CE93990"
 				advancement: "lootr:100loot"
 				criterion: ""
-				icon: {
-					id: "minecraft:netherite_block"
-				}
-				id: "74F8B9B67CE93990"
+				icon: { id: "minecraft:netherite_block" }
 				type: "advancement"
 			}]
 			x: 8.16d
 			y: 4.0d
 		}
 		{
-			dependencies: [
-				"15294DDDEF51C269"
-				"502AB2AE22CB9D06"
-			]
+			dependencies: ["15294DDDEF51C269", "502AB2AE22CB9D06"]
 			id: "6C65F6B50DC658AD"
 			optional: true
 			rewards: [
@@ -1992,23 +1830,17 @@
 			shape: "diamond"
 			size: 0.9d
 			tasks: [{
+				id: "51DCDEAD3B54924F"
 				advancement: "regions_unexplored:every_bit_of_the_rainbow"
 				criterion: ""
-				icon: {
-					id: "regions_unexplored:white_snowbelle"
-				}
-				id: "51DCDEAD3B54924F"
+				icon: { id: "regions_unexplored:white_snowbelle" }
 				type: "advancement"
 			}]
 			x: 9.66d
 			y: 4.0d
 		}
 		{
-			dependencies: [
-				"355D2F8F05F607C0"
-				"58C0EC5A8B6BC243"
-				"502AB2AE22CB9D06"
-			]
+			dependencies: ["355D2F8F05F607C0", "58C0EC5A8B6BC243", "502AB2AE22CB9D06"]
 			id: "72618347132CA1C1"
 			optional: true
 			rewards: [
@@ -2031,22 +1863,17 @@
 			shape: "hexagon"
 			size: 1.15d
 			tasks: [{
+				id: "5B68FE30117CB32C"
 				advancement: "regions_unexplored:eternal_expedition"
 				criterion: ""
-				icon: {
-					id: "regions_unexplored:brimwood_sapling"
-				}
-				id: "5B68FE30117CB32C"
+				icon: { id: "regions_unexplored:brimwood_sapling" }
 				type: "advancement"
 			}]
 			x: 9.66d
 			y: -2.5d
 		}
 		{
-			dependencies: [
-				"22241B4DDCFE06F0"
-				"502AB2AE22CB9D06"
-			]
+			dependencies: ["22241B4DDCFE06F0", "502AB2AE22CB9D06"]
 			id: "3B465E1A1F744C25"
 			optional: true
 			rewards: [
@@ -2069,12 +1896,10 @@
 			shape: "gear"
 			size: 1.15d
 			tasks: [{
+				id: "1117C828A90EE50C"
 				advancement: "biomesoplenty:biomesoplenty/all_biomes"
 				criterion: ""
-				icon: {
-					id: "biomesoplenty:bop_icon"
-				}
-				id: "1117C828A90EE50C"
+				icon: { id: "biomesoplenty:bop_icon" }
 				type: "advancement"
 			}]
 			x: 11.16d

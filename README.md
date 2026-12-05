@@ -64,11 +64,16 @@ confere este repositório e baixa só o que mudou. Se nada mudou, ela some em 1�
 
 Não vai senha, token da conta, ID do Xbox nem o nome de usuário do Windows.
 
+**RAM do jogo:** ao abrir, o jogo avisa (em português) se a memória separada pra ele está muito acima
+ou abaixo do recomendado pro PC: até 16 GB de RAM no PC, 8 GB pro jogo; mais que isso, 12 GB. RAM demais
+deixa o Windows sem memória e o jogo trava ou fecha do nada. O relatório do Discord também marca isso.
+
 ## De onde vem cada mod
 
 - **CurseForge**, quando o autor permite download por outros programas (a grande maioria).
 - **Modrinth**, quando o autor bloqueia no CurseForge, mas o mesmo arquivo existe lá.
-- **Dentro deste repositório**, no caso dos nossos mods (Tidy Structures e ThreadWatch).
+- **Dentro deste repositório**, no caso dos nossos mods (Tidy Structures, ThreadWatch, TF Seguro, JEI Leve,
+  Sem Anúncio, Sem Trava de Chunk e Smart Moving + Epic Fight).
 - **Dentro do zip do Prism**: o Smart Moving Reborn, que o autor bloqueou pra download por outros
   programas e não está no Modrinth. Se ficasse no pack online, o instalador cancelaria a instalação inteira.
 - **Shaders** ficam de fora: cada um coloca o seu em `shaderpacks/`.

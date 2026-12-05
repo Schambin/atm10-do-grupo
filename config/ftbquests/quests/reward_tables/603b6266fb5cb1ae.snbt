@@ -1,123 +1,19 @@
 {
-	icon: {
-		id: "minecraft:iron_pickaxe"
-	}
+	icon: { id: "minecraft:iron_pickaxe" }
 	id: "603B6266FB5CB1AE"
 	loot_size: 1
-	order_index: 63
+	order_index: 905
 	rewards: [
-		{
-			count: 32
-			id: "5A8EEC814DD0AFA7"
-			item: {
-				count: 1
-				id: "minecraft:torch"
-			}
-			random_bonus: 16
-			weight: 10.0f
-		}
-		{
-			count: 6
-			id: "6026D5B5A3FBBDB1"
-			item: {
-				count: 1
-				id: "minecraft:iron_ingot"
-			}
-			random_bonus: 3
-			weight: 7.0f
-		}
-		{
-			count: 4
-			id: "5DBA2BDA11239191"
-			item: {
-				count: 1
-				id: "minecraft:gold_ingot"
-			}
-			random_bonus: 2
-			weight: 6.0f
-		}
-		{
-			count: 12
-			id: "6BDED995B2AAF09D"
-			item: {
-				count: 1
-				id: "minecraft:redstone"
-			}
-			random_bonus: 6
-			weight: 6.0f
-		}
-		{
-			count: 8
-			id: "12B05FC779E861D3"
-			item: {
-				count: 1
-				id: "minecraft:lapis_lazuli"
-			}
-			random_bonus: 4
-			weight: 6.0f
-		}
-		{
-			id: "373E7B1B21564F71"
-			item: {
-				components: {
-					"minecraft:potion_contents": {
-						potion: "minecraft:long_night_vision"
-					}
-				}
-				count: 1
-				id: "minecraft:potion"
-			}
-			weight: 6.0f
-		}
-		{
-			count: 2
-			id: "11288A2B4ED46AD7"
-			item: {
-				count: 1
-				id: "farmersdelight:beef_stew"
-			}
-			random_bonus: 1
-			weight: 6.0f
-		}
-		{
-			count: 4
-			id: "221F0E027221D304"
-			item: {
-				count: 1
-				id: "alexscaves:spelunkie"
-			}
-			random_bonus: 2
-			weight: 4.0f
-		}
-		{
-			count: 8
-			id: "4A321A7F5FEAD8EA"
-			item: {
-				count: 1
-				id: "minecraft:glow_berries"
-			}
-			random_bonus: 4
-			weight: 5.0f
-		}
-		{
-			count: 16
-			id: "4C0C52F246C7F265"
-			item: {
-				count: 1
-				id: "supplementaries:rope"
-			}
-			random_bonus: 8
-			weight: 5.0f
-		}
-		{
-			count: 4
-			id: "1425202008ABD556"
-			item: {
-				count: 1
-				id: "supplementaries:bomb"
-			}
-			random_bonus: 2
-			weight: 4.0f
-		}
+		{ count: 32, id: "5A8EEC814DD0AFA7", item: { count: 1, id: "minecraft:torch" }, random_bonus: 16, weight: 10.0f }
+		{ count: 6, id: "6026D5B5A3FBBDB1", item: { count: 1, id: "minecraft:iron_ingot" }, random_bonus: 3, weight: 7.0f }
+		{ count: 4, id: "5DBA2BDA11239191", item: { count: 1, id: "minecraft:gold_ingot" }, random_bonus: 2, weight: 6.0f }
+		{ count: 12, id: "6BDED995B2AAF09D", item: { count: 1, id: "minecraft:redstone" }, random_bonus: 6, weight: 6.0f }
+		{ count: 8, id: "12B05FC779E861D3", item: { count: 1, id: "minecraft:lapis_lazuli" }, random_bonus: 4, weight: 6.0f }
+		{ id: "373E7B1B21564F71", item: { components: { "minecraft:potion_contents": { potion: "minecraft:long_night_vision" } }, count: 1, id: "minecraft:potion" }, weight: 6.0f }
+		{ count: 2, id: "11288A2B4ED46AD7", item: { count: 1, id: "farmersdelight:beef_stew" }, random_bonus: 1, weight: 6.0f }
+		{ count: 4, id: "221F0E027221D304", item: { count: 1, id: "alexscaves:spelunkie" }, random_bonus: 2, weight: 4.0f }
+		{ count: 8, id: "4A321A7F5FEAD8EA", item: { count: 1, id: "minecraft:glow_berries" }, random_bonus: 4, weight: 5.0f }
+		{ count: 16, id: "4C0C52F246C7F265", item: { count: 1, id: "supplementaries:rope" }, random_bonus: 8, weight: 5.0f }
+		{ count: 4, id: "1425202008ABD556", item: { count: 1, id: "supplementaries:bomb" }, random_bonus: 2, weight: 4.0f }
 	]
 }
