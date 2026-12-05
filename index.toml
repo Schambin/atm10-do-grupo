@@ -11230,7 +11230,7 @@ hash = "b7af3dcd21b25a166fa429e6fdff9a2c37e7dbff36af9e4cf3086be6c9221735"
 
 [[files]]
 file = "enviar-logs.ps1"
-hash = "fddfaa014bf439928e29416566f3eaefdaed8408e5a1a3e969e8a9e53f9600f4"
+hash = "2158a4793e68c9ebd913bc2d86351118c323c684c717bb76ae689fa165eb191c"
 
 [[files]]
 file = "kubejs/README.txt"
@@ -24595,7 +24595,7 @@ metafile = true
 
 [[files]]
 file = "mods/moremobvariants-V1.0.0.pw.toml"
-hash = "fb345e9d756b20c81b223208c376f727f2b0d59673ce3b21405c221bd433c1c0"
+hash = "5db9736ade0a3e4988ac6ef1a6da8ba2117641da43a55ea5af71f5058a059b38"
 metafile = true
 
 [[files]]
@@ -25221,8 +25221,8 @@ hash = "f909ef0be750564936dc5e9f5990db8c69daee0f7b220c869592531ccdad8e44"
 metafile = true
 
 [[files]]
-file = "mods/threadwatch-0.2.0.jar"
-hash = "b0af893d4f7dadc1dbc637869a950fcb0e5bde749c188566cd18595e033cb413"
+file = "mods/threadwatch-0.3.0.jar"
+hash = "34870663d2671d4f9ed5607c95ce295b0dc0314e76e237f3d699968d68f8bec2"
 
 [[files]]
 file = "mods/tiab-neoforge-6.5.4.pw.toml"
@@ -25422,6 +25422,10 @@ metafile = true
 file = "options.txt"
 hash = "876b9eacf708a0579d30b2e4304718f28bad5a0a03ee32f6fc665380f09abb20"
 preserve = true
+
+[[files]]
+file = "relatorio.dat"
+hash = "1bc9f8fcb28922de50f13204b6227e2eed9a756d90f0387d7841a0ddce06e964"
 
 [[files]]
 file = "resourcepacks/EpicFight-FA-ajuste.zip"

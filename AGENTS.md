@@ -77,21 +77,26 @@ incremental: só baixa o que mudou. O bootstrap está em `C:\dev\packwiz\dl\`, j
 
 O `enviar-logs.ps1` (fonte: `pack/raiz-extras/`) roda de dois jeitos:
 
-- **Automático**: o `PostExitCommand` do `instance.cfg` do Prism chama `enviar-logs.ps1 -Auto -Webhook <url>`
-  quando o jogo fecha. Ele só manda alguma coisa se apareceu crash-report, `hs_err_pid`, travamento
-  do ThreadWatch ou se o `latest.log` não tem `Stopping!` (o jogo fechou do nada).
-- **Manual**: dois cliques no `enviar-logs.bat`. Cria o zip na Área de Trabalho e, com webhook
-  configurado, manda também (bom para lag, que não gera crash).
+- **Automático**: o mod ThreadWatch (nosso, fonte em `extras/threadwatch/`, `Relatorio.java`) chama
+  `enviar-logs.ps1 -Auto` no cliente Windows:
+  - ao fechar o jogo (shutdown hook, roda também depois de um crash-report), com `-EsperarPid`;
+  - ao abrir, com `-Inicio` (olha a sessão anterior) e `-Morreu` se o `logs/.sessao-aberta` ficou
+    pra trás: o jogo foi morto sem shutdown hook (falta de RAM, Matar no Prism, crash do Java).
+  Ele só manda alguma coisa se apareceu crash-report, `hs_err_pid` ou travamento do ThreadWatch
+  depois do último relatório (`logs/.ultimo-relatorio`), ou com `-Morreu`.
+- **Manual**: dois cliques no `enviar-logs.bat`. Cria o zip na Área de Trabalho e manda também
+  (bom para lag, que não gera crash).
 
 Vão para o Discord: o zip dos logs, os links do mclo.gs (crash-report e as últimas 20 mil linhas
-do `latest.log`) e o resumo do PC (CPU, RAM, GPU, RAM do jogo, Java, bateria, programas pesados).
+do log da sessão) e o resumo do PC (CPU, RAM, GPU, RAM do jogo, Java, bateria, programas pesados).
 Token da conta, nome de usuário do Windows e o próprio webhook são apagados antes do envio.
 
-**O webhook nunca entra neste repositório** (público: qualquer um poderia postar no canal). Ele fica
-em `pack/webhook-discord.txt`; o `montar_packwiz.py` o coloca só no `instance.cfg` do zip do Prism.
-Na primeira execução o script salva o webhook em `relatorio-webhook.txt`, na pasta do jogo, para o
-modo manual. Mudanças no `PostExitCommand` só chegam aos jogadores com um zip novo, ou colando a
-linha em Editar instância → Configurações → Comandos personalizados.
+O webhook fica em `pack/webhook-discord.txt` (pasta do projeto, fora deste repositório). O
+`montar_packwiz.py` grava o `relatorio.dat` (o webhook invertido, com XOR e base64; chave no script)
+na instância e aqui. É só pra não ficar o endereço legível em busca automática: quem ler o script
+consegue decodificar. Se alguém abusar do canal, apague o webhook no Discord, crie outro, troque
+o `webhook-discord.txt` e gere o pack de novo. Sem o `webhook-discord.txt`, não há `relatorio.dat`
+e o relatório automático fica desligado.
 
 ## Cuidados com os jogadores
 

@@ -3,8 +3,9 @@
 # Dois cliques no enviar-logs.bat: cria o .zip na Área de Trabalho e, se o webhook do
 # Discord estiver configurado, manda também pro canal do grupo.
 #
-# -Auto: o Prism roda sozinho quando o jogo fecha (PostExitCommand). Só manda alguma coisa
-#        se o jogo crashou, travou ou fechou do nada; se fechou normal, não faz nada.
+# -Auto: o mod ThreadWatch roda sozinho quando o jogo fecha (-EsperarPid) e quando abre
+#        (-Inicio, olha a sessão anterior). Só manda alguma coisa se o jogo crashou, travou ou
+#        fechou do nada (-Morreu); se fechou normal, não faz nada.
 #
 # Vai pro Discord: o .zip com os logs, os links dos logs no mclo.gs e o resumo do PC
 # (processador, RAM, placa de vídeo). Token da conta e nome de usuário do Windows são
@@ -12,8 +13,12 @@
 param(
     [string]$Destino = '',   # só pra teste; normal é a Área de Trabalho
     [switch]$Auto,
-    [string]$Webhook = '',   # o Prism passa na primeira vez; fica salvo em relatorio-webhook.txt
-    [string]$Mclogs = 'https://api.mclo.gs/1/log'
+    [string]$Webhook = '',   # normal é vir do relatorio.dat do pack
+    [string]$Mclogs = 'https://api.mclo.gs/1/log',
+    [switch]$Inicio,         # chamado ao abrir o jogo: o log da sessão anterior já virou .log.gz
+    [switch]$Morreu,         # a sessão anterior não fechou direito (sem crash-report nenhum)
+    [int]$EsperarPid = 0,    # chamado ao fechar: espera o jogo terminar de fechar
+    [string]$Java = ''
 )
 $ErrorActionPreference = 'Continue'
 [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
@@ -21,11 +26,26 @@ $inst = $PSScriptRoot
 $agora = Get-Date
 $stamp = $agora.ToString('yyyy-MM-dd_HH-mm')
 
+if ($EsperarPid) {
+    # o jogo ainda está terminando de fechar (gravando log, crash-report)
+    Wait-Process -Id $EsperarPid -Timeout 120 -ErrorAction SilentlyContinue
+}
+
+# webhook: -Webhook, senão relatorio-webhook.txt (pra testar), senão o relatorio.dat do pack
+# (embaralhado, só pra não ficar o endereço legível no repositório público)
 $arqWebhook = Join-Path $inst 'relatorio-webhook.txt'
-if ($Webhook) {
-    Set-Content $arqWebhook $Webhook -Encoding ascii
-} elseif (Test-Path $arqWebhook) {
+$arqDat = Join-Path $inst 'relatorio.dat'
+if (-not $Webhook -and (Test-Path $arqWebhook)) {
     $Webhook = (Get-Content $arqWebhook -Raw).Trim()
+}
+if (-not $Webhook -and (Test-Path $arqDat)) {
+    try {
+        $b = [Convert]::FromBase64String((Get-Content $arqDat -Raw).Trim())
+        $k = [Text.Encoding]::ASCII.GetBytes('atm10-do-grupo')
+        for ($i = 0; $i -lt $b.Length; $i++) { $b[$i] = $b[$i] -bxor $k[$i % $k.Length] }
+        [array]::Reverse($b)
+        $Webhook = [Text.Encoding]::ASCII.GetString($b)
+    } catch {}
 }
 
 function Limpar([string]$texto) {
@@ -84,6 +104,12 @@ function Primeiro([string]$arq, [string]$padrao) {
 }
 
 $latest = Join-Path $inst 'logs\latest.log'
+# log da sessão que deu problema: ao abrir o jogo, o da anterior já foi compactado
+$logSessao = $latest
+if ($Inicio) {
+    $ant = Get-ChildItem (Join-Path $inst 'logs') -Filter '20*.log.gz' -File -ErrorAction SilentlyContinue | Sort-Object LastWriteTime | Select-Object -Last 1
+    $logSessao = if ($ant) { $ant.FullName } else { $null }
+}
 
 # ---- no modo automático: só segue se aconteceu alguma coisa nesta sessão ----
 $crashes = @(); $javaCrash = @(); $travas = @(); $fechouDoNada = $false
@@ -94,9 +120,7 @@ if ($Auto) {
     $crashes = Novos 'crash-reports' '*.txt'
     $javaCrash = Novos '.' 'hs_err_pid*.log'
     $travas = Novos 'logs' 'travamento-*.txt'
-    if ((Test-Path $latest) -and (Get-Item $latest).LastWriteTime -gt $desde) {
-        $fechouDoNada = -not (Select-String -Path $latest -SimpleMatch 'Stopping!' -Quiet)
-    }
+    $fechouDoNada = [bool]$Morreu
     New-Item -ItemType Directory (Split-Path $marca) -Force | Out-Null
     Set-Content $marca $agora.ToString('o')
     if (-not ($crashes.Count -or $javaCrash.Count -or $travas.Count -or $fechouDoNada)) { exit 0 }
@@ -148,7 +172,9 @@ try {
         $max = (Select-String -Path $cfg -Pattern '^MaxMemAlloc=(\d+)' -List).Matches.Groups[1].Value
         if ($max) { $pc['ram do jogo'] = "{0:N1} GB (Prism)" -f ($max / 1024) }
     }
-    if ($env:INST_JAVA) {
+    if ($Java) {
+        $pc['java'] = $Java
+    } elseif ($env:INST_JAVA) {
         $pc['java'] = (cmd /c "`"$env:INST_JAVA`" -version 2>&1" | Select-Object -First 1)
     }
     $bat = Get-CimInstance Win32_Battery -ErrorAction SilentlyContinue | Select-Object -First 1
@@ -212,7 +238,7 @@ function Enviar-Discord {
         $resumo = ((Ler $principal) -split "`r?`n" | Where-Object { $_ -match '^#\s+\S' } | Select-Object -First 4) -join "`n"
     } elseif ($fechouDoNada) {
         $titulo = "O jogo fechou do nada: $nick"; $cor = 15105570
-        $resumo = 'Sem crash-report. Pode ser falta de RAM, o Windows matando o processo ou o jogo fechado à força.'
+        $resumo = 'Sem crash-report. Pode ser falta de RAM, o Windows matando o processo, o jogo fechado à força (Matar no Prism, Gerenciador de Tarefas) ou o PC desligado com o jogo aberto.'
     } elseif ($travas.Count) {
         $titulo = "Travamento: $nick ($($travas.Count)x)"; $cor = 15844367
         $principal = $travas[-1].FullName
@@ -227,9 +253,9 @@ function Enviar-Discord {
         $u = Subir-Mclogs $principal
         if ($u) { $links += "[$(Split-Path $principal -Leaf)]($u)" }
     }
-    if (Test-Path $latest) {
-        $u = Subir-Mclogs $latest
-        if ($u) { $links += "[latest.log]($u)" }
+    if ($logSessao -and (Test-Path $logSessao)) {
+        $u = Subir-Mclogs $logSessao
+        if ($u) { $links += "[$(if ($Inicio) { 'log da sessão (' + (Split-Path $logSessao -Leaf) + ')' } else { 'latest.log' })]($u)" }
     }
 
     $campos = @()

@@ -53,8 +53,9 @@ confere este repositório e baixa só o que mudou. Se nada mudou, ela some em 1�
 
 ## Crash e lag
 
-- **Crash ou travamento:** quando o jogo fecha, o Prism manda sozinho os logs e o resumo do PC
-  para o canal do Discord do grupo. Se o jogo fechou normal, não manda nada.
+- **Crash ou travamento:** quando o jogo fecha, o próprio pack (mod ThreadWatch) manda sozinho os
+  logs e o resumo do PC para o canal do Discord do grupo. Se o jogo morreu de vez (sem tempo de
+  mandar), vai na próxima vez que abrir. Se o jogo fechou normal, não manda nada.
 - **Lag (ou qualquer outro problema):** com o jogo fechado, dois cliques no `enviar-logs.bat`, na pasta
   `minecraft` da instância. Ele cria um zip na Área de Trabalho e também manda para o Discord.
 
