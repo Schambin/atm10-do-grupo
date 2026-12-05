@@ -12,29 +12,49 @@
 			image: "atm:textures/questpics/helper_arrow.png"
 			rotation: 0.0d
 			width: 1.2d
-			x: -13.36d
+			x: -15.05d
 			y: 0.0d
 		}
 		{
-			height: 2d
+			height: 2.59d
 			id: "5DCEC3D8C41193D8"
+			image: "nossa:textures/questpics/painel_na_galeria_faixa.png"
+			order: -2
+			rotation: 0.0d
+			width: 34.47d
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			height: 2.77d
+			id: "17C0B5958BAF8BE0"
+			image: "nossa:textures/questpics/titulo_na_galeria.png"
+			order: 1
+			rotation: 0.0d
+			width: 16.12d
+			x: -2.02d
+			y: -6.83d
+		}
+		{
+			height: 2d
+			id: "1A87B71680AB3541"
 			image: "minecraft:textures/item/rotten_flesh.png"
 			rotation: 0.0d
 			width: 2d
-			x: -17.71d
+			x: -19.4d
 			y: 0.0d
 		}
 		{
 			height: 2.5d
-			id: "17C0B5958BAF8BE0"
+			id: "13FF8FAEB226B82D"
 			image: "minecraft:textures/item/ender_pearl.png"
 			rotation: 0.0d
 			width: 2.5d
-			x: 14.51d
+			x: 16.2d
 			y: 0.0d
 		}
 	]
-	order_index: 6
+	order_index: 8
 	quest_links: [ ]
 	quests: [
 		{
@@ -58,9 +78,10 @@
 				id: "68E8F54396F23553"
 				advancement: "rottencreatures:root"
 				criterion: ""
+				icon: { id: "minecraft:rotten_flesh" }
 				type: "advancement"
 			}]
-			x: -11.66d
+			x: -13.35d
 			y: 0.0d
 		}
 		{
@@ -84,9 +105,10 @@
 				id: "11FAD7604FBA0517"
 				advancement: "born_in_chaos_v1:bornin_chaos"
 				criterion: ""
+				icon: { id: "born_in_chaos_v1:chaos_icon" }
 				type: "advancement"
 			}]
-			x: -2.17d
+			x: -3.56d
 			y: 0.0d
 		}
 		{
@@ -114,9 +136,10 @@
 				id: "73272F96D2370CBF"
 				advancement: "born_in_chaos_v1:pumpkin_sir"
 				criterion: ""
+				icon: { id: "born_in_chaos_v1:pumpkinhead_icon" }
 				type: "advancement"
 			}]
-			x: -4.69d
+			x: -6.6d
 			y: -1.75d
 		}
 		{
@@ -143,9 +166,10 @@
 				id: "2EA9C1251CF68B2D"
 				advancement: "born_in_chaos_v1:pumpkin_lord"
 				criterion: ""
+				icon: { id: "born_in_chaos_v1:lord_pumpkinhead_icon" }
 				type: "advancement"
 			}]
-			x: -4.69d
+			x: -6.6d
 			y: -3.25d
 		}
 		{
@@ -173,13 +197,14 @@
 				id: "2D28F0A79B6D26E1"
 				advancement: "born_in_chaos_v1:wrong_santa"
 				criterion: ""
+				icon: { id: "born_in_chaos_v1:krampuss_bag" }
 				type: "advancement"
 			}]
-			x: -5.44d
-			y: 1.75d
+			x: -4.58d
+			y: -1.75d
 		}
 		{
-			dependencies: ["386A22348A070879"]
+			dependencies: ["7214F9BEC51BE09F"]
 			id: "57080AD8ABB0387C"
 			rewards: [
 				{
@@ -202,13 +227,14 @@
 				id: "79C487612546E057"
 				advancement: "born_in_chaos_v1:lifeturnedouttobeacomedy"
 				criterion: ""
+				icon: { id: "born_in_chaos_v1:lifeturnedouttobeacomedyicon" }
 				type: "advancement"
 			}]
-			x: -3.41d
+			x: 2.96d
 			y: 1.75d
 		}
 		{
-			dependencies: ["386A22348A070879"]
+			dependencies: ["7214F9BEC51BE09F"]
 			id: "100D3B21EDC1DD37"
 			rewards: [
 				{
@@ -231,9 +257,10 @@
 				id: "1F381CF71218A17B"
 				advancement: "born_in_chaos_v1:dark_forging"
 				criterion: ""
+				icon: { id: "born_in_chaos_v1:dark_metal_ingot" }
 				type: "advancement"
 			}]
-			x: -1.91d
+			x: 4.46d
 			y: 1.75d
 		}
 		{
@@ -264,7 +291,7 @@
 				type: "kill"
 				value: 1L
 			}]
-			x: 8.51d
+			x: 10.2d
 			y: 0.0d
 		}
 		{
@@ -294,8 +321,8 @@
 				type: "kill"
 				value: 1L
 			}]
-			x: 3.79d
-			y: 1.75d
+			x: 2.17d
+			y: -1.75d
 		}
 		{
 			dependencies: ["7214F9BEC51BE09F"]
@@ -324,7 +351,7 @@
 				type: "kill"
 				value: 1L
 			}]
-			x: 3.79d
+			x: 4.2d
 			y: -1.75d
 		}
 		{
@@ -366,7 +393,7 @@
 				type: "kill"
 				value: 1L
 			}]
-			x: 11.66d
+			x: 13.35d
 			y: 0.0d
 		}
 		{
@@ -389,9 +416,10 @@
 				id: "41B08E76D5F723FB"
 				advancement: "rottencreatures:he_is_a_pirate"
 				criterion: ""
+				icon: { id: "rottencreatures:treasure_chest" }
 				type: "advancement"
 			}]
-			x: -15.71d
+			x: -17.4d
 			y: -1.75d
 		}
 		{
@@ -418,13 +446,14 @@
 				id: "1BD2446FED7FC91B"
 				advancement: "rottencreatures:kill_all_rot"
 				criterion: ""
+				icon: { id: "minecraft:rotten_flesh" }
 				type: "advancement"
 			}]
-			x: -15.71d
+			x: -17.4d
 			y: -3.25d
 		}
 		{
-			dependencies: ["54D237F977987BE5", "5172D6353B7F6C02"]
+			dependencies: ["54D237F977987BE5", "386A22348A070879"]
 			id: "32B273E524341192"
 			rewards: [
 				{
@@ -450,7 +479,7 @@
 				type: "kill"
 				value: 1L
 			}]
-			x: -15.19d
+			x: -1.05d
 			y: 1.75d
 		}
 		{
@@ -477,9 +506,10 @@
 				id: "79DB38895BCA5FB8"
 				advancement: "friendsandfoes:adventure/the_magicians"
 				criterion: ""
+				icon: { id: "minecraft:emerald" }
 				type: "advancement"
 			}]
-			x: -15.19d
+			x: -1.05d
 			y: 3.25d
 		}
 		{
@@ -504,7 +534,7 @@
 				type: "kill"
 				value: 1L
 			}]
-			x: -12.67d
+			x: -14.36d
 			y: -1.75d
 		}
 		{
@@ -533,7 +563,7 @@
 				type: "kill"
 				value: 1L
 			}]
-			x: -13.69d
+			x: -15.38d
 			y: -3.25d
 		}
 		{
@@ -562,9 +592,10 @@
 				id: "259ED1E45495F5A5"
 				advancement: "mutantmonsters:root"
 				criterion: ""
+				icon: { id: "mutantmonsters:endersoul_hand" }
 				type: "advancement"
 			}]
-			x: 4.8d
+			x: 5.21d
 			y: 0.0d
 		}
 		{
@@ -586,10 +617,11 @@
 				id: "41BA577E2584DC7D"
 				advancement: "mutantmonsters:spider_pig_spider_pig"
 				criterion: ""
+				icon: { id: "minecraft:cobweb" }
 				type: "advancement"
 			}]
-			x: 5.81d
-			y: 1.75d
+			x: 6.23d
+			y: -1.75d
 		}
 		{
 			dependencies: ["7214F9BEC51BE09F"]
@@ -615,9 +647,10 @@
 				id: "1E73BA361FD518D2"
 				advancement: "mutantmonsters:frosty_the_snow_golem"
 				criterion: ""
+				icon: { id: "minecraft:jack_o_lantern" }
 				type: "advancement"
 			}]
-			x: 5.81d
+			x: 8.25d
 			y: -1.75d
 		}
 		{
@@ -639,9 +672,10 @@
 				id: "4FE4BEFAA49F1B7B"
 				advancement: "mutantmonsters:you_da_bomby"
 				criterion: ""
+				icon: { id: "minecraft:creeper_head" }
 				type: "advancement"
 			}]
-			x: 3.79d
+			x: 4.2d
 			y: -3.25d
 		}
 		{
@@ -668,9 +702,10 @@
 				id: "67BEC1469133BF8A"
 				advancement: "mutantmonsters:hulk_smash"
 				criterion: ""
+				icon: { id: "mutantmonsters:hulk_hammer" }
 				type: "advancement"
 			}]
-			x: 8.51d
+			x: 10.2d
 			y: 1.75d
 		}
 		{
@@ -697,13 +732,14 @@
 				id: "4BDA8C964BB5F40F"
 				advancement: "mutantmonsters:no_bones_about_it"
 				criterion: ""
+				icon: { id: "mutantmonsters:mutant_skeleton_skull" }
 				type: "advancement"
 			}]
-			x: 3.79d
-			y: 3.25d
+			x: 2.17d
+			y: -3.25d
 		}
 		{
-			dependencies: ["386A22348A070879"]
+			dependencies: ["7214F9BEC51BE09F"]
 			id: "5336C5F78F437138"
 			rewards: [
 				{
@@ -726,13 +762,14 @@
 				id: "5F2C89ADDE0BED0E"
 				advancement: "born_in_chaos_v1:arachnophobes_nightmare"
 				criterion: ""
+				icon: { id: "born_in_chaos_v1:spider_mandible" }
 				type: "advancement"
 			}]
-			x: -3.41d
+			x: 2.96d
 			y: 3.25d
 		}
 		{
-			dependencies: ["386A22348A070879"]
+			dependencies: ["7214F9BEC51BE09F"]
 			id: "5EE94D75F68AF2AA"
 			rewards: [
 				{
@@ -755,13 +792,14 @@
 				id: "7510124D6C284912"
 				advancement: "born_in_chaos_v1:big_boy"
 				criterion: ""
+				icon: { id: "born_in_chaos_v1:fangofthe_hound_leader" }
 				type: "advancement"
 			}]
-			x: -1.91d
+			x: 4.46d
 			y: 3.25d
 		}
 		{
-			dependencies: ["386A22348A070879"]
+			dependencies: ["7214F9BEC51BE09F"]
 			id: "6F5A4F5BDB683186"
 			rewards: [
 				{
@@ -784,13 +822,14 @@
 				id: "33E72766C262DD77"
 				advancement: "born_in_chaos_v1:dark_creator"
 				criterion: ""
+				icon: { id: "born_in_chaos_v1:missionaryicon" }
 				type: "advancement"
 			}]
-			x: -0.41d
+			x: 5.96d
 			y: 3.25d
 		}
 		{
-			dependencies: ["386A22348A070879"]
+			dependencies: ["7214F9BEC51BE09F"]
 			id: "6CB2DC2568FCBEDE"
 			rewards: [
 				{
@@ -813,13 +852,14 @@
 				id: "29B22BACD7AE3745"
 				advancement: "born_in_chaos_v1:dismantledto_bones"
 				criterion: ""
+				icon: { id: "born_in_chaos_v1:orbofthe_summoner" }
 				type: "advancement"
 			}]
-			x: 1.09d
+			x: 7.46d
 			y: 3.25d
 		}
 		{
-			dependencies: ["386A22348A070879"]
+			dependencies: ["7214F9BEC51BE09F"]
 			id: "140BA5D83DF3E92F"
 			rewards: [
 				{
@@ -842,13 +882,14 @@
 				id: "1E258748AD144E97"
 				advancement: "born_in_chaos_v1:fighting_nightmares"
 				criterion: ""
+				icon: { id: "born_in_chaos_v1:nightmare_stalker_skull" }
 				type: "advancement"
 			}]
-			x: -3.41d
+			x: 2.96d
 			y: 4.75d
 		}
 		{
-			dependencies: ["386A22348A070879"]
+			dependencies: ["7214F9BEC51BE09F"]
 			id: "5503D8F9CB6051C5"
 			rewards: [
 				{
@@ -871,13 +912,14 @@
 				id: "34AD92461E8A0DAE"
 				advancement: "born_in_chaos_v1:guidetothenextworld"
 				criterion: ""
+				icon: { id: "born_in_chaos_v1:spirit_guideicon" }
 				type: "advancement"
 			}]
-			x: -0.41d
+			x: 5.96d
 			y: 1.75d
 		}
 		{
-			dependencies: ["386A22348A070879"]
+			dependencies: ["7214F9BEC51BE09F"]
 			id: "22134625058ABE12"
 			rewards: [
 				{
@@ -902,13 +944,14 @@
 				id: "469FBD9650F3E234"
 				advancement: "born_in_chaos_v1:horror_underthe_mantle"
 				criterion: ""
+				icon: { id: "born_in_chaos_v1:lifestealer_bone" }
 				type: "advancement"
 			}]
-			x: -0.41d
+			x: 5.96d
 			y: 4.75d
 		}
 		{
-			dependencies: ["386A22348A070879"]
+			dependencies: ["7214F9BEC51BE09F"]
 			id: "675B8CA5C8E86498"
 			rewards: [
 				{
@@ -931,13 +974,14 @@
 				id: "4BA526D7BF9DAA42"
 				advancement: "born_in_chaos_v1:horrorofthe_depths"
 				criterion: ""
+				icon: { id: "born_in_chaos_v1:sea_terror_eye" }
 				type: "advancement"
 			}]
-			x: -1.91d
+			x: 4.46d
 			y: 4.75d
 		}
 		{
-			dependencies: ["386A22348A070879"]
+			dependencies: ["7214F9BEC51BE09F"]
 			id: "4CD7BA7D672A9A04"
 			rewards: [
 				{
@@ -960,9 +1004,10 @@
 				id: "5DBBF0E991CC3346"
 				advancement: "born_in_chaos_v1:the_wind_darkening"
 				criterion: ""
+				icon: { id: "born_in_chaos_v1:dark_charge" }
 				type: "advancement"
 			}]
-			x: 1.09d
+			x: 7.46d
 			y: 1.75d
 		}
 		{
@@ -987,10 +1032,11 @@
 				id: "595C52624CA9349F"
 				advancement: "born_in_chaos_v1:naughty_child"
 				criterion: ""
+				icon: { id: "born_in_chaos_v1:spiritual_gingerbread" }
 				type: "advancement"
 			}]
-			x: -5.44d
-			y: 3.25d
+			x: -4.58d
+			y: -3.25d
 		}
 		{
 			dependencies: ["54D237F977987BE5", "5172D6353B7F6C02"]
@@ -1011,9 +1057,10 @@
 				id: "1DE42554721EF3E2"
 				advancement: "friendsandfoes:adventure/it_bites"
 				criterion: ""
+				icon: { id: "minecraft:stone_sword" }
 				type: "advancement"
 			}]
-			x: -13.16d
+			x: -16.88d
 			y: 1.75d
 		}
 		{
@@ -1040,9 +1087,10 @@
 				id: "4FFECB60F901D3BF"
 				advancement: "friendsandfoes:adventure/kill_barnacle"
 				criterion: ""
+				icon: { id: "friendsandfoes:barnacle_tooth" }
 				type: "advancement"
 			}]
-			x: -10.16d
+			x: -13.88d
 			y: 1.75d
 		}
 		{
@@ -1067,9 +1115,10 @@
 				id: "691623AD9743E1CC"
 				advancement: "friendsandfoes:adventure/activate_zombie_horse_trap"
 				criterion: ""
+				icon: { id: "minecraft:chainmail_helmet" }
 				type: "advancement"
 			}]
-			x: -11.66d
+			x: -15.38d
 			y: 1.75d
 		}
 		{
@@ -1096,10 +1145,11 @@
 				id: "521B6F98FB23539C"
 				advancement: "species:species/v3/survive_ghoul"
 				criterion: ""
+				icon: { id: "species:ghoul_tongue" }
 				type: "advancement"
 			}]
-			x: -1.16d
-			y: -1.75d
+			x: -4.58d
+			y: 1.75d
 		}
 		{
 			dependencies: ["54D237F977987BE5", "386A22348A070879"]
@@ -1125,10 +1175,11 @@
 				id: "14CA88518C836B43"
 				advancement: "species:species/v3/summon_spectre"
 				criterion: ""
+				icon: { id: "species:spectralibur" }
 				type: "advancement"
 			}]
-			x: 0.34d
-			y: -1.75d
+			x: -3.08d
+			y: 1.75d
 		}
 		{
 			dependencies: ["54D237F977987BE5", "386A22348A070879"]
@@ -1154,10 +1205,11 @@
 				id: "4E13F7FA734ACFC9"
 				advancement: "species:species/v3/cure_bewereager"
 				criterion: ""
+				icon: { id: "minecraft:white_banner" }
 				type: "advancement"
 			}]
-			x: -2.66d
-			y: -1.75d
+			x: -6.08d
+			y: 1.75d
 		}
 		{
 			dependencies: ["54D237F977987BE5", "386A22348A070879"]
@@ -1183,10 +1235,11 @@
 				id: "712BAAD379E6B16F"
 				advancement: "species:species/v3/kill_ten_mobs_with_quake"
 				criterion: ""
+				icon: { id: "species:kinetic_core" }
 				type: "advancement"
 			}]
-			x: -2.66d
-			y: -3.25d
+			x: -6.08d
+			y: 3.25d
 		}
 		{
 			dependencies: ["54D237F977987BE5", "386A22348A070879"]
@@ -1212,10 +1265,11 @@
 				id: "36C35F7EB772391B"
 				advancement: "species:species/v3/wicked_mask_wither"
 				criterion: ""
+				icon: { id: "species:wicked_mask" }
 				type: "advancement"
 			}]
-			x: -1.16d
-			y: -3.25d
+			x: -4.58d
+			y: 3.25d
 		}
 		{
 			dependencies: ["54D237F977987BE5", "5172D6353B7F6C02"]
@@ -1275,8 +1329,8 @@
 					value: 1L
 				}
 			]
-			x: -9.64d
-			y: -1.75d
+			x: -11.85d
+			y: 1.75d
 		}
 		{
 			dependencies: ["54D237F977987BE5", "5172D6353B7F6C02"]
@@ -1325,8 +1379,8 @@
 					value: 1L
 				}
 			]
-			x: -8.14d
-			y: 1.75d
+			x: -11.33d
+			y: -1.75d
 		}
 		{
 			dependencies: ["1D0ED81968A017DA"]
@@ -1354,11 +1408,11 @@
 				type: "kill"
 				value: 1L
 			}]
-			x: -8.14d
-			y: 3.25d
+			x: -11.33d
+			y: -3.25d
 		}
 		{
-			dependencies: ["54D237F977987BE5", "5172D6353B7F6C02"]
+			dependencies: ["54D237F977987BE5", "386A22348A070879"]
 			id: "4F4EA5BC3DB39670"
 			rewards: [
 				{
@@ -1404,7 +1458,7 @@
 					value: 1L
 				}
 			]
-			x: -7.61d
+			x: -0.53d
 			y: -1.75d
 		}
 		{
@@ -1454,7 +1508,7 @@
 					value: 1L
 				}
 			]
-			x: -7.61d
+			x: -0.53d
 			y: -3.25d
 		}
 		{
@@ -1483,7 +1537,7 @@
 				type: "kill"
 				value: 1L
 			}]
-			x: -7.61d
+			x: -0.53d
 			y: -4.75d
 		}
 		{
@@ -1532,8 +1586,178 @@
 					value: 1L
 				}
 			]
-			x: -11.66d
+			x: -13.35d
 			y: -3.25d
+		}
+		{
+			dependencies: ["54D237F977987BE5", "386A22348A070879"]
+			dependency_requirement: "one_completed"
+			id: "19CD37DC24F24610"
+			rewards: [
+				{
+					id: "7F3086C581AC66E3"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "6191F6C26F58E749"
+					table_id: 1331980134006256250L
+					type: "random"
+				}
+				{
+					id: "641B2B0F79120C40"
+					table_id: 1331980134006256250L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "172668D8A5801F92"
+					entity: "shiny:shiny_zombie"
+					type: "kill"
+					value: 1L
+				}
+				{
+					id: "407600702A62019E"
+					entity: "shiny:shiny_skeleton"
+					type: "kill"
+					value: 1L
+				}
+				{
+					id: "77D23B8D3CD5CAFF"
+					entity: "shiny:shiny_creeper"
+					type: "kill"
+					value: 1L
+				}
+				{
+					id: "46286C3737DF7FFC"
+					entity: "shiny:shiny_spider"
+					type: "kill"
+					value: 1L
+				}
+				{
+					id: "16FDD0A51476BC2A"
+					entity: "shiny:shiny_husk"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: -2.55d
+			y: -1.75d
+		}
+		{
+			dependencies: ["54D237F977987BE5", "5172D6353B7F6C02"]
+			dependency_requirement: "one_completed"
+			id: "5D8AB2F87B644349"
+			rewards: [
+				{
+					id: "401685CE69ABB48A"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "6438ED0935391092"
+					table_id: 1331980134006256250L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "249197033BD727C5"
+					entity: "creeperoverhaul:desert_creeper"
+					type: "kill"
+					value: 1L
+				}
+				{
+					id: "39A0C314EF36D2A2"
+					entity: "creeperoverhaul:jungle_creeper"
+					type: "kill"
+					value: 1L
+				}
+				{
+					id: "1B33C4B4333C35D1"
+					entity: "creeperoverhaul:snowy_creeper"
+					type: "kill"
+					value: 1L
+				}
+				{
+					id: "7B2504FA817F7F93"
+					entity: "creeperoverhaul:swamp_creeper"
+					type: "kill"
+					value: 1L
+				}
+				{
+					id: "47F00405A8D490CE"
+					entity: "creeperoverhaul:cave_creeper"
+					type: "kill"
+					value: 1L
+				}
+				{
+					id: "23634C1646C3758E"
+					entity: "creeperoverhaul:mushroom_creeper"
+					type: "kill"
+					value: 1L
+				}
+				{
+					id: "1D8A595C4243234D"
+					entity: "creeperoverhaul:ocean_creeper"
+					type: "kill"
+					value: 1L
+				}
+				{
+					id: "7AB16E1452E6C898"
+					entity: "creeperoverhaul:badlands_creeper"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: -9.83d
+			y: 1.75d
+		}
+		{
+			dependencies: ["54D237F977987BE5", "5172D6353B7F6C02"]
+			dependency_requirement: "one_completed"
+			id: "28921B1634A328A9"
+			rewards: [
+				{
+					id: "36CBE73540E36148"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "2F63A25D263056F8"
+					table_id: 1331980134006256250L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "29503DDBFF09F3F5"
+					entity: "variantsandventures:gelid"
+					type: "kill"
+					value: 1L
+				}
+				{
+					id: "50FC6F31D9FCCC9F"
+					entity: "variantsandventures:murk"
+					type: "kill"
+					value: 1L
+				}
+				{
+					id: "764DF12BEE3A97AB"
+					entity: "variantsandventures:thicket"
+					type: "kill"
+					value: 1L
+				}
+				{
+					id: "20A057D7674C5781"
+					entity: "variantsandventures:verdant"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: -9.3d
+			y: -1.75d
 		}
 	]
 }

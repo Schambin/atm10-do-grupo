@@ -6,13 +6,32 @@
     "top.theillusivec4.curios.client.gui.CuriosScreen": true,
     "io.wispforest.accessories.client.gui.AccessoriesScreen": true,
     "mezz.jei.gui.recipes.RecipesGui": true,
-    "net.minecraft.client.gui.screens.PauseScreen": true
+    "net.minecraft.client.gui.screens.PauseScreen": true,
+    "yesman.epicfight.client.gui.screen.SkillBookScreen": true,
+    "guideme.internal.screen.GuideScreen": true,
+    "de.maxhenkel.voicechat.gui.onboarding.IntroductionOnboardingScreen": true,
+    "sfiomn.legendarysurvivaloverhaul.client.screens.BodyHealthScreen": true,
+    "rearth.oracle.ui.OracleScreen": true,
+    "yesman.epicfight.client.gui.screen.SkillEditScreen": true,
+    "betteradvancements.common.gui.BetterAdvancementsScreen": true,
+    "yesman.epicfight.client.gui.screen.EmoteWheelScreen": true,
+    "rearth.oritech.client.ui.AugmentSelectionScreen": true,
+    "dev.gigaherz.toolbelt.slot.BeltSlotScreen": true,
+    "vazkii.akashictome.client.TomeScreen": true,
+    "vazkii.patchouli.client.book.gui.GuiBookLanding": true,
+    "com.li64.tide.client.gui.screens.journal.FishingJournal": true
   },
   "hideBackground": {
     "dev.ftb.mods.ftblibrary.ui.ScreenWrapper": true,
     "com.aetherteam.aether.client.gui.screen.inventory.AetherAccessoriesScreen": true,
     "top.theillusivec4.curios.client.gui.CuriosScreen": true,
     "io.wispforest.accessories.client.gui.AccessoriesScreen": true,
-    "mezz.jei.gui.recipes.RecipesGui": true
+    "mezz.jei.gui.recipes.RecipesGui": true,
+    "sfiomn.legendarysurvivaloverhaul.client.screens.BodyHealthScreen": true,
+    "yesman.epicfight.client.gui.screen.SkillEditScreen": true,
+    "rearth.oritech.client.ui.AugmentSelectionScreen": true,
+    "dev.gigaherz.toolbelt.slot.BeltSlotScreen": true,
+    "vazkii.akashictome.client.TomeScreen": true,
+    "com.li64.tide.client.gui.screens.journal.FishingJournal": true
   }
 }

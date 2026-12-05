@@ -30,11 +30,12 @@ EntityEvents.beforeHurt(event => {
   if (EpicFightCaps == null || DANO_MODO_MINERACAO >= 1) return
   try {
     let source = event.source
-    let atacante = source.getEntity()
+    // No KubeJS: getActual() = quem causou o dano, getType() = id da mensagem do dano
+    let atacante = source.getActual()
     if (atacante == null || !atacante.isPlayer()) return
     // Só golpe direto (não flecha, magia, pet etc.) do tipo ataque de jogador
     if (!source.isDirect()) return
-    if ('' + source.getMsgId() != 'player') return
+    if ('' + source.getType() != 'player') return
 
     let patch = EpicFightCaps.getPlayerPatchAsOptional(atacante).orElse(null)
     if (patch == null || !patch.isVanillaMode()) return

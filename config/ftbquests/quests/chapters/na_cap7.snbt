@@ -16,8 +16,28 @@
 			y: 0.75d
 		}
 		{
-			height: 1.17d
+			height: 2.59d
 			id: "2601B4AFC4A9BBD1"
+			image: "nossa:textures/questpics/painel_na_cap7_faixa.png"
+			order: -2
+			rotation: 0.0d
+			width: 24.54d
+			x: 0.0d
+			y: 0.75d
+		}
+		{
+			height: 3.07d
+			id: "709226A52D48582F"
+			image: "nossa:textures/questpics/titulo_na_cap7.png"
+			order: 1
+			rotation: 0.0d
+			width: 13.28d
+			x: -1.52d
+			y: -6.24d
+		}
+		{
+			height: 1.17d
+			id: "76A9D68878AC5331"
 			image: "atm:textures/questpics/aether/aether_title.png"
 			rotation: 0.0d
 			width: 7d
@@ -26,7 +46,7 @@
 		}
 		{
 			height: 3.5d
-			id: "709226A52D48582F"
+			id: "5A3F75EB04F038C7"
 			image: "atm:textures/questpics/aether/aether_cloud1.png"
 			rotation: 0.0d
 			width: 5d
@@ -35,7 +55,7 @@
 		}
 		{
 			height: 2.04d
-			id: "76A9D68878AC5331"
+			id: "14C4A34DF532BCFA"
 			image: "atm:textures/questpics/aether/aether_mobs.png"
 			rotation: 0.0d
 			width: 6d
@@ -43,7 +63,7 @@
 			y: 0.75d
 		}
 	]
-	order_index: 9
+	order_index: 12
 	quest_links: [ ]
 	quests: [
 		{
@@ -67,6 +87,7 @@
 				id: "2979B1A074F6F3BB"
 				advancement: "aether:enter_aether"
 				criterion: ""
+				icon: { id: "minecraft:glowstone" }
 				type: "advancement"
 			}]
 			x: -9.13d
@@ -90,9 +111,8 @@
 			shape: "pentagon"
 			tasks: [{
 				id: "48AC2B059AA32D0A"
-				advancement: "aether:craft_altar"
-				criterion: ""
-				type: "advancement"
+				item: { count: 1, id: "aether:altar" }
+				type: "item"
 			}]
 			x: -12.17d
 			y: -1.0d
@@ -116,9 +136,8 @@
 			size: 1.25d
 			tasks: [{
 				id: "18720E0D98195E23"
-				advancement: "aether:zanite"
-				criterion: ""
-				type: "advancement"
+				item: { count: 1, id: "aether:zanite_gemstone" }
+				type: "item"
 			}]
 			x: -4.14d
 			y: 0.75d
@@ -165,6 +184,7 @@
 				id: "2B1D4EE148796C60"
 				advancement: "aether:blue_aercloud"
 				criterion: ""
+				icon: { id: "aether:blue_aercloud" }
 				type: "advancement"
 			}]
 			x: -9.88d
@@ -189,6 +209,7 @@
 				id: "7ED7D16CFD8B65DC"
 				advancement: "aether:mount_phyg"
 				criterion: ""
+				icon: { id: "minecraft:saddle" }
 				type: "advancement"
 			}]
 			x: -8.38d
@@ -219,6 +240,7 @@
 				id: "1EEA2E14AE9BA0A9"
 				advancement: "aether:obtain_egg"
 				criterion: ""
+				icon: { id: "aether:blue_moa_egg" }
 				type: "advancement"
 			}]
 			x: -10.14d
@@ -249,6 +271,7 @@
 				id: "3F9EE7464C372604"
 				advancement: "aether:incubate_moa"
 				criterion: ""
+				icon: { id: "aether:incubator" }
 				type: "advancement"
 			}]
 			x: -10.14d
@@ -278,6 +301,7 @@
 				id: "63DA192F16CBBE55"
 				advancement: "aether:black_moa"
 				criterion: ""
+				icon: { id: "minecraft:feather" }
 				type: "advancement"
 			}]
 			x: -10.14d
@@ -302,6 +326,7 @@
 				id: "178AF23EDC1A0C8C"
 				advancement: "aether:aether_sleep"
 				criterion: ""
+				icon: { id: "aether:skyroot_bed" }
 				type: "advancement"
 			}]
 			x: -6.88d
@@ -324,9 +349,8 @@
 			]
 			tasks: [{
 				id: "6FAF84AC9B20B004"
-				advancement: "aether:icestone"
-				criterion: ""
-				type: "advancement"
+				item: { count: 1, id: "aether:icestone" }
+				type: "item"
 			}]
 			x: -4.14d
 			y: 2.5d
@@ -353,6 +377,7 @@
 				id: "5C9DDE283983F0E9"
 				advancement: "aether:loreception"
 				criterion: ""
+				icon: { id: "aether:book_of_lore" }
 				type: "advancement"
 			}]
 			x: -12.17d
@@ -384,6 +409,7 @@
 				id: "4D2C46161E5E4D5A"
 				advancement: "aether:bronze_dungeon"
 				criterion: ""
+				icon: { id: "aether:bronze_dungeon_key" }
 				type: "advancement"
 			}]
 			x: -1.44d
@@ -411,9 +437,8 @@
 			]
 			tasks: [{
 				id: "6BA79671365C1759"
-				advancement: "aether:hammer_loot"
-				criterion: ""
-				type: "advancement"
+				item: { count: 1, id: "aether:hammer_of_kingbdogz" }
+				type: "item"
 			}]
 			x: -1.44d
 			y: 2.5d
@@ -444,6 +469,7 @@
 				id: "1632B93FE2FEBA82"
 				advancement: "aether:silver_dungeon"
 				criterion: ""
+				icon: { id: "aether:silver_dungeon_key" }
 				type: "advancement"
 			}]
 			x: 2.27d
@@ -471,9 +497,8 @@
 			]
 			tasks: [{
 				id: "4BC15849E80295CB"
-				advancement: "aether:lance_loot"
-				criterion: ""
-				type: "advancement"
+				item: { count: 1, id: "aether:valkyrie_lance" }
+				type: "item"
 			}]
 			x: 1.26d
 			y: 2.5d
@@ -500,9 +525,8 @@
 			]
 			tasks: [{
 				id: "3C7AEE7FA4E3DF55"
-				advancement: "aether:regen_stone"
-				criterion: ""
-				type: "advancement"
+				item: { count: 1, id: "aether:regeneration_stone" }
+				type: "item"
 			}]
 			x: 2.27d
 			y: -1.0d
@@ -530,9 +554,8 @@
 			shape: "pentagon"
 			tasks: [{
 				id: "2C24CAF325F18C27"
-				advancement: "aether:enchanted_gravitite"
-				criterion: ""
-				type: "advancement"
+				item: { count: 1, id: "aether:enchanted_gravitite" }
+				type: "item"
 			}]
 			x: 3.28d
 			y: 2.5d
@@ -563,6 +586,7 @@
 				id: "568D2A65DBA43D76"
 				advancement: "aether:gravitite_armor"
 				criterion: ""
+				icon: { id: "aether:gravitite_chestplate" }
 				type: "advancement"
 			}]
 			x: 3.28d
@@ -594,6 +618,7 @@
 				id: "3FBD5201EFE97625"
 				advancement: "aether:gold_dungeon"
 				criterion: ""
+				icon: { id: "aether:gold_dungeon_key" }
 				type: "advancement"
 			}]
 			x: 5.98d
@@ -625,6 +650,7 @@
 				id: "7FE9C549B0D217B8"
 				advancement: "aether:phoenix_armor"
 				criterion: ""
+				icon: { id: "aether:phoenix_helmet" }
 				type: "advancement"
 			}]
 			x: 5.98d
@@ -655,6 +681,7 @@
 				id: "14EF76EDA031FA35"
 				advancement: "deep_aether:explore_aether"
 				criterion: ""
+				icon: { id: "deep_aether:roseroot_sapling" }
 				type: "advancement"
 			}]
 			x: -7.11d
@@ -736,6 +763,7 @@
 				id: "286EDF70CF2FA0BB"
 				advancement: "deep_aether:brass_dungeon"
 				criterion: ""
+				icon: { id: "deep_aether:brass_dungeon_key" }
 				type: "advancement"
 			}]
 			x: -1.44d
@@ -767,6 +795,7 @@
 				id: "60BDB1A487731367"
 				advancement: "deep_aether:stratus_armor"
 				criterion: ""
+				icon: { id: "deep_aether:stratus_chestplate" }
 				type: "advancement"
 			}]
 			x: -1.44d
@@ -809,24 +838,28 @@
 					id: "6B48BC7D7EFA2A49"
 					advancement: "aether:bronze_dungeon"
 					criterion: ""
+					icon: { id: "aether:bronze_dungeon_key" }
 					type: "advancement"
 				}
 				{
 					id: "40AD4B55E4FA1FA1"
 					advancement: "aether:silver_dungeon"
 					criterion: ""
+					icon: { id: "aether:silver_dungeon_key" }
 					type: "advancement"
 				}
 				{
 					id: "2B0CBE6DA2321F92"
 					advancement: "aether:gold_dungeon"
 					criterion: ""
+					icon: { id: "aether:gold_dungeon_key" }
 					type: "advancement"
 				}
 				{
 					id: "655505A69E20DAA1"
 					advancement: "deep_aether:brass_dungeon"
 					criterion: ""
+					icon: { id: "deep_aether:brass_dungeon_key" }
 					type: "advancement"
 				}
 			]

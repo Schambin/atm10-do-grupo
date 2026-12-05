@@ -12,26 +12,46 @@
 			image: "atm:textures/questpics/helper_arrow.png"
 			rotation: 0.0d
 			width: 1.2d
-			x: -17.11d
-			y: -2.25d
+			x: -18.2d
+			y: -0.75d
+		}
+		{
+			height: 2.59d
+			id: "348FFE88D91FC3C6"
+			image: "nossa:textures/questpics/painel_na_cap1_faixa.png"
+			order: -2
+			rotation: 0.0d
+			width: 41.88d
+			x: 0.0d
+			y: -0.75d
+		}
+		{
+			height: 3.07d
+			id: "27493475AEBAC5ED"
+			image: "nossa:textures/questpics/titulo_na_cap1.png"
+			order: 1
+			rotation: 0.0d
+			width: 10.57d
+			x: -2.78d
+			y: -6.24d
 		}
 		{
 			height: 2d
-			id: "348FFE88D91FC3C6"
+			id: "5E9CF280E8F1B695"
 			image: "minecraft:textures/item/wooden_pickaxe.png"
 			rotation: 0.0d
 			width: 2d
-			x: -22.96d
-			y: -2.25d
+			x: -24.05d
+			y: -0.75d
 		}
 		{
 			height: 2.5d
-			id: "27493475AEBAC5ED"
+			id: "5A7782646CD4DAA8"
 			image: "minecraft:textures/item/totem_of_undying.png"
 			rotation: 0.0d
 			width: 2.5d
-			x: 18.26d
-			y: -2.25d
+			x: 19.35d
+			y: -0.75d
 		}
 	]
 	order_index: 0
@@ -63,8 +83,36 @@
 				item: { count: 1, id: "minecraft:crafting_table" }
 				type: "item"
 			}]
-			x: -15.41d
-			y: -2.25d
+			x: -16.5d
+			y: -0.75d
+		}
+		{
+			dependencies: ["511942CED822A4D2"]
+			icon: { id: "akashictome:tome" }
+			id: "3696949E2B974A37"
+			rewards: [
+				{
+					id: "407161D99FA6B95D"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "77D27BE541950495"
+					table_id: 8808844538809129561L
+					type: "random"
+				}
+				{
+					id: "168C209238BD56D7"
+					item: { components: { "akashictome:tool_content": [{ components: { "akashictome:defined_mod": "ad_astra", "patchouli:book": "ad_astra:astrodux" }, count: 1, id: "patchouli:guide_book" }, { components: { "akashictome:defined_mod": "allthemodium", "patchouli:book": "allthemodium:allthemodium_book" }, count: 1, id: "patchouli:guide_book" }, { components: { "akashictome:defined_mod": "apotheosis", "patchouli:book": "apotheosis:apoth_chronicle" }, count: 1, id: "patchouli:guide_book" }, { components: { "akashictome:defined_mod": "buildinggadgets2", "patchouli:book": "buildinggadgets2:buildinggadgets2book" }, count: 1, id: "patchouli:guide_book" }, { components: { "akashictome:defined_mod": "enderio", "patchouli:book": "enderio:guide" }, count: 1, id: "patchouli:guide_book" }, { components: { "akashictome:defined_mod": "bigreactors", "patchouli:book": "bigreactors:erguide" }, count: 1, id: "patchouli:guide_book" }, { components: { "akashictome:defined_mod": "goety", "patchouli:book": "goety:black_book" }, count: 1, id: "patchouli:guide_book" }, { components: { "akashictome:defined_mod": "goety_witches_brew", "patchouli:book": "goety:witches_brew" }, count: 1, id: "patchouli:guide_book" }, { components: { "akashictome:defined_mod": "industrialforegoing", "patchouli:book": "industrialforegoing:industrial_foregoing" }, count: 1, id: "patchouli:guide_book" }, { components: { "akashictome:defined_mod": "irons_spellbooks", "patchouli:book": "irons_spellbooks:iss_guide_book" }, count: 1, id: "patchouli:guide_book" }, { components: { "akashictome:defined_mod": "justdirethings", "patchouli:book": "justdirethings:justdirethingsbook" }, count: 1, id: "patchouli:guide_book" }, { components: { "akashictome:defined_mod": "laserio", "patchouli:book": "laserio:laseriobook" }, count: 1, id: "patchouli:guide_book" }, { components: { "akashictome:defined_mod": "merrymaking", "patchouli:book": "merrymaking:merrymanual" }, count: 1, id: "patchouli:guide_book" }, { components: { "akashictome:defined_mod": "modularrouters", "patchouli:book": "modularrouters:book" }, count: 1, id: "patchouli:guide_book" }, { components: { "akashictome:defined_mod": "modularbees", "patchouli:book": "modularbees:modular_guide" }, count: 1, id: "patchouli:guide_book" }, { components: { "akashictome:defined_mod": "mysticalagriculture", "patchouli:book": "mysticalagriculture:guide" }, count: 1, id: "patchouli:guide_book" }, { components: { "akashictome:defined_mod": "naturesaura", "patchouli:book": "naturesaura:book" }, count: 1, id: "patchouli:guide_book" }, { components: { "akashictome:defined_mod": "pneumaticcraft", "patchouli:book": "pneumaticcraft:book" }, count: 1, id: "patchouli:guide_book" }, { components: { "akashictome:defined_mod": "productivebees", "patchouli:book": "productivebees:guide" }, count: 1, id: "patchouli:guide_book" }, { components: { "akashictome:defined_mod": "productivemetalworks", "patchouli:book": "productivemetalworks:guide" }, count: 1, id: "patchouli:guide_book" }, { components: { "akashictome:defined_mod": "productivetrees", "patchouli:book": "productivetrees:guide" }, count: 1, id: "patchouli:guide_book" }, { components: { "akashictome:defined_mod": "sushigocrafting", "patchouli:book": "sushigocrafting:sushigocrafting" }, count: 1, id: "patchouli:guide_book" }, { components: { "akashictome:defined_mod": "actuallyadditions" }, count: 1, id: "actuallyadditions:booklet" }, { components: { "akashictome:defined_mod": "livingthings" }, count: 1, id: "livingthings:lexicon" }, { components: { "akashictome:defined_mod": "rftoolsbase" }, count: 1, id: "rftoolsbase:manual" }, { components: { "akashictome:defined_mod": "neovitae", "modonomicon:book_id": "neovitae:guide" }, count: 1, id: "neovitae:guide_book" }, { components: { "akashictome:defined_mod": "occultism", "modonomicon:book_id": "occultism:dictionary_of_spirits" }, count: 1, id: "occultism:dictionary_of_spirits" }, { components: { "akashictome:defined_mod": "pastel", "modonomicon:book_id": "pastel:guidebook" }, count: 1, id: "pastel:guidebook" }, { components: { "akashictome:defined_mod": "theurgy", "modonomicon:book_id": "theurgy:the_hermetica" }, count: 1, id: "modonomicon:modonomicon" }, { components: { "akashictome:defined_mod": "ae2" }, count: 1, id: "ae2:guide" }, { components: { "akashictome:defined_mod": "modern_industrialization" }, count: 1, id: "modern_industrialization:guidebook" }, { components: { "akashictome:defined_mod": "energymeter", "guideme:guide_id": "energymeter:guide" }, count: 1, id: "guideme:guide" }, { components: { "akashictome:defined_mod": "extended_industrialization", "guideme:guide_id": "extended_industrialization:guide" }, count: 1, id: "guideme:guide" }, { components: { "akashictome:defined_mod": "powah" }, count: 1, id: "powah:book" }, { components: { "akashictome:defined_mod": "aether" }, count: 1, id: "aether:book_of_lore" }, { components: { "akashictome:defined_mod": "alexscaves" }, count: 1, id: "alexscaves:cave_book" }, { components: { "akashictome:defined_mod": "alexsmobs" }, count: 1, id: "alexsmobs:animal_dictionary" }, { components: { "akashictome:defined_mod": "ars_nouveau" }, count: 1, id: "ars_nouveau:worn_notebook" }, { components: { "akashictome:defined_mod": "astralsorcery" }, count: 1, id: "astralsorcery:tome" }, { components: { "akashictome:defined_mod": "auroral" }, count: 1, id: "auroral:guide" }, { components: { "akashictome:defined_mod": "draconicevolution" }, count: 1, id: "draconicevolution:info_tablet" }, { components: { "akashictome:defined_mod": "eternal_starlight" }, count: 1, id: "eternal_starlight:book" }, { components: { "akashictome:defined_mod": "evilcraft" }, count: 1, id: "evilcraft:origins_of_darkness" }, { components: { "akashictome:defined_mod": "herbsandharvest" }, count: 1, id: "herbsandharvest:guide_book" }, { components: { "akashictome:defined_mod": "hexerei" }, count: 1, id: "hexerei:book_of_shadows" }, { components: { "akashictome:defined_mod": "iceandfire" }, count: 1, id: "iceandfire:bestiary" }, { components: { "akashictome:defined_mod": "immersiveengineering" }, count: 1, id: "immersiveengineering:manual" }, { components: { "akashictome:defined_mod": "integrateddynamics" }, count: 1, id: "integrateddynamics:on_the_dynamics_of_integration" }, { components: { "akashictome:defined_mod": "irons_jewelry" }, count: 1, id: "irons_jewelry:jewelcrafting_guide" }, { components: { "akashictome:defined_mod": "mahoutsukai" }, count: 1, id: "mahoutsukai:guidebook" }, { components: { "akashictome:defined_mod": "malum" }, count: 1, id: "malum:encyclopedia_arcana" }, { components: { "akashictome:defined_mod": "silentgear" }, count: 1, id: "silentgear:guide_book" }, { components: { "akashictome:defined_mod": "solcarrot" }, count: 1, id: "solcarrot:food_book" }, { components: { "akashictome:defined_mod": "tide" }, count: 1, id: "tide:fishing_journal" }, { components: { "akashictome:defined_mod": "vampirism" }, count: 1, id: "vampirism:guidebook" }, { components: { "akashictome:defined_mod": "wildernature" }, count: 1, id: "wildernature:field_guide" }] }, count: 1, id: "akashictome:tome" }
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "1F0F8C389205D0FD"
+				type: "checkmark"
+			}]
+			x: -16.5d
+			y: -2.5d
 		}
 		{
 			dependencies: ["511942CED822A4D2"]
@@ -87,10 +135,11 @@
 				id: "43177670F8D487AA"
 				advancement: "minecraft:adventure/sleep_in_bed"
 				criterion: ""
+				icon: { id: "minecraft:red_bed" }
 				type: "advancement"
 			}]
-			x: -2.62d
-			y: -2.25d
+			x: -3.71d
+			y: -0.75d
 		}
 		{
 			dependencies: ["791BB02AF24B9E81"]
@@ -116,8 +165,8 @@
 				id: "1FA8C3C587A3C163"
 				type: "checkmark"
 			}]
-			x: -4.65d
-			y: -4.0d
+			x: -6.75d
+			y: -2.5d
 		}
 		{
 			dependencies: ["791BB02AF24B9E81"]
@@ -138,12 +187,11 @@
 			size: 1.25d
 			tasks: [{
 				id: "43CF54F4563A8294"
-				advancement: "minecraft:story/smelt_iron"
-				criterion: ""
-				type: "advancement"
+				item: { count: 1, id: "minecraft:iron_ingot" }
+				type: "item"
 			}]
-			x: 4.61d
-			y: -2.25d
+			x: 4.54d
+			y: -0.75d
 		}
 		{
 			dependencies: ["47AA467DB37DC554"]
@@ -175,8 +223,8 @@
 				item: { count: 1, id: "waystones:waystone" }
 				type: "item"
 			}]
-			x: 4.61d
-			y: -0.5d
+			x: 3.52d
+			y: 1.0d
 		}
 		{
 			dependencies: ["791BB02AF24B9E81"]
@@ -198,8 +246,8 @@
 				structure: "#minecraft:village"
 				type: "structure"
 			}]
-			x: -2.62d
-			y: -4.0d
+			x: -4.73d
+			y: -2.5d
 		}
 		{
 			dependencies: ["791BB02AF24B9E81"]
@@ -220,10 +268,11 @@
 				id: "3AE7AD6A80D8E4EB"
 				advancement: "minecraft:husbandry/tame_an_animal"
 				criterion: ""
+				icon: { id: "minecraft:lead" }
 				type: "advancement"
 			}]
-			x: -0.6d
-			y: -4.0d
+			x: -2.7d
+			y: -2.5d
 		}
 		{
 			dependencies: ["47AA467DB37DC554"]
@@ -246,10 +295,11 @@
 				id: "5732F6B6E50B9796"
 				advancement: "minecraft:story/obtain_armor"
 				criterion: ""
+				icon: { id: "minecraft:iron_chestplate" }
 				type: "advancement"
 			}]
-			x: 7.16d
-			y: -2.25d
+			x: 8.25d
+			y: -0.75d
 		}
 		{
 			dependencies: ["2CD8137BC8D64F69"]
@@ -275,12 +325,11 @@
 			size: 1.25d
 			tasks: [{
 				id: "1360F9110CF14E28"
-				advancement: "minecraft:story/mine_diamond"
-				criterion: ""
-				type: "advancement"
+				item: { count: 1, id: "minecraft:diamond" }
+				type: "item"
 			}]
-			x: 9.71d
-			y: -2.25d
+			x: 10.8d
+			y: -0.75d
 		}
 		{
 			dependencies: ["6C55A287DE8B65A9"]
@@ -308,10 +357,11 @@
 				id: "3C39138427666182"
 				advancement: "minecraft:story/enchant_item"
 				criterion: ""
+				icon: { id: "minecraft:enchanted_book" }
 				type: "advancement"
 			}]
-			x: 12.26d
-			y: -2.25d
+			x: 13.35d
+			y: -0.75d
 		}
 		{
 			dependencies: ["2255C16E2E8A65AA"]
@@ -350,10 +400,206 @@
 				id: "7911801A8E352E8A"
 				advancement: "minecraft:adventure/hero_of_the_village"
 				criterion: ""
+				icon: { id: "minecraft:white_banner" }
 				type: "advancement"
 			}]
-			x: 15.41d
-			y: -2.25d
+			x: 16.5d
+			y: -0.75d
+		}
+		{
+			dependencies: ["791BB02AF24B9E81"]
+			id: "6C8F085475080BAB"
+			rewards: [
+				{
+					id: "4C564974C5DBB462"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "361E462300B5DC0F"
+					table_id: 8808844538809129561L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "30FAFFF225D02478"
+				advancement: "tombstone:adventure/first_grave"
+				criterion: ""
+				icon: { id: "tombstone:decorative_grave_normal" }
+				type: "advancement"
+			}]
+			x: -0.67d
+			y: -2.5d
+		}
+		{
+			dependencies: ["47AA467DB37DC554"]
+			id: "1E7B8958347C9FDE"
+			rewards: [
+				{
+					id: "57B1A7E37B595BDE"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "629660ABCC80EAC6"
+					table_id: 8808844538809129561L
+					type: "random"
+				}
+			]
+			shape: "pentagon"
+			tasks: [{
+				id: "74547A94403EFF38"
+				item: { count: 1, id: "legendarysurvivaloverhaul:thermometer" }
+				type: "item"
+			}]
+			x: 4.54d
+			y: -2.5d
+		}
+		{
+			dependencies: ["47AA467DB37DC554"]
+			id: "5CEEBFB595C9F550"
+			rewards: [
+				{
+					id: "6D26632B85FC965D"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "173EF0CC49784F44"
+					table_id: 8808844538809129561L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "3C5843E2CACA9CBF"
+				item: { count: 1, id: "legendarysurvivaloverhaul:purified_water_bottle" }
+				type: "item"
+			}]
+			x: 5.55d
+			y: 1.0d
+		}
+		{
+			dependencies: ["1E7B8958347C9FDE"]
+			id: "517500BED3AFD10C"
+			rewards: [
+				{
+					id: "7EFA00378D068CEE"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "16F7578BFCE2F92A"
+					table_id: 8808844538809129561L
+					type: "random"
+				}
+				{
+					id: "340BC56AD91273D6"
+					table_id: 8808844538809129561L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "28ED0186BDB3974A"
+				advancement: "legendarysurvivaloverhaul:main/sew_a_coat"
+				criterion: ""
+				icon: { id: "legendarysurvivaloverhaul:cooling_coat_1" }
+				type: "advancement"
+			}]
+			x: 4.54d
+			y: -4.0d
+		}
+		{
+			dependencies: ["2CD8137BC8D64F69"]
+			id: "4A2C58C4E9D1B0E7"
+			rewards: [
+				{
+					id: "14145911E6D3D2E9"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "5C1FB729686849CF"
+					table_id: 8808844538809129561L
+					type: "random"
+				}
+				{
+					id: "1E6663A727BAEF5F"
+					table_id: 8808844538809129561L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "708ACF8934D85596"
+					item: { count: 1, id: "bhc:red_heart_canister" }
+					type: "item"
+				}
+				{
+					id: "485A59D6D2FE5CAA"
+					item: { count: 1, id: "bhc:heart_amulet" }
+					type: "item"
+				}
+			]
+			x: 8.25d
+			y: 1.0d
+		}
+		{
+			dependencies: ["2255C16E2E8A65AA"]
+			id: "78281900CFDEAF32"
+			rewards: [
+				{
+					id: "288014D7AF8733A2"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "5609236582E044A3"
+					table_id: 8808844538809129561L
+					type: "random"
+				}
+				{
+					id: "6F44F8A55D96A348"
+					table_id: 8808844538809129561L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "2CAA1CDCEEEA11AA"
+				item: { count: 1, id: "minecraft:enchanting_table" }
+				type: "item"
+			}]
+			x: 13.35d
+			y: 1.0d
+		}
+		{
+			dependencies: ["2CD8137BC8D64F69"]
+			id: "4126BF99E7C800A6"
+			rewards: [
+				{
+					id: "4B0A4FB78DFCDD6B"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "253EF137718F7F87"
+					table_id: 8808844538809129561L
+					type: "random"
+				}
+				{
+					id: "37803D4888A4FE16"
+					table_id: 8808844538809129561L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "67ACE3D16BB705A5"
+				advancement: "apotheosis:progression/haven"
+				criterion: ""
+				icon: { id: "minecraft:oak_sapling" }
+				type: "advancement"
+			}]
+			x: 8.25d
+			y: -2.5d
 		}
 		{
 			dependencies: ["511942CED822A4D2"]
@@ -375,10 +621,11 @@
 				id: "62F94239A9AECB08"
 				advancement: "tide:root"
 				criterion: ""
+				icon: { id: "tide:angelfish" }
 				type: "advancement"
 			}]
-			x: -15.41d
-			y: -0.5d
+			x: -16.5d
+			y: 1.0d
 		}
 		{
 			dependencies: ["45F881F154E994F3"]
@@ -399,10 +646,11 @@
 				id: "2CAC2D851363BEE2"
 				advancement: "tide:get_bait"
 				criterion: ""
+				icon: { id: "tide:bait" }
 				type: "advancement"
 			}]
-			x: -20.96d
-			y: 1.0d
+			x: -22.05d
+			y: 2.5d
 		}
 		{
 			dependencies: ["45F881F154E994F3"]
@@ -423,10 +671,11 @@
 				id: "128CD00D7ACADB55"
 				advancement: "tide:pull_crate"
 				criterion: ""
+				icon: { id: "tide:wooden_crate" }
 				type: "advancement"
 			}]
-			x: -19.46d
-			y: 1.0d
+			x: -20.55d
+			y: 2.5d
 		}
 		{
 			dependencies: ["45F881F154E994F3"]
@@ -447,10 +696,11 @@
 				id: "48A596B854BD24E0"
 				advancement: "spawn:husbandry/catch_with_net"
 				criterion: ""
+				icon: { id: "spawn:casting_net" }
 				type: "advancement"
 			}]
-			x: -15.94d
-			y: 1.0d
+			x: -17.02d
+			y: 2.5d
 		}
 		{
 			dependencies: ["45F881F154E994F3"]
@@ -471,10 +721,11 @@
 				id: "1E996B4547114E7D"
 				advancement: "tide:release_pupfish"
 				criterion: ""
+				icon: { id: "tide:devils_hole_pupfish" }
 				type: "advancement"
 			}]
-			x: -17.96d
-			y: 1.0d
+			x: -19.05d
+			y: 2.5d
 		}
 		{
 			dependencies: ["45F881F154E994F3"]
@@ -495,10 +746,11 @@
 				id: "70D34EB8CBC43DE8"
 				advancement: "hybrid_aquatic:plant_clam"
 				criterion: ""
+				icon: { id: "hybrid_aquatic:cooked_clam" }
 				type: "advancement"
 			}]
-			x: -13.91d
-			y: 1.0d
+			x: -15.0d
+			y: 2.5d
 		}
 		{
 			dependencies: ["45F881F154E994F3"]
@@ -520,8 +772,8 @@
 				item: { count: 1, id: "aquaculture:message_in_a_bottle" }
 				type: "item"
 			}]
-			x: -11.89d
-			y: 1.0d
+			x: -12.97d
+			y: 2.5d
 		}
 		{
 			dependencies: ["45F881F154E994F3"]
@@ -543,8 +795,8 @@
 				item: { count: 1, id: "aquaculture:tackle_box" }
 				type: "item"
 			}]
-			x: -9.86d
-			y: 1.0d
+			x: -10.95d
+			y: 2.5d
 		}
 		{
 			dependencies: ["791BB02AF24B9E81"]
@@ -566,8 +818,8 @@
 				id: "255CE504DB80E9D1"
 				type: "checkmark"
 			}]
-			x: -2.62d
-			y: -0.5d
+			x: -3.71d
+			y: 1.0d
 		}
 		{
 			dependencies: ["5B55B82DFAD179C4"]
@@ -590,56 +842,7 @@
 				item: { count: 1, id: "transmog:transmogrification_table" }
 				type: "item"
 			}]
-			x: -7.16d
-			y: 1.0d
-		}
-		{
-			dependencies: ["5B55B82DFAD179C4"]
-			id: "6462EE4A65980992"
-			rewards: [
-				{
-					id: "22D9CFC773F335E0"
-					type: "xp"
-					xp: 50
-				}
-				{
-					id: "62FA15941BFB39E5"
-					table_id: 8808844538809129561L
-					type: "random"
-				}
-			]
-			shape: "pentagon"
-			tasks: [{
-				id: "6E209A3B015BAC4B"
-				advancement: "brewinandchewin:main/place_keg"
-				criterion: ""
-				type: "advancement"
-			}]
-			x: -5.14d
-			y: 1.0d
-		}
-		{
-			dependencies: ["6462EE4A65980992"]
-			id: "60BDF5D0195AA45F"
-			rewards: [
-				{
-					id: "3EB04769A7AF9C80"
-					type: "xp"
-					xp: 50
-				}
-				{
-					id: "1223454422E694D6"
-					table_id: 8808844538809129561L
-					type: "random"
-				}
-			]
-			tasks: [{
-				id: "70A075B795CD9170"
-				advancement: "brewinandchewin:main/brew_drink"
-				criterion: ""
-				type: "advancement"
-			}]
-			x: -5.14d
+			x: -8.25d
 			y: 2.5d
 		}
 		{
@@ -662,8 +865,8 @@
 				item: { count: 1, id: "sereneseasons:calendar" }
 				type: "item"
 			}]
-			x: -3.11d
-			y: 1.0d
+			x: -6.23d
+			y: 2.5d
 		}
 		{
 			dependencies: ["5B55B82DFAD179C4"]
@@ -685,12 +888,13 @@
 					type: "random"
 				}
 			]
+			shape: "pentagon"
 			tasks: [{
 				id: "3E12A4ED54380DB5"
 				item: { count: 1, id: "epicfight:skillbook" }
 				type: "item"
 			}]
-			x: -0.11d
+			x: -1.2d
 			y: 2.5d
 		}
 		{
@@ -713,8 +917,8 @@
 				item: { count: 1, id: "crittersandcompanions:silk_lead" }
 				type: "item"
 			}]
-			x: -1.61d
-			y: 1.0d
+			x: -4.73d
+			y: 2.5d
 		}
 		{
 			dependencies: ["5B55B82DFAD179C4"]
@@ -736,8 +940,8 @@
 				item: { count: 1, id: "immersive_melodies:lute" }
 				type: "item"
 			}]
-			x: -0.11d
-			y: 1.0d
+			x: -3.23d
+			y: 2.5d
 		}
 		{
 			dependencies: ["5B55B82DFAD179C4"]
@@ -759,8 +963,8 @@
 				item: { count: 1, id: "sophisticatedbackpacks:backpack" }
 				type: "item"
 			}]
-			x: -3.11d
-			y: 2.5d
+			x: -6.23d
+			y: 4.0d
 		}
 		{
 			dependencies: ["5B55B82DFAD179C4"]
@@ -783,8 +987,8 @@
 				item: { count: 1, id: "comforts:sleeping_bag_red" }
 				type: "item"
 			}]
-			x: 1.91d
-			y: 1.0d
+			x: 0.83d
+			y: 2.5d
 		}
 		{
 			dependencies: ["1ED650948E938E26"]
@@ -806,8 +1010,8 @@
 				item: { count: 1, id: "comforts:hammock_red" }
 				type: "item"
 			}]
-			x: 1.91d
-			y: 2.5d
+			x: 0.83d
+			y: 4.0d
 		}
 		{
 			dependencies: ["3E37B206E81030C5"]
@@ -828,10 +1032,11 @@
 				id: "405296A4080290B5"
 				advancement: "tooltrims:adventure/shiny_tools"
 				criterion: ""
+				icon: { id: "minecraft:netherite_sword" }
 				type: "advancement"
 			}]
-			x: -7.16d
-			y: 2.5d
+			x: -8.25d
+			y: 4.0d
 		}
 		{
 			dependencies: ["5B55B82DFAD179C4"]
@@ -853,36 +1058,33 @@
 				item: { count: 1, id: "wildernature:bounty_board" }
 				type: "item"
 			}]
-			x: -1.61d
-			y: 2.5d
+			x: -4.73d
+			y: 4.0d
 		}
 		{
-			dependencies: ["5B55B82DFAD179C4"]
-			id: "60E6FED6A9E82B83"
+			dependencies: ["66AEF368206CD7A5"]
+			id: "793E021E70481B45"
+			optional: true
 			rewards: [
 				{
-					id: "51E6BAC97B9A8627"
+					id: "76AED7B76D03354D"
 					type: "xp"
-					xp: 150
+					xp: 50
 				}
 				{
-					id: "1C232AD0AD3F918C"
-					table_id: 8808844538809129561L
-					type: "random"
-				}
-				{
-					id: "166E1009DCC3043C"
+					id: "59FE5317B94F91AE"
 					table_id: 8808844538809129561L
 					type: "random"
 				}
 			]
+			shape: "diamond"
+			size: 0.9d
 			tasks: [{
-				id: "1F5D90E5B9F8B042"
-				advancement: "artifacts:adventurous_eater"
-				criterion: ""
-				type: "advancement"
+				id: "2E55EB0D7D18C347"
+				item: { count: 1, id: "dummmmmmy:target_dummy" }
+				type: "item"
 			}]
-			x: -3.11d
+			x: -1.2d
 			y: 4.0d
 		}
 	]

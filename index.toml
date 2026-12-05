@@ -106,7 +106,7 @@ hash = "61fef8ec6fb8e50c9e5b5ef18a858c14b75eb4612e12fa09f2ecde5ab75959c8"
 
 [[files]]
 file = "config/Mekanism/client.toml"
-hash = "925746cc42b7cc6f4443257d61bb2f92b1786f80fef4c082a0350cedf0a98df2"
+hash = "c80cd45738e85b91b6ac5a40eea865e2c67c2e3cd015641d0757c7eda5ec29f5"
 
 [[files]]
 file = "config/Mekanism/common.toml"
@@ -1405,20 +1405,20 @@ file = "config/ars_nouveau/rewind.toml"
 hash = "927983e00266b0b3af2d78c1d5c10e791ed052e3cd8e525cc1bdb773845e921e"
 
 [[files]]
-file = "config/ars_nouveau/search_index/_g.cfe"
-hash = "c4600f7973eb2b7844054a4a81ea7a4c4157315216f48f225774cc6f6732fd7f"
+file = "config/ars_nouveau/search_index/_i.cfe"
+hash = "0c2d6456a40e077e9a1b838a81cdd2712802b6f843315364d1a18f32bbaf2359"
 
 [[files]]
-file = "config/ars_nouveau/search_index/_g.cfs"
-hash = "8e92111b1906eca23f9c6bc833307efb4d9ef5e95eaf32a13440d48d00ce6e66"
+file = "config/ars_nouveau/search_index/_i.cfs"
+hash = "273471aad6eb06b4c58cce889e632616471ef914a7687d56260d2050f0473c5f"
 
 [[files]]
-file = "config/ars_nouveau/search_index/_g.si"
-hash = "56d50c0a8eb094dfaa14b6590ec84bd84660c4c8de5c67ee0822f1b284dbd979"
+file = "config/ars_nouveau/search_index/_i.si"
+hash = "39ed020e1521c55965e1042af1e5f13730048d887baeff6707169e5dcfca8d11"
 
 [[files]]
-file = "config/ars_nouveau/search_index/segments_h"
-hash = "6dc68f72d8084e7cead5bfc93e04cc96db3396914c7bb56d7ef20e0236513acd"
+file = "config/ars_nouveau/search_index/segments_j"
+hash = "c9792076b1e384b772ebf884fd0f5b5383ef18a64e8ee130c7e81781d0ce34f0"
 
 [[files]]
 file = "config/ars_nouveau/search_index/write.lock"
@@ -1570,7 +1570,7 @@ hash = "dee286337f4d870b63bb0a4c8d9add6385b363f1edd04209e6a74ff9fd7d9d6e"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles-mixin.properties"
-hash = "b0fe82b74de92412fbf04503285bef14bf887db81b312d77264a6eed1dd28a8d"
+hash = "fcc6fa3a877933b10fba3c6227ea1f87b8884be8df89a205adef48225a6c671f"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles.json"
@@ -2930,7 +2930,7 @@ hash = "0b05a8814f09fead55b1901b7efab7d3ab87227ea3fc6b5e65a6197261832710"
 
 [[files]]
 file = "config/biomeswevegone/world_generation.json"
-hash = "6fb6ff3e2cb4d1c47431b2e9fb48090fd985e0b43777949ec0c346cda85e532d"
+hash = "4e644f8324221022aed71d39b3d56a6cd189d5bd3f67c4aa72b889fb208421da"
 
 [[files]]
 file = "config/borderlesswindow-client.toml"
@@ -3210,7 +3210,7 @@ hash = "67a11cc2d8aca6ffd1e7acff1fa4b71e73d222d52ef6633901831186db30f52b"
 
 [[files]]
 file = "config/crash_assistant/modlist.json"
-hash = "6f0b4575468533d9197ea948ecf399bbf425acf5c56286495807e43ad21f037f"
+hash = "0ae9731aca6e0d201f988b2276916130661d1340cd288ede2f1508dcf8863af1"
 
 [[files]]
 file = "config/crashutilities-server.toml"
@@ -4290,7 +4290,7 @@ hash = "13dbc96f13757679e9723a28f1e6a287468514249fd876fc2de4745e2d9cb5bb"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "9590d15d01537d82b44b651acbc3c628afa884d8f71786ed840e75db4c045bfb"
+hash = "bb4e579b07a75d315df88bccbed1844ad74086dee7cd55a5054146b1892284aa"
 
 [[files]]
 file = "config/fancymenu/assets/akliz_color.png"
@@ -4758,51 +4758,63 @@ hash = "c7722b0836b44cf4c5a74795cc8ba029d6bdaf5af83e59eaee2b38270a5a9ff7"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/na_bestiario.snbt"
-hash = "994e90ec02a7d02641d3f231e4bfe93b25a09708b240fa09025ed66d150a8558"
+hash = "9a20b0a994530158e7a7564b00c1b305a938489d7fc7d032ccb0e99ff14043ea"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/na_bruxaria.snbt"
+hash = "1385273a713bea41b8cb1c5bce48761a47557a995b4809d1bfe9057b9ea0e6e4"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/na_cap1.snbt"
-hash = "cf0aed80ca33c5c160f8bf6b9eb54e28b9412d79c2f7c207d86c72ecbee45ec7"
+hash = "037eecad4084b70d45b8842ee174036f7d0d9b31a36c68569ec25a370f16e1f5"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/na_cap2.snbt"
-hash = "4029e61bdaec1a6750a4794872e7c216ff7152094bb1e291e40eb67f24d01310"
+hash = "a59d9cf9282f68df23594cbe552d9cf9fd5a748b36bf5b244c9cbb4aa1824d8d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/na_cap3.snbt"
-hash = "4b2571aec051da5b56e3a2f9cf189e17a89082bce1dfced0e74b87dc3f7b5207"
+hash = "af7624e54a914bd755bf6b7eee94e1c2cb0d448c2a384656bad68688aea8d5b9"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/na_cap4.snbt"
-hash = "f0373e84ceab56807aebc612d9bd116bcefc4140751d7b3ef66dcaee5b8c9b8c"
+hash = "ba97d9f7f7d7d26f1d13cbae7b903cf4083d6d3638ccdba1ae15bdd4394abb18"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/na_cap5.snbt"
-hash = "40f877088f258124e98eb3a3cb828101eadcffca77cf6bca48d7519497648087"
+hash = "5a46a8ddd777a12f6d082e710e40e578005ac4b9e54b519eb20886781eee6d86"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/na_cap6.snbt"
-hash = "ea07cdfae3be7c706e28bcfd18bda551e82b0c3953d1f4c1043d673c1b4d3d4c"
+hash = "1bc83d0d2c81329fa1b52a002160fc46bfef622ef9e1ad72218f7463a144eb25"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/na_cap7.snbt"
-hash = "4917b92b1c93126052a5e4e52711f1a1a5d6f33842a2d977ad91bd7d63a8d423"
+hash = "d0531295870ae94475a71bcee30125c79237dc30eb04c60a3ac971c1cb515d72"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/na_cap8.snbt"
-hash = "39b60a2d7c5670c23de4542761f367402537ada5e10a819797aae21774d136ca"
+hash = "5121ebc08b21816d7a9b79a0fd1a4b0b0641fa6692ad5eb616a21848b79eb9d5"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/na_cap9.snbt"
-hash = "5c3aebfc147ac70dac83b81b92a0552782078d240baec2038a32f143857883e4"
+hash = "a7d8e091348eba097a00c767e4f40afcf3c90d3776182c14f1106056dd64a13d"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/na_cozinha.snbt"
+hash = "bd2f1c490ebc2372fde1a06e5ac1395019c23c02e690287724921d2cfd51d0c6"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/na_galeria.snbt"
-hash = "949c0fcf0911499c27449d37bbe98a37e94e2cf951729b0d84cfa600934e095d"
+hash = "3b79bcdd45ee573cbd77407ad075bbbfe86673f91a45582562fa967f493145c2"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/na_oficina.snbt"
+hash = "4d5baa8babc9861f6ddae1d727c191e4edb8d86301987dc26b79661082b2a383"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/na_pescaria.snbt"
-hash = "1ac209ac5f5f9495829cf7e16c70dc1e986220adf49887f33712e6b38e59f5c8"
+hash = "2880b488761b6144f0a26123910fd42b0bfc4fb99f07fdb6c77f5c6051a73f4b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/natures_aura.snbt"
@@ -4890,7 +4902,7 @@ hash = "6bd501bab5da4a5e1e6fe453bccbc596312bd614fca062c742b9f9dc0ebf0ae2"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "06d18471f3deca8c64950e822bbd94af6bc2aface767c08e29fbdbff5f225b49"
+hash = "a20f472693981c4c348caaab2f91a0f1aec92c7b23eaf118de1bad20458949c2"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapter.snbt_merged"
@@ -6894,7 +6906,7 @@ hash = "0966302d481432352108bb2083b9f546c62014927e18939722d3b97751d00752"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br.snbt"
-hash = "f1cb67cfdcbf77a8e26f5b22309f420dfab0e381bd5d514fdfbd335b184f2e9e"
+hash = "75fac4e6a66eaa90437defe808673992c28fae1f9a79748845f378382202289b"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br/chapter.snbt_merged"
@@ -9002,7 +9014,7 @@ hash = "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
 
 [[files]]
 file = "config/incontrol/phases.json"
-hash = "30d978918886ee153f1ef17651103b3ccc109f5244b717fc4d90f1d236fe7be3"
+hash = "deedf20353023acb69de4ea9ed5103fab0a3e40c03371a0c9c5beed791aeda59"
 
 [[files]]
 file = "config/incontrol/placeevents.json"
@@ -9018,7 +9030,7 @@ hash = "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
 
 [[files]]
 file = "config/incontrol/spawner.json"
-hash = "e049906c0d5d1979c763686e14533c015828c450464bbb86087df8f4a46529e5"
+hash = "d9414395552def300d9bb49c6abec85768ccc32d57530c88f89b498b14766f4c"
 
 [[files]]
 file = "config/industrialforegoing/client-config.toml"
@@ -9102,7 +9114,7 @@ hash = "b4306cfc19619ad78fad885566aabd12e642956c1bd8a11b533b5f37cd451621"
 
 [[files]]
 file = "config/invmove/unrecognized.json"
-hash = "9c9b7341dbbd33bb73ce81698f4a25e6a90c1fe4303541b5c85da8d7dcdcd41b"
+hash = "d9a08440dc167cef0adbb866bb9634aeba3809d38c7a3e341e4ca4739de0a3f1"
 
 [[files]]
 file = "config/invmove/vanilla.json"
@@ -9118,7 +9130,7 @@ hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
 
 [[files]]
 file = "config/iris.properties"
-hash = "6a510d66e36118d61671134e2a967258a1e5d35df510f7e00020551e7612f0f1"
+hash = "fdeaec1e2fc03871fbf1c626b1e65df0b39e6f41d0b97ca9b9f8b6fc7fdc24e9"
 
 [[files]]
 file = "config/irisSearchSettings.toml"
@@ -9325,8 +9337,16 @@ file = "config/jei/world/local/New World (5)/lookupHistory.json"
 hash = "e0c9f445a149f89b45148356e9bd1db69e9776021852884ec1858f615d1ef283"
 
 [[files]]
+file = "config/jei/world/local/New World (6)/lookupHistory.json"
+hash = "4eaea45e8e413c25284bc98601756c573bfd1cc86d1e89e9aaf4c0641e15c2f2"
+
+[[files]]
 file = "config/jei/world/local/New World/lookupHistory.json"
 hash = "568a026e64583183e02df0cd0f3facbbc824a9d097dc4527b909420b28d49585"
+
+[[files]]
+file = "config/jei/world/local/Novo mundo/lookupHistory.json"
+hash = "bd1c98fce8099ecc03b71720dbc21cdb89f80c43cb92bbf3135e0ee820256828"
 
 [[files]]
 file = "config/jei_mekanism_multiblocks-client.toml"
@@ -10018,7 +10038,7 @@ hash = "eb884c5f76913c93dcdc0fe5d0ec96850d637d900d5242aedd6c6f5f3cc55971"
 
 [[files]]
 file = "config/packetfixer.properties"
-hash = "3e7986784b398b9f479b7852f53b899f82ba09a639042414ea2b3ac6a8ce3003"
+hash = "9d10a77fa7ff3bac9630d3bd94d273cb441b93b8d5b4131ef70b9add9802febd"
 
 [[files]]
 file = "config/packmenu.cfg"
@@ -10374,7 +10394,7 @@ hash = "06156f0195c53858ed12d6683a2e8afa30c52f364aa63f97dbebbf71a4dc2e9e"
 
 [[files]]
 file = "config/rsls.properties"
-hash = "a59720d23e92809d1634f6ae263682839a842858c47a2a4d2377590ac0d074f4"
+hash = "40097d106c94b598857857358f328639d3755f3583111dd328d39ca9f1550513"
 
 [[files]]
 file = "config/sable-client.toml"
@@ -10618,7 +10638,7 @@ hash = "97e42996df607f94e2b4a3d227e542882bde403fff5b46b8a7b6c553dd21c8cd"
 
 [[files]]
 file = "config/sound_physics_remastered/occlusion.properties"
-hash = "ebbac45fbb3ca01487b85ffee9601b213b71896e6606fb297bcb0f3ac9c30ffb"
+hash = "0ca6a2ce97192eede8f1f071b28328f68ce456e94f27a718015e1d24e10456b9"
 
 [[files]]
 file = "config/sound_physics_remastered/reflectivity.properties"
@@ -11106,7 +11126,7 @@ hash = "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
 
 [[files]]
 file = "config/voicechat/voicechat-client.properties"
-hash = "d4c1fff2366d13cdf6649e582dd3f6936eb49bec80e685dbc3556d541f81f5df"
+hash = "c402bfac8b1c17ea9cf087814ad4ee500aa544209d209260b3c91b7f311e9bd9"
 
 [[files]]
 file = "config/voicechat/voicechat-server.properties"
@@ -11223,6 +11243,10 @@ hash = "977cc0f9e5a322edb188c5878e445e999830558360865546a0b990240732d1e1"
 [[files]]
 file = "kubejs/assets/actuallyadditions/lang/ru_ru.json"
 hash = "8fbb587cb6d8363004d5ae89b4afe3032fe76048911b889cfb16fcf06e1cad2c"
+
+[[files]]
+file = "kubejs/assets/actuallyadditions/textures/entity/zombie_villager/profession/engineer.png"
+hash = "62e465ad5b1f00affcd8938c235b4c5cf77954d2745d0d010e82a05b13ed864f"
 
 [[files]]
 file = "kubejs/assets/ad_astra/lang/pt_br.json"
@@ -18545,6 +18569,66 @@ file = "kubejs/assets/minecolonies/lang/pt_br.json"
 hash = "0622d4a767e556c22dc298e87f703483b2871df264da259a80719e7f3d42dc46"
 
 [[files]]
+file = "kubejs/assets/minecraft/textures/entity_icon/blaze.png"
+hash = "af34272ea9e0ad27f592a2ed310fb52285d987ffa16b4e6728e3b6c7a26bd251"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/entity_icon/cow/cow.png"
+hash = "719031755061eea74de50d589402b496a52b720ba8a57b82fade66ef50e3aeee"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/entity_icon/creeper/creeper.png"
+hash = "4c3df496c0ec49f4d0728070319986b4a5a46c96e6c6cadf9474e25b0bebad5f"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/entity_icon/enderdragon/dragon.png"
+hash = "7911f4072050c710b66a5630936c20ee910c4015f485176f359fb0787c7f18bf"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/entity_icon/enderman/enderman.png"
+hash = "88262c9d6c29f8c38ef4fdf3e40fb2dcc2ec4a9e041266d72468cba6f8147095"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/entity_icon/guardian_elder.png"
+hash = "c0702980f35be2fa1ea223b10a7b93ea288a6d7e2472afa1859c31054e54fd65"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/entity_icon/illager/ravager.png"
+hash = "aeb3f847d3cb30ef67f2937f92b2b12a4b1d58803ca7534a1e29f8468a557dab"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/entity_icon/pig/pig.png"
+hash = "c1df2dba004283896362a1a44c318f13cafc7d995d7a1e8690c2725d34c9f17a"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/entity_icon/piglin/piglin_brute.png"
+hash = "e1067c7651ccd8fc5f119a1be298db9f2dd6e37e4a7f864a0dcbfe088d8d2c57"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/entity_icon/slime/slime.png"
+hash = "e16f9a7ae8e9a973c72dcf48ecfa0a46ef10e65c9232bb1bd261baa04f1b7033"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/entity_icon/squid.png"
+hash = "f039e46c944ceee1975b5e812a149ea304679833ea73287c36d371310256851d"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/entity_icon/wandering_trader.png"
+hash = "caf44e251cc33f76194d379b624da4f54752b5ac2238bd9d7bc528267e3c484f"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/entity_icon/warden/warden.png"
+hash = "949c860eabd9607d9b6dbfede622df8099029534a07814cc78852f4859598dfb"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/entity_icon/wither/wither.png"
+hash = "1d35ce94f181c34fe20c2337af8e1060d8ef7233025fb4ad8077182c62ba4f0c"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/entity_icon/zombie/zombie.png"
+hash = "7e9f208e461288c0cb976f613ee41658731de0d59926375943f6b8b71b70ea51"
+
+[[files]]
 file = "kubejs/assets/mining_gadgets/lang/pt_br.json"
 hash = "5e882c9613f5f7f2115bfbaf8bd12937a97e3bd2a4c9c25a0ebdeecc016575dc"
 
@@ -18971,6 +19055,270 @@ hash = "da5ef7e8169c77f491093b8ea9c7a9a4feead3c163d481423da3ad23833e1f13"
 [[files]]
 file = "kubejs/assets/nochatreports/lang/pt_br.json"
 hash = "a38916fa2761f4836bca01d2d9488efe392ac2d71f7ab03b3dd050e4ef722628"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/painel_na_bestiario_faixa.png"
+hash = "7ab47415a3d4c9d85a6f0d2ae8b65d052f0e3b70a3aa16141f2a33cfadd3ee96"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/painel_na_bruxaria_0.png"
+hash = "5c3de9e2163d80d40904c6928bf822fd14c63b0cc8dc9ea5cec16e5f844b653b"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/painel_na_bruxaria_1.png"
+hash = "2229d17808e56cf470b82420c1140de35aefe8de023428f5a2753e8a84086353"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/painel_na_bruxaria_2.png"
+hash = "1eb5e3e7174e23f6acf2c648eae2501c0030ed044fb0158277de521a3e756ac1"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/painel_na_cap1_faixa.png"
+hash = "aac502aec53d6cfcbbfe47db6fed84a826bc736fe49a31f088b104367b59fd92"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/painel_na_cap2_faixa.png"
+hash = "06b94f4c4639b2a3fb1c6f93e040364f026dafbcac813df99c89d6ba3dcf8c18"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/painel_na_cap3_faixa.png"
+hash = "40992705072b9e97c523b8ce2f4c0e3280dd45cb1b16267f55dda8af2ff24df8"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/painel_na_cap4_faixa.png"
+hash = "e052c2a2a6ce1d1e39915112c80989dcd6e9eeea3363099211541259d0738d2d"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/painel_na_cap5_0.png"
+hash = "ed30d3fe74e9f940798a145c945b1f804305f121e9bb7bafe6b66fe8489d63fc"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/painel_na_cap5_1.png"
+hash = "89f8c6251a242431bd9992857f33a686eb0f8dc2ce6cf16cc65cc5da34aefca0"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/painel_na_cap5_2.png"
+hash = "c59961e5ebf502fccb40d9a0250aea990957a8deaa44bb2b6056860ff575339e"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/painel_na_cap5_3.png"
+hash = "9d824958878c65f28e5368468630faaf832bf57b56e9048ff4925a660a6e3919"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/painel_na_cap5_4.png"
+hash = "40ad43d3c045d342fd61069c6e415e0524531c61591929c8c0518a4de270c2f2"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/painel_na_cap5_5.png"
+hash = "4f69850c141295e36121778bd8190471cbd170d5e200017682684a2f1cf749ce"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/painel_na_cap6_faixa.png"
+hash = "381fc1d41c148ae2ed7cf5ed0b3de81a36f2a88c9723318f5507e1f236b3fa0f"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/painel_na_cap7_faixa.png"
+hash = "4c97d284bc1360b60d996bb56b1b5969d6f36b14f36755403b769358fad838fc"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/painel_na_cap8_faixa.png"
+hash = "899c6307103152fcaba80c1f40f3936aff8b7064711bc025034ef880571a681b"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/painel_na_cap9_faixa.png"
+hash = "c1d52ed16d38f5ddb8abf83c136d655f9c9d466e8c272769d35e2a52a848791f"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/painel_na_cozinha_0.png"
+hash = "698c5e4e9b0bfd6de4ec9d89fe50519b1014229285ae0e58568d25df8aa4f950"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/painel_na_cozinha_1.png"
+hash = "b03e2b7dc5f4c4efcb90d0f46c9af4bb203833937f0490fb766fa73b64f596a4"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/painel_na_cozinha_2.png"
+hash = "bc27859c899d17424660a106085d0090bba9ad5c3885dd4bd45b5c9a51c9f304"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/painel_na_cozinha_3.png"
+hash = "57d1829db7e05ed208ed05135f27914f58b1439510f18acdf5dd0d37229da0c9"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/painel_na_cozinha_4.png"
+hash = "533a09988cd6e9747679a262c4ab8de6a0c19768a7bb0a7ad1e41404b770cb69"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/painel_na_cozinha_5.png"
+hash = "9257deca42c46f2c8453297143a6feebca40329f0ae49712f0b503b855f6c1fe"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/painel_na_galeria_faixa.png"
+hash = "c7d3694537e527549289cb047e00d906122a6cc6efe2b14f225a8c01b7186a5b"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/painel_na_oficina_0.png"
+hash = "bc65e43ba0833b2e0e730ae366eb2a699818da60b72eaa05a16e5c7c69bdd34e"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/painel_na_oficina_1.png"
+hash = "565a307cac44e491fa947165a05485990066e8fde3570f5c5d12e471fda74f16"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/painel_na_oficina_2.png"
+hash = "579f52eac04e529c1ff95d72e9a30181a09f6ad72d641094c6d14add47a49035"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/painel_na_oficina_3.png"
+hash = "52e34e75b84b5094684d70acf091f24af094683162f0fd51d9025a1a202a31a6"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/painel_na_oficina_4.png"
+hash = "94e0e5ec5b6e268f4b5f8b24379e6327254bbcebf990e5e1b462c11ba16494c8"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/painel_na_pescaria_faixa.png"
+hash = "ca0b021d4cbf7cfce4f3653cbe76a1f5832531f655e2f29b2a0b212892b8d57c"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/rotulo_na_bruxaria_0.png"
+hash = "9ef855c88cf40d0c77561683214351cc6b0c286290ce789b016bfd9d034cb7ef"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/rotulo_na_bruxaria_1.png"
+hash = "16b4383c12a3db22e57b4490386b9f5611b5af061fcd450cbf89fef6de942f33"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/rotulo_na_bruxaria_2.png"
+hash = "e7b567d5b7cde963914a6e17b89c2c8d207803faec3d17ff0937eebef996812e"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/rotulo_na_cap5_0.png"
+hash = "cb244f879c283d174db830aeb2b2fdac164ec57a51254cb45a9d786cb1397f92"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/rotulo_na_cap5_1.png"
+hash = "ba25c4ffc3dd596d9c0c62d783828d6c3b1e64c5c082bfd5b71c2ddd59f6992c"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/rotulo_na_cap5_2.png"
+hash = "c554726d9e1c0ede44b2f18acd6520b00b3689e68023ad78e59f8f9cc8006640"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/rotulo_na_cap5_3.png"
+hash = "7ee57965a081e256bdcddbec4f0a7fa520d988a222f0cbb9db588efa29772226"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/rotulo_na_cap5_4.png"
+hash = "a9ad116553135e01bfac0f3947a974ccd19b2be45ef9fece333c864222b39dc1"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/rotulo_na_cap5_5.png"
+hash = "37086708ad491b2b3113e02872232eea057681255ea5a45d42ad20c2be472364"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/rotulo_na_cozinha_0.png"
+hash = "267b4bf668e1d11dcd7a01efc112e542a6c33d2bd0877bbab8b978ab7e9a197c"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/rotulo_na_cozinha_1.png"
+hash = "a467f1d102d3a42b864245cfd6267950552f99dfcd53a787ca080410daf24d9d"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/rotulo_na_cozinha_2.png"
+hash = "fd4a4bf9695c7638a31e10204c06baa450a3248b2d486d4fcde1548a1ba10ee6"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/rotulo_na_cozinha_3.png"
+hash = "d01c65c695c04771c153ec57e3e5f160978585919db7769c42b03aaf8b219b72"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/rotulo_na_cozinha_4.png"
+hash = "7c00cc8852d2a0bc0c37cc855f69a80d06b7018471fef812ae33d69eb26572b4"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/rotulo_na_cozinha_5.png"
+hash = "f5e9744fac3ec170aea8c5729103f174ee5cd5a1c2b443e548e6c66fd9917936"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/rotulo_na_oficina_0.png"
+hash = "7d57b40344c2b401922fb7e15471f79c37c56dda8defdc85e6dd7921e5ddfe63"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/rotulo_na_oficina_1.png"
+hash = "0658beceb69d283ba78ac66d7a53df00a3999454836c47256abe7bd7c571dee0"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/rotulo_na_oficina_2.png"
+hash = "4d7511b896adaa3b5a5c926837db3d7532bb4a23acb9d26d52a3412b4bd99152"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/rotulo_na_oficina_3.png"
+hash = "54ceb98f4316948373a7d1cbf164822dd770272c64ff86283d09807709e3672b"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/rotulo_na_oficina_4.png"
+hash = "3ae2c98c2480e8d679d5a859f8f18de18b4ba2d9c34f2f3d751d364fb042e612"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/titulo_na_bestiario.png"
+hash = "105478e76cfcc2a1a8ab0904937c5034b2cb3a55668d85221c635a80b387cc84"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/titulo_na_bruxaria.png"
+hash = "b91c5ee4331fa86a31479ae40538edc15298a17f1e2248c7e106e74ec7811d2e"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/titulo_na_cap1.png"
+hash = "a5b95703f71c25c443df8ddd0f49a845b6fcbd3c595130e11c109592c02ac3ea"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/titulo_na_cap2.png"
+hash = "83460dae984f15fb92932d03089a2bc6f543fc22d876513c3261d0b1b8a0357f"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/titulo_na_cap3.png"
+hash = "6b919d152cc3d1ff4853528848228d032d1c18b33f086f654f82b278a445f9b3"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/titulo_na_cap4.png"
+hash = "5e0b026535f0fe4d8048d3e79afc241dcacb788cff26162632f42554c6792ae6"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/titulo_na_cap5.png"
+hash = "764d364a3437cc7ecc7dd3819f838024dc6ba203cbc35e657015432508294345"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/titulo_na_cap6.png"
+hash = "ca3fd6ae9bbee78290c785238a0a3724200aa68a6b34061977dd8761f37e0b6e"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/titulo_na_cap7.png"
+hash = "65134266240c630a9504e13fc6dab0741e1d1418209304260695f737bcb5eb2f"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/titulo_na_cap8.png"
+hash = "c20b8abbf775b6a5cc6756fc3c7d7d3ae0dc09a4fbae1d3cecc20a0569607c77"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/titulo_na_cap9.png"
+hash = "787651eb946a62164a5906e30e030ad936b99e98edf789788de4a7b81418989d"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/titulo_na_cozinha.png"
+hash = "64f05f2acb57c15d1e10765fec227c8a3f8514cb93509b846179d4e328f82160"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/titulo_na_galeria.png"
+hash = "2b5d1b5c06911be4d9517d63f52bdf3a8ad63b22acbd46a64bd4191b2300ae4a"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/titulo_na_oficina.png"
+hash = "09ef2af298f0174f29f0c41527f61194d7c2d91c460292ea077097afbe0fbadb"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/titulo_na_pescaria.png"
+hash = "7b850c093cbc594f7dc4c0f6deed855aa6608628afcb707fc620446585f94620"
 
 [[files]]
 file = "kubejs/assets/not_enough_glyphs/lang/pt_br.json"
@@ -21166,7 +21514,7 @@ hash = "f9584b9a7ecdc9c084c100cfafbf582f084a1947be4d2b97e9f1bb01074584ad"
 
 [[files]]
 file = "kubejs/server_scripts/epicfight_ajustes.js"
-hash = "1296bb6fdefefc089fa5314f5cc53928f376640d6b3a628cbd19136d5014a7bb"
+hash = "0c1112a07347c942734ed3872d7ecf0b11b64566b11e7e6a05a311312e033ab2"
 
 [[files]]
 file = "kubejs/server_scripts/fix_alexscaves_lithostitched.js"
@@ -21182,7 +21530,7 @@ hash = "35452a325742f39434091e5f1a903adcba3c4eb372a680f480aa4dc6f62255cf"
 
 [[files]]
 file = "kubejs/server_scripts/fix_vampiro_skin_apoiador.js"
-hash = "0bded507f82751929dc841061582bef7930d805d721a14ed8330d8a7450ba44d"
+hash = "74416c8ce6102a76927c6067926493acdabb4763f0f473d9d929d47f2779ab67"
 
 [[files]]
 file = "kubejs/server_scripts/modpack/atm_alloy_tools.js"
@@ -21903,6 +22251,10 @@ hash = "e71acb2ccbd918ed4715708cd4f51b056c9f0bca12af474c82a3ed0044cb9480"
 [[files]]
 file = "kubejs/startup_scripts/remains_drops_na_hora.js"
 hash = "31ba25040b5e0509b3d2402205751af11d51aff0940c04ad03579eddc53ce18b"
+
+[[files]]
+file = "kubejs/startup_scripts/spawn_perto_do_jogador.js"
+hash = "f32d9cfe4959e56459c66de7f349b65db32ea489e24fc00b98041bdaa19d4d55"
 
 [[files]]
 file = "kubejs/startup_scripts/update_checker.js"
@@ -24242,6 +24594,11 @@ hash = "6526d0de1fe5acd6a4fa0135b8b7bcd7fc09bd481f85e7f8221db633ff58e676"
 metafile = true
 
 [[files]]
+file = "mods/moremobvariants-V1.0.0.pw.toml"
+hash = "fb345e9d756b20c81b223208c376f727f2b0d59673ce3b21405c221bd433c1c0"
+metafile = true
+
+[[files]]
 file = "mods/moreoverlays-1.24.2-mc1.21.1-neoforge.pw.toml"
 hash = "3314084ba0ae014f16ed3b99ec6136502c2af97be2c985216059d8c0a363ac4c"
 metafile = true
@@ -25063,7 +25420,7 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "8d87112f5e49b7ae8251934c0ecdd2e858e544c4a769586b9e69e199812a6554"
+hash = "876b9eacf708a0579d30b2e4304718f28bad5a0a03ee32f6fc665380f09abb20"
 preserve = true
 
 [[files]]

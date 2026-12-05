@@ -16,8 +16,28 @@
 			y: -0.75d
 		}
 		{
-			height: 2d
+			height: 2.59d
 			id: "180079D9A99FECF7"
+			image: "nossa:textures/questpics/painel_na_cap9_faixa.png"
+			order: -2
+			rotation: 0.0d
+			width: 54.14d
+			x: 0.0d
+			y: -0.75d
+		}
+		{
+			height: 3.67d
+			id: "4944EBF90291BCE4"
+			image: "nossa:textures/questpics/titulo_na_cap9.png"
+			order: 1
+			rotation: 0.0d
+			width: 13.12d
+			x: 0.75d
+			y: -6.54d
+		}
+		{
+			height: 2d
+			id: "1B3C18355AB94A6D"
 			image: "minecraft:textures/item/spyglass.png"
 			rotation: 0.0d
 			width: 2d
@@ -26,7 +46,7 @@
 		}
 		{
 			height: 3d
-			id: "4944EBF90291BCE4"
+			id: "77C8FCF7772F3DFE"
 			image: "minecraft:textures/item/firework_rocket.png"
 			rotation: 0.0d
 			width: 3d
@@ -34,7 +54,7 @@
 			y: -0.75d
 		}
 	]
-	order_index: 11
+	order_index: 14
 	quest_links: [ ]
 	quests: [
 		{
@@ -56,9 +76,8 @@
 			size: 1.5d
 			tasks: [{
 				id: "5ECCE40973A7C6AE"
-				advancement: "ad_astra:ad_astra"
-				criterion: ""
-				type: "advancement"
+				item: { count: 1, id: "ad_astra:coal_generator" }
+				type: "item"
 			}]
 			x: -21.71d
 			y: -0.75d
@@ -108,9 +127,8 @@
 			size: 1.25d
 			tasks: [{
 				id: "12085ED748C1BE27"
-				advancement: "ad_astra:under_pressure"
-				criterion: ""
-				type: "advancement"
+				item: { count: 1, id: "ad_astra:compressor" }
+				type: "item"
 			}]
 			x: -15.71d
 			y: -0.75d
@@ -132,9 +150,8 @@
 			]
 			tasks: [{
 				id: "38FF977C8A52034B"
-				advancement: "ad_astra:solar_panel"
-				criterion: ""
-				type: "advancement"
+				item: { count: 1, id: "ad_astra:solar_panel" }
+				type: "item"
 			}]
 			x: -17.21d
 			y: 1.0d
@@ -248,6 +265,7 @@
 				id: "79C5F0C337062511"
 				advancement: "ad_astra:astronaut"
 				criterion: ""
+				icon: { id: "ad_astra:space_helmet" }
 				type: "advancement"
 			}]
 			x: -15.71d
@@ -300,9 +318,8 @@
 			]
 			tasks: [{
 				id: "2893FF82481FD07F"
-				advancement: "ad_astra:tier_1_rocket"
-				criterion: ""
-				type: "advancement"
+				item: { count: 1, id: "ad_astra:tier_1_rocket" }
+				type: "item"
 			}]
 			x: -11.51d
 			y: 1.0d
@@ -354,9 +371,8 @@
 			]
 			tasks: [{
 				id: "36536D6B4A4B9B4B"
-				advancement: "ad_astra:moon_cheese"
-				criterion: ""
-				type: "advancement"
+				item: { count: 1, id: "ad_astra:cheese" }
+				type: "item"
 			}]
 			x: -7.01d
 			y: 1.0d
@@ -412,9 +428,8 @@
 			]
 			tasks: [{
 				id: "6EF62749C22189A9"
-				advancement: "ad_astra:oxygen_distributor"
-				criterion: ""
-				type: "advancement"
+				item: { count: 1, id: "ad_astra:oxygen_distributor" }
+				type: "item"
 			}]
 			x: -4.01d
 			y: 2.5d
@@ -441,9 +456,8 @@
 			]
 			tasks: [{
 				id: "6DC6779A4BC2AFB2"
-				advancement: "ad_astra:rover"
-				criterion: ""
-				type: "advancement"
+				item: { count: 1, id: "ad_astra:tier_1_rover" }
+				type: "item"
 			}]
 			x: -7.01d
 			y: 4.0d
@@ -468,9 +482,8 @@
 			size: 0.9d
 			tasks: [{
 				id: "61B5F8F2B40A13CC"
-				advancement: "ad_astra:ti_69"
-				criterion: ""
-				type: "advancement"
+				item: { count: 1, id: "ad_astra:ti_69" }
+				type: "item"
 			}]
 			x: -5.51d
 			y: 1.0d
@@ -497,6 +510,7 @@
 				id: "4B529A725839883A"
 				advancement: "ad_astra:zip_gun"
 				criterion: ""
+				icon: { id: "ad_astra:zip_gun" }
 				type: "advancement"
 			}]
 			x: -4.01d
@@ -526,9 +540,8 @@
 			size: 1.25d
 			tasks: [{
 				id: "42D03B2ED3E79AF5"
-				advancement: "ad_astra:tier_2_rocket"
-				criterion: ""
-				type: "advancement"
+				item: { count: 1, id: "ad_astra:tier_2_rocket" }
+				type: "item"
 			}]
 			x: -2.06d
 			y: -0.75d
@@ -559,6 +572,7 @@
 				id: "6ED1DE2D760D72DE"
 				advancement: "ad_astra:mars"
 				criterion: ""
+				icon: { id: "ad_astra:mars_globe" }
 				type: "advancement"
 			}]
 			x: 1.39d
@@ -641,9 +655,8 @@
 			]
 			tasks: [{
 				id: "5E18A6EE1E5B4D7E"
-				advancement: "ad_astra:gravity_normalizer"
-				criterion: ""
-				type: "advancement"
+				item: { count: 1, id: "ad_astra:gravity_normalizer" }
+				type: "item"
 			}]
 			x: 2.89d
 			y: 2.5d
@@ -672,9 +685,8 @@
 			size: 1.25d
 			tasks: [{
 				id: "585EC4A845811165"
-				advancement: "ad_astra:tier_3_rocket"
-				criterion: ""
-				type: "advancement"
+				item: { count: 1, id: "ad_astra:tier_3_rocket" }
+				type: "item"
 			}]
 			x: 6.6d
 			y: -0.75d
@@ -705,6 +717,7 @@
 				id: "73A6AF12C094D66E"
 				advancement: "ad_astra:rocket_man"
 				criterion: ""
+				icon: { id: "ad_astra:jet_suit_helmet" }
 				type: "advancement"
 			}]
 			x: 5.59d
@@ -736,6 +749,7 @@
 				id: "1CA19BB193207B52"
 				advancement: "ad_astra:venus"
 				criterion: ""
+				icon: { id: "ad_astra:venus_globe" }
 				type: "advancement"
 			}]
 			x: 12.56d
@@ -767,6 +781,7 @@
 				id: "11D5A6332AE19CEA"
 				advancement: "ad_astra:mercury"
 				criterion: ""
+				icon: { id: "ad_astra:mercury_globe" }
 				type: "advancement"
 			}]
 			x: 6.6d
@@ -826,9 +841,8 @@
 			size: 1.25d
 			tasks: [{
 				id: "3739BF4EF78384A0"
-				advancement: "ad_astra:tier_4_rocket"
-				criterion: ""
-				type: "advancement"
+				item: { count: 1, id: "ad_astra:tier_4_rocket" }
+				type: "item"
 			}]
 			x: 17.51d
 			y: -0.75d
@@ -898,9 +912,8 @@
 			size: 0.9d
 			tasks: [{
 				id: "12E4F2F904D69FBE"
-				advancement: "ad_astra:cryo_fuel"
-				criterion: ""
-				type: "advancement"
+				item: { count: 1, id: "ad_astra:cryo_fuel_bucket" }
+				type: "item"
 			}]
 			x: 17.51d
 			y: 1.0d
@@ -925,9 +938,8 @@
 			size: 0.9d
 			tasks: [{
 				id: "54ED6C282D631914"
-				advancement: "ad_astra:carbon_footprint"
-				criterion: ""
-				type: "advancement"
+				item: { count: 1, id: "ad_astra:coal_generator" }
+				type: "item"
 			}]
 			x: -21.71d
 			y: -2.5d
@@ -952,9 +964,8 @@
 			size: 0.9d
 			tasks: [{
 				id: "1F7B8A3E0F98024A"
-				advancement: "ad_astra:smart_blasting"
-				criterion: ""
-				type: "advancement"
+				item: { count: 1, id: "ad_astra:etrionic_blast_furnace" }
+				type: "item"
 			}]
 			x: -15.71d
 			y: 1.0d
@@ -981,6 +992,7 @@
 				id: "483DE3A1FCB7586C"
 				advancement: "ad_astra:ocean_cleanup"
 				criterion: ""
+				icon: { id: "ad_astra:oil_bucket" }
 				type: "advancement"
 			}]
 			x: -21.71d
@@ -1006,9 +1018,8 @@
 			size: 0.9d
 			tasks: [{
 				id: "3A55B70F6692ADF6"
-				advancement: "ad_astra:dj"
-				criterion: ""
-				type: "advancement"
+				item: { count: 1, id: "ad_astra:radio" }
+				type: "item"
 			}]
 			x: -15.71d
 			y: -4.0d
@@ -1233,9 +1244,8 @@
 			size: 0.9d
 			tasks: [{
 				id: "683EF87FF9BFEE04"
-				advancement: "ad_astra:energizer"
-				criterion: ""
-				type: "advancement"
+				item: { count: 1, id: "ad_astra:energizer" }
+				type: "item"
 			}]
 			x: -0.11d
 			y: 2.5d
@@ -1264,6 +1274,7 @@
 				id: "1EA84895F40D3E14"
 				advancement: "ad_astra:doom_slayer"
 				criterion: ""
+				icon: { id: "ad_astra:netherite_space_helmet" }
 				type: "advancement"
 			}]
 			x: -0.11d
@@ -1289,9 +1300,8 @@
 			size: 0.9d
 			tasks: [{
 				id: "131612B254965292"
-				advancement: "ad_astra:cryo_freezer"
-				criterion: ""
-				type: "advancement"
+				item: { count: 1, id: "ad_astra:cryo_freezer" }
+				type: "item"
 			}]
 			x: 7.61d
 			y: 1.0d

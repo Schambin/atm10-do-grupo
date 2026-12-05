@@ -12,29 +12,49 @@
 			image: "atm:textures/questpics/helper_arrow.png"
 			rotation: 0.0d
 			width: 1.2d
-			x: -9.48d
+			x: -9.59d
 			y: -0.75d
 		}
 		{
-			height: 2d
+			height: 2.59d
 			id: "129BA7BCA04F296A"
+			image: "nossa:textures/questpics/painel_na_cap8_faixa.png"
+			order: -2
+			rotation: 0.0d
+			width: 21.62d
+			x: 0.0d
+			y: -0.75d
+		}
+		{
+			height: 3.07d
+			id: "1B1918D229CD0FDE"
+			image: "nossa:textures/questpics/titulo_na_cap8.png"
+			order: 1
+			rotation: 0.0d
+			width: 11.62d
+			x: -1.26d
+			y: -6.24d
+		}
+		{
+			height: 2d
+			id: "21521D38DE59B6C0"
 			image: "minecraft:textures/item/ender_eye.png"
 			rotation: 0.0d
 			width: 2d
-			x: -12.29d
+			x: -12.41d
 			y: -0.75d
 		}
 		{
 			height: 5d
-			id: "1B1918D229CD0FDE"
+			id: "12ED747054581A4E"
 			image: "atm:textures/questpics/enderdragon.png"
 			rotation: 0.0d
 			width: 5d
-			x: 11.88d
+			x: 11.99d
 			y: -0.75d
 		}
 	]
-	order_index: 10
+	order_index: 13
 	quest_links: [ ]
 	quests: [
 		{
@@ -58,9 +78,10 @@
 				id: "353329A6314BC6A8"
 				advancement: "endrem:main/root"
 				criterion: ""
+				icon: { id: "endrem:ancient_portal_frame" }
 				type: "advancement"
 			}]
-			x: -7.78d
+			x: -7.89d
 			y: -0.75d
 		}
 		{
@@ -97,12 +118,41 @@
 			size: 2.0d
 			tasks: [{
 				id: "4B18C4AD250CB259"
-				advancement: "minecraft:end/elytra"
-				criterion: ""
-				type: "advancement"
+				item: { count: 1, id: "minecraft:elytra" }
+				type: "item"
 			}]
-			x: 7.78d
+			x: 7.89d
 			y: -0.75d
+		}
+		{
+			dependencies: ["7E6D04DD8E12596B", "74F966915BF192E7"]
+			id: "31651A43375E0CA5"
+			rewards: [
+				{
+					id: "29A76233B6C6E34E"
+					type: "xp"
+					xp: 1000
+				}
+				{
+					id: "1DB3A321F9E67EA6"
+					table_id: 3298269829509841765L
+					type: "random"
+				}
+				{
+					id: "195F7FEDC5B53316"
+					table_id: 3298269829509841765L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.15d
+			tasks: [{
+				id: "6DE5E21D28734449"
+				item: { count: 1, id: "bhc:blue_heart_canister" }
+				type: "item"
+			}]
+			x: 4.74d
+			y: 1.0d
 		}
 		{
 			dependencies: ["29A04C06405D854F", "1473BCED592C0854", "333158F254924660"]
@@ -131,9 +181,10 @@
 				id: "2C7F42CB58346496"
 				advancement: "alexsmobs:alexsmobs/void_worm_kill"
 				criterion: ""
+				icon: { id: "alexsmobs:void_worm_beak" }
 				type: "advancement"
 			}]
-			x: 2.16d
+			x: 2.04d
 			y: 1.0d
 		}
 		{
@@ -160,9 +211,10 @@
 				id: "691A16907296D25B"
 				advancement: "alexsmobs:alexsmobs/tame_cosmaw"
 				criterion: ""
+				icon: { id: "alexsmobs:tab_icon" }
 				type: "advancement"
 			}]
-			x: -0.84d
+			x: -0.96d
 			y: 1.0d
 		}
 		{
@@ -192,9 +244,10 @@
 				id: "3D2E2847542B9698"
 				advancement: "alexsmobs:alexsmobs/void_worm_summon"
 				criterion: ""
+				icon: { id: "alexsmobs:tab_icon" }
 				type: "advancement"
 			}]
-			x: 0.66d
+			x: 0.54d
 			y: 1.0d
 		}
 		{
@@ -226,7 +279,7 @@
 				to_observe: "livingthings:baby_ender_dragon"
 				type: "observation"
 			}]
-			x: -1.37d
+			x: -1.48d
 			y: -2.5d
 		}
 		{
@@ -255,9 +308,10 @@
 				id: "429DE5DB4638D2D0"
 				advancement: "tide:fish_in_void"
 				criterion: ""
+				icon: { id: "tide:void_hook" }
 				type: "advancement"
 			}]
-			x: 0.66d
+			x: 0.54d
 			y: -2.5d
 		}
 		{
@@ -286,9 +340,10 @@
 				id: "473DCBC3C58DA7E0"
 				advancement: "tide:all_fishing_rods"
 				criterion: ""
+				icon: { id: "tide:crystal_fishing_rod" }
 				type: "advancement"
 			}]
-			x: 2.68d
+			x: 2.57d
 			y: -2.5d
 		}
 		{
@@ -313,11 +368,10 @@
 			]
 			tasks: [{
 				id: "75C1449F3B0B284C"
-				advancement: "endrem:main/old_eye"
-				criterion: ""
-				type: "advancement"
+				item: { count: 1, id: "endrem:old_eye" }
+				type: "item"
 			}]
-			x: -10.29d
+			x: -10.41d
 			y: 1.0d
 		}
 		{
@@ -342,11 +396,10 @@
 			]
 			tasks: [{
 				id: "4529E1C1B81A6A8E"
-				advancement: "endrem:main/rogue_eye"
-				criterion: ""
-				type: "advancement"
+				item: { count: 1, id: "endrem:rogue_eye" }
+				type: "item"
 			}]
-			x: -8.79d
+			x: -8.91d
 			y: 1.0d
 		}
 		{
@@ -371,11 +424,10 @@
 			]
 			tasks: [{
 				id: "1D9B7532177DC824"
-				advancement: "endrem:main/lost_eye"
-				criterion: ""
-				type: "advancement"
+				item: { count: 1, id: "endrem:lost_eye" }
+				type: "item"
 			}]
-			x: -7.29d
+			x: -7.41d
 			y: 1.0d
 		}
 		{
@@ -401,11 +453,10 @@
 			shape: "pentagon"
 			tasks: [{
 				id: "5F0D0E6CCFC961E7"
-				advancement: "endrem:main/black_eye"
-				criterion: ""
-				type: "advancement"
+				item: { count: 1, id: "endrem:black_eye" }
+				type: "item"
 			}]
-			x: -9.81d
+			x: -9.92d
 			y: -2.5d
 		}
 		{
@@ -430,11 +481,10 @@
 			]
 			tasks: [{
 				id: "5430A1EF9C36DB42"
-				advancement: "endrem:main/cold_eye"
-				criterion: ""
-				type: "advancement"
+				item: { count: 1, id: "endrem:cold_eye" }
+				type: "item"
 			}]
-			x: -10.29d
+			x: -10.41d
 			y: 2.5d
 		}
 		{
@@ -460,11 +510,10 @@
 			shape: "pentagon"
 			tasks: [{
 				id: "20BDD0C9392D7250"
-				advancement: "endrem:main/corrupted_eye"
-				criterion: ""
-				type: "advancement"
+				item: { count: 1, id: "endrem:corrupted_eye" }
+				type: "item"
 			}]
-			x: -5.27d
+			x: -5.38d
 			y: 1.0d
 		}
 		{
@@ -489,11 +538,10 @@
 			]
 			tasks: [{
 				id: "2A7AB042DDC9BB15"
-				advancement: "endrem:main/witch_eye"
-				criterion: ""
-				type: "advancement"
+				item: { count: 1, id: "endrem:witch_eye" }
+				type: "item"
 			}]
-			x: -8.79d
+			x: -8.91d
 			y: 2.5d
 		}
 		{
@@ -518,11 +566,10 @@
 			]
 			tasks: [{
 				id: "15F82691F3F0AD45"
-				advancement: "endrem:main/undead_eye"
-				criterion: ""
-				type: "advancement"
+				item: { count: 1, id: "endrem:undead_eye" }
+				type: "item"
 			}]
-			x: -7.29d
+			x: -7.41d
 			y: 2.5d
 		}
 		{
@@ -547,11 +594,10 @@
 			]
 			tasks: [{
 				id: "1244B94B4935270E"
-				advancement: "endrem:main/evil_eye"
-				criterion: ""
-				type: "advancement"
+				item: { count: 1, id: "endrem:evil_eye" }
+				type: "item"
 			}]
-			x: -10.29d
+			x: -10.41d
 			y: 4.0d
 		}
 		{
@@ -576,11 +622,10 @@
 			]
 			tasks: [{
 				id: "42E090ED186845DF"
-				advancement: "endrem:main/cryptic_eye"
-				criterion: ""
-				type: "advancement"
+				item: { count: 1, id: "endrem:cryptic_eye" }
+				type: "item"
 			}]
-			x: -8.79d
+			x: -8.91d
 			y: 4.0d
 		}
 		{
@@ -605,11 +650,10 @@
 			]
 			tasks: [{
 				id: "3DDA088C0C1327BF"
-				advancement: "endrem:main/exotic_eye"
-				criterion: ""
-				type: "advancement"
+				item: { count: 1, id: "endrem:exotic_eye" }
+				type: "item"
 			}]
-			x: -7.29d
+			x: -7.41d
 			y: 4.0d
 		}
 		{
@@ -637,11 +681,10 @@
 			size: 1.15d
 			tasks: [{
 				id: "1A683BF1C18E12FA"
-				advancement: "endrem:main/guardian_eye"
-				criterion: ""
-				type: "advancement"
+				item: { count: 1, id: "endrem:guardian_eye" }
+				type: "item"
 			}]
-			x: -9.81d
+			x: -9.92d
 			y: -4.0d
 		}
 		{
@@ -666,11 +709,10 @@
 			]
 			tasks: [{
 				id: "1F82B08CB68AE683"
-				advancement: "endrem:main/magical_eye"
-				criterion: ""
-				type: "advancement"
+				item: { count: 1, id: "endrem:magical_eye" }
+				type: "item"
 			}]
-			x: -5.27d
+			x: -5.38d
 			y: 2.5d
 		}
 		{
@@ -696,11 +738,10 @@
 			shape: "pentagon"
 			tasks: [{
 				id: "14CCA68DB0B58DD2"
-				advancement: "endrem:main/nether_eye"
-				criterion: ""
-				type: "advancement"
+				item: { count: 1, id: "endrem:nether_eye" }
+				type: "item"
 			}]
-			x: -6.77d
+			x: -6.88d
 			y: -2.5d
 		}
 		{
@@ -725,11 +766,10 @@
 			]
 			tasks: [{
 				id: "3F3C6D85A9D272EE"
-				advancement: "endrem:main/cursed_eye"
-				criterion: ""
-				type: "advancement"
+				item: { count: 1, id: "endrem:cursed_eye" }
+				type: "item"
 			}]
-			x: -7.78d
+			x: -7.89d
 			y: -4.0d
 		}
 		{
@@ -756,11 +796,10 @@
 			size: 1.15d
 			tasks: [{
 				id: "1C284662BF28B581"
-				advancement: "endrem:main/wither_eye"
-				criterion: ""
-				type: "advancement"
+				item: { count: 1, id: "endrem:wither_eye" }
+				type: "item"
 			}]
-			x: -5.76d
+			x: -5.87d
 			y: -4.0d
 		}
 		{
@@ -790,7 +829,7 @@
 				structure: "minecraft:stronghold"
 				type: "structure"
 			}]
-			x: -3.32d
+			x: -3.43d
 			y: -0.75d
 		}
 		{
@@ -820,7 +859,7 @@
 				dimension: "minecraft:the_end"
 				type: "dimension"
 			}]
-			x: 0.66d
+			x: 0.54d
 			y: -0.75d
 		}
 		{
@@ -859,9 +898,10 @@
 				id: "74A495A73B303808"
 				advancement: "minecraft:end/kill_dragon"
 				criterion: ""
+				icon: { id: "minecraft:dragon_head" }
 				type: "advancement"
 			}]
-			x: 4.63d
+			x: 4.74d
 			y: -0.75d
 		}
 	]

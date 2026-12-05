@@ -1,0 +1,1435 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "na_bruxaria"
+	group: "6FF33BA7F41B8566"
+	icon: { id: "hexerei:mixing_cauldron" }
+	id: "1065671B8F1C5AA5"
+	images: [
+		{
+			height: 0.82d
+			id: "7782DEF6CC8EBEDF"
+			image: "atm:textures/questpics/helper_arrow.png"
+			rotation: 0.0d
+			width: 1.2d
+			x: -5.7d
+			y: 0.0d
+		}
+		{
+			height: 10.0d
+			id: "581F309F83FCEA43"
+			image: "nossa:textures/questpics/painel_na_bruxaria_0.png"
+			order: -2
+			rotation: 0.0d
+			width: 19.11d
+			x: 9.62d
+			y: -11.35d
+		}
+		{
+			height: 1.0d
+			id: "3FBE65120C536CB3"
+			image: "malum:textures/item/spirit_shard.png"
+			order: 1
+			rotation: 0.0d
+			width: 1.0d
+			x: 2.52d
+			y: -14.75d
+		}
+		{
+			height: 1.12d
+			id: "5E23B6363233A5F3"
+			image: "nossa:textures/questpics/rotulo_na_bruxaria_0.png"
+			order: 1
+			rotation: 0.0d
+			width: 9.07d
+			x: 7.25d
+			y: -14.75d
+		}
+		{
+			alpha: 55
+			height: 2.6d
+			id: "797D3D16B9DC5AC1"
+			image: "malum:textures/item/spirit_shard.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.6d
+			x: 13.4d
+			y: -8.95d
+		}
+		{
+			height: 11.76d
+			id: "193275F93A461A4F"
+			image: "nossa:textures/questpics/painel_na_bruxaria_1.png"
+			order: -2
+			rotation: 0.0d
+			width: 16.89d
+			x: 8.68d
+			y: -1.0d
+		}
+		{
+			height: 1.0d
+			id: "6C10F0E686A413DA"
+			image: "hexerei:textures/item/crow_flute.png"
+			order: 1
+			rotation: 0.0d
+			width: 1.0d
+			x: 2.52d
+			y: -5.15d
+		}
+		{
+			height: 0.82d
+			id: "6E99C02936273CE9"
+			image: "nossa:textures/questpics/rotulo_na_bruxaria_1.png"
+			order: 1
+			rotation: 0.0d
+			width: 13.95d
+			x: 9.33d
+			y: -5.15d
+		}
+		{
+			alpha: 55
+			height: 2.6d
+			id: "518C08AA3CC0509B"
+			image: "hexerei:textures/item/crow_flute.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.6d
+			x: 11.4d
+			y: -2.85d
+		}
+		{
+			height: 11.76d
+			id: "461219C6D9467557"
+			image: "nossa:textures/questpics/painel_na_bruxaria_2.png"
+			order: -2
+			rotation: 0.0d
+			width: 19.04d
+			x: 9.59d
+			y: 10.1d
+		}
+		{
+			height: 1.0d
+			id: "59617FF747B38BCB"
+			image: "enchanted:textures/item/arthana.png"
+			order: 1
+			rotation: 0.0d
+			width: 1.0d
+			x: 2.52d
+			y: 5.95d
+		}
+		{
+			height: 1.12d
+			id: "3C2171A77600FDB6"
+			image: "nossa:textures/questpics/rotulo_na_bruxaria_2.png"
+			order: 1
+			rotation: 0.0d
+			width: 12.38d
+			x: 8.66d
+			y: 5.95d
+		}
+		{
+			alpha: 55
+			height: 2.6d
+			id: "7C3AA94591D4D22E"
+			image: "enchanted:textures/item/arthana.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.6d
+			x: 6.9d
+			y: 8.25d
+		}
+		{
+			height: 2.77d
+			id: "6540D7A4E229784B"
+			image: "nossa:textures/questpics/titulo_na_bruxaria.png"
+			order: 1
+			rotation: 0.0d
+			width: 6.67d
+			x: 7.97d
+			y: -17.69d
+		}
+	]
+	order_index: 10
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["34F1F5276CB7F95A"]
+			id: "7E303876C1DA6C0D"
+			rewards: [
+				{
+					id: "3A739D5D22B668F0"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "69001DEE1DB04C14"
+					table_id: 2851183170091760671L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				id: "486C2EF4CF3D159E"
+				entity: "minecraft:witch"
+				type: "kill"
+				value: 1L
+			}]
+			x: -4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7E303876C1DA6C0D"]
+			id: "7325A9F8574A9ABF"
+			rewards: [
+				{
+					id: "7F65826FD8DABBE4"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "342985CA859ADB71"
+					table_id: 2851183170091760671L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [{
+				id: "49426058BAE4F436"
+				item: { count: 1, id: "malum:crude_scythe" }
+				type: "item"
+			}]
+			x: 2.8d
+			y: -11.45d
+		}
+		{
+			dependencies: ["2585AEAECFF3FCCD"]
+			id: "559CAABA38BB286C"
+			rewards: [
+				{
+					id: "10957EFD83298B4E"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "355C96DE34F58E60"
+					table_id: 2851183170091760671L
+					type: "random"
+				}
+				{
+					id: "2CCD5B298EDBCB2E"
+					table_id: 2851183170091760671L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [{
+				id: "3FA4BB8AD179775A"
+				item: { count: 1, id: "malum:spirit_altar" }
+				type: "item"
+			}]
+			x: 8.05d
+			y: -11.45d
+		}
+		{
+			dependencies: ["559CAABA38BB286C"]
+			id: "12B0C78E3205D11E"
+			rewards: [
+				{
+					id: "6A6BF1C519B95F60"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "23588655293224FA"
+					table_id: 2851183170091760671L
+					type: "random"
+				}
+				{
+					id: "1502EC676DA6FA02"
+					table_id: 2851183170091760671L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [{
+				id: "748709D3AAFE2613"
+				item: { count: 1, id: "malum:soul_stained_steel_ingot" }
+				type: "item"
+			}]
+			x: 10.74d
+			y: -11.45d
+		}
+		{
+			dependencies: ["7E303876C1DA6C0D"]
+			id: "19BFEE9B28F98011"
+			rewards: [
+				{
+					id: "719B2AA69A5453AE"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "4FA08E190F37F6BE"
+					table_id: 2851183170091760671L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [{
+				id: "1C61DEC5FEF107A9"
+				item: { count: 1, id: "hexerei:mixing_cauldron" }
+				type: "item"
+			}]
+			x: 5.84d
+			y: -0.35d
+		}
+		{
+			dependencies: ["19BFEE9B28F98011"]
+			id: "6D69DAC838C16E18"
+			rewards: [
+				{
+					id: "1E4EE27BC0C451E9"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "71C68DFB50E9BCE0"
+					table_id: 2851183170091760671L
+					type: "random"
+				}
+				{
+					id: "3FD6F9CC9C830EEE"
+					table_id: 2851183170091760671L
+					type: "random"
+				}
+			]
+			shape: "pentagon"
+			tasks: [{
+				id: "1DCFFAFBFBE209DE"
+				item: { count: 1, id: "hexerei:mahogany_broom" }
+				type: "item"
+			}]
+			x: 2.8d
+			y: -2.1d
+		}
+		{
+			dependencies: ["7E303876C1DA6C0D"]
+			id: "4C200D502F132AD5"
+			rewards: [
+				{
+					id: "1DD3E982E5B2BC07"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "4652DD2941967FCD"
+					table_id: 2851183170091760671L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [{
+				id: "3E80EA4A1EE8382B"
+				item: { count: 1, id: "enchanted:altar" }
+				type: "item"
+			}]
+			x: 4.3d
+			y: 10.75d
+		}
+		{
+			dependencies: ["4C200D502F132AD5"]
+			id: "10174FBFBFDA24C7"
+			rewards: [
+				{
+					id: "413F0BF0D2C302ED"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "554738CE39D424B4"
+					table_id: 2851183170091760671L
+					type: "random"
+				}
+				{
+					id: "1E9175B5DFBEF4A6"
+					table_id: 2851183170091760671L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [{
+				id: "183AFB6584DEB2E7"
+				item: { count: 1, id: "enchanted:kettle" }
+				type: "item"
+			}]
+			x: 9.51d
+			y: 10.75d
+		}
+		{
+			dependencies: ["10174FBFBFDA24C7"]
+			id: "1697E9525FB8AAC3"
+			rewards: [
+				{
+					id: "2E561CCA4C92E84B"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "5E756E8313DDDC7A"
+					table_id: 2851183170091760671L
+					type: "random"
+				}
+				{
+					id: "4DF323BB0506C422"
+					table_id: 2851183170091760671L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "4CC778BDDC938D4E"
+				item: { count: 1, id: "enchanted:enchanted_broomstick" }
+				type: "item"
+			}]
+			x: 8.5d
+			y: 12.5d
+		}
+		{
+			dependencies: ["19BFEE9B28F98011"]
+			id: "213A725EB0A91D27"
+			rewards: [
+				{
+					id: "6BAB77E63AE8AADE"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "359F6AB9886913D8"
+					table_id: 2851183170091760671L
+					type: "random"
+				}
+				{
+					id: "74B48FA8AE63DAED"
+					table_id: 2851183170091760671L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [{
+				id: "67D4A203E10A1857"
+				item: { count: 1, id: "hexerei:book_of_shadows" }
+				type: "item"
+			}]
+			x: 10.83d
+			y: -0.35d
+		}
+		{
+			dependencies: ["19BFEE9B28F98011"]
+			id: "7C3645B0899D34E5"
+			rewards: [
+				{
+					id: "64E45C5625E10E8C"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "6353ECF985800235"
+					table_id: 2851183170091760671L
+					type: "random"
+				}
+				{
+					id: "1D6B37C24138E29B"
+					table_id: 2851183170091760671L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "1121069118B268A0"
+				item: { count: 1, id: "hexerei:crystal_ball" }
+				type: "item"
+			}]
+			x: 4.83d
+			y: -2.1d
+		}
+		{
+			dependencies: ["4C200D502F132AD5"]
+			id: "26E47C3137A51273"
+			rewards: [
+				{
+					id: "15FF2719032CC903"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "5E8552EB5B465192"
+					table_id: 2851183170091760671L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "4E793C78187ABA09"
+				item: { count: 1, id: "enchanted:arthana" }
+				type: "item"
+			}]
+			x: 2.8d
+			y: 12.5d
+		}
+		{
+			dependencies: ["7325A9F8574A9ABF"]
+			id: "2585AEAECFF3FCCD"
+			rewards: [
+				{
+					id: "48B8335A0ED0C8FE"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "16BEA811EB8F4FC0"
+					table_id: 2851183170091760671L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [
+				{
+					id: "267D483912CA9B46"
+					item: { count: 1, id: "malum:sacred_spirit" }
+					type: "item"
+				}
+				{
+					id: "16161140C2E0BEA5"
+					item: { count: 1, id: "malum:wicked_spirit" }
+					type: "item"
+				}
+			]
+			x: 5.35d
+			y: -11.45d
+		}
+		{
+			dependencies: ["2585AEAECFF3FCCD"]
+			id: "190A894FB7231CFF"
+			rewards: [
+				{
+					id: "3E05805A61320943"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "19CF5EF152050917"
+					table_id: 2851183170091760671L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "5AE5CD9203FE86F2"
+				item: { count: 1, id: "malum:spirit_jar" }
+				type: "item"
+			}]
+			x: 5.35d
+			y: -9.7d
+		}
+		{
+			dependencies: ["559CAABA38BB286C"]
+			id: "41E57FD3644AD2EC"
+			rewards: [
+				{
+					id: "76E32C066B82A3C1"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "47FA79E0B3BA7EF4"
+					table_id: 2851183170091760671L
+					type: "random"
+				}
+				{
+					id: "3F2695EDD3F00E0E"
+					table_id: 2851183170091760671L
+					type: "random"
+				}
+			]
+			shape: "pentagon"
+			tasks: [{
+				id: "6E740E542A9EA7B4"
+				item: { count: 1, id: "malum:hallowed_gold_ingot" }
+				type: "item"
+			}]
+			x: 8.05d
+			y: -9.7d
+		}
+		{
+			dependencies: ["559CAABA38BB286C"]
+			id: "279CC4A812A26AAF"
+			rewards: [
+				{
+					id: "12654F49C9B7532D"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "44B0EBD21877E32D"
+					table_id: 2851183170091760671L
+					type: "random"
+				}
+				{
+					id: "7F0C5421D06FDA65"
+					table_id: 2851183170091760671L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "1C8C826C155DCFDB"
+				item: { count: 1, id: "malum:runic_workbench" }
+				type: "item"
+			}]
+			x: 8.05d
+			y: -13.2d
+		}
+		{
+			dependencies: ["41E57FD3644AD2EC"]
+			id: "38B3A47BCF2B78EA"
+			rewards: [
+				{
+					id: "20811592CEFB0A75"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "7A03963931A05504"
+					table_id: 2851183170091760671L
+					type: "random"
+				}
+				{
+					id: "7EB9E1BEA11CE562"
+					table_id: 2851183170091760671L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "59BA19726DD039E6"
+				item: { count: 1, id: "malum:ritual_plinth" }
+				type: "item"
+			}]
+			x: 8.05d
+			y: -8.2d
+		}
+		{
+			dependencies: ["2585AEAECFF3FCCD"]
+			id: "37F13A71EF68C7F4"
+			rewards: [
+				{
+					id: "2497EE80C7133588"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "71B7A0C8D7C1D9E1"
+					table_id: 2851183170091760671L
+					type: "random"
+				}
+				{
+					id: "7E3A0E58167C437E"
+					table_id: 2851183170091760671L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "28E43F103C2F637A"
+				structure: "malum:weeping_well"
+				type: "structure"
+			}]
+			x: 5.35d
+			y: -13.2d
+		}
+		{
+			dependencies: ["12B0C78E3205D11E"]
+			id: "2284E1C381609400"
+			rewards: [
+				{
+					id: "5553BE89AC89379D"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "5420F2E0AACFD16E"
+					table_id: 2851183170091760671L
+					type: "random"
+				}
+				{
+					id: "7691A1EE01AEB889"
+					table_id: 2851183170091760671L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [{
+				id: "7C07CCD36CD7FA76"
+				item: { count: 1, id: "malum:soul_stained_steel_scythe" }
+				type: "item"
+			}]
+			x: 13.3d
+			y: -11.45d
+		}
+		{
+			dependencies: ["12B0C78E3205D11E"]
+			id: "3334D1D550DE95D2"
+			rewards: [
+				{
+					id: "40545AB568FE2E42"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "1BAA15DEA3343EFD"
+					table_id: 2851183170091760671L
+					type: "random"
+				}
+				{
+					id: "59911A1B1DE70D2A"
+					table_id: 2851183170091760671L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "1F34CEAC3345700B"
+				item: { count: 1, id: "malum:soul_hunter_robe" }
+				type: "item"
+			}]
+			x: 10.74d
+			y: -9.7d
+		}
+		{
+			dependencies: ["2284E1C381609400"]
+			id: "353129332059449C"
+			rewards: [
+				{
+					id: "317AD9AEF7B0C48A"
+					type: "xp"
+					xp: 600
+				}
+				{
+					id: "69F5DCB3273DBD85"
+					table_id: 2851183170091760671L
+					type: "random"
+				}
+				{
+					id: "739B45918195BA65"
+					table_id: 7525019553149479189L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				id: "17AA3B1F112B2078"
+				item: { count: 1, id: "malum:weight_of_worlds" }
+				type: "item"
+			}]
+			x: 16.44d
+			y: -11.45d
+		}
+		{
+			dependencies: ["19BFEE9B28F98011"]
+			id: "2302B6BE358E2E38"
+			rewards: [
+				{
+					id: "3AC53A138CD041A2"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "6E6D10294AC0B5BA"
+					table_id: 2851183170091760671L
+					type: "random"
+				}
+			]
+			shape: "pentagon"
+			tasks: [{
+				id: "28FC2CA80E8269D8"
+				item: { count: 1, id: "hexerei:herb_drying_rack" }
+				type: "item"
+			}]
+			x: 2.8d
+			y: 1.4d
+		}
+		{
+			dependencies: ["2302B6BE358E2E38"]
+			id: "13CE4ABBB99F0EE9"
+			rewards: [
+				{
+					id: "775F67DCC72257C4"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "2DAB35725DACE219"
+					table_id: 2851183170091760671L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "405930AD2D3543CB"
+				item: { count: 1, id: "hexerei:mandrake_root" }
+				type: "item"
+			}]
+			x: 2.8d
+			y: 2.9d
+		}
+		{
+			dependencies: ["19BFEE9B28F98011"]
+			icon: { id: "hexerei:crow_spawn_egg" }
+			id: "3F4EDC3DEBC78BA7"
+			rewards: [
+				{
+					id: "32560CA5C21E3D9A"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "2225EFF8ED6938A0"
+					table_id: 2851183170091760671L
+					type: "random"
+				}
+			]
+			shape: "pentagon"
+			tasks: [{
+				id: "34F5007035F8DE8A"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 20L
+				to_observe: "hexerei:crow"
+				type: "observation"
+			}]
+			x: 6.85d
+			y: -2.1d
+		}
+		{
+			dependencies: ["3F4EDC3DEBC78BA7"]
+			id: "52A4FE7ED227FB4D"
+			rewards: [
+				{
+					id: "599C643C282F63CD"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "7AB0A4745DD6999D"
+					table_id: 2851183170091760671L
+					type: "random"
+				}
+				{
+					id: "6E85D3C00655FFB7"
+					table_id: 2851183170091760671L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "66DA25598282B58D"
+				item: { count: 1, id: "hexerei:crow_flute" }
+				type: "item"
+			}]
+			x: 6.85d
+			y: -3.6d
+		}
+		{
+			dependencies: ["19BFEE9B28F98011"]
+			icon: { id: "hexerei:owl_spawn_egg" }
+			id: "2FB9DE5452921128"
+			rewards: [
+				{
+					id: "53F5A0706DC0D17A"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "6C4A576DC4103067"
+					table_id: 2851183170091760671L
+					type: "random"
+				}
+			]
+			shape: "pentagon"
+			tasks: [{
+				id: "59B53CC6C7A39444"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 20L
+				to_observe: "hexerei:owl"
+				type: "observation"
+			}]
+			x: 4.83d
+			y: 1.4d
+		}
+		{
+			dependencies: ["2FB9DE5452921128"]
+			id: "386F288355BDC59E"
+			rewards: [
+				{
+					id: "40A27C0A0EE69ED6"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "114BC3A817FA2A51"
+					table_id: 2851183170091760671L
+					type: "random"
+				}
+				{
+					id: "551C05FFD85375A5"
+					table_id: 2851183170091760671L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "70C047C5EB0FD969"
+				item: { count: 1, id: "hexerei:courier_letter" }
+				type: "item"
+			}]
+			x: 4.83d
+			y: 2.9d
+		}
+		{
+			dependencies: ["19BFEE9B28F98011"]
+			id: "43C818CCE890E8C1"
+			rewards: [
+				{
+					id: "4BE6DF2544D73CBB"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "21CBD5FE75EF047D"
+					table_id: 2851183170091760671L
+					type: "random"
+				}
+				{
+					id: "3344C8FB0A6B24DF"
+					table_id: 2851183170091760671L
+					type: "random"
+				}
+			]
+			shape: "pentagon"
+			tasks: [{
+				id: "5DCF36ADADAD582E"
+				structure: "hexerei:witch_hut"
+				type: "structure"
+			}]
+			x: 7.87d
+			y: 1.4d
+		}
+		{
+			dependencies: ["43C818CCE890E8C1"]
+			id: "445C44AAEDEDEBC2"
+			rewards: [
+				{
+					id: "7A8A939B4528072E"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "2077626679E44634"
+					table_id: 2851183170091760671L
+					type: "random"
+				}
+				{
+					id: "7616A4B79A73CF86"
+					table_id: 2851183170091760671L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "59064E1491664AAE"
+				structure: "hexerei:baba_yaga_hut"
+				type: "structure"
+			}]
+			x: 6.85d
+			y: 2.9d
+		}
+		{
+			dependencies: ["43C818CCE890E8C1"]
+			id: "62295CC4C7A3FBF5"
+			rewards: [
+				{
+					id: "69A7C073253E9DC8"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "4387C7AAD54C1BE6"
+					table_id: 2851183170091760671L
+					type: "random"
+				}
+				{
+					id: "1B000D843AA2F06F"
+					table_id: 2851183170091760671L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "7B5A4632470AC45A"
+					structure: "hexerei:dark_coven"
+					type: "structure"
+				}
+				{
+					id: "5705B2AA8B89389E"
+					structure: "hexerei:nature_coven"
+					type: "structure"
+				}
+			]
+			x: 8.88d
+			y: 2.9d
+		}
+		{
+			dependencies: ["19BFEE9B28F98011"]
+			id: "7727888B80386820"
+			rewards: [
+				{
+					id: "5ADB297BFDE9ADD9"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "20F195024FEE33CE"
+					table_id: 2851183170091760671L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "63DDC6E41E992004"
+				item: { count: 1, id: "hexerei:selenite_shard" }
+				type: "item"
+			}]
+			x: 8.88d
+			y: -2.1d
+		}
+		{
+			dependencies: ["6D69DAC838C16E18"]
+			id: "3E02471772722E4F"
+			rewards: [
+				{
+					id: "6ECDC6A494B53001"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "61532AD8F71137B2"
+					table_id: 2851183170091760671L
+					type: "random"
+				}
+				{
+					id: "4816E85295E0303D"
+					table_id: 2851183170091760671L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "6CBF751ED82CBEFE"
+				item: { count: 1, id: "hexerei:broom_thruster_brush" }
+				type: "item"
+			}]
+			x: 2.8d
+			y: -3.6d
+		}
+		{
+			dependencies: ["213A725EB0A91D27"]
+			id: "71C6543A11241934"
+			rewards: [
+				{
+					id: "3A185284ABFEFB22"
+					type: "xp"
+					xp: 600
+				}
+				{
+					id: "1270AEB77630E70D"
+					table_id: 2851183170091760671L
+					type: "random"
+				}
+				{
+					id: "36FE9C88C5C33DB1"
+					table_id: 7525019553149479189L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "1063CA2B5ECBA3B7"
+					item: { count: 1, id: "hexerei:witch_helmet" }
+					type: "item"
+				}
+				{
+					id: "464E277B0163C030"
+					item: { count: 1, id: "hexerei:witch_chestplate" }
+					type: "item"
+				}
+				{
+					id: "3EB9B3D789B1C314"
+					item: { count: 1, id: "hexerei:witch_boots" }
+					type: "item"
+				}
+			]
+			x: 13.98d
+			y: -0.35d
+		}
+		{
+			dependencies: ["4C200D502F132AD5"]
+			id: "479D027F96304AFE"
+			rewards: [
+				{
+					id: "539794D7E0A619D7"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "51D93F3E597CBC40"
+					table_id: 2851183170091760671L
+					type: "random"
+				}
+			]
+			shape: "pentagon"
+			tasks: [{
+				id: "66250AE49FE50399"
+				item: { count: 1, id: "enchanted:witch_oven" }
+				type: "item"
+			}]
+			x: 4.3d
+			y: 9.0d
+		}
+		{
+			dependencies: ["479D027F96304AFE"]
+			id: "2DA7EAA86AB7DB58"
+			rewards: [
+				{
+					id: "761EC8A5A1477213"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "158679C8AC31C9C6"
+					table_id: 2851183170091760671L
+					type: "random"
+				}
+				{
+					id: "3E723AFF7502D6CE"
+					table_id: 2851183170091760671L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "1CAC45C50E303106"
+				item: { count: 1, id: "enchanted:distillery" }
+				type: "item"
+			}]
+			x: 4.3d
+			y: 7.5d
+		}
+		{
+			dependencies: ["4C200D502F132AD5"]
+			id: "1600EB76C455FBF2"
+			rewards: [
+				{
+					id: "1C2F360EB847D6F6"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "18DD0754290D4A07"
+					table_id: 2851183170091760671L
+					type: "random"
+				}
+				{
+					id: "50A6DB4A2DD6D49E"
+					table_id: 2851183170091760671L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "7B4E262A6507F59A"
+				entity: "enchanted:mandrake"
+				type: "kill"
+				value: 1L
+			}]
+			x: 5.8d
+			y: 12.5d
+		}
+		{
+			dependencies: ["10174FBFBFDA24C7"]
+			id: "28329D4CD37C5C97"
+			rewards: [
+				{
+					id: "393A3925A12F416E"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "5EC57AB6580F3E4C"
+					table_id: 2851183170091760671L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "5849F62D10D7AE62"
+				item: { count: 1, id: "enchanted:mutandis" }
+				type: "item"
+			}]
+			x: 9.51d
+			y: 9.0d
+		}
+		{
+			dependencies: ["4C200D502F132AD5"]
+			id: "3FB5625A80C0E407"
+			rewards: [
+				{
+					id: "78E3F23D8BCA1C48"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "29DC43FEF43CACF5"
+					table_id: 2851183170091760671L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "44639FB28F1B1882"
+				item: { count: 1, id: "enchanted:ritual_chalk" }
+				type: "item"
+			}]
+			x: 4.3d
+			y: 12.5d
+		}
+		{
+			dependencies: ["3FB5625A80C0E407", "10174FBFBFDA24C7"]
+			id: "1BCE9A8E9F67C3A0"
+			rewards: [
+				{
+					id: "3B4A4104409F3C3C"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "5F91C238276FFCFA"
+					table_id: 2851183170091760671L
+					type: "random"
+				}
+				{
+					id: "67F2D75372586F14"
+					table_id: 2851183170091760671L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [{
+				id: "3831DE495635ADF1"
+				item: { count: 1, id: "enchanted:golden_chalk" }
+				type: "item"
+			}]
+			x: 13.23d
+			y: 10.75d
+		}
+		{
+			dependencies: ["1BCE9A8E9F67C3A0"]
+			id: "69D333F219A1E065"
+			rewards: [
+				{
+					id: "7166A30DAE003A2E"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "7BA6377F15B3D063"
+					table_id: 2851183170091760671L
+					type: "random"
+				}
+				{
+					id: "15F5D2609BA9E04D"
+					table_id: 2851183170091760671L
+					type: "random"
+				}
+			]
+			shape: "pentagon"
+			tasks: [{
+				id: "1D064BA540698A1D"
+				item: { count: 1, id: "enchanted:otherwhere_chalk" }
+				type: "item"
+			}]
+			x: 13.23d
+			y: 12.5d
+		}
+		{
+			dependencies: ["69D333F219A1E065"]
+			id: "20877F7FDDE1F73F"
+			rewards: [
+				{
+					id: "7DA1B3BB5F57C309"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "178CE6C82A2110EF"
+					table_id: 2851183170091760671L
+					type: "random"
+				}
+				{
+					id: "7AF379D21A22F695"
+					table_id: 2851183170091760671L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "13E4A3FF48E93BCB"
+				item: { count: 1, id: "enchanted:bound_waystone" }
+				type: "item"
+			}]
+			x: 13.23d
+			y: 14.0d
+		}
+		{
+			dependencies: ["10174FBFBFDA24C7"]
+			id: "48F5FA6E2B74BF4C"
+			rewards: [
+				{
+					id: "3C813CDCA96DF643"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "1753B5F4B8EEA5D1"
+					table_id: 2851183170091760671L
+					type: "random"
+				}
+				{
+					id: "5C381BE099993462"
+					table_id: 2851183170091760671L
+					type: "random"
+				}
+			]
+			shape: "pentagon"
+			tasks: [{
+				id: "4633F03255770E49"
+				item: { count: 1, id: "enchanted:poppet" }
+				type: "item"
+			}]
+			x: 10.53d
+			y: 12.5d
+		}
+		{
+			dependencies: ["48F5FA6E2B74BF4C"]
+			id: "635506F7BB3B7255"
+			rewards: [
+				{
+					id: "6653D2491EEC9ABE"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "1CE08CC11343988C"
+					table_id: 2851183170091760671L
+					type: "random"
+				}
+				{
+					id: "10C8FC5C29B3000C"
+					table_id: 2851183170091760671L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "2C750AC24FC91C8C"
+					item: { count: 1, id: "enchanted:voodoo_poppet" }
+					type: "item"
+				}
+				{
+					id: "28B2EE2B5437B09E"
+					item: { count: 1, id: "enchanted:taglock_kit" }
+					type: "item"
+				}
+			]
+			x: 10.53d
+			y: 14.0d
+		}
+		{
+			dependencies: ["1BCE9A8E9F67C3A0"]
+			id: "103856F761A7D026"
+			rewards: [
+				{
+					id: "40D5AAA5797E02E0"
+					type: "xp"
+					xp: 600
+				}
+				{
+					id: "59661E2AF972C8F6"
+					table_id: 2851183170091760671L
+					type: "random"
+				}
+				{
+					id: "4F8BB7D441CB2928"
+					table_id: 7525019553149479189L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				id: "19413688AB0E143E"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 20L
+				to_observe: "enchanted:familiar_cat"
+				type: "observation"
+			}]
+			x: 16.38d
+			y: 10.75d
+		}
+		{
+			dependencies: ["353129332059449C", "71C6543A11241934", "103856F761A7D026"]
+			id: "1F0EDB59856A46C1"
+			rewards: [
+				{
+					id: "67A9A131D8342261"
+					type: "xp"
+					xp: 1000
+				}
+				{
+					id: "4C47185ADC7FFFC6"
+					table_id: 7525019553149479189L
+					type: "random"
+				}
+				{
+					id: "16C20330480460C5"
+					table_id: 7525019553149479189L
+					type: "random"
+				}
+				{
+					id: "64CFE4D483E32288"
+					table_id: 7525019553149479189L
+					type: "random"
+				}
+				{
+					id: "10888D2BCEECF702"
+					item: { count: 1, id: "minecraft:totem_of_undying" }
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				id: "7E6040561D07044D"
+				type: "checkmark"
+			}]
+			x: 19.94d
+			y: 0.0d
+		}
+	]
+}

@@ -13720,49 +13720,156 @@
 	quest.511942CED822A4D2.title: "Mãos à obra"
 	quest.511942CED822A4D2.quest_subtitle: "Todo império começa com uma bancada"
 	quest.511942CED822A4D2.quest_desc: [
-		"Bem-vindos! Os capítulos seguem a ordem do mundo: do primeiro dia às estrelas. Cada um junta os bichos, monstros e lugares daquela fase. Comecem pelo 1 e vão avançando."
+		"Bem-vindos! Os capítulos seguem a ordem do mundo: do primeiro dia às estrelas. Cada um junta os bichos, monstros e lugares daquela fase."
+		""
+		"Comecem pelo 1 e vão avançando. Primeiro passo: madeira e uma &eBancada de Trabalho&r."
+	]
+	quest.3696949E2B974A37.title: "Biblioteca de bolso"
+	quest.3696949E2B974A37.quest_subtitle: "Todos os manuais do pack num livro só"
+	quest.3696949E2B974A37.quest_desc: [
+		"Este é o &eAkashic Tome&r: dentro dele estão os livros de tutorial de mais de 50 mods (tecnologia, magia, bichos, dimensões...)."
+		""
+		"&6&l» Como usar&r"
+		"• Botão direito abre a lista: escolha um livro e o tomo vira aquele livro."
+		"• Pra voltar ao tomo, botão esquerdo no ar."
+		"• Olhando pra um bloco ou máquina de um mod, &eShift + botão direito&r já troca pro livro daquele mod."
+		""
+		"&7Marque como feita quando pegar o jeito.&r"
 	]
 	quest.791BB02AF24B9E81.title: "Primeira noite"
 	quest.791BB02AF24B9E81.quest_subtitle: "Monstro lá fora, cama aqui dentro"
 	quest.791BB02AF24B9E81.quest_desc: [
-		"As noites aqui são bem mais perigosas que no vanilla. Arrumem uma cama antes de escurecer."
+		"As noites aqui são bem mais perigosas que no vanilla. Arrumem lã e madeira e &edurmam numa cama&r antes de escurecer: é isso que completa a quest."
+		"&7Dormir também marca o ponto onde você renasce.&r"
 	]
 	quest.2DA5EA7EDF39E0A6.title: "Ninguém fica pra trás"
 	quest.2DA5EA7EDF39E0A6.quest_subtitle: "Como levantar um amigo caído"
 	quest.2DA5EA7EDF39E0A6.quest_desc: [
-		"Aqui ninguém morre na hora: quem cai fica no chão por 2 minutos, brilhando."
-		"Pra salvar, chegue a até 3 blocos e segure o botão direito nele uns 2 segundos."
-		"Ele volta com pouca vida e fome, então protejam ele. Lava mata direto!"
-		"Marque como feita quando entenderem."
+		"Aqui ninguém morre na hora: quem toma o golpe final &ccai no chão&r, brilhando, e tem &c2 minutos&r pra ser salvo."
+		""
+		"&6&l» Como levantar&r"
+		"• Chegue a até &b3 blocos&r e segure o botão direito no amigo por uns 2 segundos."
+		"• Ele volta com &cmeio coração&r, pouca fome, fraqueza e fome por um tempo. Protejam ele até se recuperar."
+		""
+		"&6&l» Cuidado&r"
+		"• &cLava mata direto&r, sem chance de reviver."
+		"• Quem está caído pode desistir e aceitar a morte."
+		""
+		"&7Marque como feita quando todo mundo entender.&r"
 	]
 	quest.47AA467DB37DC554.title: "Idade do Ferro"
 	quest.47AA467DB37DC554.quest_subtitle: "Fornalha ligada, ferramenta melhor"
+	quest.47AA467DB37DC554.quest_desc: [
+		"Minere &eminério de ferro&r, jogue na fornalha e pegue um &elingote de ferro&r. Ter o lingote no inventário já completa."
+		"Com ferro vem balde, escudo, armadura e picareta que quebra diamante."
+	]
 	quest.1AD4BD775B2BAB25.title: "Ponto de encontro"
 	quest.1AD4BD775B2BAB25.quest_subtitle: "Base com teleporte"
 	quest.1AD4BD775B2BAB25.quest_desc: [
-		"Coloquem uma Waystone na base. Qualquer um do grupo que ativar volta pra casa num clique."
+		"Coloquem uma &eWaystone&r na base. Cada um do grupo clica nela uma vez pra ativar."
+		"Depois, de qualquer outra Waystone (ou com um item de teleporte), dá pra voltar pra casa num clique."
 	]
 	quest.5E331763D48C0B10.title: "Gente!"
 	quest.5E331763D48C0B10.quest_subtitle: "Achem uma vila"
 	quest.5E331763D48C0B10.quest_desc: [
-		"Aldeões trocam coisas úteis. Cuidado com o que vem atrás deles à noite."
+		"Achem uma &bvila&r: qualquer tipo conta. Aldeões trocam coisas úteis por esmeralda, e a vila é um ótimo lugar pra pegar camas e comida."
+		"&7Cuidado com o que vem atrás deles à noite.&r"
 	]
 	quest.1DECAA183B851372.title: "Melhor amigo"
 	quest.1DECAA183B851372.quest_subtitle: "Dome qualquer bicho"
 	quest.1DECAA183B851372.quest_desc: [
-		"Lobo, gato, papagaio, cavalo… o Capítulo 2 tem muito mais."
+		"Dome &aqualquer bicho&r: lobo com osso, gato com peixe cru, papagaio com sementes, cavalo montando até ele parar de pular."
+		"O Capítulo 2 tem muito mais bicho pra domar."
 	]
 	quest.2CD8137BC8D64F69.title: "Lata de sardinha"
 	quest.2CD8137BC8D64F69.quest_subtitle: "Uma peça de armadura de ferro"
+	quest.2CD8137BC8D64F69.quest_desc: [
+		"Faça &aqualquer peça&r de armadura de ferro (capacete, peitoral, calça ou bota). Uma só já completa, mas o conjunto inteiro salva vidas."
+	]
 	quest.6C55A287DE8B65A9.title: "Brilhou!"
 	quest.6C55A287DE8B65A9.quest_subtitle: "O primeiro diamante"
+	quest.6C55A287DE8B65A9.quest_desc: [
+		"Pegue um &ediamante&r. Ele aparece fundo, perto da camada de deepslate (bem abaixo do Y 0). Precisa de picareta de ferro."
+	]
 	quest.2255C16E2E8A65AA.title: "Magia de bancada"
 	quest.2255C16E2E8A65AA.quest_subtitle: "Encante alguma coisa"
+	quest.2255C16E2E8A65AA.quest_desc: [
+		"Encante &aqualquer item&r numa &eMesa de Encantamentos&r. Precisa de lápis-lazúli e níveis de experiência."
+		"&7Mesa: livro, 2 diamantes e 4 obsidianas.&r"
+	]
 	quest.16CF3D90E2AC26AE.title: "Herói da vila"
 	quest.16CF3D90E2AC26AE.quest_subtitle: "Defendam uma vila de uma invasão"
 	quest.16CF3D90E2AC26AE.quest_desc: [
-		"Fim dos primeiros dias: agora vocês aguentam uma invasão inteira."
-		"Dica: a garrafa sinistra (ominous bottle) chama a invasão. Lutem perto da vila, todo mundo junto."
+		"Fim dos primeiros dias: agora vocês aguentam uma &cinvasão&r inteira. Para completar, &avençam uma invasão numa vila&r."
+		""
+		"&6&l» Como começar uma&r"
+		"• Pegue um &eFrasco Sombrio&r: o &ccapitão&r das patrulhas e postos de saqueadores (o que carrega o estandarte) costuma soltar um."
+		"• Beba o frasco (ganha Mau Presságio) e entre numa vila. A invasão começa logo depois."
+		""
+		"&6&l» Dica&r"
+		"São várias ondas, com bruxas, devastadores e evocadores no fim. Lutem perto da vila, todo mundo junto, com escudo e cura."
+	]
+	quest.6C8F085475080BAB.title: "Aqui jaz..."
+	quest.6C8F085475080BAB.quest_subtitle: "Morra uma vez (acontece com todo mundo)"
+	quest.6C8F085475080BAB.quest_desc: [
+		"Quando alguém morre de vez, nasce um &etúmulo&r no lugar com todos os itens dentro. A quest completa na primeira morte."
+		""
+		"Volte lá e clique no túmulo pra pegar tudo de volta. Ele não some com o tempo e ninguém mais consegue abrir o seu."
+	]
+	quest.1E7B8958347C9FDE.title: "Febre ou frio?"
+	quest.1E7B8958347C9FDE.quest_subtitle: "Faça um termômetro"
+	quest.1E7B8958347C9FDE.quest_desc: [
+		"Aqui a temperatura importa: deserto cozinha, neve congela, e as estações mudam tudo."
+		"Faça um &eThermometer&r (vidro, ouro, redstone e ferro). Botão direito mostra a temperatura do lugar; equipado como acessório, mostra a do seu corpo."
+	]
+	quest.5CEEBFB595C9F550.title: "Água fervida"
+	quest.5CEEBFB595C9F550.quest_subtitle: "Água do rio dá dor de barriga"
+	quest.5CEEBFB595C9F550.quest_desc: [
+		"Sede é de verdade aqui, e água crua pode te deixar doente."
+		"Asse uma &egarrafa d'água&r na fornalha pra virar &ePurified Water Bottle&r. Depois façam um &eCanteen&r (ferro e couro) pra carregar mais: ele também é purificado na fornalha."
+	]
+	quest.517500BED3AFD10C.title: "Roupa de frio"
+	quest.517500BED3AFD10C.quest_subtitle: "Costure um casaco na mesa de costura"
+	quest.517500BED3AFD10C.quest_desc: [
+		"A &eSewing Table&r costura um casaco por dentro de uma peça de armadura. Pra completar, &acosture qualquer casaco numa armadura&r."
+		"{image:legendarysurvivaloverhaul:textures/item/coat/heating_coat_1.png width:32 height:32 align:center}"
+		"&6&l» O que precisa&r"
+		"• &eWarm String&r (pro frio): linha + folha de &eSun Fern&r, que nasce em &bbiomas quentes&r."
+		"• &eCold String&r (pro calor): linha + folha de &eIce Fern&r, que nasce em &bbiomas frios&r."
+		"• Com a linha faça o casaco (&eWarming&r, &eCooling&r ou &eThermal&r, que serve pros dois)."
+		""
+		"&6&l» Como&r"
+		"Na mesa de costura, ponha a armadura e o casaco. Vale ouro antes de ir pra neve ou pro deserto."
+	]
+	quest.4A2C58C4E9D1B0E7.title: "Coração extra"
+	quest.4A2C58C4E9D1B0E7.quest_subtitle: "Baubley Heart Canisters: mais vida pra sempre"
+	quest.4A2C58C4E9D1B0E7.quest_desc: [
+		"Com o &dBaubley Heart Canisters&r dá pra ganhar &acorações extras pra sempre&r."
+		"{image:bhc:textures/item/red_heart_canister.png width:32 height:32 align:center}"
+		"&6&l» Como&r"
+		"• Monstros hostis às vezes soltam uma &eMiniatura de Coração Vermelho&r."
+		"• &eRecipiente de Coração Vermelho&r = &eRecipiente&r (osso + 4 ferro) + Miniatura + &eMaçã Relíquia&r (maçã, diamantes e esmeraldas) + &eOsso de Wither&r (dos esqueletos wither do &bNether&r)."
+		"• &eAmuleto de Coração&r: linha, vidro e um coração. Use pra abrir e ponha os recipientes dentro: cada um dá +1 coração."
+		""
+		"&7Corações de outras cores vêm de chefes, do dragão e do Warden.&r"
+	]
+	quest.78281900CFDEAF32.title: "Segredos do encantamento"
+	quest.78281900CFDEAF32.quest_subtitle: "Apothic Enchanting: estantes que mudam tudo"
+	quest.78281900CFDEAF32.quest_desc: [
+		"Pegue uma &eMesa de Encantamentos&r. Com o &dApothic Enchanting&r ela mede &bEterna&r, &bQuanta&r e &bArcana&r, e estantes diferentes mexem em cada uma."
+		"Dá pra passar do nível 30 e escolher melhor o que sai."
+		""
+		"{\"text\": \"» Abrir o capítulo Apothic Enchanting do ATM\", \"color\": \"#55FF55\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"12AD9789D962B179\"}}"
+	]
+	quest.4126BF99E7C800A6.title: "Item com nome"
+	quest.4126BF99E7C800A6.quest_subtitle: "Apotheosis: ache um item com afixos"
+	quest.4126BF99E7C800A6.quest_desc: [
+		"Ache seu primeiro &aitem com afixos&r: arma ou armadura com nome colorido, poderes extras e engastes pra gemas. Monstros e baús soltam."
+		"Isso destrava o nível de mundo &bHaven&r do &dApotheosis&r."
+		""
+		"{\"text\": \"» Abrir o capítulo Apotheosis Gear do ATM\", \"color\": \"#55FF55\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"0731FA8830F28280\"}}"
+		"Mais pra frente, spawners que dá pra melhorar com módulos:"
+		"{\"text\": \"» Abrir o capítulo Apothic Spawners do ATM\", \"color\": \"#55FF55\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"0E81CBCD6B1D1895\"}}"
 	]
 	quest.45F881F154E994F3.title: "Hora da pescaria"
 	quest.45F881F154E994F3.quest_subtitle: "Comece a pescar com o Tide"
@@ -13790,9 +13897,6 @@
 	]
 	quest.3E37B206E81030C5.title: "Visual novo"
 	quest.3E37B206E81030C5.quest_subtitle: "Mesa de transmog: armadura boa com cara bonita"
-	quest.6462EE4A65980992.title: "Cervejaria"
-	quest.6462EE4A65980992.quest_subtitle: "Coloque um barril do Brewin’ and Chewin’"
-	quest.60BDF5D0195AA45F.title: "Saideira"
 	quest.50366201D225AB1C.title: "Que estação é hoje?"
 	quest.50366201D225AB1C.quest_subtitle: "Faça um calendário (estações mudam as plantações)"
 	quest.66AEF368206CD7A5.title: "Treino de combate"
@@ -13814,8 +13918,96 @@
 	quest.6D1BC2155302EB5B.quest_subtitle: "Aplique um acabamento numa ferramenta"
 	quest.21515CE58A9357BF.title: "Quadro de recompensas"
 	quest.21515CE58A9357BF.quest_subtitle: "Pegue contratos de caça"
+	quest.21515CE58A9357BF.quest_desc: [
+		"Contratos de caça e coleta pagam bem. O ATM lista os pedidos mais comuns:"
+		"{\"text\": \"» Abrir o capítulo Bounty Board do ATM\", \"color\": \"#55FF55\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"18A429E7F56AF5A9\"}}"
+	]
+	quest.793E021E70481B45.title: "Saco de pancada"
+	quest.793E021E70481B45.quest_subtitle: "Boneco de treino pra testar combo"
+	quest.793E021E70481B45.quest_desc: [
+		"Mostra o dano de cada golpe. Ótimo pra testar arma nova e os combos do Epic Fight."
+	]
+	chapter.4D14C89F86CB1152.title: "&6Extra&r: &eCozinha e Taverna"
+	chapter.4D14C89F86CB1152.chapter_subtitle: [
+		"Panela, barril, sushi e o diário de comida"
+	]
+	quest.7206ED346A3B3BDA.title: "Faca de cozinha"
+	quest.7206ED346A3B3BDA.quest_subtitle: "Farmer’s Delight: comida de verdade"
+	quest.7206ED346A3B3BDA.quest_desc: [
+		"Faca, panela e tábua: a comida boa enche mais e dá efeitos de saciedade e conforto."
+		"Pra cozinha automática e geladeira, o ATM tem o capítulo próprio:"
+		"{\"text\": \"» Abrir o capítulo Comida e Fazenda do ATM\", \"color\": \"#55FF55\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"05E614FDA677D85E\"}}"
+	]
+	quest.6462EE4A65980992.title: "Cervejaria"
+	quest.6462EE4A65980992.quest_subtitle: "Coloque um barril do Brewin’ and Chewin’"
+	quest.60BDF5D0195AA45F.title: "Saideira"
+	quest.20097C604DB28C7E.title: "Queijo curado"
 	quest.60E6FED6A9E82B83.title: "Comilão aventureiro"
-	quest.60E6FED6A9E82B83.quest_subtitle: "Coma de tudo um pouco"
+	quest.60E6FED6A9E82B83.quest_subtitle: "Coma um artefato (sim, tem artefato de comer)"
+	quest.1DC32D439AB8BF55.title: "Tábua de corte"
+	quest.1DC32D439AB8BF55.quest_subtitle: "Corte algo na tábua"
+	quest.6A7A4DC7B878987A.title: "Panela no fogo"
+	quest.6A7A4DC7B878987A.quest_subtitle: "Coloque uma panela em cima do fogo"
+	quest.43CA16EE84753FE5.title: "Frigideira"
+	quest.43CA16EE84753FE5.quest_subtitle: "Frite algo (ela também é arma!)"
+	quest.1254A7C9DA433CC5.title: "Arrozal"
+	quest.1254A7C9DA433CC5.quest_subtitle: "Plante arroz na água"
+	quest.36D1CD951569F1B4.title: "Tomate na corda"
+	quest.36D1CD951569F1B4.quest_subtitle: "Faça o tomate subir na corda"
+	quest.5B3EE8DEADD75A79.title: "Fora daqui!"
+	quest.5B3EE8DEADD75A79.quest_subtitle: "Acerte um tomate podre num illager"
+	quest.7E517BB801A27A29.title: "Terra rica"
+	quest.7E517BB801A27A29.quest_subtitle: "Composto orgânico vira solo rico"
+	quest.6DDD62D01B48530C.title: "Colônia de cogumelos"
+	quest.42F5CC67BCC7905F.title: "Presunto"
+	quest.42F5CC67BCC7905F.quest_subtitle: "Faca em porco dá presunto"
+	quest.392A3B0967A873E8.title: "Bem alimentado"
+	quest.392A3B0967A873E8.quest_subtitle: "Coma um prato que dá Nutrição"
+	quest.6771C1BD7C9B03CD.title: "Banquete"
+	quest.6771C1BD7C9B03CD.quest_subtitle: "Monte um prato grande pro grupo todo"
+	quest.131B8269D88C8089.title: "Faca de netherite"
+	quest.12ECEC2FFCC997DC.title: "Chef de cozinha"
+	quest.12ECEC2FFCC997DC.quest_subtitle: "Coma uma porção de cada banquete do Farmer’s Delight"
+	quest.3F690574FFC086CC.title: "Fondue picante"
+	quest.4AC5E685FF1D6CA6.title: "Adega no ponto"
+	quest.4AC5E685FF1D6CA6.quest_subtitle: "Gelo ou fogo perto do barril muda a bebida"
+	quest.7B9E7CE89818C331.title: "Mestre cervejeiro"
+	quest.7B9E7CE89818C331.quest_subtitle: "Coma uma porção de cada prato grande do Brewin’"
+	quest.4037899B314C6435.title: "Esteira de sushi"
+	quest.4037899B314C6435.quest_subtitle: "Sushi Go Crafting: enrole seu sushi"
+	quest.12D68780DA2AD2CC.title: "Atum!"
+	quest.12D68780DA2AD2CC.quest_subtitle: "Ache um atum no mar"
+	quest.7D2AF4F6AEB9652F.title: "Nigiri"
+	quest.75969B6DE6345E7C.title: "Califórnia"
+	quest.75969B6DE6345E7C.quest_subtitle: "O rolo mais famoso"
+	quest.1073F31ECD386803.title: "Batedeira de manteiga"
+	quest.1073F31ECD386803.quest_subtitle: "Herbs and Harvest: manteiga, queijo e doces"
+	quest.26647FB9D27CB37D.title: "Tábua de frios"
+	quest.18BF76B47C1975A1.title: "Floresta negra"
+	quest.18BF76B47C1975A1.quest_subtitle: "O bolo mais chique do pack"
+	quest.62AE6D545E765942.title: "Diário de comida"
+	quest.62AE6D545E765942.quest_subtitle: "Spice of Life: comida nova = mais vida"
+	quest.62AE6D545E765942.quest_desc: [
+		"Cada comida diferente que você come entra no diário."
+		"A cada 25, 50, 75, 100, 150… comidas, ganha +3 corações (máximo de 500)."
+		"Só conta comida que enche pelo menos 4 coxinhas. Morreu, zera."
+	]
+	quest.3F49CCA2FC1E9D92.title: "Horta selvagem"
+	quest.3F49CCA2FC1E9D92.quest_subtitle: "Pam’s HarvestCraft: dezenas de plantas novas"
+	quest.3F49CCA2FC1E9D92.quest_desc: [
+		"Jardins selvagens espalhados pelo mundo dão sementes. Quebrem um e plantem o que sair (o milho é um bom começo)."
+	]
+	quest.248C159981C986C4.title: "Cozinha completa"
+	quest.248C159981C986C4.quest_subtitle: "Tábua, panela, frigideira e tigela do Pam"
+	quest.248C159981C986C4.quest_desc: [
+		"As receitas do Pam usam essas ferramentas como ingrediente (elas não gastam)."
+	]
+	quest.610E23F460ECADC4.title: "Pomar"
+	quest.610E23F460ECADC4.quest_subtitle: "Ache uma árvore frutífera e colha"
+	quest.581B85634ECDD705.title: "X-bacon"
+	quest.581B85634ECDD705.quest_subtitle: "Hambúrguer com queijo e bacon"
+	quest.563531639F4E1F66.title: "Noite da pizza"
+	quest.563531639F4E1F66.quest_subtitle: "Pizza de pepperoni pro grupo todo"
 	chapter.2184FD7D24293E78.title: "&aCapítulo 2&r: &aPé na Estrada"
 	chapter.2184FD7D24293E78.chapter_subtitle: [
 		"Biomas, vilas, estradas e o mar"
@@ -13831,11 +14023,16 @@
 	quest.7C95249F88436A3B.quest_desc: [
 		"Tavernas aparecem nas estradas. Ótimo lugar pra descansar e trocar."
 	]
+	quest.52B2A81386FA5783.title: "Céu de aurora"
+	quest.52B2A81386FA5783.quest_subtitle: "Auroral: entre num mundo tocado pela aurora"
+	quest.52B2A81386FA5783.quest_desc: [
+		"Noites de aurora mudam o mundo e trazem flores e cristais que só aparecem nelas."
+		"{\"text\": \"» Abrir o capítulo Auroral do ATM\", \"color\": \"#55FF55\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"44F441765D7CB182\"}}"
+	]
 	quest.2862076AF043BDEB.title: "Zepelim"
 	quest.2862076AF043BDEB.quest_subtitle: "Construa um dirigível (cabe todo mundo)"
 	quest.2929F447E05461D6.title: "Bora de carro"
 	quest.2929F447E05461D6.quest_subtitle: "Monte um carro"
-	quest.20097C604DB28C7E.title: "Queijo curado"
 	quest.3824EFF109F5969C.title: "Homem-Aranha"
 	quest.3824EFF109F5969C.quest_subtitle: "Faça um gancho"
 	quest.2E5BA487AA3BFE5B.title: "Armazém central"
@@ -13859,6 +14056,31 @@
 	quest.2828C18491EB9C16.quest_subtitle: "Faça o carro voar"
 	quest.51C2540585CE9997.title: "Bacamarte"
 	quest.51C2540585CE9997.quest_subtitle: "Arma de caçador"
+	quest.17C8E60B30DE3A0A.title: "Fogo no buraco!"
+	quest.17C8E60B30DE3A0A.quest_subtitle: "Supplementaries: dispare um canhão"
+	quest.17C8E60B30DE3A0A.quest_desc: [
+		"Pólvora atrás, qualquer coisa na frente. Dá pra lançar até amigo (não recomendado)."
+	]
+	quest.1131E9236A57677E.title: "Pássaros zangados"
+	quest.1131E9236A57677E.quest_subtitle: "Acerte um bicho com o estilingue"
+	quest.1CBE0B85EF8E5F99.title: "O mundo na mesa"
+	quest.1CBE0B85EF8E5F99.quest_subtitle: "Gire um globo"
+	quest.226477484AED729A.title: "Por aqui!"
+	quest.226477484AED729A.quest_subtitle: "Uma placa de estrada que aponta pra base"
+	quest.226477484AED729A.quest_desc: [
+		"A placa de estrada aponta sozinha pra estruturas e coordenadas. Coloquem uma em cada encruzilhada."
+	]
+	quest.72904DF16319CCC1.title: "Pedras preciosas"
+	quest.72904DF16319CCC1.quest_subtitle: "Silent Gems: 18 gemas pelo mundo"
+	quest.72904DF16319CCC1.quest_desc: [
+		"Cada gema dá ferramenta, bloco decorativo e equipamento diferente. Achem pelo menos uma."
+	]
+	quest.468C2B354F27833B.title: "Planta de ferramenta"
+	quest.468C2B354F27833B.quest_subtitle: "Silent Gear: monte ferramentas peça por peça"
+	quest.468C2B354F27833B.quest_desc: [
+		"Cabeça, cabo, encordoamento: cada material muda o status. Faça o papel de planta e comece pela picareta."
+		"{\"text\": \"» Abrir o capítulo Silent Gear do ATM\", \"color\": \"#55FF55\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"1D42B373285DEF81\"}}"
+	]
 	quest.6134F8DAD4162B43.title: "Pé na estrada"
 	quest.6134F8DAD4162B43.quest_subtitle: "Abra seu primeiro baú de estrutura"
 	quest.6134F8DAD4162B43.quest_desc: [
@@ -13879,6 +14101,7 @@
 	quest.2D6B100385CAA096.quest_subtitle: "Ache um Artefato"
 	quest.2D6B100385CAA096.quest_desc: [
 		"Artefatos dão poderes passivos: correr mais, pular mais, não ter fome…"
+		"{\"text\": \"» Abrir o capítulo Artifacts do ATM\", \"color\": \"#55FF55\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"7AF827D2D101D343\"}}"
 	]
 	quest.630CF5CE3FB231E3.title: "Masmorras surgem"
 	quest.630CF5CE3FB231E3.quest_subtitle: "Ache qualquer estrutura do When Dungeons Arise"
@@ -13946,39 +14169,114 @@
 		"Domar, montar, chocar ovos e fazer besteira"
 	]
 	quest.603C514B27D9F09C.title: "Safári"
-	quest.603C514B27D9F09C.quest_subtitle: "Encontre um bicho do Alex’s Mobs"
+	quest.603C514B27D9F09C.quest_subtitle: "Faça e use o Dicionário Animal do Alex's Mobs"
 	quest.603C514B27D9F09C.quest_desc: [
-		"O mundo tá cheio de bicho novo. Domem, montem e façam besteira com eles."
-		"Cada bicho vive num bioma. A Bússola da Natureza acha o bioma que vocês quiserem."
+		"O mundo tá cheio de bicho novo. Domem, montem e façam besteira com eles. Esse capítulo é o safári."
+		"{image:alexsmobs:textures/item/animal_dictionary.png width:32 height:32 align:center}"
+		"&6&l» Como&r"
+		"Faça o &eDicionário Animal&r do &dAlex's Mobs&r: &elivro&r + &ecorante verde&r + um item de bicho (&ePelo de Urso&r, &ePena de Emu&r, &eConcha Rochosa&r, escama de crocodilo, chocalho de cascavel...)."
+		"Depois é só &aclicar com ele na mão&r pra abrir. Abrir conta pra quest."
+		""
+		"&6&l» Dica&r"
+		"O dicionário diz onde cada bicho vive e como domar. A &eBússola da Natureza&r acha o bioma que vocês quiserem."
 	]
 	quest.290F071A0BF65C8E.title: "Macaquinho ladrão"
 	quest.290F071A0BF65C8E.quest_subtitle: "Dome um macaco-prego (banana!)"
+	quest.290F071A0BF65C8E.quest_desc: [
+		"O &eMacaco-Prego&r vive nas &bselvas&r (menos a de bambu) e no &bmangue&r."
+		"Dome dando &eBanana&r (cai quando se quebra folha de selva). Ele anda no seu ombro e taca pedra nos inimigos."
+		"&7Cruza com &eLarva&7 e cura com ovo. Às vezes larga &eCasca de Banana&7 no chão.&r"
+	]
 	quest.49F360BFF890ADDD.title: "Elefante de estimação"
-	quest.49F360BFF890ADDD.quest_subtitle: "Dome um elefante (filhote + aceitar comida)"
+	quest.49F360BFF890ADDD.quest_subtitle: "Dome um elefante com Flor de Acácia"
+	quest.49F360BFF890ADDD.quest_desc: [
+		"O &eElefante&r vive na &bsavana&r. Dome dando &eFlor de Acácia&r (cai às vezes quando se quebra folha de acácia)."
+		"&7Adulto selvagem com presas não aceita. Vá num sem presas ou num filhote.&r"
+		"Domado, dá pra montar (clique direito). Com um &ebaú&r nele vira um baú ambulante (agachado pra abrir)."
+	]
 	quest.5BF3A2844C74DFD5.title: "Elefante de gala"
-	quest.5BF3A2844C74DFD5.quest_subtitle: "Coloque tapete e baú no elefante"
+	quest.5BF3A2844C74DFD5.quest_subtitle: "Coloque um tapete colorido no elefante"
+	quest.5BF3A2844C74DFD5.quest_desc: [
+		"Clique com &equalquer tapete&r num &eElefante&r domado pra vestir ele de gala. &7Tesoura tira.&r"
+		"&7O baú é opcional: só o tapete conta pra quest.&r"
+	]
 	quest.41E3AF8F9DE4A732.title: "Abraço de urso"
 	quest.41E3AF8F9DE4A732.quest_subtitle: "Dome um urso pardo"
+	quest.41E3AF8F9DE4A732.quest_desc: [
+		"O &eUrso Pardo&r vive em &bflorestas e taigas&r. É neutro, mas fica bravo se chegar perto demais."
+		"&6&l» Como&r"
+		"• Dê &emel&r (garrafa de mel) até ele se acalmar. Ele adora atacar colmeia atrás disso."
+		"• Depois dê &esalmão&r pra domar."
+		"&7Domado, vira montaria e às vezes solta &ePelo de Urso&7.&r"
+	]
 	quest.497500ACC493734B.title: "Rei da selva"
 	quest.497500ACC493734B.quest_subtitle: "Dome um gorila"
+	quest.497500ACC493734B.quest_desc: [
+		"Os &eGorilas&r andam em bando nas &bselvas&r (menos a de bambu), com um &cSilverback&r de líder."
+		"Dome dando &eBanana&r até ele aceitar. &7Banana cai quando se quebra folha de selva.&r"
+	]
 	quest.139CD564A9D777CC.title: "Falcoaria"
 	quest.139CD564A9D777CC.quest_subtitle: "Faça a luva de falcoaria"
+	quest.139CD564A9D777CC.quest_desc: [
+		"A &eLuva de Falcoaria&r: &e4 couros&r + &ePelo de Urso&r (o &eUrso Pardo&r solta de vez em quando)."
+		"Serve pra carregar a &eÁguia-de-Cabeça-Branca&r no braço e lançar ela no inimigo."
+	]
 	quest.1836019A683ACD16.title: "Águia no braço"
 	quest.1836019A683ACD16.quest_subtitle: "Dome uma águia-careca"
+	quest.1836019A683ACD16.quest_desc: [
+		"A &eÁguia-de-Cabeça-Branca&r voa sobre &bmontanhas, colinas com pinheiros e florestas altas&r."
+		"&6&l» Como&r"
+		"Dome com &eÓleo de Peixe&r: &egarrafa de vidro&r + &e4 Peixe-Bolha&r (pescados no &boceano profundo&r)."
+		"&6&l» Pra que serve&r"
+		"Com a &eLuva de Falcoaria&r: clique direito pra pôr a águia no braço, soco pra lançar ela no bicho que você tá olhando."
+	]
 	quest.1985C1F17E3C0C4A.title: "Cadê minha batata?"
 	quest.1985C1F17E3C0C4A.quest_subtitle: "Deixe uma gaivota roubar sua comida"
+	quest.1985C1F17E3C0C4A.quest_desc: [
+		"Vá pra uma &bpraia&r com comida na hotbar e espere. A &eGaivota&r rouba comida da sua mão a cada poucos minutos."
+		"&7Dica: jogue uma &eCauda de Lagosta&7 pra ela segurando um mapa do tesouro na outra mão e ela aponta o tesouro.&r"
+	]
 	quest.28232F34C939E9FB.title: "La Cucaracha"
-	quest.28232F34C939E9FB.quest_subtitle: "Descubra o que as maracas fazem com a barata"
+	quest.28232F34C939E9FB.quest_subtitle: "Dê uma maraca pra uma barata"
+	quest.28232F34C939E9FB.quest_desc: [
+		"Faça uma &eMaraca&r (tábuas + &eChocalho de Cascavel&r + graveto) e clique com ela numa &eBarata&r."
+		"&7Baratas vivem no subsolo, longe da luz. A &eCascavel&7 fica no &bdeserto e nas badlands&7.&r"
+		"Ela levanta e dança &aLa Cucaracha&r."
+	]
 	quest.585BDBC797AA7253.title: "Fedô"
 	quest.585BDBC797AA7253.quest_subtitle: "Leve uma borrifada de gambá"
+	quest.585BDBC797AA7253.quest_desc: [
+		"O &eGambá&r vive em &bflorestas&r que não são frias. Bata nele ou corra atrás dele até levar a borrifada."
+		"&7Dá enjoo. Dá pra engarrafar o fedor e virar arma.&r"
+	]
 	quest.43AC88B7FFA15436.title: "Matrix"
 	quest.43AC88B7FFA15436.quest_subtitle: "Veja um emu desviar de uma flecha"
+	quest.43AC88B7FFA15436.quest_desc: [
+		"O &eEmu&r vive nas &bbadlands e savanas&r. Atire uma flecha (ou qualquer projétil) perto dele e veja ele desviar."
+		"&7As &ePenas de Emu&7 viram as &eCalças do Sertão&7, que fazem você desviar de flechas também.&r"
+	]
 	quest.4E7D4E708D800DDA.title: "Soco de camarão"
-	quest.4E7D4E708D800DDA.quest_subtitle: "Dome um camarão-louva-a-deus"
+	quest.4E7D4E708D800DDA.quest_subtitle: "Dome uma Lagosta-Boxeadora com peixe tropical"
+	quest.4E7D4E708D800DDA.quest_desc: [
+		"A &eLagosta-Boxeadora&r (camarão-louva-a-deus) vive nos &boceanos quentes&r e no &bmangue&r."
+		"Dome dando &epeixe tropical&r várias vezes (umas 10 a 30). Leve um balde cheio."
+		"&7Domada, ela soca bicho e até quebra bloco. Dê um balde de água agachado pra ela poder viver fora d'água.&r"
+	]
 	quest.156C1CE38C321AE5.title: "Força da orca"
 	quest.156C1CE38C321AE5.quest_subtitle: "Nade junto de orcas"
+	quest.156C1CE38C321AE5.quest_desc: [
+		"As &eOrcas&r nadam em grupo nos &boceanos frios&r. Nade junto delas e ganha a &aForça da Orca&r (bate mais rápido)."
+		"&cNão bata em nenhuma&r: o grupo inteiro vem atrás."
+	]
 	quest.1473BCED592C0854.title: "Salvem as baleias"
 	quest.1473BCED592C0854.quest_subtitle: "Devolva um cachalote encalhado pro mar"
+	quest.1473BCED592C0854.quest_desc: [
+		"Em &ctempestade&r, às vezes uma &eBaleia Cachalote&r aparece encalhada na &bpraia&r."
+		"&6&l» Como&r"
+		"Empurre ela de volta pro mar &csem machucar&r. Salva, ela tosse &aÂmbar Cinzento&r."
+		"&6&l» Pra que serve&r"
+		"Âmbar é combustível forte, vende pro pescador da vila e vai no &eEcolocalizador&r."
+	]
 	quest.1769512744F2AF19.title: "Mirante"
 	quest.1769512744F2AF19.quest_subtitle: "Monte numa girafa segurando um mapa"
 	quest.3FBBDEBA4BEA45B5.title: "Melancia pro hipopótamo"
@@ -14207,6 +14505,223 @@
 		"Os baús do Neptune’s Bounty no mar dão neptúnio."
 	]
 	quest.1A89F46FF3E31B22.title: "Vara de neptúnio"
+	chapter.4A015C952EDDE6D7.title: "&6Extra&r: &bOficina"
+	chapter.4A015C952EDDE6D7.chapter_subtitle: [
+		"Máquinas, energia, logística e engenhocas"
+	]
+	quest.76BDBB55ADDEFB3D.title: "Oficina do grupo"
+	quest.76BDBB55ADDEFB3D.quest_subtitle: "Tecnologia: por onde começar"
+	quest.76BDBB55ADDEFB3D.quest_desc: [
+		"Este capítulo junta todos os mods de máquina, energia e logística."
+		"Cada quest abre o capítulo daquele mod no ATM (clique na linha verde)."
+		"Não precisa fazer tudo: escolham o que acharem mais legal."
+	]
+	quest.6194584338F4DA35.title: "Engrenagens"
+	quest.6194584338F4DA35.quest_subtitle: "Create: máquinas que giram de verdade"
+	quest.6194584338F4DA35.quest_desc: [
+		"Rodas d’água, moinhos, esteiras, trens e fábricas animadas."
+		"{\"text\": \"» Abrir o capítulo Create do ATM\", \"color\": \"#55FF55\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"100C477F4E63F20A\"}}"
+		"Motor elétrico, alternador e os addons:"
+		"{\"text\": \"» Abrir o capítulo Create Addons do ATM\", \"color\": \"#55FF55\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"5A0E445A828AE33C\"}}"
+	]
+	quest.3A4138AD09A925E0.title: "Martelo do engenheiro"
+	quest.3A4138AD09A925E0.quest_subtitle: "Immersive Engineering: máquinas gigantes"
+	quest.3A4138AD09A925E0.quest_desc: [
+		"Fornos de coque, moinhos de vento e multiblocos enormes montados com o martelo."
+		"{\"text\": \"» Abrir o capítulo Immersive Engineering do ATM\", \"color\": \"#55FF55\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"22C20C1827FE6805\"}}"
+	]
+	quest.18C6B8DA6265075D.title: "Era do vapor"
+	quest.18C6B8DA6265075D.quest_subtitle: "Modern Industrialization: caldeiras e vapor"
+	quest.18C6B8DA6265075D.quest_desc: [
+		"Comece no vapor e vá até reatores. Fábrica de verdade, com cano e tudo."
+		"{\"text\": \"» Abrir o capítulo Modern Industrialization do ATM\", \"color\": \"#55FF55\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"0D990A1D1E088701\"}}"
+	]
+	quest.10C5EDE77689B69B.title: "Infusor metalúrgico"
+	quest.10C5EDE77689B69B.quest_subtitle: "Mekanism: dobre e quintuple o minério"
+	quest.10C5EDE77689B69B.quest_desc: [
+		"Processamento de minério, jetpack, armadura MekaSuit e a Meka-Tool."
+		"{\"text\": \"» Abrir o capítulo Mekanism do ATM\", \"color\": \"#55FF55\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"23983F4DC524B14B\"}}"
+	]
+	quest.75420EED71FF47C1.title: "Energia!"
+	quest.75420EED71FF47C1.quest_subtitle: "Powah: geradores fáceis e muita energia"
+	quest.75420EED71FF47C1.quest_desc: [
+		"Orbe energizante, geradores e reatores. Energia pra todas as máquinas da base."
+		"{\"text\": \"» Abrir o capítulo Powah do ATM\", \"color\": \"#55FF55\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"2A6EBEEBAB882679\"}}"
+	]
+	quest.1B6D13888D38DB3E.title: "Armazém digital"
+	quest.1B6D13888D38DB3E.quest_subtitle: "Applied Energistics 2: tudo num disco"
+	quest.1B6D13888D38DB3E.quest_desc: [
+		"Guarde milhões de itens em discos e deixe a rede craftar sozinha."
+		"{\"text\": \"» Abrir o capítulo Applied Energistics 2 do ATM\", \"color\": \"#55FF55\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"07210DDF872160BA\"}}"
+		"Provedores maiores, cristal entro e mais:"
+		"{\"text\": \"» Abrir o capítulo Extended & Advanced AE do ATM\", \"color\": \"#55FF55\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"51A2FE60D8B76FC6\"}}"
+	]
+	quest.274352C4EE369539.title: "Borracha seca"
+	quest.274352C4EE369539.quest_subtitle: "Industrial Foregoing: fazendas e máquinas automáticas"
+	quest.274352C4EE369539.quest_desc: [
+		"Látex de árvore vira plástico, e plástico vira máquina que planta, cria bicho e mata monstro sozinha."
+		"{\"text\": \"» Abrir o capítulo Industrial Foregoing do ATM\", \"color\": \"#55FF55\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"193F91842D2ED7D9\"}}"
+	]
+	quest.38E1B1583EB08EB0.title: "Ferro comprimido"
+	quest.38E1B1583EB08EB0.quest_subtitle: "PneumaticCraft: máquinas a pressão de ar"
+	quest.38E1B1583EB08EB0.quest_desc: [
+		"Compressores, tubos de pressão, drones programáveis e até óleo."
+		"{\"text\": \"» Abrir o capítulo PneumaticCraft do ATM\", \"color\": \"#55FF55\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"5E31DF282998B992\"}}"
+	]
+	quest.5EB34240F6B6BBBA.title: "Motor"
+	quest.5EB34240F6B6BBBA.quest_subtitle: "Oritech: máquinas animadas e braços robóticos"
+	quest.5EB34240F6B6BBBA.quest_desc: [
+		"Fábricas bonitas de ver funcionar, com braços que montam peças."
+		"{\"text\": \"» Abrir o capítulo Oritech do ATM\", \"color\": \"#55FF55\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"4EEDECACDE8F5A67\"}}"
+	]
+	quest.4D7E7EA12DB2DEF2.title: "Fundidor de ligas"
+	quest.4D7E7EA12DB2DEF2.quest_subtitle: "Ender IO: ligas, conduítes e banco de energia"
+	quest.4D7E7EA12DB2DEF2.quest_desc: [
+		"O fundidor faz as ligas de tudo do Ender IO. Depois vêm os conduítes (vários canos num bloco só) e a SAG Mill."
+	]
+	quest.22D5EBC0701C5E90.title: "Banco de capacitores"
+	quest.22D5EBC0701C5E90.quest_subtitle: "Monte um banco de capacitores"
+	quest.1874DA7CA91F3218.title: "Torno CNC"
+	quest.1874DA7CA91F3218.quest_subtitle: "Mekanism More Machine: máquinas extras do Mekanism"
+	quest.1A154C4DF2883AAA.title: "Forno de ferro"
+	quest.1A154C4DF2883AAA.quest_subtitle: "Iron Furnaces: fornos mais rápidos"
+	quest.1A154C4DF2883AAA.quest_desc: [
+		"O primeiro passo da base: forno que cozinha mais rápido. Os geradores do começo estão aqui também."
+		"{\"text\": \"» Abrir o capítulo Geradores do ATM\", \"color\": \"#55FF55\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"73180B829B960E63\"}}"
+	]
+	quest.2144224001D87162.title: "Calor que vira energia"
+	quest.2144224001D87162.quest_subtitle: "Primeiros geradores de verdade"
+	quest.2144224001D87162.quest_desc: [
+		"Gerador de calor, solar, eólico... energia básica pra base."
+		"{\"text\": \"» Abrir o capítulo Basic Power do ATM\", \"color\": \"#55FF55\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"5D045EF1AB73DF70\"}}"
+	]
+	quest.5F7BC7FE80EF2865.title: "Gerador a carvão"
+	quest.5F7BC7FE80EF2865.quest_subtitle: "RFTools Power: geradores e o Endergênico"
+	quest.383C783D38334D52.title: "Reator de verdade"
+	quest.383C783D38334D52.quest_subtitle: "Extreme Reactors: reator de grafite e yellorium"
+	quest.383C783D38334D52.quest_desc: [
+		"Monte o reator do tamanho que quiser. Mais grande, mais energia."
+		"{\"text\": \"» Abrir o capítulo Extreme Reactors do ATM\", \"color\": \"#55FF55\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"3C78926E5D301BA0\"}}"
+	]
+	quest.26C7B6C1C1BC5752.title: "Fissão"
+	quest.26C7B6C1C1BC5752.quest_subtitle: "Mekanism: reator de fissão (cuidado!)"
+	quest.26C7B6C1C1BC5752.quest_desc: [
+		"Energia enorme, mas se esquentar demais explode. Montem com calma."
+		"{\"text\": \"» Abrir o capítulo Mek Reactors do ATM\", \"color\": \"#55FF55\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"0A093D8C4429B627\"}}"
+	]
+	quest.5F5234B01AC3581D.title: "Núcleo dracônico"
+	quest.5F5234B01AC3581D.quest_subtitle: "Draconic Evolution: o topo da energia"
+	quest.5F5234B01AC3581D.quest_desc: [
+		"Draconium, armadura dracônica e o Núcleo de Energia, que guarda energia quase sem fim."
+		"{\"text\": \"» Abrir o capítulo Draconic Evolution do ATM\", \"color\": \"#55FF55\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"0B826D13BAD43EEB\"}}"
+	]
+	quest.7B5B79676B48CA2C.title: "Baú de ferro"
+	quest.7B5B79676B48CA2C.quest_subtitle: "Sophisticated Storage: baús que crescem"
+	quest.7B5B79676B48CA2C.quest_desc: [
+		"Baús com melhorias: ordenar, filtrar, puxar item do chão."
+		"{\"text\": \"» Abrir o capítulo Basic Storage do ATM\", \"color\": \"#55FF55\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"1DB294A8F8686321\"}}"
+	]
+	quest.1655466CC7ABD05F.title: "Cano de item"
+	quest.1655466CC7ABD05F.quest_subtitle: "Pipez: canos simples pra tudo"
+	quest.1655466CC7ABD05F.quest_desc: [
+		"Item, fluido e energia, com filtro e velocidade. O jeito mais fácil de ligar máquinas."
+		"{\"text\": \"» Abrir o capítulo Basic Logistics do ATM\", \"color\": \"#55FF55\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"3DEB33F78398EAD6\"}}"
+	]
+	quest.7E56AF444BCA0085.title: "Baú do Ender colorido"
+	quest.7E56AF444BCA0085.quest_subtitle: "Ender Storage: um baú, dois lugares"
+	quest.7E56AF444BCA0085.quest_desc: [
+		"Mesma cor = mesmo baú, em qualquer distância. Tem bolsa também."
+	]
+	quest.55D4153BBD4930E9.title: "Baú dimensional"
+	quest.55D4153BBD4930E9.quest_subtitle: "DimStorage: compartilhado até entre dimensões"
+	quest.6F9DD613CA9B2476.title: "Roteador modular"
+	quest.6F9DD613CA9B2476.quest_subtitle: "Modular Routers: um bloco, mil funções"
+	quest.6F9DD613CA9B2476.quest_desc: [
+		"Módulos de puxar, empurrar, quebrar, colocar... um roteador faz o trabalho de vários canos."
+		"{\"text\": \"» Abrir o capítulo Modular Routers do ATM\", \"color\": \"#55FF55\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"0AB4F9AED808DE48\"}}"
+	]
+	quest.2C22FAB2A5BF1659.title: "Rede XNet"
+	quest.2C22FAB2A5BF1659.quest_subtitle: "XNet: cabos que levam tudo por um só fio"
+	quest.3C6AA804E3CD58FA.title: "Gerente de fábrica"
+	quest.3C6AA804E3CD58FA.quest_subtitle: "Super Factory Manager: programe a logística em texto"
+	quest.7A78B7B9031FF209.title: "Menril"
+	quest.7A78B7B9031FF209.quest_subtitle: "Integrated Dynamics: redes que leem e decidem"
+	quest.7A78B7B9031FF209.quest_desc: [
+		"Árvores de menril, cabos lógicos e variáveis: automação que pensa."
+		"{\"text\": \"» Abrir o capítulo Integrated Dynamics do ATM\", \"color\": \"#55FF55\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"69299302373C4CBC\"}}"
+	]
+	quest.5F4F6D60E3427DA1.title: "Disco do Ender"
+	quest.5F4F6D60E3427DA1.quest_subtitle: "EnderDrives: disco de AE2 compartilhado por frequência"
+	quest.15DF16FD82EA0048.title: "Laser de mineração"
+	quest.15DF16FD82EA0048.quest_subtitle: "Mining Gadgets: minere com raio laser"
+	quest.15DF16FD82EA0048.quest_desc: [
+		"Um laser que derrete blocos em área. Na mesa de modificação dá pra pôr melhorias (silk, fortuna, imã...)."
+	]
+	quest.56DC6CFFCFE2C2E3.title: "Teletransportador"
+	quest.56DC6CFFCFE2C2E3.quest_subtitle: "RFTools Utility: transmissor e discador"
+	quest.56DC6CFFCFE2C2E3.quest_desc: [
+		"Transmissor + receptor + discador = viagem entre pontos fixos. Gasta energia."
+	]
+	quest.32373C55E9E50F50.title: "Construtor"
+	quest.32373C55E9E50F50.quest_subtitle: "RFTools Builder: constrói, copia e até escava (quarry)"
+	quest.21979C9724E6AB2D.title: "Elevador"
+	quest.21979C9724E6AB2D.quest_subtitle: "Elevator Mod: pule pra subir, agache pra descer"
+	quest.183EA17A8727AAC7.title: "Bloco imitador"
+	quest.183EA17A8727AAC7.quest_subtitle: "Copycats+: qualquer textura em qualquer forma"
+	quest.351BB7EE6656FB44.title: "Tubo de vácuo"
+	quest.351BB7EE6656FB44.quest_subtitle: "Create Hypertube: viaje dentro de um tubo"
+	quest.577A9F4F267585B3.title: "Tela da internet"
+	quest.577A9F4F267585B3.quest_subtitle: "WebDisplays: um navegador na parede"
+	quest.6AA2C9C6414A16CA.title: "Xychorium"
+	quest.6AA2C9C6414A16CA.quest_subtitle: "XyCraft: cristais coloridos e máquinas"
+	quest.6AA2C9C6414A16CA.quest_desc: [
+		"Gemas de xychorium pelo mundo viram blocos, tanques e máquinas."
+		"{\"text\": \"» Abrir o capítulo XyCraft do ATM\", \"color\": \"#55FF55\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"219B7A003658D24F\"}}"
+	]
+	quest.6EFE8A6D3E0C9D30.title: "Gosma"
+	quest.6EFE8A6D3E0C9D30.quest_subtitle: "Just Dire Things: a gosma que transforma blocos"
+	quest.6EFE8A6D3E0C9D30.quest_desc: [
+		"Gosma converte ferro em ferricore e outras coisas. Ferramentas com habilidades programáveis."
+		"{\"text\": \"» Abrir o capítulo Just Dire Things do ATM\", \"color\": \"#55FF55\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"4EAAE0CEB26378A6\"}}"
+	]
+	quest.72D5E022F1F27BBC.title: "Pilar de infusão"
+	quest.72D5E022F1F27BBC.quest_subtitle: "Pylons: efeitos de poção permanentes"
+	quest.72D5E022F1F27BBC.quest_desc: [
+		"Pilares que dão efeito de poção sem parar, protegem a área ou colhem sozinhos."
+		"{\"text\": \"» Abrir o capítulo Pylons do ATM\", \"color\": \"#55FF55\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"5712300EF4E5E846\"}}"
+	]
+	quest.1786B5B2640D62C0.title: "Essência de inferium"
+	quest.1786B5B2640D62C0.quest_subtitle: "Mystical Agriculture: plante minérios"
+	quest.1786B5B2640D62C0.quest_desc: [
+		"Sementes que dão ferro, diamante, até netherite. A essência de inferium começa tudo."
+		"{\"text\": \"» Abrir o capítulo Mystical Agriculture do ATM\", \"color\": \"#55FF55\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"0F96DC3563DA78EF\"}}"
+	]
+	quest.2A41D10575882346.title: "Vaso de planta"
+	quest.2A41D10575882346.quest_subtitle: "Botany Pots: horta num vasinho"
+	quest.7EA4A8A2B4DFD8DC.title: "Colmeia avançada"
+	quest.7EA4A8A2B4DFD8DC.quest_subtitle: "Productive Bees: abelhas que fazem minério"
+	quest.7EA4A8A2B4DFD8DC.quest_desc: [
+		"Abelha de ferro, de diamante, de slime... Pegue com a gaiola e cruze pra fazer novas."
+		"{\"text\": \"» Abrir o capítulo Productive Bees do ATM\", \"color\": \"#55FF55\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"26E6ED94168A05C4\"}}"
+	]
+	quest.1FF707C79D6E6CC4.title: "Árvore produtiva"
+	quest.1FF707C79D6E6CC4.quest_subtitle: "Productive Trees: árvores de frutas e madeiras novas"
+	quest.1FF707C79D6E6CC4.quest_desc: [
+		"As abelhas polinizam e cruzam árvores. Tem árvore que dá até fruta exótica."
+		"{\"text\": \"» Abrir o capítulo Productive Trees do ATM\", \"color\": \"#55FF55\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"1FAAEF0B9FD05CB9\"}}"
+	]
+	quest.30CD5BC836D5A7CB.title: "Aprendiz profundo"
+	quest.30CD5BC836D5A7CB.quest_subtitle: "Hostile Neural Networks: monstros virtuais"
+	quest.30CD5BC836D5A7CB.quest_desc: [
+		"Treine modelos de dados matando monstros e depois simule o drop deles sem sair de casa."
+		"{\"text\": \"» Abrir o capítulo Hostile Neural Networks do ATM\", \"color\": \"#55FF55\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"0A52D0932DA3F809\"}}"
+	]
+	quest.387F9C99E6BC1185.title: "Allthemodium"
+	quest.387F9C99E6BC1185.quest_subtitle: "O minério mais forte do pack"
+	quest.387F9C99E6BC1185.quest_desc: [
+		"Fundo do Nether, Mining Dimension e cidades antigas. Vibranium e Unobtainium vêm depois."
+		"{\"text\": \"» Abrir o capítulo Allthemodium do ATM\", \"color\": \"#55FF55\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"4293754F9B2D05F0\"}}"
+	]
 	chapter.2173B2B19D9F03D9.title: "&aCapítulo 3&r: &6Lá Embaixo"
 	chapter.2173B2B19D9F03D9.chapter_subtitle: [
 		"Cavernas, masmorras e o que dorme no escuro"
@@ -14218,16 +14733,64 @@
 	]
 	quest.17FE4F979F74734C.title: "Shhh…"
 	quest.17FE4F979F74734C.quest_subtitle: "Derrotar o Warden (se tiverem coragem)"
+	quest.17FE4F979F74734C.quest_desc: [
+		"A &cSentinela&r (o Warden) é o bicho mais perigoso do Overworld: cega, mas sente cada vibração e passo. Não é chefe pra matar no braço, é pra vencer na estratégia."
+		"{image:deeperdarker:textures/item/heart_of_the_deep.png width:32 height:32 align:center}"
+		"&6&l» Onde&r"
+		"No bioma &bProfundezas sombrias&r, bem fundo, na camada de ardosiabissal, principalmente nas &bCidades Ancestrais&r."
+		""
+		"&6&l» Como aparece&r"
+		"Cada vez que um &eEmissor de Sculk&r grita perto de vocês, sobe o alerta. No 3º grito ela sai do chão."
+		""
+		"&6&l» O que levar&r"
+		"• Armadura de netherita, espada boa, muita comida e poção de força/cura."
+		"• &eLã&r pra andar por cima (abafa as vibrações) e &eBolas de Neve&r pra distrair."
+		"{@pagebreak}"
+		"&6&l» A luta&r"
+		"Ela tem &cmuita vida&r e bate absurdo. De longe ela solta um &cgrito sônico&r que atravessa parede e escudo."
+		"Andem agachados, não fiquem parados no mesmo lugar e revezem quem apanha."
+		"&6&l» Dica&r"
+		"Com o &dDeeper and Darker&r ela larga o &eCoração das Profundezas&r: é ele que abre o portal pro &bOutro Lado&r."
+	]
+	quest.1EBF52F230437A6F.title: "O outro lado"
+	quest.1EBF52F230437A6F.quest_subtitle: "Deeper and Darker: atravesse o portal da Cidade Antiga"
+	quest.1EBF52F230437A6F.quest_desc: [
+		"O &bOutro Lado&r é a dimensão do &dDeeper and Darker&r: um mundo escuro, cheio de sculk, abaixo da rocha matriz."
+		"{image:deeperdarker:textures/item/heart_of_the_deep.png width:32 height:32 align:center}"
+		"&6&l» Onde&r"
+		"No meio de toda &bCidade Ancestral&r tem uma moldura gigante de &eArdosiabissal Reforçada&r: é o portal."
+		""
+		"&6&l» Como&r"
+		"Mate a &cSentinela&r, pegue o &eCoração das Profundezas&r e use ele na moldura. O &ePortal do Outro Lado&r acende; é só entrar."
+		""
+		"&6&l» Dica&r"
+		"Lá é breu total e o barulho atrai coisa pior. Levem luz, comida e marquem as coordenadas do portal."
+		"{\"text\": \"» Abrir o capítulo Deeper and Darker do ATM\", \"color\": \"#55FF55\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"13B172FA69904D9F\"}}"
+	]
 	quest.3393AEE1EFB6C02C.title: "Glare"
 	quest.3393AEE1EFB6C02C.quest_subtitle: "Dome um glare (ele acha cantos escuros)"
+	quest.3393AEE1EFB6C02C.quest_desc: [
+		"O &eGlare&r do &dFriends&Foes&r é uma moitinha voadora rabugenta que vive nas &bCavernas verdejantes&r."
+		"Dê &eBagas Brilhantes&r até ele aceitar. Domado, ele te segue e fica parado nos cantos escuros onde monstro pode nascer."
+	]
 	quest.7FE6CC8FB5C6A0AF.title: "Minerador fantasma"
 	quest.7FE6CC8FB5C6A0AF.quest_subtitle: "Veja um Underminer cavando no escuro"
+	quest.7FE6CC8FB5C6A0AF.quest_desc: [
+		"O &eMineiro Fantasma&r (Underminer) do &dAlex's Mobs&r é um mineiro-fantasma que aparece em &bminas abandonadas&r."
+		"Ele fica picaretando uma parede. &6Quebre o bloco que ele está cavando&r: atrás tem um minério escondido, e a quest completa."
+	]
 	quest.39E5165C2928B3FE.title: "Peixe das profundezas"
 	quest.39E5165C2928B3FE.quest_subtitle: "Pegue um deepfish no balde"
+	quest.39E5165C2928B3FE.quest_desc: [
+		"O &ePeixe Profundo&r do &dSpecies&r anda em cardume na água das cavernas mais fundas do Overworld."
+		"Achou água lá embaixo? Leve um &eBalde de Água&r e clique num deles pra pegar."
+	]
 	quest.256510D40E6517F7.title: "Coragem burra"
 	quest.256510D40E6517F7.quest_subtitle: "Jogue um ovo de birt no Warden"
 	quest.256510D40E6517F7.quest_desc: [
-		"Sim, no Warden. Corram logo depois."
+		"Sim, na &cSentinela&r. Acertar ela com um &eOvo de Bipi&r e &asobreviver&r completa a quest."
+		"Os &eBipis&r moram em casinhas nas bétulas dos &bFlorestas de bétulas&r; é lá que saem os ovos."
+		"&7O ovo deixa o alvo travado por uns segundos. Joguem e corram.&r"
 	]
 	quest.1C0A60A18E7F66D4.title: "Tabuleta antiga"
 	quest.1C0A60A18E7F66D4.quest_subtitle: "Ache uma tabuleta de caverna"
@@ -14303,16 +14866,51 @@
 	quest.1C15C863F7930EE8.quest_subtitle: "Explore todos os tipos de masmorra do YUNG"
 	quest.1804214E45ABF28A.title: "Cavernas novas"
 	quest.1804214E45ABF28A.quest_subtitle: "Ache um bioma de caverna do YUNG"
+	quest.1804214E45ABF28A.quest_desc: [
+		"O &dYUNG's Cave Biomes&r adiciona biomas novos de caverna: um de gelo e um de deserto, cada um com bichos e perigos próprios."
+		"&7Essa completa sozinha. As próximas mostram o que procurar.&r"
+	]
 	quest.445EA67D6C7C6AF4.title: "Caverna congelada"
+	quest.445EA67D6C7C6AF4.quest_desc: [
+		"As &bFrosted Caves&r são cavernas de gelo, com estalactites de gelo que despencam e &eIce Cubes&r (slimes de gelo)."
+		"&6&l» Onde&r"
+		"No subsolo das regiões mais frias: procurem embaixo de biomas nevados. Basta pisar no bioma."
+	]
 	quest.189346D2CFD8257D.title: "Gelo encantado"
+	quest.189346D2CFD8257D.quest_desc: [
+		"O &eEnchanted Ice&r é o gelo que brilha nas &bFrosted Caves&r. Quebrar um já completa."
+		"&7Sem Toque Suave ele não dropa nada; com Toque Suave dá pra levar pra casa.&r"
+	]
 	quest.704AD86436785FE5.title: "Poção do frio"
+	quest.704AD86436785FE5.quest_desc: [
+		"A &ePotion of Frost&r deixa o alvo lento e tomando dano de frio. Ótima em versão arremessável."
+		"&6&l» Como&r"
+		"• &ePoção Estranha&r + &eFrost Lily&r (a flor das &bFrosted Caves&r)."
+		"• Ou &ePoção de Resistência ao Fogo&r + &eOlho de Aranha Fermentado&r."
+	]
 	quest.4C0D1AC97E844033.title: "Deserto subterrâneo"
+	quest.4C0D1AC97E844033.quest_desc: [
+		"As &bLost Caves&r são um deserto inteiro debaixo da terra: arenito antigo, &eSand Snappers&r e tempestades de areia."
+		"&6&l» Onde&r"
+		"Embaixo de regiões quentes e secas (deserto, savana, badlands). Basta pisar no bioma."
+	]
 	quest.492CE22BF0FCE5AD.title: "Tempestade de areia"
 	quest.492CE22BF0FCE5AD.quest_subtitle: "Sobreviva a uma tempestade de areia"
+	quest.492CE22BF0FCE5AD.quest_desc: [
+		"De tempos em tempos bate uma &ctempestade de areia&r nas &bLost Caves&r: deixa lento e fecha a visão."
+		"Fique lá dentro até ela passar, vivo. Tochas e um canto protegido ajudam."
+	]
 	quest.21AF11DEB990007B.title: "Ai!"
 	quest.21AF11DEB990007B.quest_subtitle: "Cutuque o cacto errado"
+	quest.21AF11DEB990007B.quest_desc: [
+		"Lembra do aviso de não tocar no cacto? Pois é. Clique com a mão num &ePrickly Peach Cactus&r &6sem fruta&r nas &bLost Caves&r."
+		"&7Dói um pouquinho.&r"
+	]
 	quest.4CAB15AB55BC8556.title: "Lanche que morde"
 	quest.4CAB15AB55BC8556.quest_subtitle: "Coma uma pera espinhosa"
+	quest.4CAB15AB55BC8556.quest_desc: [
+		"A &ePrickly Peach&r é a fruta do &ePrickly Peach Cactus&r das &bLost Caves&r. Colha e coma. &7Cuidado com os espinhos do cacto.&r"
+	]
 	quest.7A9DE80246F02348.title: "Cânions de cristal"
 	quest.7A9DE80246F02348.quest_subtitle: "Cristais roxos e prata no subsolo"
 	quest.6FA51CD2AF6D8C5F.title: "Caverna de líquen"
@@ -14348,12 +14946,25 @@
 	quest.2CA486BE1572B5F1.title: "Floresta do Crepúsculo"
 	quest.2CA486BE1572B5F1.quest_subtitle: "Jogue um diamante num lago de flores"
 	quest.2CA486BE1572B5F1.quest_desc: [
-		"Lago de água cercado de flores + um diamante = portal. Lá dentro, uma cadeia de chefes."
+		"Lago de água cercado de flores + um diamante = portal. Lá dentro, uma cadeia de chefes:"
+		"Naga, Lich, Minotauro, Hidra, Ur-Ghast, Yeti e a Rainha da Neve."
+		"O ATM tem um capítulo inteiro guiando essa trilha:"
+		"{\"text\": \"» Abrir o capítulo Twilight Forest do ATM\", \"color\": \"#55FF55\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"7732CF7AAA63DB3A\"}}"
 	]
 	quest.155A85A786C6D8CE.title: "Caçadores de dragão"
 	quest.155A85A786C6D8CE.quest_subtitle: "Derrotem um dragão"
 	quest.155A85A786C6D8CE.quest_desc: [
 		"Dragões de fogo, gelo e raio dormem em ninhos pelo mundo. Vão em grupo e levem poções."
+		"Depois: chocar ovo, montar dragão, forja dracônica, ciclopes, hidras, sereias…"
+		"{\"text\": \"» Abrir o capítulo Ice and Fire do ATM\", \"color\": \"#55FF55\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"5D8E83698AEF1092\"}}"
+	]
+	quest.7F5F08ECABBBCC7C.title: "Coração amarelo"
+	quest.7F5F08ECABBBCC7C.quest_subtitle: "Corações amarelos caem de chefes e mobs fortes"
+	quest.358E299B51D5B258.title: "Luz das estrelas"
+	quest.358E299B51D5B258.quest_subtitle: "Eternal Starlight: uma dimensão sob estrelas eternas"
+	quest.358E299B51D5B258.quest_desc: [
+		"Biomas brilhantes, chefes e loot próprio, tudo debaixo de um céu que nunca amanhece."
+		"{\"text\": \"» Abrir o capítulo Eternal Starlight do ATM\", \"color\": \"#55FF55\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"6AEC23C6D526F362\"}}"
 	]
 	quest.1C330B45A16D4458.title: "Cemitério"
 	quest.1C330B45A16D4458.quest_subtitle: "Ache um cemitério"
@@ -14433,6 +15044,17 @@
 	]
 	quest.1E4700F0B38E664B.title: "Aquele que permanece"
 	quest.1E4700F0B38E664B.quest_subtitle: "O TemPad sem limite"
+	quest.7DCB36ECF2BBC400.title: "Teletransporte de pedra"
+	quest.7DCB36ECF2BBC400.quest_subtitle: "Dois teleportadores ligados = viagem instantânea"
+	quest.7DCB36ECF2BBC400.quest_desc: [
+		"Ligue dois teleportadores com o vinculador e pise em cima. Ótimo pra ligar a base à vila."
+	]
+	quest.3739CCE521E197F9.title: "Relíquia achada"
+	quest.3739CCE521E197F9.quest_subtitle: "Relics: acessórios que sobem de nível"
+	quest.3739CCE521E197F9.quest_desc: [
+		"Baús de estrutura guardam relíquias: patins, colares, cintos... Elas ganham nível com o uso e destravam poderes."
+		"{\"text\": \"» Abrir o capítulo Relics do ATM\", \"color\": \"#55FF55\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"11919EBB416B2BD0\"}}"
+	]
 	quest.74EF9EB09E263441.title: "A maldição do Faraó"
 	quest.74EF9EB09E263441.quest_subtitle: "Derrote o Faraó e liberte o templo"
 	quest.79A198587B59B26B.title: "Esse baú tem dente"
@@ -14603,6 +15225,21 @@
 	quest.7864A4658D1667E6.quest_subtitle: "Derrote o necromante"
 	quest.2F1E119BD1A8050E.title: "Zoológico do End"
 	quest.2F1E119BD1A8050E.quest_subtitle: "Os outros monstros do Ender Zoology"
+	quest.19CD37DC24F24610.title: "Brilho estranho"
+	quest.19CD37DC24F24610.quest_subtitle: "Shiny Mobs: mate um monstro brilhante"
+	quest.19CD37DC24F24610.quest_desc: [
+		"Bem raro: um monstro com brilho. Mais forte, e o loot é melhor."
+	]
+	quest.5D8AB2F87B644349.title: "Cada bioma, um creeper"
+	quest.5D8AB2F87B644349.quest_subtitle: "Creeper Overhaul: creeper com a cara do bioma"
+	quest.5D8AB2F87B644349.quest_desc: [
+		"Cada bioma tem seu creeper, e cada um explode de um jeito. O de cogumelo deixa um presente..."
+	]
+	quest.28921B1634A328A9.title: "Primos do esqueleto"
+	quest.28921B1634A328A9.quest_subtitle: "Variants & Ventures: monstros novos por bioma"
+	quest.28921B1634A328A9.quest_desc: [
+		"Gelid na neve, Murk no pântano, Thicket e Verdant nas matas. Cada um com uma flecha diferente."
+	]
 	chapter.1EA82CC7BEE47464.title: "&aCapítulo 5&r: &5Artes Proibidas"
 	chapter.1EA82CC7BEE47464.chapter_subtitle: [
 		"Necromancia, vampiros, bruxaria e estrelas"
@@ -14649,18 +15286,6 @@
 	quest.18333DD65BBD12E4.title: "Estaca no coração"
 	quest.4A883F52C5CA3C13.title: "Regicídio"
 	quest.4A883F52C5CA3C13.quest_subtitle: "Derrote um lorde"
-	quest.7325A9F8574A9ABF.title: "Ceifador de almas"
-	quest.7325A9F8574A9ABF.quest_subtitle: "Malum: colha espíritos com a foice"
-	quest.559CAABA38BB286C.title: "Altar espiritual"
-	quest.12B0C78E3205D11E.title: "Aço manchado de alma"
-	quest.19BFEE9B28F98011.title: "Caldeirão de bruxa"
-	quest.19BFEE9B28F98011.quest_subtitle: "Hexerei: poções e vassouras"
-	quest.6D69DAC838C16E18.title: "Vassoura voadora"
-	quest.6D69DAC838C16E18.quest_subtitle: "Voe numa vassoura"
-	quest.4C200D502F132AD5.title: "Altar da bruxa"
-	quest.4C200D502F132AD5.quest_subtitle: "Enchanted: bruxaria clássica"
-	quest.10174FBFBFDA24C7.title: "Caldeirão encantado"
-	quest.1697E9525FB8AAC3.title: "Vassoura encantada"
 	quest.4ACC4C00825B4137.title: "Cores do mundo"
 	quest.4ACC4C00825B4137.quest_subtitle: "Pastel: colete pigmento de geodas"
 	quest.5F5C0D31FF295240.title: "Pedestal"
@@ -14734,11 +15359,204 @@
 	quest.6D4FFD2C09FF8947.quest_subtitle: "Ache um portal de Ars em ruínas"
 	quest.187AA35C89586469.title: "Restaurado"
 	quest.187AA35C89586469.quest_subtitle: "Conserte o portal arruinado"
+	quest.4B52C404636B8BA1.title: "Ars Nouveau"
+	quest.4B52C404636B8BA1.quest_subtitle: "Monte seu próprio feitiço"
+	quest.4B52C404636B8BA1.quest_desc: [
+		"Livro de feitiços em branco: você junta forma + efeito + aumento e cria magia do zero."
+		"O ATM tem a trilha completa:"
+		"{\"text\": \"» Abrir o capítulo Ars Nouveau do ATM\", \"color\": \"#55FF55\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"6AEDA2F9BEB57759\"}}"
+	]
+	quest.103373140BC57C69.title: "Iron’s Spells"
+	quest.103373140BC57C69.quest_subtitle: "Pergaminhos, livros de magia e chefes magos"
+	quest.103373140BC57C69.quest_desc: [
+		"Mesa de inscrição: grave pergaminhos no seu livro e lance magias de fogo, gelo, sangue…"
+		"{\"text\": \"» Abrir o capítulo Iron’s Spells do ATM\", \"color\": \"#55FF55\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"76DF5FAA7961E5E7\"}}"
+	]
+	quest.166DB94DF27F40EE.title: "Ocultismo"
+	quest.166DB94DF27F40EE.quest_subtitle: "Invoque demônios que trabalham pra você"
+	quest.166DB94DF27F40EE.quest_desc: [
+		"Giz, tigelas e um sacrifício: djinns que mineram, crafteiam e guardam seus baús."
+		"{\"text\": \"» Abrir o capítulo Occultism do ATM\", \"color\": \"#55FF55\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"4C507C004144BFEE\"}}"
+	]
+	quest.1D8CC5A060AEC93E.title: "Reze pelos mortos"
+	quest.1D8CC5A060AEC93E.quest_subtitle: "Tombstone: use o Ankh numa sepultura"
+	quest.1D8CC5A060AEC93E.quest_desc: [
+		"O Ankh da Prece junta conhecimento dos túmulos: com ele vocês aprendem os pergaminhos e os truques do Tombstone."
+		"Túmulos abandonados pelo mundo também guardam coisas boas."
+	]
+	quest.328EC2FE0A59B5AF.title: "Lar de alma"
+	quest.328EC2FE0A59B5AF.quest_subtitle: "Faça um receptáculo de familiar"
+	quest.5AEC059A5D0150B1.title: "Alma guardada"
+	quest.5AEC059A5D0150B1.quest_subtitle: "Guarde a alma de um bicho de estimação"
+	quest.5AEC059A5D0150B1.quest_desc: [
+		"Se o seu pet morrer, a alma dele fica no receptáculo..."
+	]
+	quest.5F4834800A50A3CE.title: "Ele voltou!"
+	quest.5F4834800A50A3CE.quest_subtitle: "Traga um familiar de volta à vida"
+	quest.493F545378DCC70C.title: "Boneco de vodu"
+	quest.493F545378DCC70C.quest_subtitle: "Faça um boneco de vodu"
+	quest.64142B72B48CB4BE.title: "Escapou dessa"
+	quest.64142B72B48CB4BE.quest_subtitle: "O boneco aguentou o golpe por você"
+	quest.64142B72B48CB4BE.quest_desc: [
+		"Cada boneco protege de um tipo de morte (queda, fogo, afogar...). Leve o certo pra cada aventura."
+	]
+	quest.16E719243329991E.title: "O guardião dos túmulos"
+	quest.16E719243329991E.quest_subtitle: "Converse com o Guardião de Túmulos"
+	quest.1BAFD7F9C3110FF1.title: "Negócio com o além"
+	quest.1BAFD7F9C3110FF1.quest_subtitle: "Faça uma troca com ele"
+	quest.1A4AEF196EB4712A.title: "Tábua perdida"
+	quest.1A4AEF196EB4712A.quest_subtitle: "Ache uma tábua perdida em túmulos e ruínas"
+	quest.288E15BE2EEA9693.title: "Caminho dos antigos"
+	quest.288E15BE2EEA9693.quest_subtitle: "Use a tábua pra achar o lugar que ela mostra"
+	quest.4F1ED5160E80079E.title: "Ladrão de túmulos"
+	quest.4F1ED5160E80079E.quest_subtitle: "Saqueie 10 túmulos pelo mundo"
+	quest.40A7BE5FB4766E48.title: "Forja de Hefesto"
+	quest.40A7BE5FB4766E48.quest_subtitle: "Forbidden & Arcanus: rituais na forja"
+	quest.40A7BE5FB4766E48.quest_desc: [
+		"Cristal arcano, essências e a forja que faz rituais. Armas e ferramentas que ninguém mais tem."
+		"{\"text\": \"» Abrir o capítulo Forbidden & Arcanus do ATM\", \"color\": \"#55FF55\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"4EBB2171D5A3AAAC\"}}"
+	]
+	quest.5C7C2D4E7067263E.title: "Altar natural"
+	quest.5C7C2D4E7067263E.quest_subtitle: "Nature’s Aura: magia da natureza"
+	quest.5C7C2D4E7067263E.quest_desc: [
+		"Árvores antigas e o Ritual da Floresta. Quanto mais natureza em volta, mais aura pra gastar."
+		"{\"text\": \"» Abrir o capítulo Nature’s Aura do ATM\", \"color\": \"#55FF55\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"7A72E12C3839D165\"}}"
+	]
+	quest.5E8B1EA7D871956C.title: "Círculo mágico"
+	quest.5E8B1EA7D871956C.quest_subtitle: "Mahou Tsukai: magia de sangue e círculos"
+	quest.5E8B1EA7D871956C.quest_desc: [
+		"Projete círculos mágicos e aprenda feitiços que gastam mana do próprio corpo."
+		"{\"text\": \"» Abrir o capítulo Mahou Tsukai do ATM\", \"color\": \"#55FF55\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"43BB00A7A7E1042C\"}}"
+	]
+	quest.2EF367FF12436F35.title: "Gema sombria"
+	quest.2EF367FF12436F35.quest_subtitle: "EvilCraft: minere uma Gema Sombria"
+	quest.2EF367FF12436F35.quest_desc: [
+		"Sangue, espíritos presos e itens malditos. O lado sujo da magia."
+		"{\"text\": \"» Abrir o capítulo EvilCraft do ATM\", \"color\": \"#55FF55\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"3456E0C530C0038E\"}}"
+	]
+	quest.5F5D093679C2B5C4.title: "Forno de calcinação"
+	quest.5F5D093679C2B5C4.quest_subtitle: "Theurgy: alquimia de verdade"
+	quest.5F5D093679C2B5C4.quest_desc: [
+		"Quebre itens em sais e mercúrio e transforme uma coisa em outra."
+		"{\"text\": \"» Abrir o capítulo Theurgy do ATM\", \"color\": \"#55FF55\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"007B547630FF0478\"}}"
+	]
+	quest.55C80D69F1BB173C.title: "Orbe de sangue"
+	quest.55C80D69F1BB173C.quest_subtitle: "Neo Vitae: o seu sangue vira poder"
+	quest.55C80D69F1BB173C.quest_desc: [
+		"Altar de sangue, orbes e rituais. Doe vida pra ganhar sigilos poderosos."
+		"{\"text\": \"» Abrir o capítulo Neo Vitae do ATM\", \"color\": \"#55FF55\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"76A0FBADACAD322B\"}}"
+	]
+	quest.186F91D9CE95A6A3.title: "Motor de fonte"
+	quest.186F91D9CE95A6A3.quest_subtitle: "Ars Technica: magia que gira engrenagem"
+	quest.1E979F3A73F11452.title: "Foco elemental"
+	quest.1E979F3A73F11452.quest_subtitle: "Ars Elemancy: misture dois elementos"
+	quest.70981D6057384C14.title: "Controle remoto"
+	quest.70981D6057384C14.quest_subtitle: "Ars Controle: mande nos seus familiares de longe"
+	quest.2389DECF49635F33.title: "Fichário de feitiços"
+	quest.2389DECF49635F33.quest_subtitle: "Not Enough Glyphs: mais glifos e um fichário"
+	quest.6F963DBB68B156D8.title: "Chapéu de Starbuncle"
+	quest.6F963DBB68B156D8.quest_subtitle: "Starbunclemania: vista seu Starbuncle"
+	chapter.1065671B8F1C5AA5.title: "&6Extra&r: &5Bruxaria"
+	chapter.1065671B8F1C5AA5.chapter_subtitle: [
+		"Malum, Hexerei e Enchanted: almas, vassouras e vodu"
+	]
+	quest.7E303876C1DA6C0D.title: "Caça às bruxas"
+	quest.7E303876C1DA6C0D.quest_subtitle: "Três caminhos de bruxaria"
+	quest.7E303876C1DA6C0D.quest_desc: [
+		"Malum colhe almas com a foice. Hexerei mexe caldeirões e voa de vassoura."
+		"Enchanted faz rituais com giz, bonecos de vodu e gatos familiares."
+		"Derrote uma bruxa pra pegar o jeito e escolha sua trilha."
+	]
+	quest.7325A9F8574A9ABF.title: "Ceifador de almas"
+	quest.7325A9F8574A9ABF.quest_subtitle: "Malum: colha espíritos com a foice"
+	quest.559CAABA38BB286C.title: "Altar espiritual"
+	quest.559CAABA38BB286C.quest_subtitle: "Infunda espíritos em itens"
+	quest.12B0C78E3205D11E.title: "Aço manchado de alma"
+	quest.19BFEE9B28F98011.title: "Caldeirão de bruxa"
+	quest.19BFEE9B28F98011.quest_subtitle: "Hexerei: poções e vassouras"
+	quest.6D69DAC838C16E18.title: "Vassoura voadora"
+	quest.6D69DAC838C16E18.quest_subtitle: "Voe numa vassoura"
+	quest.4C200D502F132AD5.title: "Altar da bruxa"
+	quest.4C200D502F132AD5.quest_subtitle: "Enchanted: bruxaria clássica"
+	quest.10174FBFBFDA24C7.title: "Caldeirão encantado"
+	quest.1697E9525FB8AAC3.title: "Vassoura encantada"
 	quest.213A725EB0A91D27.title: "Livro das sombras"
 	quest.7C3645B0899D34E5.title: "Bola de cristal"
 	quest.7C3645B0899D34E5.quest_subtitle: "Veja o futuro (ou quase)"
 	quest.26E47C3137A51273.title: "Athame"
 	quest.26E47C3137A51273.quest_subtitle: "A faca ritual da bruxa"
+	quest.2585AEAECFF3FCCD.title: "Almas no pote"
+	quest.2585AEAECFF3FCCD.quest_subtitle: "Mate com a foice: bicho manso dá alma sagrada, monstro dá alma perversa"
+	quest.190A894FB7231CFF.title: "Pote de espíritos"
+	quest.190A894FB7231CFF.quest_subtitle: "Guarde as almas sem lotar o inventário"
+	quest.41E57FD3644AD2EC.title: "Ouro consagrado"
+	quest.279CC4A812A26AAF.title: "Bancada rúnica"
+	quest.279CC4A812A26AAF.quest_subtitle: "Runas que dão poderes passivos"
+	quest.38B3A47BCF2B78EA.title: "Pedestal de ritual"
+	quest.38B3A47BCF2B78EA.quest_subtitle: "Rituais de espírito: chuva, colheita, cura…"
+	quest.37F13A71EF68C7F4.title: "Poço do lamento"
+	quest.37F13A71EF68C7F4.quest_subtitle: "Ache o Weeping Well"
+	quest.37F13A71EF68C7F4.quest_desc: [
+		"Um poço antigo, fundo debaixo da terra. O líquido lá embaixo transforma o que cai nele."
+		"A Bússola do Explorador acha."
+	]
+	quest.2284E1C381609400.title: "Foice de aço de alma"
+	quest.3334D1D550DE95D2.title: "Caçador de almas"
+	quest.3334D1D550DE95D2.quest_subtitle: "Vista o manto do caçador de almas"
+	quest.353129332059449C.title: "Peso dos mundos"
+	quest.353129332059449C.quest_subtitle: "O machado gigante do Malum"
+	quest.2302B6BE358E2E38.title: "Varal de ervas"
+	quest.2302B6BE358E2E38.quest_subtitle: "Pendure ervas pra secar"
+	quest.13CE4ABBB99F0EE9.title: "Raiz de mandrágora"
+	quest.3F4EDC3DEBC78BA7.title: "Corvo"
+	quest.3F4EDC3DEBC78BA7.quest_subtitle: "Ache um corvo (dá pra domar com sementes)"
+	quest.52A4FE7ED227FB4D.title: "Flauta do corvo"
+	quest.52A4FE7ED227FB4D.quest_subtitle: "Mande seu corvo buscar e colher coisas"
+	quest.2FB9DE5452921128.title: "Coruja"
+	quest.2FB9DE5452921128.quest_subtitle: "Ache uma coruja"
+	quest.386F288355BDC59E.title: "Correio coruja"
+	quest.386F288355BDC59E.quest_subtitle: "Mande uma carta pros amigos por coruja"
+	quest.43C818CCE890E8C1.title: "Cabana da bruxa"
+	quest.43C818CCE890E8C1.quest_subtitle: "Ache uma cabana de bruxa no pântano"
+	quest.445C44AAEDEDEBC2.title: "Baba Yaga"
+	quest.445C44AAEDEDEBC2.quest_subtitle: "Ache a casa da Baba Yaga"
+	quest.62295CC4C7A3FBF5.title: "Covil das bruxas"
+	quest.62295CC4C7A3FBF5.quest_subtitle: "Ache um coven (sombrio ou da natureza)"
+	quest.7727888B80386820.title: "Pedra da lua"
+	quest.7727888B80386820.quest_subtitle: "Ache selenita"
+	quest.3E02471772722E4F.title: "Vassoura turbo"
+	quest.3E02471772722E4F.quest_subtitle: "Escova propulsora: mais velocidade"
+	quest.71C6543A11241934.title: "Bruxa de verdade"
+	quest.71C6543A11241934.quest_subtitle: "Chapéu, manto e botas de bruxa"
+	quest.479D027F96304AFE.title: "Forno da bruxa"
+	quest.479D027F96304AFE.quest_subtitle: "Assa e ainda sobra fumaça engarrafada"
+	quest.2DA7EAA86AB7DB58.title: "Destilaria"
+	quest.1600EB76C455FBF2.title: "Ela grita!"
+	quest.1600EB76C455FBF2.quest_subtitle: "Colha mandrágora à noite e derrote o que sair da terra"
+	quest.28329D4CD37C5C97.title: "Mutandis"
+	quest.28329D4CD37C5C97.quest_subtitle: "Pó que transforma plantas"
+	quest.3FB5625A80C0E407.title: "Círculo de giz"
+	quest.3FB5625A80C0E407.quest_subtitle: "Giz de ritual"
+	quest.1BCE9A8E9F67C3A0.title: "Giz dourado"
+	quest.1BCE9A8E9F67C3A0.quest_subtitle: "O centro de todo ritual"
+	quest.69D333F219A1E065.title: "Outro lugar"
+	quest.69D333F219A1E065.quest_subtitle: "Giz de teleporte"
+	quest.20877F7FDDE1F73F.title: "Pedra do caminho"
+	quest.20877F7FDDE1F73F.quest_subtitle: "Marque um lugar pra voltar com ritual"
+	quest.48F5FA6E2B74BF4C.title: "Boneco"
+	quest.635506F7BB3B7255.title: "Vodu"
+	quest.635506F7BB3B7255.quest_subtitle: "Pegue um fio de cabelo com o taglock e…"
+	quest.635506F7BB3B7255.quest_desc: [
+		"Dá pra usar em mob ou em amigo. Usem com responsabilidade (ou não)."
+	]
+	quest.103856F761A7D026.title: "Gato familiar"
+	quest.103856F761A7D026.quest_subtitle: "Ritual do familiar: um gato que te dá poderes"
+	quest.1F0EDB59856A46C1.title: "Sabá completo"
+	quest.1F0EDB59856A46C1.quest_subtitle: "As três trilhas da bruxaria"
+	quest.1F0EDB59856A46C1.quest_desc: [
+		"Machado do Malum, roupa do Hexerei e o gato do Enchanted."
+		"Dividam entre o grupo: cada um pode puxar uma trilha."
+	]
 	chapter.10598516E56B335D.title: "&aCapítulo 6&r: &4Pro Inferno e de Volta"
 	chapter.10598516E56B335D.chapter_subtitle: [
 		"Nether: fortalezas, mansões e chefes de fogo"
@@ -14756,6 +15574,8 @@
 		"Os crânios caem raramente dos esqueletos wither da fortaleza; Pilhagem ajuda."
 		"Invoquem longe da base (ou no subsolo, onde ele não voa): ele explode tudo ao nascer."
 	]
+	quest.7E6D04DD8E12596B.title: "Coração verde"
+	quest.7E6D04DD8E12596B.quest_subtitle: "Os verdes vêm do Nether e dos chefes de lá"
 	quest.267BBD579A4847A7.title: "Sapo do Nether"
 	quest.267BBD579A4847A7.quest_subtitle: "Dome um sapo distorcido"
 	quest.29A04C06405D854F.title: "Busão do Nether"
@@ -14893,6 +15713,8 @@
 	quest.53F520FC0A0FD9CB.quest_subtitle: "Invoquem e derrotem o Ignis"
 	quest.53F520FC0A0FD9CB.quest_desc: [
 		"O cavaleiro de fogo do Cataclysm. Resistência ao fogo é obrigatório."
+		"Os outros chefes do Cataclysm (Leviatã, Ancient Remnant, Harbinger...) estão no capítulo do ATM:"
+		"{\"text\": \"» Abrir o capítulo Cataclysm do ATM\", \"color\": \"#55FF55\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"59395B6806F2A98A\"}}"
 	]
 	quest.2DF313C719A57CA8.title: "Caça aos porcos"
 	quest.2DF313C719A57CA8.quest_subtitle: "Acampamento, posto, vila e masmorra piglin"
@@ -14991,6 +15813,8 @@
 	]
 	quest.14D19DE44B78A60F.title: "Asas!"
 	quest.14D19DE44B78A60F.quest_subtitle: "Achem uma elytra nas cidades do End"
+	quest.31651A43375E0CA5.title: "Coração azul"
+	quest.31651A43375E0CA5.quest_subtitle: "O último: corações azuis do Dragão e do End"
 	quest.14ABE717EC229250.title: "Verme do Vazio"
 	quest.14ABE717EC229250.quest_subtitle: "Derrotem o Void Worm"
 	quest.14ABE717EC229250.quest_desc: [
@@ -15119,51 +15943,136 @@
 	quest.5511215F3B86FD51.title: "Programa espacial"
 	quest.5511215F3B86FD51.quest_subtitle: "Comece o Ad Astra"
 	quest.5511215F3B86FD51.quest_desc: [
-		"Foguetes, Lua, Marte, Vênus, Mercúrio e até outra estrela."
-		"Tudo começa com aço. Usem o JEI pra ver cada receita (tecla R em cima do item)."
+		"O &dAd Astra&r leva o grupo pra Lua, Marte, Vênus, Mercúrio e até outra estrela. Tudo começa com energia e aço."
+		"&6&l» Como completar&r"
+		"Faça um &eGerador a Carvão&r (ferro, blocos de carvão e uma fornalha) e tenha ele no inventário."
+		"&6&l» Dica&r"
+		"Ele queima qualquer coisa que serve de combustível e gera 20 FE/t, o bastante pras primeiras máquinas do mod."
 	]
 	quest.1958BC8C72E5795B.title: "Aço"
 	quest.1958BC8C72E5795B.quest_subtitle: "8 lingotes de aço"
+	quest.1958BC8C72E5795B.quest_desc: [
+		"O metal base de toda a corrida espacial: placas, foguete, traje e plataforma pedem &eaço&r."
+		"O jeito do mod é o &eAlto-forno Etriônico&r no modo liga: &eferro&r + &ecarvão&r vira 1 lingote, gastando energia."
+		"&7Máquinas de outros mods que fazem aço também servem pras receitas.&r"
+	]
 	quest.1F101F9614770B79.title: "Sob pressão"
 	quest.1F101F9614770B79.quest_subtitle: "Monte um compressor"
+	quest.1F101F9614770B79.quest_desc: [
+		"Prensa lingotes e blocos em &eplacas&r, usando energia. Quase toda peça do &dAd Astra&r pede placa."
+		"&6&l» Como completar&r"
+		"Faça o &eCompressor&r (ferro + pistões) e tenha ele no inventário. Ligue no gerador e comece pelas &eplacas de aço&r."
+	]
 	quest.3532B0E19E60C217.title: "Energia do sol"
 	quest.3532B0E19E60C217.quest_subtitle: "Faça um painel solar"
+	quest.3532B0E19E60C217.quest_desc: [
+		"Energia de graça vinda do sol. Pede &ecélulas fotovoltaicas&r, &eplacas de aço&r e &eplacas de Desh&r, então &7só sai depois da primeira viagem à Lua&r."
+		"&6&l» Como completar&r"
+		"Faça o &ePainel Solar&r e tenha ele no inventário."
+		"&6&l» Dica&r"
+		"Ele rende conforme a distância do sol: muito em &bMercúrio&r, pouco em &bVênus&r (nuvens), e mais ainda em órbita."
+	]
 	quest.69C5DA9D18D571A7.title: "Mesa da NASA"
 	quest.69C5DA9D18D571A7.quest_subtitle: "Onde nascem os foguetes"
+	quest.69C5DA9D18D571A7.quest_desc: [
+		"A bancada onde se monta foguete e rover. Receita: &eplacas de aço&r, &ebloco de aço&r, mesa de trabalho, tochas de redstone e &ebarras de ferro&r."
+		"Abra ela pra ver o molde de cada foguete."
+	]
 	quest.519ACF304F2DE226.title: "Ouro negro"
 	quest.519ACF304F2DE226.quest_subtitle: "Ache um poço de petróleo"
 	quest.519ACF304F2DE226.quest_desc: [
-		"Petróleo vira combustível de foguete na refinaria."
+		"O foguete voa com combustível, e combustível vem de &epetróleo&r. E petróleo vem de poço."
+		"{image:ad_astra:textures/item/oil_bucket.png width:32 height:32 align:center}"
+		"&6&l» Onde&r"
+		"&bPoços de petróleo&r aparecem nos &boceanos do Overworld&r: procurem um jato preto saindo da água."
+		""
+		"&6&l» Como&r"
+		"Encham baldes no lago de petróleo. &cO petróleo não se renova&r: encham bastante balde ou bombeiem tudo de uma vez."
+		"&6&l» Dica&r"
+		"Cada lançamento gasta &e3 baldes&r de combustível, então um poço bom vale ouro."
 	]
 	quest.31D34C3A0F10FC8C.title: "Gasolina espacial"
 	quest.31D34C3A0F10FC8C.quest_subtitle: "Refine combustível de foguete"
+	quest.31D34C3A0F10FC8C.quest_desc: [
+		"A &eRefinaria de Combustível&r (placas de aço, baldes e uma fornalha) transforma petróleo em combustível 1 pra 1, gastando energia."
+		"Petróleo entra no lado esquerdo, &eBalde de Combustível&r sai do outro. Cada lançamento pede &e3 baldes&r."
+	]
 	quest.5F55E19AC68AAA49.title: "Astronauta"
 	quest.5F55E19AC68AAA49.quest_subtitle: "Vista o traje espacial completo"
 	quest.5F55E19AC68AAA49.quest_desc: [
-		"Sem traje e sem oxigênio, ninguém respira lá em cima."
+		"Sem traje, o espaço mata em segundos: não tem ar e o frio é absurdo."
+		"&6&l» Como completar&r"
+		"Tenham no inventário as 4 peças: &eCapacete Espacial&r, &eTraje Espacial&r, &eCalças Espaciais&r e &eBotas Espaciais&r."
+		"&6&l» Como fazer&r"
+		"• Peças: &eplacas de aço&r, &eengrenagem de oxigênio&r, &etanques de gás&r e lã. O capacete leva vidro."
+		"• Encha o traje no &eCarregador de Oxigênio&r, que transforma água em oxigênio."
 	]
 	quest.2E0E56D7B25C2B20.title: "Plataforma de lançamento"
+	quest.2E0E56D7B25C2B20.quest_subtitle: "Onde o foguete decola"
+	quest.2E0E56D7B25C2B20.quest_desc: [
+		"Feita de &eplacas de aço&r e &ebarras de aço&r. Ponha o foguete em cima dela pra decolar."
+		"&7Com combustível no tanque, um sinal de redstone na plataforma lança o foguete sozinho.&r"
+	]
 	quest.194BCCDCA7474338.title: "Foguete nível 1"
 	quest.194BCCDCA7474338.quest_subtitle: "Monte seu primeiro foguete"
+	quest.194BCCDCA7474338.quest_desc: [
+		"O primeiro foguete leva vocês até a &bLua&r."
+		"{image:ad_astra:textures/item/rocket_nose_cone.png width:32 height:32 align:center}"
+		"&6&l» Como fazer&r"
+		"Na &eBancada de Trabalho da NASA&r: &eponta de foguete&r, &e6 blocos de aço&r, &e4 aletas&r, &e2 tanques&r e &e1 motor de aço&r. Basta ter o foguete no inventário."
+		""
+		"&6&l» Como voar&r"
+		"Ponha na plataforma, agache e clique com o direito pra abrir o inventário dele e pôr &e3 baldes de combustível&r. Entre e aperte pular."
+		"&6&l» Dica&r"
+		"Levem mais 3 baldes e uma plataforma dentro do foguete, senão não tem volta."
+	]
 	quest.5AC8FF0236897C16.title: "Um pequeno passo"
 	quest.5AC8FF0236897C16.quest_subtitle: "Pousem na Lua"
 	quest.5AC8FF0236897C16.quest_desc: [
-		"Levem tanque de oxigênio cheio, comida e blocos pra base."
+		"A primeira parada fora da Terra: sem ar, gravidade baixa e &c-173 °C&r."
+		"{image:ad_astra:textures/item/space_helmet.png width:32 height:32 align:center}"
+		"&6&l» O que levar&r"
+		"• Traje espacial completo e cheio de oxigênio."
+		"• &eTochas de alma&r ou glowstone: tocha comum apaga. Água congela e planta morre."
+		"• Combustível e plataforma pra voltar."
+		"&6&l» Dica&r"
+		"Na chegada, agache e clique no módulo de pouso pra pegar o foguete e o que estava nele. Minem &eDesh&r: é dele que sai o foguete 2."
 	]
 	quest.1FC9FCA90690F490.title: "A Lua é de queijo"
 	quest.1FC9FCA90690F490.quest_subtitle: "Era verdade"
+	quest.1FC9FCA90690F490.quest_desc: [
+		"Tenham um &eQueijo&r no inventário. Na &bLua&r tem &eminério de queijo&r: é só minerar e cozinhar na fornalha."
+		"&7Também aparece nos baús das vilas e masmorras lunares.&r"
+	]
 	quest.364964B532B68BB1.title: "Vizinhos lunares"
 	quest.364964B532B68BB1.quest_subtitle: "Ache uma vila lunarian"
 	quest.364964B532B68BB1.quest_desc: [
-		"Eles trocam itens espaciais."
+		"Os &eLunarianos&r são os aldeões da Lua, e moram num complexo grande, boa parte embaixo da terra."
+		"&6&l» Onde&r"
+		"Nas &bTerras devastadas lunares&r, o bioma mais comum da &bLua&r."
+		"&6&l» O que tem&r"
+		"• Baús de ferreiro e de casa com &eDesh&r, combustível, tanque de gás, plataforma, peças de traje e queijo."
+		"• Lunarianos que negociam: oxigênio, combustível, plataforma, metais espaciais e mais."
+		"&6&l» Dica&r"
+		"Uma vila boa vira base de apoio na Lua, com comércio e recurso pra voltar pra casa."
 	]
 	quest.109B988ADEB0129A.title: "Base com ar"
 	quest.109B988ADEB0129A.quest_subtitle: "Um distribuidor de oxigênio"
 	quest.109B988ADEB0129A.quest_desc: [
-		"Base selada com ar dentro: dá pra tirar o capacete."
+		"Uma base onde dá pra tirar o capacete. Basta ter o &eDistribuidor de Oxigênio&r no inventário, mas o legal é usar."
+		"&6&l» Como funciona&r"
+		"• Precisa de &eágua&r e &eenergia&r. Uma &eBomba de Água&r sobre fonte infinita mantém ele abastecido."
+		"• A sala tem que estar &ctotalmente vedada&r. Portas deslizantes vedam; cabo comum não, use os dutos de cabo."
+		"&6&l» Dica&r"
+		"O botão de mostrar na tela dele pinta a área com ar. Se não encher, tem buraco em algum lugar."
 	]
 	quest.1DF259B6B37ABD21.title: "Rover lunar"
 	quest.1DF259B6B37ABD21.quest_subtitle: "Dirija um rover"
+	quest.1DF259B6B37ABD21.quest_desc: [
+		"Um carro pra atravessar a &bLua&r sem cansar. Basta ter o &eRover de Nível 1&r no inventário."
+		"Feito na bancada da NASA com &emotor de Desh&r, blocos e placas de Desh, tanque de gás grande, rádio e rodas."
+		"&7Combustível vai no espaço da esquerda. Tem 16 espaços de carga, 2 lugares, rádio e passa por cima de monstro.&r"
+	]
 	quest.3654AC8A6B58F218.title: "TI-69"
 	quest.3654AC8A6B58F218.quest_subtitle: "Calculadora espacial"
 	quest.5E114991A09B546E.title: "Pistola de impulso"

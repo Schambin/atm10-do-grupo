@@ -1,4 +1,7 @@
 [
-  { "name": "dia", "conditions": { "mintime": 0, "maxtime": 12500 } },
-  { "name": "noite", "conditions": { "mintime": 13000, "maxtime": 23000 } }
+  {"name": "dia", "conditions": {"mintime": 0, "maxtime": 12500}},
+  {"name": "noite", "conditions": {"mintime": 13000, "maxtime": 23000}},
+  {"name": "dias_0_29", "conditions": {"maxdaycount": 30}},
+  {"name": "dias_30_59", "conditions": {"mindaycount": 30, "maxdaycount": 60}},
+  {"name": "dias_60_mais", "conditions": {"mindaycount": 60}}
 ]

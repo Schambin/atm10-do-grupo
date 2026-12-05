@@ -16,8 +16,28 @@
 			y: 0.75d
 		}
 		{
-			height: 2d
+			height: 2.59d
 			id: "109A126E8BBF62F6"
+			image: "nossa:textures/questpics/painel_na_cap3_faixa.png"
+			order: -2
+			rotation: 0.0d
+			width: 42.59d
+			x: 0.0d
+			y: 0.75d
+		}
+		{
+			height: 3.67d
+			id: "583854094BE7E7DB"
+			image: "nossa:textures/questpics/titulo_na_cap3.png"
+			order: 1
+			rotation: 0.0d
+			width: 8.17d
+			x: -2.03d
+			y: -8.04d
+		}
+		{
+			height: 2d
+			id: "235DCAEB00B0860F"
 			image: "minecraft:textures/item/iron_pickaxe.png"
 			rotation: 0.0d
 			width: 2d
@@ -26,7 +46,7 @@
 		}
 		{
 			height: 4d
-			id: "583854094BE7E7DB"
+			id: "1D3B094869FE68B1"
 			image: "atm:textures/questpics/gettingstarted/warden_roar.png"
 			rotation: 0.0d
 			width: 4d
@@ -34,7 +54,7 @@
 			y: 0.75d
 		}
 	]
-	order_index: 4
+	order_index: 6
 	quest_links: [ ]
 	quests: [
 		{
@@ -58,6 +78,7 @@
 				id: "76B63E0E5BE6A994"
 				advancement: "alexscaves:alexscaves/root"
 				criterion: ""
+				icon: { id: "alexscaves:advancement_tab_icon" }
 				type: "advancement"
 			}]
 			x: -16.8d
@@ -96,6 +117,36 @@
 			y: -1.0d
 		}
 		{
+			dependencies: ["17FE4F979F74734C"]
+			id: "1EBF52F230437A6F"
+			rewards: [
+				{
+					id: "7324F00CB23CFA55"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "7454527325B06FB9"
+					table_id: 6934244245710352814L
+					type: "random"
+				}
+				{
+					id: "15458C0531375484"
+					table_id: 6934244245710352814L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "757CA11DB95C1511"
+				advancement: "deeperdarker:main/enter_otherside"
+				criterion: ""
+				icon: { id: "minecraft:reinforced_deepslate" }
+				type: "advancement"
+			}]
+			x: 8.44d
+			y: -2.5d
+		}
+		{
 			dependencies: ["603C514B27D9F09C", "763B1B0A41C0DCAA"]
 			id: "3393AEE1EFB6C02C"
 			rewards: [
@@ -114,6 +165,7 @@
 				id: "589D61642A562F80"
 				advancement: "friendsandfoes:husbandry/tame_a_glare"
 				criterion: ""
+				icon: { id: "minecraft:glow_berries" }
 				type: "advancement"
 			}]
 			x: -20.85d
@@ -138,6 +190,7 @@
 				id: "15D55447D908260D"
 				advancement: "alexsmobs:alexsmobs/underminer"
 				criterion: ""
+				icon: { id: "alexsmobs:tab_icon" }
 				type: "advancement"
 			}]
 			x: -18.83d
@@ -162,6 +215,7 @@
 				id: "5D5423F24115F87E"
 				advancement: "species:species/v1/deepfish_in_a_bucket"
 				criterion: ""
+				icon: { id: "species:deepfish_bucket" }
 				type: "advancement"
 			}]
 			x: -16.8d
@@ -194,6 +248,7 @@
 				id: "3770EC1470DC0929"
 				advancement: "species:species/v1/birt_egg_at_warden"
 				criterion: ""
+				icon: { id: "species:birt_egg" }
 				type: "advancement"
 			}]
 			x: -7.05d
@@ -218,9 +273,8 @@
 			size: 1.25d
 			tasks: [{
 				id: "1BE46F96E8CF2FDE"
-				advancement: "alexscaves:alexscaves/cave_tablet"
-				criterion: ""
-				type: "advancement"
+				item: { count: 1, id: "alexscaves:cave_tablet" }
+				type: "item"
 			}]
 			x: -7.05d
 			y: 0.75d
@@ -249,9 +303,8 @@
 			size: 1.25d
 			tasks: [{
 				id: "780B9969DCBDB0AB"
-				advancement: "alexscaves:alexscaves/cave_map"
-				criterion: ""
-				type: "advancement"
+				item: { count: 1, id: "alexscaves:cave_map" }
+				type: "item"
 			}]
 			x: 2.21d
 			y: 0.75d
@@ -281,6 +334,7 @@
 				id: "5A423F44D9D0E134"
 				advancement: "alexscaves:alexscaves/discover_magnetic_caves"
 				criterion: ""
+				icon: { id: "alexscaves:icon_item" }
 				type: "advancement"
 			}]
 			x: 0.19d
@@ -305,6 +359,7 @@
 				id: "29FDA5A0BCE3DF1A"
 				advancement: "alexscaves:alexscaves/magnet"
 				criterion: ""
+				icon: { id: "alexscaves:scarlet_magnet" }
 				type: "advancement"
 			}]
 			x: -0.82d
@@ -334,6 +389,7 @@
 				id: "1BBA65802AC7A4A6"
 				advancement: "alexscaves:alexscaves/defeat_magnetron"
 				criterion: ""
+				icon: { id: "alexscaves:heart_of_iron" }
 				type: "advancement"
 			}]
 			x: 1.2d
@@ -364,6 +420,7 @@
 				id: "1C8845A07197EA2E"
 				advancement: "alexscaves:alexscaves/discover_primordial_caves"
 				criterion: ""
+				icon: { id: "alexscaves:icon_item" }
 				type: "advancement"
 			}]
 			x: 0.19d
@@ -393,6 +450,7 @@
 				id: "63E08E7CC5275C59"
 				advancement: "alexscaves:alexscaves/tame_subterranodon"
 				criterion: ""
+				icon: { id: "alexscaves:subterranodon_egg" }
 				type: "advancement"
 			}]
 			x: -0.82d
@@ -423,6 +481,7 @@
 				id: "1C84CFE156521AB7"
 				advancement: "alexscaves:alexscaves/tame_tremorsaurus"
 				criterion: ""
+				icon: { id: "alexscaves:cave_painting_footprint" }
 				type: "advancement"
 			}]
 			x: 1.2d
@@ -454,6 +513,7 @@
 				id: "6BDAEA1F22547DB6"
 				advancement: "alexscaves:alexscaves/defeat_luxtructosaurus"
 				criterion: ""
+				icon: { id: "alexscaves:tectonic_shard" }
 				type: "advancement"
 			}]
 			x: 1.2d
@@ -485,6 +545,7 @@
 				id: "21CF2CF7A2E09485"
 				advancement: "alexscaves:alexscaves/discover_toxic_caves"
 				criterion: ""
+				icon: { id: "alexscaves:icon_item" }
 				type: "advancement"
 			}]
 			x: 9.45d
@@ -516,6 +577,7 @@
 				id: "27762E4410C3A958"
 				advancement: "alexscaves:alexscaves/hazmat_armor"
 				criterion: ""
+				icon: { id: "alexscaves:hazmat_mask" }
 				type: "advancement"
 			}]
 			x: 13.65d
@@ -540,6 +602,7 @@
 				id: "26ADF12E07FF3E65"
 				advancement: "alexscaves:alexscaves/tame_raycat"
 				criterion: ""
+				icon: { id: "alexscaves:radgill" }
 				type: "advancement"
 			}]
 			x: 10.46d
@@ -567,9 +630,8 @@
 			]
 			tasks: [{
 				id: "3A1352047D537C70"
-				advancement: "alexscaves:alexscaves/raygun"
-				criterion: ""
-				type: "advancement"
+				item: { count: 1, id: "alexscaves:raygun" }
+				type: "item"
 			}]
 			x: 13.65d
 			y: 2.5d
@@ -610,6 +672,7 @@
 				id: "3D7F68E0FF2B35F4"
 				advancement: "alexscaves:alexscaves/tame_tremorzilla"
 				criterion: ""
+				icon: { id: "alexscaves:waste_drum" }
 				type: "advancement"
 			}]
 			x: 16.8d
@@ -640,6 +703,7 @@
 				id: "21E237120E641901"
 				advancement: "alexscaves:alexscaves/discover_abyssal_chasm"
 				criterion: ""
+				icon: { id: "alexscaves:icon_item" }
 				type: "advancement"
 			}]
 			x: 4.24d
@@ -669,6 +733,7 @@
 				id: "15B479F611BDF427"
 				advancement: "alexscaves:alexscaves/ride_submarine"
 				criterion: ""
+				icon: { id: "alexscaves:submarine" }
 				type: "advancement"
 			}]
 			x: 3.23d
@@ -698,6 +763,7 @@
 				id: "2835B4D8FD468440"
 				advancement: "alexscaves:alexscaves/deep_ones_become_helpful"
 				criterion: ""
+				icon: { id: "alexscaves:icon_item" }
 				type: "advancement"
 			}]
 			x: 5.25d
@@ -728,6 +794,7 @@
 				id: "6559EC855AF6F7EB"
 				advancement: "alexscaves:alexscaves/discover_forlorn_hollows"
 				criterion: ""
+				icon: { id: "alexscaves:icon_item" }
 				type: "advancement"
 			}]
 			x: 4.24d
@@ -752,6 +819,7 @@
 				id: "1CEDCCC3EF7DC20E"
 				advancement: "alexscaves:alexscaves/defeat_watcher"
 				criterion: ""
+				icon: { id: "alexscaves:icon_item" }
 				type: "advancement"
 			}]
 			x: 3.23d
@@ -783,6 +851,7 @@
 				id: "7E8181831D712407"
 				advancement: "alexscaves:alexscaves/defeat_forsaken"
 				criterion: ""
+				icon: { id: "alexscaves:icon_item" }
 				type: "advancement"
 			}]
 			x: 5.25d
@@ -813,6 +882,7 @@
 				id: "3F1E1B4426EE21A5"
 				advancement: "alexscaves:alexscaves/discover_candy_cavity"
 				criterion: ""
+				icon: { id: "alexscaves:icon_item" }
 				type: "advancement"
 			}]
 			x: 9.45d
@@ -837,6 +907,7 @@
 				id: "6BFFBBEE3989FBC7"
 				advancement: "alexscaves:alexscaves/tame_candicorn"
 				criterion: ""
+				icon: { id: "alexscaves:icon_item" }
 				type: "advancement"
 			}]
 			x: 7.95d
@@ -866,6 +937,7 @@
 				id: "725A862CE644564B"
 				advancement: "alexscaves:alexscaves/ride_gum_worm"
 				criterion: ""
+				icon: { id: "alexscaves:icon_item" }
 				type: "advancement"
 			}]
 			x: 10.95d
@@ -890,6 +962,7 @@
 				id: "5CAC9EC674D6F47E"
 				advancement: "alexscaves:alexscaves/gingerbread_town"
 				criterion: ""
+				icon: { id: "alexscaves:icon_item" }
 				type: "advancement"
 			}]
 			x: 9.45d
@@ -915,6 +988,7 @@
 				id: "468D5755E420441F"
 				advancement: "betterdungeons:small_dungeon"
 				criterion: ""
+				icon: { id: "minecraft:spawner" }
 				type: "advancement"
 			}]
 			x: -13.76d
@@ -945,6 +1019,7 @@
 				id: "751BE0A9D2679D12"
 				advancement: "betterdungeons:spider_dungeon"
 				criterion: ""
+				icon: { id: "minecraft:string" }
 				type: "advancement"
 			}]
 			x: -14.78d
@@ -975,6 +1050,7 @@
 				id: "2AA598AC6018154D"
 				advancement: "betterdungeons:zombie_dungeon"
 				criterion: ""
+				icon: { id: "minecraft:rotten_flesh" }
 				type: "advancement"
 			}]
 			x: -12.75d
@@ -1006,6 +1082,7 @@
 				id: "1DEA6DDCC47B4088"
 				advancement: "betterdungeons:skeleton_dungeon"
 				criterion: ""
+				icon: { id: "minecraft:skeleton_skull" }
 				type: "advancement"
 			}]
 			x: -14.78d
@@ -1036,6 +1113,7 @@
 				id: "46B2B06B331684EB"
 				advancement: "irons_spellbooks:irons_spellbooks/enter_catacombs"
 				criterion: ""
+				icon: { id: "minecraft:skeleton_skull" }
 				type: "advancement"
 			}]
 			x: -12.75d
@@ -1068,6 +1146,7 @@
 				id: "155DD22B410CE84F"
 				advancement: "betterdungeons:all_dungeons"
 				criterion: ""
+				icon: { id: "minecraft:diamond_sword" }
 				type: "advancement"
 			}]
 			x: -14.78d
@@ -1093,6 +1172,7 @@
 				id: "1722CEB008FE7F4B"
 				advancement: "yungscavebiomes:root"
 				criterion: ""
+				icon: { id: "yungscavebiomes:layered_ancient_sandstone" }
 				type: "advancement"
 			}]
 			x: -16.8d
@@ -1123,6 +1203,7 @@
 				id: "5824AF06A1786055"
 				advancement: "yungscavebiomes:frosted_caves"
 				criterion: ""
+				icon: { id: "yungscavebiomes:icicle" }
 				type: "advancement"
 			}]
 			x: -19.31d
@@ -1147,6 +1228,7 @@
 				id: "54E080753E568A31"
 				advancement: "yungscavebiomes:mine_enchanted_ice"
 				criterion: ""
+				icon: { id: "yungscavebiomes:rare_ice" }
 				type: "advancement"
 			}]
 			x: -20.33d
@@ -1176,6 +1258,7 @@
 				id: "3720AD3C58F1197D"
 				advancement: "yungscavebiomes:frost_potion"
 				criterion: ""
+				icon: { id: "yungscavebiomes:frost_lily" }
 				type: "advancement"
 			}]
 			x: -18.3d
@@ -1206,6 +1289,7 @@
 				id: "444BE013A28CF6AA"
 				advancement: "yungscavebiomes:lost_caves"
 				criterion: ""
+				icon: { id: "yungscavebiomes:chiseled_ancient_sandstone" }
 				type: "advancement"
 			}]
 			x: -14.78d
@@ -1230,6 +1314,7 @@
 				id: "733EF828AF9BCF7F"
 				advancement: "yungscavebiomes:sandstorm_end"
 				criterion: ""
+				icon: { id: "yungscavebiomes:ancient_sand" }
 				type: "advancement"
 			}]
 			x: -16.28d
@@ -1257,6 +1342,7 @@
 				id: "158BA1B46F8A8039"
 				advancement: "yungscavebiomes:poke_the_cactus"
 				criterion: ""
+				icon: { id: "yungscavebiomes:prickly_peach_cactus" }
 				type: "advancement"
 			}]
 			x: -14.78d
@@ -1281,6 +1367,7 @@
 				id: "5EC8D8EE593A7A2A"
 				advancement: "yungscavebiomes:the_snack_that_bites_back"
 				criterion: ""
+				icon: { id: "yungscavebiomes:prickly_peach" }
 				type: "advancement"
 			}]
 			x: -13.28d
@@ -1363,6 +1450,7 @@
 				id: "4A3019410A25C2C0"
 				advancement: "galosphere:adventure/find_pink_salt_shrine"
 				criterion: ""
+				icon: { id: "galosphere:pink_salt_bricks" }
 				type: "advancement"
 			}]
 			x: -5.55d
@@ -1393,6 +1481,7 @@
 				id: "484B18C71A42B540"
 				advancement: "galosphere:adventure/find_forgotten_ruins"
 				criterion: ""
+				icon: { id: "minecraft:infested_cracked_stone_bricks" }
 				type: "advancement"
 			}]
 			x: -3.52d
@@ -1417,6 +1506,7 @@
 				id: "3CD797BB29EEA1CE"
 				advancement: "galosphere:adventure/watchfly"
 				criterion: ""
+				icon: { id: "galosphere:bottle_of_spectre" }
 				type: "advancement"
 			}]
 			x: -9.07d
@@ -1446,6 +1536,7 @@
 				id: "5EFD0ECCCAE22DD3"
 				advancement: "galosphere:adventure/opalising"
 				criterion: ""
+				icon: { id: "galosphere:opal_flakes" }
 				type: "advancement"
 			}]
 			x: -7.57d
@@ -1475,6 +1566,7 @@
 				id: "1E8F87D80E95E980"
 				advancement: "galosphere:adventure/summon_berserker"
 				criterion: ""
+				icon: { id: "galosphere:preserved_flesh" }
 				type: "advancement"
 			}]
 			x: -3.52d
@@ -1504,6 +1596,7 @@
 				id: "5102BE67EF1D1E33"
 				advancement: "galosphere:adventure/saltbound_kill_evoker"
 				criterion: ""
+				icon: { id: "galosphere:saltbound_tablet" }
 				type: "advancement"
 			}]
 			x: -5.55d

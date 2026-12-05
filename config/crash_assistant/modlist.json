@@ -3223,6 +3223,14 @@
     "curseForgeHash": 2451896851,
     "modrinthHash": "c9b26ad977aaa6c2d1bd1ad681edd77cf466537d"
   },
+  "moremobvariants-V1.0.0.jar": {
+    "jarName": "moremobvariants-V1.0.0.jar",
+    "modId": "moremobvariants",
+    "name": "More Mob Variants",
+    "version": "1.0.0",
+    "curseForgeHash": 2145277064,
+    "modrinthHash": "0df573404c43169f5d2a17747b196b08cfc2f94e"
+  },
   "moreoverlays-1.24.2-mc1.21.1-neoforge.jar": {
     "jarName": "moreoverlays-1.24.2-mc1.21.1-neoforge.jar",
     "modId": "moreoverlays",
@@ -4012,6 +4020,14 @@
     "curseForgeHash": 2408701429,
     "modrinthHash": "4812994d16ece2b52154b2491da9d74b3b37df01"
   },
+  "semanuncio-0.1.0.jar": {
+    "jarName": "semanuncio-0.1.0.jar",
+    "modId": "semanuncio",
+    "name": "Sem Anúncio",
+    "version": "0.1.0",
+    "curseForgeHash": 74729711,
+    "modrinthHash": "6c0685c4357137205cfce5d9a818c18ed527adde"
+  },
   "semtravachunk-0.1.0.jar": {
     "jarName": "semtravachunk-0.1.0.jar",
     "modId": "semtravachunk",
@@ -4161,8 +4177,8 @@
     "modId": "smartepic",
     "name": "Smart Moving + Epic Fight",
     "version": "0.1.0",
-    "curseForgeHash": 1192975211,
-    "modrinthHash": "568fbb05b8b72edf60e1dd6baa1d2b1ac7c77472"
+    "curseForgeHash": 390545585,
+    "modrinthHash": "da5918c97d85ef854833fcb713e71e51cd9be829"
   },
   "smarterfarmers-1.21-2.2.4-neoforge.jar": {
     "jarName": "smarterfarmers-1.21-2.2.4-neoforge.jar",

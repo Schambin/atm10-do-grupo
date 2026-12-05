@@ -1,0 +1,5 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"automobility:automobile"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"immersive_melodies:lute"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]
