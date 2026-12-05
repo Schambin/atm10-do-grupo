@@ -127,7 +127,7 @@
 		compass: true
 		
 		# Enable minimap
-		# Default: false
+		# Default: true
 		enabled: true
 		
 		# Show entities on minimap
@@ -138,63 +138,164 @@
 		# Default: true
 		entity_heads: true
 		entity_icon: {
-			"zombie_variants:cave_zombie": true
-			"born_in_chaos_v1:corpse_fish": true
-			"minecraft:cod": false
-			"born_in_chaos_v1:door_knight": true
-			"hybrid_aquatic:basking_shark": true
-			"born_in_chaos_v1:bonescaller": true
-			"ars_nouveau:drygmy": true
-			"tide:ocean_perch": true
-			"luminous_monsters:miner_skeleton": true
-			"born_in_chaos_v1:skeleton_demoman": true
-			"born_in_chaos_v1:zombie_fisherman": true
-			"spawn:pilot_fish": true
-			"born_in_chaos_v1:baby_spider": true
-			"born_in_chaos_v1:phantom_creeper": true
-			"minecraft:salmon": false
-			"minecraft:villager": true
-			"aquaculture:pollock": false
+			"naturalist:komodo_dragon": true
+			"luminous_monsters:hollow_skeleton": true
 			"productivebees:reed_bee": true
-			"productivebees:sweat_bee": true
-			"luminous_monsters:icy_skeleton": true
-			"minecraft:bat": true
 			"graveyard:skeleton_creeper": true
-			"minecraft:wolf": true
-			"goety:wraith": true
-			"aquaculture:blackfish": false
-			"alexsmobs:lobster": true
-			"vampirism:advanced_vampire": true
-			"vampirism:advanced_vampire_imob": true
-			"goety:web_spider": true
-			"luminous_monsters:miner_zombie": true
-			"born_in_chaos_v1:barrel_zombie": true
-			"livingthings:mantaray": true
-			"species:wicked": true
-			"spawn:coastal_crab": true
-			"livingthings:shark": true
-			"minecraft:rabbit": true
-			"born_in_chaos_v1:zombie_bruiser": true
-			"iceandfire:hippocampus": true
+			"born_in_chaos_v1:pumpkin_bruiser": true
+			"born_in_chaos_v1:bloody_gadfly": true
+			"vampirism:hunter": true
+			"hybrid_aquatic:shrimp": true
+			"naturalist:butterfly": true
+			"ars_nouveau:gift_starby": true
+			"minecraft:slime": true
+			"hybrid_aquatic:tiger_barb": true
+			"hybrid_aquatic:basking_shark": true
+			"crittersandcompanions:stick_bug": true
 			"tide:tuna": true
-			"vampirism:vampire_imob": true
-			"hybrid_aquatic:orca": true
-			"aquaculture:jellyfish": false
-			"aquaculture:atlantic_herring": false
-			"hybrid_aquatic:sea_urchin": true
-			"born_in_chaos_v1:restless_spirit": true
-			"hybrid_aquatic:nomura_jellyfish": true
-			"born_in_chaos_v1:decaying_zombie": true
-			"born_in_chaos_v1:corpse_fly": true
-			"irons_spellbooks:necromancer": true
-			"vampirism:vampire": true
-			"alexsmobs:seal": true
-			"minecraft:polar_bear": true
-			"luminous_monsters:icy_zombie": true
-			"hybrid_aquatic:lions_mane_jellyfish": true
-			"born_in_chaos_v1:mother_spider": true
+			"hybrid_aquatic:tetra": true
+			"livingthings:shark": true
+			"aquaculture:brown_trout": false
+			"aquaculture:tambaqui": false
+			"promenade:duck": true
+			"irons_spellbooks:cursed_armor_stand": true
+			"zombie_variants:cave_zombie": true
+			"minecraft:bat": true
+			"hybrid_aquatic:piranha": true
+			"minecraft:rabbit": true
+			"alexsmobs:shoebill": true
+			"ars_elemental:siren_entity": true
+			"productivebees:digger_bee": true
+			"naturalist:desert_scorpion": true
 			"aquaculture:red_grouper": false
+			"born_in_chaos_v1:mother_spider": true
+			"born_in_chaos_v1:baby_skeleton": true
+			"born_in_chaos_v1:barrel_zombie": true
+			"luminous_monsters:icy_zombie": true
+			"hybrid_aquatic:sea_urchin": true
+			"ars_nouveau:drygmy": true
+			"minecraft:sheep": true
+			"hybrid_aquatic:lions_mane_jellyfish": true
+			"born_in_chaos_v1:zombie_fisherman": true
+			"hybrid_aquatic:gourami": true
+			"productivebees:blue_banded_bee": true
+			"luminous_monsters:sunken_skeleton": true
+			"naturalist:rat": true
+			"born_in_chaos_v1:restless_spirit": true
+			"naturalist:bird": true
+			"luminous_monsters:swamp_skeleton": true
+			"minecraft:chicken": true
+			"hybrid_aquatic:octopus": true
+			"aquaculture:piranha": false
+			"minecraft:frog": true
+			"wildernature:deer": true
+			"artifacts:mimic": true
+			"born_in_chaos_v1:phantom_creeper": true
+			"alexsmobs:fly": true
+			"aquaculture:smallmouth_bass": false
+			"hybrid_aquatic:corydora": true
+			"hybrid_aquatic:garden_eel": true
+			"minecraft:fox": true
+			"born_in_chaos_v1:skeleton_demoman": true
+			"creeperoverhaul:cave_creeper": true
+			"species:quake": true
+			"hybrid_aquatic:arrow_squid": true
+			"naturalist:snake": true
+			"vampirism:vampire_imob": true
+			"alexsmobs:gazelle": true
+			"aquaculture:atlantic_herring": false
+			"minecraft:wolf": true
+			"wildernature:beaver": true
+			"aquaculture:pollock": false
+			"spawn:clam": true
+			"aquaculture:arapaima": true
+			"graveyard:magpie": true
+			"aquaculture:gar": false
+			"creeperoverhaul:beach_creeper": true
+			"born_in_chaos_v1:zombie_bruiser": true
+			"species:limpet": true
+			"aquaculture:perch": false
+			"aquaculture:blackfish": false
+			"vampirism:advanced_vampire": true
+			"minecraft:skeleton": true
+			"tide:abyss_angler": true
+			"aquaculture:muskellunge": false
+			"mowziesmobs:elokosa_follower_howler": true
+			"spawn:bluefish": true
+			"tinyskeletons:baby_skeleton": true
+			"born_in_chaos_v1:bonescaller": true
+			"hybrid_aquatic:moon_jellyfish": true
+			"aquaculture:minnow": false
+			"born_in_chaos_v1:corpse_fly": true
+			"spawn:pilot_fish": true
+			"aquaculture:jellyfish": false
+			"alexsmobs:komodo_dragon": true
+			"hybrid_aquatic:pleco": true
+			"crittersandcompanions:snail": true
+			"minecraft:salmon": false
+			"hexerei:crow": true
+			"hybrid_aquatic:cichlid": true
+			"alexsmobs:lobster": true
+			"irons_spellbooks:necromancer": true
+			"crittersandcompanions:weevil": true
+			"alexsmobs:crow": true
+			"luminous_monsters:icy_skeleton": true
+			"alexsmobs:seal": true
+			"species:cliff_hanger": true
+			"hybrid_aquatic:seadragon": true
+			"born_in_chaos_v1:door_knight": true
+			"tide:walleye": true
+			"alexsmobs:anteater": true
+			"luminous_monsters:miner_zombie": true
+			"hybrid_aquatic:cuttlefish": true
+			"aquaculture:carp": false
+			"luminous_monsters:miner_skeleton": true
+			"hybrid_aquatic:manatee": true
+			"alexsmobs:leafcutter_ant": true
+			"aquaculture:bluegill": false
+			"hybrid_aquatic:rockfish": true
+			"born_in_chaos_v1:corpse_fish": true
+			"wildernature:scorpion": true
+			"graveyard:crow": true
+			"ars_elemental:flashjack_entity": true
+			"naturalist:anglerfish": true
+			"goety:rattled": true
+			"tide:ocean_perch": true
+			"vampirism:vampire": true
+			"tide:lapis_lanternfish": true
+			"hybrid_aquatic:crayfish": true
+			"mowziesmobs:elokosa_howler": true
+			"naturalist:piranha": true
+			"minecraft:cod": false
+			"goety:wraith": true
+			"spawn:coastal_crab": true
+			"ars_nouveau:starbuncle": true
+			"naturalist:hippo": true
+			"luminous_monsters:savanna_zombie": true
+			"hybrid_aquatic:golden_dorado": true
+			"hybrid_aquatic:danio": true
+			"ars_nouveau:whirlisprig": true
+			"iceandfire:hippocampus": true
+			"vampirism:advanced_vampire_imob": true
+			"hybrid_aquatic:nomura_jellyfish": true
+			"minecraft:polar_bear": true
+			"graveyard:raven": true
+			"luminous_monsters:swamp_zombie": true
+			"minecraft:armadillo": true
+			"species:wicked": true
+			"productivebees:sweat_bee": true
+			"hybrid_aquatic:orca": true
+			"alexsmobs:raccoon": true
+			"livingthings:mantaray": true
+			"minecraft:villager": true
+			"goety:web_spider": true
 			"minecraft:glow_squid": true
+			"born_in_chaos_v1:baby_spider": true
+			"born_in_chaos_v1:decaying_zombie": true
+			"ars_elemental:fire_mage": true
+			"hybrid_aquatic:vampire_crab": true
+			"tide:cave_crawler": true
+			"born_in_chaos_v1:mrs_pumpkin": true
 		}
 		
 		# Minimap font scaling (values not a multiple of 0.5 may look bad)
@@ -221,6 +322,7 @@
 			"ftbchunks:game_time"
 			"ftbchunks:real_time"
 			"ftbchunks:debug"
+			"seasonhud:season"
 		]
 		info_settings: { }
 		

@@ -3,7 +3,9 @@
 	default_quest_shape: ""
 	filename: "na_cap9"
 	group: "6FF33BA7F41B8566"
-	icon: { id: "ad_astra:tier_1_rocket" }
+	icon: {
+		id: "ad_astra:tier_1_rocket"
+	}
 	id: "1E24962F869BD8A7"
 	images: [
 		{
@@ -36,20 +38,20 @@
 			y: -6.54d
 		}
 		{
-			height: 2d
+			height: 2.0d
 			id: "1B3C18355AB94A6D"
 			image: "minecraft:textures/item/spyglass.png"
 			rotation: 0.0d
-			width: 2d
+			width: 2.0d
 			x: -25.36d
 			y: -0.75d
 		}
 		{
-			height: 3d
+			height: 3.0d
 			id: "77C8FCF7772F3DFE"
 			image: "minecraft:textures/item/firework_rocket.png"
 			rotation: 0.0d
-			width: 3d
+			width: 3.0d
 			x: 24.06d
 			y: -0.75d
 		}
@@ -100,8 +102,8 @@
 			shape: "rsquare"
 			size: 1.25d
 			tasks: [{
-				id: "2D45D001DB5EE244"
 				count: 8L
+				id: "2D45D001DB5EE244"
 				item: { count: 1, id: "ad_astra:steel_ingot" }
 				type: "item"
 			}]
@@ -262,10 +264,12 @@
 			]
 			shape: "pentagon"
 			tasks: [{
-				id: "79C5F0C337062511"
 				advancement: "ad_astra:astronaut"
 				criterion: ""
-				icon: { id: "ad_astra:space_helmet" }
+				icon: {
+					id: "ad_astra:space_helmet"
+				}
+				id: "79C5F0C337062511"
 				type: "advancement"
 			}]
 			x: -14.96d
@@ -297,7 +301,10 @@
 			y: -0.75d
 		}
 		{
-			dependencies: ["69C5DA9D18D571A7", "31D34C3A0F10FC8C"]
+			dependencies: [
+				"69C5DA9D18D571A7"
+				"31D34C3A0F10FC8C"
+			]
 			id: "194BCCDCA7474338"
 			rewards: [
 				{
@@ -325,7 +332,11 @@
 			y: 1.0d
 		}
 		{
-			dependencies: ["194BCCDCA7474338", "5F55E19AC68AAA49", "2E0E56D7B25C2B20"]
+			dependencies: [
+				"194BCCDCA7474338"
+				"5F55E19AC68AAA49"
+				"2E0E56D7B25C2B20"
+			]
 			id: "5AC8FF0236897C16"
 			rewards: [
 				{
@@ -347,8 +358,8 @@
 			shape: "hexagon"
 			size: 1.25d
 			tasks: [{
-				id: "18A60AD51AF5C4AD"
 				dimension: "ad_astra:moon"
+				id: "18A60AD51AF5C4AD"
 				type: "dimension"
 			}]
 			x: -4.24d
@@ -507,10 +518,12 @@
 			shape: "diamond"
 			size: 0.9d
 			tasks: [{
-				id: "4B529A725839883A"
 				advancement: "ad_astra:zip_gun"
 				criterion: ""
-				icon: { id: "ad_astra:zip_gun" }
+				icon: {
+					id: "ad_astra:zip_gun"
+				}
+				id: "4B529A725839883A"
 				type: "advancement"
 			}]
 			x: -2.74d
@@ -569,10 +582,12 @@
 			shape: "hexagon"
 			size: 1.25d
 			tasks: [{
-				id: "6ED1DE2D760D72DE"
 				advancement: "ad_astra:mars"
 				criterion: ""
-				icon: { id: "ad_astra:mars_globe" }
+				icon: {
+					id: "ad_astra:mars_globe"
+				}
+				id: "6ED1DE2D760D72DE"
 				type: "advancement"
 			}]
 			x: 3.19d
@@ -580,7 +595,9 @@
 		}
 		{
 			dependencies: ["73C74D414B746DD6"]
-			icon: { id: "ad_astra:martian_raptor_spawn_egg" }
+			icon: {
+				id: "ad_astra:martian_raptor_spawn_egg"
+			}
 			id: "11FB928558ABA49D"
 			rewards: [
 				{
@@ -714,10 +731,12 @@
 			shape: "hexagon"
 			size: 1.15d
 			tasks: [{
-				id: "73A6AF12C094D66E"
 				advancement: "ad_astra:rocket_man"
 				criterion: ""
-				icon: { id: "ad_astra:jet_suit_helmet" }
+				icon: {
+					id: "ad_astra:jet_suit_helmet"
+				}
+				id: "73A6AF12C094D66E"
 				type: "advancement"
 			}]
 			x: 7.39d
@@ -746,10 +765,12 @@
 			shape: "hexagon"
 			size: 1.25d
 			tasks: [{
-				id: "1CA19BB193207B52"
 				advancement: "ad_astra:venus"
 				criterion: ""
-				icon: { id: "ad_astra:venus_globe" }
+				icon: {
+					id: "ad_astra:venus_globe"
+				}
+				id: "1CA19BB193207B52"
 				type: "advancement"
 			}]
 			x: 13.61d
@@ -778,10 +799,12 @@
 			shape: "hexagon"
 			size: 1.15d
 			tasks: [{
-				id: "11D5A6332AE19CEA"
 				advancement: "ad_astra:mercury"
 				criterion: ""
-				icon: { id: "ad_astra:mercury_globe" }
+				icon: {
+					id: "ad_astra:mercury_globe"
+				}
+				id: "11D5A6332AE19CEA"
 				type: "advancement"
 			}]
 			x: 8.4d
@@ -808,8 +831,8 @@
 				}
 			]
 			tasks: [{
-				id: "10DAE071D01E7B76"
 				entity: "ad_astra:pygro_brute"
+				id: "10DAE071D01E7B76"
 				type: "kill"
 				value: 1L
 			}]
@@ -817,7 +840,10 @@
 			y: 1.0d
 		}
 		{
-			dependencies: ["140330A74F249734", "6051071B014260DF"]
+			dependencies: [
+				"140330A74F249734"
+				"6051071B014260DF"
+			]
 			dependency_requirement: "one_completed"
 			id: "67208CC3DCB86B6D"
 			rewards: [
@@ -873,15 +899,18 @@
 				}
 				{
 					id: "5AA64C69AA163A78"
-					item: { count: 1, id: "minecraft:nether_star" }
+					item: {
+						count: 1
+						id: "minecraft:nether_star"
+					}
 					type: "item"
 				}
 			]
 			shape: "gear"
 			size: 2.0d
 			tasks: [{
-				id: "3951A4F3EC4C3119"
 				dimension: "ad_astra:glacio"
+				id: "3951A4F3EC4C3119"
 				type: "dimension"
 			}]
 			x: 20.96d
@@ -989,10 +1018,12 @@
 			shape: "diamond"
 			size: 0.9d
 			tasks: [{
-				id: "483DE3A1FCB7586C"
 				advancement: "ad_astra:ocean_cleanup"
 				criterion: ""
-				icon: { id: "ad_astra:oil_bucket" }
+				icon: {
+					id: "ad_astra:oil_bucket"
+				}
+				id: "483DE3A1FCB7586C"
 				type: "advancement"
 			}]
 			x: -20.96d
@@ -1105,8 +1136,8 @@
 			shape: "diamond"
 			size: 0.9d
 			tasks: [{
-				id: "5BF104F6319B0BFD"
 				entity: "ad_astra:star_crawler"
+				id: "5BF104F6319B0BFD"
 				type: "kill"
 				value: 1L
 			}]
@@ -1137,8 +1168,8 @@
 			shape: "diamond"
 			size: 0.9d
 			tasks: [{
-				id: "5D1C06DB31A542E3"
 				entity: "ad_astra:corrupted_lunarian"
+				id: "5D1C06DB31A542E3"
 				type: "kill"
 				value: 1L
 			}]
@@ -1164,8 +1195,8 @@
 			shape: "diamond"
 			size: 0.9d
 			tasks: [{
-				id: "73DD29DD3B47F1DE"
 				count: 8L
+				id: "73DD29DD3B47F1DE"
 				item: { count: 1, id: "ad_astra:ice_shard" }
 				type: "item"
 			}]
@@ -1191,8 +1222,8 @@
 			shape: "diamond"
 			size: 0.9d
 			tasks: [{
-				id: "5C20F96EBB6403F1"
 				biome: "ad_astra:martian_polar_caps"
+				id: "5C20F96EBB6403F1"
 				type: "biome"
 			}]
 			x: 3.19d
@@ -1217,8 +1248,8 @@
 			shape: "diamond"
 			size: 0.9d
 			tasks: [{
-				id: "57C27BB1C4EB0006"
 				biome: "ad_astra:martian_canyon_creek"
+				id: "57C27BB1C4EB0006"
 				type: "biome"
 			}]
 			x: 4.69d
@@ -1271,10 +1302,12 @@
 				}
 			]
 			tasks: [{
-				id: "1EA84895F40D3E14"
 				advancement: "ad_astra:doom_slayer"
 				criterion: ""
-				icon: { id: "ad_astra:netherite_space_helmet" }
+				icon: {
+					id: "ad_astra:netherite_space_helmet"
+				}
+				id: "1EA84895F40D3E14"
 				type: "advancement"
 			}]
 			x: 1.69d
@@ -1325,8 +1358,8 @@
 			shape: "diamond"
 			size: 0.9d
 			tasks: [{
-				id: "44EF5844D4DF6B90"
 				entity: "ad_astra:mogler"
+				id: "44EF5844D4DF6B90"
 				type: "kill"
 				value: 1L
 			}]
@@ -1352,8 +1385,8 @@
 			shape: "diamond"
 			size: 0.9d
 			tasks: [{
-				id: "67A3BD8202B76A25"
 				entity: "ad_astra:sulfur_creeper"
+				id: "67A3BD8202B76A25"
 				type: "kill"
 				value: 1L
 			}]
@@ -1441,8 +1474,8 @@
 			shape: "diamond"
 			size: 0.9d
 			tasks: [{
-				id: "1A28F041B022A1C4"
 				biome: "ad_astra:mercury_deltas"
+				id: "1A28F041B022A1C4"
 				type: "biome"
 			}]
 			x: 8.4d
@@ -1450,7 +1483,9 @@
 		}
 		{
 			dependencies: ["3F1069E4622DFA00"]
-			icon: { id: "ad_astra:glacian_ram_spawn_egg" }
+			icon: {
+				id: "ad_astra:glacian_ram_spawn_egg"
+			}
 			id: "1E1D8656EE6DF014"
 			optional: true
 			rewards: [
@@ -1497,8 +1532,8 @@
 			shape: "diamond"
 			size: 0.9d
 			tasks: [{
-				id: "7C9BAE330EDCB0BF"
 				biome: "ad_astra:glacio_ice_peaks"
+				id: "7C9BAE330EDCB0BF"
 				type: "biome"
 			}]
 			x: 20.96d

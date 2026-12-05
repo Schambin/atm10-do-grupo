@@ -1,0 +1,13 @@
+name = "Upgrader items"
+filename = "upgrader-neoforge-1.2.1+1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "c08acda11a8df871365f3bfabadf150689d922cc"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8991551
+project-id = 1630840

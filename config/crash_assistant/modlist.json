@@ -981,6 +981,14 @@
     "curseForgeHash": 396013338,
     "modrinthHash": "b4900c9a46123e2c7d6bfd653abbced92aab560b"
   },
+  "consertos-0.2.0.jar": {
+    "jarName": "consertos-0.2.0.jar",
+    "modId": "consertos",
+    "name": "Consertos",
+    "version": "0.2.0",
+    "curseForgeHash": 2241300833,
+    "modrinthHash": "934066e59783c2bc1e585e27e0b9f596dceef6aa"
+  },
   "ConstructionSticks-1.21.1-1.5.0.jar": {
     "jarName": "ConstructionSticks-1.21.1-1.5.0.jar",
     "modId": "constructionstick",
@@ -4516,6 +4524,14 @@
     "curseForgeHash": 1752727617,
     "modrinthHash": "25ed2de62a32c7fba35701663f2c169ed368f942"
   },
+  "tfseguro-0.1.0.jar": {
+    "jarName": "tfseguro-0.1.0.jar",
+    "modId": "tfseguro",
+    "name": "TF Seguro",
+    "version": "0.1.0",
+    "curseForgeHash": 4023865223,
+    "modrinthHash": "6d63f0dfb102101c6ca01f0a07a9d4fac09ce847"
+  },
   "The-Hordes-1.21.1-1.6.3f.jar": {
     "jarName": "The-Hordes-1.21.1-1.6.3f.jar",
     "modId": "hordes",
@@ -4577,8 +4593,8 @@
     "modId": "tidystructures",
     "name": "Tidy Structures",
     "version": "0.1.0",
-    "curseForgeHash": 2752882344,
-    "modrinthHash": "e4ba964fa04ae1572408ab2489722709003c402d"
+    "curseForgeHash": 1676673559,
+    "modrinthHash": "2c07cbc1b07646d6ba350d680dd947d8a98d65d4"
   },
   "TinySkeletons-v21.1.0-1.21.1-NeoForge.jar": {
     "jarName": "TinySkeletons-v21.1.0-1.21.1-NeoForge.jar",

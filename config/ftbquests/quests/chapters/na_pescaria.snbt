@@ -3,7 +3,9 @@
 	default_quest_shape: ""
 	filename: "na_pescaria"
 	group: "6FF33BA7F41B8566"
-	icon: { id: "minecraft:fishing_rod" }
+	icon: {
+		id: "minecraft:fishing_rod"
+	}
 	id: "7F906FBD8593E0E4"
 	images: [
 		{
@@ -36,11 +38,11 @@
 			y: -6.83d
 		}
 		{
-			height: 2d
+			height: 2.0d
 			id: "171CF594D5BE1549"
 			image: "minecraft:textures/item/fishing_rod.png"
 			rotation: 0.0d
-			width: 2d
+			width: 2.0d
 			x: -20.13d
 			y: 0.0d
 		}
@@ -88,7 +90,10 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["467CAE786D818A47", "288D0F53E95A7319"]
+			dependencies: [
+				"467CAE786D818A47"
+				"288D0F53E95A7319"
+			]
 			id: "7373BD6696B46318"
 			rewards: [
 				{
@@ -109,10 +114,12 @@
 			]
 			shape: "pentagon"
 			tasks: [{
-				id: "5FA4A0487E67A1A2"
 				advancement: "tide:journal_halfway_completed"
 				criterion: ""
-				icon: { id: "tide:fishy_note" }
+				icon: {
+					id: "tide:fishy_note"
+				}
+				id: "5FA4A0487E67A1A2"
 				type: "advancement"
 			}]
 			x: -16.11d
@@ -141,17 +148,22 @@
 			shape: "hexagon"
 			size: 1.15d
 			tasks: [{
-				id: "50E4BE7199090DA8"
 				advancement: "tide:catch_legendary"
 				criterion: ""
-				icon: { id: "tide:shooting_starfish" }
+				icon: {
+					id: "tide:shooting_starfish"
+				}
+				id: "50E4BE7199090DA8"
 				type: "advancement"
 			}]
 			x: -17.12d
 			y: -3.25d
 		}
 		{
-			dependencies: ["45F881F154E994F3", "288D0F53E95A7319"]
+			dependencies: [
+				"45F881F154E994F3"
+				"288D0F53E95A7319"
+			]
 			id: "7BBCC6F46483FE52"
 			rewards: [
 				{
@@ -166,17 +178,22 @@
 				}
 			]
 			tasks: [{
-				id: "7135241894A15CBB"
 				advancement: "spawn:adventure/interact_with_angler_fish"
 				criterion: ""
-				icon: { id: "spawn:angler_fish_bucket" }
+				icon: {
+					id: "spawn:angler_fish_bucket"
+				}
+				id: "7135241894A15CBB"
 				type: "advancement"
 			}]
 			x: -12.06d
 			y: -1.75d
 		}
 		{
-			dependencies: ["45F881F154E994F3", "288D0F53E95A7319"]
+			dependencies: [
+				"45F881F154E994F3"
+				"288D0F53E95A7319"
+			]
 			id: "5F307B95E39F612A"
 			rewards: [
 				{
@@ -197,10 +214,12 @@
 			]
 			shape: "pentagon"
 			tasks: [{
-				id: "5BD991AB9BDDDB42"
 				advancement: "hybrid_aquatic:diving_suit"
 				criterion: ""
-				icon: { id: "hybrid_aquatic:diving_helmet" }
+				icon: {
+					id: "hybrid_aquatic:diving_helmet"
+				}
+				id: "5BD991AB9BDDDB42"
 				type: "advancement"
 			}]
 			x: -13.59d
@@ -222,10 +241,12 @@
 				}
 			]
 			tasks: [{
-				id: "49A22F5FE0569531"
 				advancement: "hybrid_aquatic:glowing_diving_suit"
 				criterion: ""
-				icon: { id: "hybrid_aquatic:glowing_diving_helmet" }
+				icon: {
+					id: "hybrid_aquatic:glowing_diving_helmet"
+				}
+				id: "49A22F5FE0569531"
 				type: "advancement"
 			}]
 			x: -17.12d
@@ -253,10 +274,12 @@
 			]
 			shape: "pentagon"
 			tasks: [{
-				id: "1D68B8AA0248285D"
 				advancement: "hybrid_aquatic:kill_karkinos"
 				criterion: ""
-				icon: { id: "hybrid_aquatic:karkinos_claw" }
+				icon: {
+					id: "hybrid_aquatic:karkinos_claw"
+				}
+				id: "1D68B8AA0248285D"
 				type: "advancement"
 			}]
 			x: -11.08d
@@ -313,10 +336,12 @@
 			shape: "hexagon"
 			size: 1.15d
 			tasks: [{
-				id: "79DFEB0386A7D592"
 				advancement: "hybrid_aquatic:shell_beast"
 				criterion: ""
-				icon: { id: "hybrid_aquatic:comically_large_nautilus_shell" }
+				icon: {
+					id: "hybrid_aquatic:comically_large_nautilus_shell"
+				}
+				id: "79DFEB0386A7D592"
 				type: "advancement"
 			}]
 			x: -12.09d
@@ -345,10 +370,12 @@
 			shape: "rsquare"
 			size: 1.25d
 			tasks: [{
-				id: "7CDA9C8817845147"
 				advancement: "aquamirae:adventure/root"
 				criterion: ""
-				icon: { id: "aquamirae:rune_of_the_storm" }
+				icon: {
+					id: "aquamirae:rune_of_the_storm"
+				}
+				id: "7CDA9C8817845147"
 				type: "advancement"
 			}]
 			x: -6.36d
@@ -377,10 +404,12 @@
 			shape: "rsquare"
 			size: 1.25d
 			tasks: [{
-				id: "328A2074DFA5B93A"
 				advancement: "aquamirae:adventure/find_ice_maze"
 				criterion: ""
-				icon: { id: "aquamirae:wisteria_niveis" }
+				icon: {
+					id: "aquamirae:wisteria_niveis"
+				}
+				id: "328A2074DFA5B93A"
 				type: "advancement"
 			}]
 			x: -1.41d
@@ -453,10 +482,12 @@
 				}
 			]
 			tasks: [{
-				id: "2956E5C2C404855B"
 				advancement: "aquamirae:adventure/tame_shellback"
 				criterion: ""
-				icon: { id: "minecraft:chest" }
+				icon: {
+					id: "minecraft:chest"
+				}
+				id: "2956E5C2C404855B"
 				type: "advancement"
 			}]
 			x: -6.36d
@@ -483,8 +514,8 @@
 				}
 			]
 			tasks: [{
-				id: "47983B270900647C"
 				entity: "aquamirae:maze_mother"
+				id: "47983B270900647C"
 				type: "kill"
 				value: 1L
 			}]
@@ -514,10 +545,12 @@
 			shape: "rsquare"
 			size: 1.25d
 			tasks: [{
-				id: "28C971AF728B430F"
 				advancement: "aquamirae:adventure/survive_the_shipbreaker"
 				criterion: ""
-				icon: { id: "aquamirae:maelstrom_vestige" }
+				icon: {
+					id: "aquamirae:maelstrom_vestige"
+				}
+				id: "28C971AF728B430F"
 				type: "advancement"
 			}]
 			x: 2.79d
@@ -552,7 +585,10 @@
 			y: 1.75d
 		}
 		{
-			dependencies: ["6059FDBFA79001AE", "4B59084A7E614EF8"]
+			dependencies: [
+				"6059FDBFA79001AE"
+				"4B59084A7E614EF8"
+			]
 			id: "294D0713AA7F3BDE"
 			rewards: [
 				{
@@ -574,8 +610,8 @@
 			shape: "hexagon"
 			size: 1.25d
 			tasks: [{
-				id: "31F4E091795ADC54"
 				entity: "aquamirae:captain_cornelia"
+				id: "31F4E091795ADC54"
 				type: "kill"
 				value: 1L
 			}]
@@ -635,10 +671,12 @@
 			shape: "hexagon"
 			size: 1.25d
 			tasks: [{
-				id: "1C2655557DC7736C"
 				advancement: "aquamirae:adventure/obtain_all_terrible_armor"
 				criterion: ""
-				icon: { id: "aquamirae:terrible_chestplate" }
+				icon: {
+					id: "aquamirae:terrible_chestplate"
+				}
+				id: "1C2655557DC7736C"
 				type: "advancement"
 			}]
 			x: 10.44d
@@ -670,17 +708,22 @@
 				}
 				{
 					id: "381716DD3EC9B3B7"
-					item: { count: 1, id: "minecraft:trident" }
+					item: {
+						count: 1
+						id: "minecraft:trident"
+					}
 					type: "item"
 				}
 			]
 			shape: "gear"
 			size: 2.0d
 			tasks: [{
-				id: "106504B14F4FD503"
 				advancement: "aquamirae:adventure/obtain_all_abyssal_armor"
 				criterion: ""
-				icon: { id: "aquamirae:abyssal_brigandine" }
+				icon: {
+					id: "aquamirae:abyssal_brigandine"
+				}
+				id: "106504B14F4FD503"
 				type: "advancement"
 			}]
 			x: 13.59d
@@ -735,10 +778,12 @@
 				}
 			]
 			tasks: [{
-				id: "35233DC5F3CFFF80"
 				advancement: "tide:freeze_coelacanth"
 				criterion: ""
-				icon: { id: "tide:coelacanth" }
+				icon: {
+					id: "tide:coelacanth"
+				}
+				id: "35233DC5F3CFFF80"
 				type: "advancement"
 			}]
 			x: -14.08d
@@ -767,10 +812,12 @@
 			shape: "hexagon"
 			size: 1.15d
 			tasks: [{
-				id: "1423D3E5AAF31624"
 				advancement: "tide:catch_midas_with_midas_rod"
 				criterion: ""
-				icon: { id: "tide:midas_fish" }
+				icon: {
+					id: "tide:midas_fish"
+				}
+				id: "1423D3E5AAF31624"
 				type: "advancement"
 			}]
 			x: -18.13d
@@ -799,10 +846,12 @@
 			shape: "gear"
 			size: 1.15d
 			tasks: [{
-				id: "14A422A54C66547F"
 				advancement: "tide:journal_completed"
 				criterion: ""
-				icon: { id: "tide:fishing_journal" }
+				icon: {
+					id: "tide:fishing_journal"
+				}
+				id: "14A422A54C66547F"
 				type: "advancement"
 			}]
 			x: -16.11d
@@ -829,10 +878,12 @@
 				}
 			]
 			tasks: [{
-				id: "578C6FC9CEDB1CAC"
 				advancement: "hybrid_aquatic:kill_sirenian"
 				criterion: ""
-				icon: { id: "hybrid_aquatic:sirenian_steak" }
+				icon: {
+					id: "hybrid_aquatic:sirenian_steak"
+				}
+				id: "578C6FC9CEDB1CAC"
 				type: "advancement"
 			}]
 			x: -15.62d
@@ -887,10 +938,12 @@
 				}
 			]
 			tasks: [{
-				id: "28FAC51D3B594DC8"
 				advancement: "hybrid_aquatic:reinforced_diving_suit"
 				criterion: ""
-				icon: { id: "hybrid_aquatic:reinforced_diving_helmet" }
+				icon: {
+					id: "hybrid_aquatic:reinforced_diving_helmet"
+				}
+				id: "28FAC51D3B594DC8"
 				type: "advancement"
 			}]
 			x: -14.12d
@@ -948,7 +1001,10 @@
 			y: 4.75d
 		}
 		{
-			dependencies: ["4C684177A73AA023", "288D0F53E95A7319"]
+			dependencies: [
+				"4C684177A73AA023"
+				"288D0F53E95A7319"
+			]
 			id: "1BCED9961C94DD48"
 			rewards: [
 				{
@@ -968,17 +1024,22 @@
 				}
 			]
 			tasks: [{
-				id: "1106D92523543870"
 				advancement: "spawn:husbandry/catch_16_mobs_with_net"
 				criterion: ""
-				icon: { id: "spawn:casting_net" }
+				icon: {
+					id: "spawn:casting_net"
+				}
+				id: "1106D92523543870"
 				type: "advancement"
 			}]
 			x: -10.56d
 			y: -1.75d
 		}
 		{
-			dependencies: ["45F881F154E994F3", "288D0F53E95A7319"]
+			dependencies: [
+				"45F881F154E994F3"
+				"288D0F53E95A7319"
+			]
 			id: "1CA5A31FF240EA3E"
 			rewards: [
 				{
@@ -998,17 +1059,22 @@
 				}
 			]
 			tasks: [{
-				id: "76BE55EB95DB64F2"
 				advancement: "spawn:husbandry/breed_sunfish"
 				criterion: ""
-				icon: { id: "spawn:baby_sunfish_bucket" }
+				icon: {
+					id: "spawn:baby_sunfish_bucket"
+				}
+				id: "76BE55EB95DB64F2"
 				type: "advancement"
 			}]
 			x: -9.06d
 			y: -1.75d
 		}
 		{
-			dependencies: ["7FCC880B107BA301", "2AAA9BDE366AAF73"]
+			dependencies: [
+				"7FCC880B107BA301"
+				"2AAA9BDE366AAF73"
+			]
 			id: "670F0C46865D2547"
 			rewards: [
 				{
