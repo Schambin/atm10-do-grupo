@@ -51,6 +51,15 @@ confere este repositório e baixa só o que mudou. Se nada mudou, ela some em 1�
   (Simple Backups) antes.
 - **Sem internet ou com o GitHub fora do ar**, o jogo abre com a versão que já estava instalada.
 
+## Crash e lag
+
+- **Crash ou travamento:** quando o jogo fecha, o Prism manda sozinho os logs e o resumo do PC
+  para o canal do Discord do grupo. Se o jogo fechou normal, não manda nada.
+- **Lag (ou qualquer outro problema):** com o jogo fechado, dois cliques no `enviar-logs.bat`, na pasta
+  `minecraft` da instância. Ele cria um zip na Área de Trabalho e também manda para o Discord.
+
+Não vai senha, token da conta nem o nome de usuário do Windows.
+
 ## De onde vem cada mod
 
 - **CurseForge**, quando o autor permite download por outros programas (a grande maioria).

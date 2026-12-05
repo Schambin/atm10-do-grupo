@@ -73,6 +73,26 @@ java -jar packwiz-installer-bootstrap.jar -g -s client https://raw.githubusercon
 Tem que terminar com `Finished successfully!`. Rodar de novo na mesma pasta testa a atualização
 incremental: só baixa o que mudou. O bootstrap está em `C:\dev\packwiz\dl\`, junto com o `packwiz.exe`.
 
+## Relatórios de crash no Discord
+
+O `enviar-logs.ps1` (fonte: `pack/raiz-extras/`) roda de dois jeitos:
+
+- **Automático**: o `PostExitCommand` do `instance.cfg` do Prism chama `enviar-logs.ps1 -Auto -Webhook <url>`
+  quando o jogo fecha. Ele só manda alguma coisa se apareceu crash-report, `hs_err_pid`, travamento
+  do ThreadWatch ou se o `latest.log` não tem `Stopping!` (o jogo fechou do nada).
+- **Manual**: dois cliques no `enviar-logs.bat`. Cria o zip na Área de Trabalho e, com webhook
+  configurado, manda também (bom para lag, que não gera crash).
+
+Vão para o Discord: o zip dos logs, os links do mclo.gs (crash-report e as últimas 20 mil linhas
+do `latest.log`) e o resumo do PC (CPU, RAM, GPU, RAM do jogo, Java, bateria, programas pesados).
+Token da conta, nome de usuário do Windows e o próprio webhook são apagados antes do envio.
+
+**O webhook nunca entra neste repositório** (público: qualquer um poderia postar no canal). Ele fica
+em `pack/webhook-discord.txt`; o `montar_packwiz.py` o coloca só no `instance.cfg` do zip do Prism.
+Na primeira execução o script salva o webhook em `relatorio-webhook.txt`, na pasta do jogo, para o
+modo manual. Mudanças no `PostExitCommand` só chegam aos jogadores com um zip novo, ou colando a
+linha em Editar instância → Configurações → Comandos personalizados.
+
 ## Cuidados com os jogadores
 
 - Remover um mod apaga os blocos e itens dele no mundo. Avise o dono antes e peça um backup
