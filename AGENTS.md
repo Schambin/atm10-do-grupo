@@ -86,13 +86,25 @@ O `enviar-logs.ps1` (fonte: `pack/raiz-extras/`) roda de dois jeitos:
     foi morta, mesmo que tenha sido no carregamento, antes de o ThreadWatch carregar. O
     `logs/.ultimo-log-visto` evita mandar o mesmo log duas vezes.
   Ele só manda alguma coisa se apareceu crash-report, `hs_err_pid` ou travamento do ThreadWatch
-  depois do último relatório (`logs/.ultimo-relatorio`), ou com `-Morreu`.
+  depois do último relatório (`logs/.ultimo-relatorio`), ou com `-Morreu`. Ao fechar (não com
+  `-Inicio`, que seria o mesmo log de novo) manda também se o multiplayer deu problema: quem
+  hospedou teve servidor atrasado (pior atraso >= 10 s ou 20+ avisos `Can't keep up` com gente
+  conectada), ou quem tentou entrar não conectou / caiu.
 - **Manual**: dois cliques no `enviar-logs.bat`. Cria o zip na Área de Trabalho e manda também
   (bom para lag, que não gera crash).
 
 Vão para o Discord: o zip dos logs, os links do mclo.gs (crash-report e as últimas 20 mil linhas
 do log da sessão) e o resumo do PC (CPU, RAM, GPU, RAM do jogo, Java, bateria, programas pesados).
+Todo relatório tem o campo `jogador` (e o webhook posta como "Relatório de <nick>") e, se teve
+multiplayer na sessão, o campo `multiplayer (hospedando|entrando)`: porta da LAN, quem entrou e
+quando, por qual IP (Radmin `26.x` e rede local aparecem; IP público fica escondido), quem saiu e
+por quê, atraso do servidor, tentativas de conexão e falhas.
 Token da conta, ID do Xbox, nome de usuário do Windows e o próprio webhook são apagados antes do envio.
+
+Para ler o canal: `python pack/puxar_relatorios.py` (na pasta do projeto) baixa as mensagens novas
+para `relatorios-discord/` (uma pasta por relatório, com o texto, os logs do mclo.gs e o zip
+extraído; `indice.txt` resume tudo). Usa um bot do Discord cujo token e id do canal ficam em
+`pack/discord-bot.txt`, fora deste repositório. Nunca commitar esse arquivo.
 
 O webhook fica em `pack/webhook-discord.txt` (pasta do projeto, fora deste repositório). O
 `montar_packwiz.py` grava o `relatorio.dat` (o webhook invertido, com XOR e base64; chave no script)

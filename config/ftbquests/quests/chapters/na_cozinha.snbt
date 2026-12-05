@@ -3,7 +3,9 @@
 	default_quest_shape: ""
 	filename: "na_cozinha"
 	group: "6FF33BA7F41B8566"
-	icon: { id: "farmersdelight:cooking_pot" }
+	icon: {
+		id: "farmersdelight:cooking_pot"
+	}
 	id: "4D14C89F86CB1152"
 	images: [
 		{
@@ -248,13 +250,15 @@
 			shape: "octagon"
 			size: 1.5d
 			tasks: [{
-				id: "1FB814D396CDBFCF"
 				advancement: "farmersdelight:main/craft_knife"
 				criterion: ""
-				icon: { id: "farmersdelight:flint_knife" }
+				icon: {
+					id: "farmersdelight:flint_knife"
+				}
+				id: "1FB814D396CDBFCF"
 				type: "advancement"
 			}]
-			x: -0.0d
+			x: 0.0d
 			y: 0.0d
 		}
 		{
@@ -276,10 +280,12 @@
 			shape: "rsquare"
 			size: 1.25d
 			tasks: [{
-				id: "6E209A3B015BAC4B"
 				advancement: "brewinandchewin:main/place_keg"
 				criterion: ""
-				icon: { id: "brewinandchewin:keg" }
+				icon: {
+					id: "brewinandchewin:keg"
+				}
+				id: "6E209A3B015BAC4B"
 				type: "advancement"
 			}]
 			x: 2.8d
@@ -301,10 +307,12 @@
 				}
 			]
 			tasks: [{
-				id: "70A075B795CD9170"
 				advancement: "brewinandchewin:main/brew_drink"
 				criterion: ""
-				icon: { id: "brewinandchewin:vodka" }
+				icon: {
+					id: "brewinandchewin:vodka"
+				}
+				id: "70A075B795CD9170"
 				type: "advancement"
 			}]
 			x: 2.8d
@@ -333,10 +341,12 @@
 			shape: "rsquare"
 			size: 1.25d
 			tasks: [{
-				id: "4EF554AE757B66E1"
 				advancement: "brewinandchewin:main/ferment_cheese"
 				criterion: ""
-				icon: { id: "brewinandchewin:unripe_flaxen_cheese_wheel" }
+				icon: {
+					id: "brewinandchewin:unripe_flaxen_cheese_wheel"
+				}
+				id: "4EF554AE757B66E1"
 				type: "advancement"
 			}]
 			x: 5.34d
@@ -365,10 +375,43 @@
 			shape: "rsquare"
 			size: 1.25d
 			tasks: [{
-				id: "1F5D90E5B9F8B042"
 				advancement: "artifacts:adventurous_eater"
 				criterion: ""
-				icon: { id: "artifacts:onion_ring" }
+				icon: {
+					components: {
+						"relics:data": {
+							abilities: {
+								abilities: {
+									hunger_mining: {
+										lock: {
+											breaks: 5
+										}
+										points: 0
+										stats: {
+											food_boost: {
+												initialQuality: 1
+											}
+											food_boost_duration: {
+												initialQuality: 8
+											}
+											hunger_restore_chance: {
+												initialQuality: 1
+											}
+											speed_per_hunger: {
+												initialQuality: 6
+											}
+										}
+									}
+								}
+								synergies: { }
+							}
+							leveling: { }
+							statistic: { }
+						}
+					}
+					id: "artifacts:onion_ring"
+				}
+				id: "1F5D90E5B9F8B042"
 				type: "advancement"
 			}]
 			x: 5.96d
@@ -391,10 +434,12 @@
 				}
 			]
 			tasks: [{
-				id: "625C8B2A70FCAEE8"
 				advancement: "farmersdelight:main/use_cutting_board"
 				criterion: ""
-				icon: { id: "farmersdelight:cutting_board" }
+				icon: {
+					id: "farmersdelight:cutting_board"
+				}
+				id: "625C8B2A70FCAEE8"
 				type: "advancement"
 			}]
 			x: 3.33d
@@ -418,10 +463,12 @@
 			]
 			shape: "pentagon"
 			tasks: [{
-				id: "3708346FB4A23763"
 				advancement: "farmersdelight:main/place_cooking_pot"
 				criterion: ""
-				icon: { id: "farmersdelight:cooking_pot" }
+				icon: {
+					id: "farmersdelight:cooking_pot"
+				}
+				id: "3708346FB4A23763"
 				type: "advancement"
 			}]
 			x: 3.81d
@@ -443,10 +490,12 @@
 				}
 			]
 			tasks: [{
-				id: "15671A3596DF4A10"
 				advancement: "farmersdelight:main/use_skillet"
 				criterion: ""
-				icon: { id: "farmersdelight:skillet" }
+				icon: {
+					id: "farmersdelight:skillet"
+				}
+				id: "15671A3596DF4A10"
 				type: "advancement"
 			}]
 			x: 2.8d
@@ -471,10 +520,12 @@
 			shape: "rsquare"
 			size: 1.25d
 			tasks: [{
-				id: "761C0D7036D91C69"
 				advancement: "farmersdelight:main/plant_rice"
 				criterion: ""
-				icon: { id: "farmersdelight:rice" }
+				icon: {
+					id: "farmersdelight:rice"
+				}
+				id: "761C0D7036D91C69"
 				type: "advancement"
 			}]
 			x: 8.8d
@@ -498,10 +549,12 @@
 			]
 			shape: "pentagon"
 			tasks: [{
-				id: "79C672011F2DF8CD"
 				advancement: "farmersdelight:main/harvest_ropelogged_tomato"
 				criterion: ""
-				icon: { id: "farmersdelight:tomato" }
+				icon: {
+					id: "farmersdelight:tomato"
+				}
+				id: "79C672011F2DF8CD"
 				type: "advancement"
 			}]
 			x: 6.85d
@@ -526,10 +579,12 @@
 			shape: "diamond"
 			size: 0.9d
 			tasks: [{
-				id: "799425FF945AD107"
 				advancement: "farmersdelight:main/hit_raider_with_rotten_tomato"
 				criterion: ""
-				icon: { id: "farmersdelight:rotten_tomato" }
+				icon: {
+					id: "farmersdelight:rotten_tomato"
+				}
+				id: "799425FF945AD107"
 				type: "advancement"
 			}]
 			x: 6.85d
@@ -588,10 +643,12 @@
 			shape: "rsquare"
 			size: 1.25d
 			tasks: [{
-				id: "5DD09F690156C24C"
 				advancement: "farmersdelight:main/get_mushroom_colony"
 				criterion: ""
-				icon: { id: "farmersdelight:red_mushroom_colony" }
+				icon: {
+					id: "farmersdelight:red_mushroom_colony"
+				}
+				id: "5DD09F690156C24C"
 				type: "advancement"
 			}]
 			x: 13.9d
@@ -614,10 +671,12 @@
 				}
 			]
 			tasks: [{
-				id: "66BE9280DC09ABA6"
 				advancement: "farmersdelight:main/get_ham"
 				criterion: ""
-				icon: { id: "farmersdelight:ham" }
+				icon: {
+					id: "farmersdelight:ham"
+				}
+				id: "66BE9280DC09ABA6"
 				type: "advancement"
 			}]
 			x: 4.83d
@@ -645,10 +704,12 @@
 			]
 			shape: "pentagon"
 			tasks: [{
-				id: "2A876B1475ABDB51"
 				advancement: "farmersdelight:main/eat_nourishing_food"
 				criterion: ""
-				icon: { id: "farmersdelight:steak_and_potatoes" }
+				icon: {
+					id: "farmersdelight:steak_and_potatoes"
+				}
+				id: "2A876B1475ABDB51"
 				type: "advancement"
 			}]
 			x: 4.83d
@@ -675,10 +736,12 @@
 				}
 			]
 			tasks: [{
-				id: "3DB8F45E48CE177D"
 				advancement: "farmersdelight:main/place_feast"
 				criterion: ""
-				icon: { id: "farmersdelight:roast_chicken_block" }
+				icon: {
+					id: "farmersdelight:roast_chicken_block"
+				}
+				id: "3DB8F45E48CE177D"
 				type: "advancement"
 			}]
 			x: 4.83d
@@ -717,7 +780,10 @@
 			y: -12.24d
 		}
 		{
-			dependencies: ["6771C1BD7C9B03CD", "6DDD62D01B48530C"]
+			dependencies: [
+				"6771C1BD7C9B03CD"
+				"6DDD62D01B48530C"
+			]
 			id: "12ECEC2FFCC997DC"
 			rewards: [
 				{
@@ -742,17 +808,22 @@
 				}
 				{
 					id: "1CE22EEF7E59D140"
-					item: { count: 1, id: "farmersdelight:netherite_knife" }
+					item: {
+						count: 1
+						id: "farmersdelight:netherite_knife"
+					}
 					type: "item"
 				}
 			]
 			shape: "gear"
 			size: 2.0d
 			tasks: [{
-				id: "171A81BC0A0619DF"
 				advancement: "farmersdelight:main/master_chef"
 				criterion: ""
-				icon: { id: "farmersdelight:honey_glazed_ham" }
+				icon: {
+					id: "farmersdelight:honey_glazed_ham"
+				}
+				id: "171A81BC0A0619DF"
 				type: "advancement"
 			}]
 			x: 17.05d
@@ -804,17 +875,22 @@
 				}
 			]
 			tasks: [{
-				id: "2F77F7E028F98D40"
 				advancement: "brewinandchewin:main/place_temperature_block_near_keg"
 				criterion: ""
-				icon: { id: "brewinandchewin:ice_crate" }
+				icon: {
+					id: "brewinandchewin:ice_crate"
+				}
+				id: "2F77F7E028F98D40"
 				type: "advancement"
 			}]
 			x: 2.8d
 			y: -7.64d
 		}
 		{
-			dependencies: ["60BDF5D0195AA45F", "3F690574FFC086CC"]
+			dependencies: [
+				"60BDF5D0195AA45F"
+				"3F690574FFC086CC"
+			]
 			id: "7B9E7CE89818C331"
 			rewards: [
 				{
@@ -836,10 +912,12 @@
 			shape: "hexagon"
 			size: 1.25d
 			tasks: [{
-				id: "26FAA9C4DB01D408"
 				advancement: "brewinandchewin:main/chef_of_the_ages"
 				criterion: ""
-				icon: { id: "brewinandchewin:pizza" }
+				icon: {
+					id: "brewinandchewin:pizza"
+				}
+				id: "26FAA9C4DB01D408"
 				type: "advancement"
 			}]
 			x: 11.04d
@@ -1194,7 +1272,10 @@
 			y: 13.18d
 		}
 		{
-			dependencies: ["581B85634ECDD705", "610E23F460ECADC4"]
+			dependencies: [
+				"581B85634ECDD705"
+				"610E23F460ECADC4"
+			]
 			id: "563531639F4E1F66"
 			rewards: [
 				{

@@ -5,7 +5,12 @@
 #
 # -Auto: o mod ThreadWatch roda sozinho quando o jogo fecha (-EsperarPid) e quando abre
 #        (-Inicio, olha a sessão anterior). Só manda alguma coisa se o jogo crashou, travou ou
-#        fechou do nada (-Morreu); se fechou normal, não faz nada.
+#        fechou do nada (-Morreu); se fechou normal, não faz nada. Ao fechar, manda também se
+#        o multiplayer deu problema: o servidor de quem hospedou atrasou muito, ou quem tentou
+#        entrar não conseguiu conectar / caiu.
+#
+# Todo relatório traz um resumo de multiplayer (se teve): quem hospedou, quem entrou e por qual
+# IP (Radmin e rede local aparecem, IP público fica escondido), atraso do servidor, quedas.
 #
 # Vai pro Discord: o .zip com os logs, os links dos logs no mclo.gs e o resumo do PC
 # (processador, RAM, placa de vídeo). Token da conta e nome de usuário do Windows são
@@ -104,6 +109,69 @@ function Primeiro([string]$arq, [string]$padrao) {
     return $null
 }
 
+function Rotulo-IP([string]$ip) {
+    # IP do Radmin e de rede local aparecem (ajudam a ver se o amigo usou o IP certo); IP público não
+    if ($ip -match '^26\.\d+\.\d+\.\d+$') { return "$ip (Radmin)" }
+    if ($ip -eq 'localhost' -or $ip -match '^(127\.|10\.|192\.168\.|172\.(1[6-9]|2\d|3[01])\.)') { return "$ip (rede local)" }
+    if ($ip -match '^[\d\.]+$') { return 'IP público (escondido)' }
+    return 'endereço (escondido)'
+}
+
+function Analisar-Multiplayer([string]$arq) {
+    # o que aconteceu de multiplayer na sessão, do lado de quem hospedou e de quem entrou
+    $r = @{ papel = $null; texto = ''; grave = $false }
+    if (-not $arq -or -not (Test-Path $arq)) { return $r }
+    try { $linhas = (Ler $arq) -split "`n" } catch { return $r }
+    $linhas = $linhas -match 'ConnectScreen/\]|getsockopt: |Client disconnected with reason|Started serving on|isPublic: |PlayerList/\]: \S+\[/|lost connection: |Can''t keep up|Setting user: '
+    $T = '^\[\S+ (\d\d:\d\d):\d\d\.\d+\] '
+    $eu = $null; $porta = $null; $publico = $null
+    $tentativas = @(); $falhas = @(); $quedas = @(); $entraram = @(); $sairam = @()
+    $lagQtd = 0; $lagMax = 0; $lagMp = 0
+    foreach ($l in $linhas) {
+        $l = $l.TrimEnd()
+        if ($l -match 'Setting user: (\S+)') { $eu = $Matches[1] }
+        elseif ($l -match ($T + '.*ConnectScreen/\]: Connecting to ([^,]+), (\d+)')) { $tentativas += "$($Matches[1]) $(Rotulo-IP $Matches[2].Trim()) porta $($Matches[3])" }
+        elseif ($l -match '(Connection (?:timed out|refused)): getsockopt: (?:[^/\s]*/)?([^:\s]+):(\d+)') { $falhas += "$($Matches[1]) ($(Rotulo-IP $Matches[2]) porta $($Matches[3]))" }
+        elseif ($l -match ($T + '.*Client disconnected with reason: (.*)$')) { $quedas += "$($Matches[1]) $($Matches[2])" }
+        elseif ($l -match 'Started serving on (\d+)') { $porta = $Matches[1] }
+        elseif ($l -match 'isPublic: (\w+)') { $publico = $Matches[1] }
+        elseif ($l -match ($T + '.*PlayerList/\]: (\S+)\[/([^:\]]+):\d+\] logged in')) { $entraram += "$($Matches[1]) $($Matches[2]) de $(Rotulo-IP $Matches[3])" }
+        elseif ($l -match ($T + '.*lost connection: (.*)$')) {
+            $quem = ($l -replace '^.*\]: ', '') -replace ' lost connection: .*$', ''
+            if ($quem -ne $eu -and $quem -notmatch '[\(/]') { $sairam += "$($Matches[1]) $quem ($($Matches[2]))" }
+        }
+        elseif ($l -match 'Running (\d+)ms') {
+            $ms = [int]$Matches[1]; $lagQtd++
+            if ($ms -gt $lagMax) { $lagMax = $ms }
+            if ($entraram.Count) { $lagMp++ }
+        }
+    }
+    $t = @()
+    if ($porta -or $entraram.Count) {
+        $r.papel = 'hospedando'
+        $lan = if ($porta) { "abriu LAN na porta $porta" } else { 'abriu o mundo' }
+        if ($publico) { $lan += " (UPnP isPublic: $publico; no Radmin isso não importa)" }
+        $t += $lan
+        $t += if ($entraram.Count) { 'entraram: ' + ($entraram -join '; ') } else { 'ninguém entrou' }
+        if ($sairam.Count) { $t += 'saíram: ' + ($sairam -join '; ') }
+        if ($lagQtd) {
+            $t += "servidor atrasado: $lagQtd avisos, pior atraso {0:N1} s ($lagMp com gente conectada). É isso que faz um parar de ver o outro se mexer." -f ($lagMax / 1000)
+            $r.grave = $entraram.Count -and ($lagMax -ge 10000 -or $lagMp -ge 20)
+        } else { $t += 'servidor sem atraso' }
+    }
+    if ($tentativas.Count) {
+        if (-not $r.papel) { $r.papel = 'entrando' }
+        $t += 'tentou entrar em: ' + (($tentativas | Select-Object -Last 4) -join '; ')
+        if ($falhas.Count) { $t += 'não conectou: ' + (($falhas | Select-Object -Unique | Select-Object -Last 4) -join '; ') }
+        if ($quedas.Count) { $t += 'caiu: ' + (($quedas | Select-Object -Last 3) -join '; ') }
+        if ($falhas.Count -or $quedas.Count) { $r.grave = $true }
+    }
+    $txt = Limpar ($t -join "`n")
+    if ($txt.Length -gt 1000) { $txt = $txt.Substring(0, 997) + '...' }
+    $r.texto = $txt
+    return $r
+}
+
 $latest = Join-Path $inst 'logs\latest.log'
 # log da sessão que deu problema: ao abrir o jogo, o da anterior já foi compactado
 $logSessao = $latest
@@ -111,6 +179,7 @@ if ($Inicio) {
     $ant = Get-ChildItem (Join-Path $inst 'logs') -Filter '20*.log.gz' -File -ErrorAction SilentlyContinue | Sort-Object LastWriteTime | Select-Object -Last 1
     $logSessao = if ($ant) { $ant.FullName } else { $null }
 }
+$mp = Analisar-Multiplayer $logSessao
 
 # ---- no modo automático: só segue se aconteceu alguma coisa nesta sessão ----
 $crashes = @(); $javaCrash = @(); $travas = @(); $fechouDoNada = $false; $ultimaLinha = $null
@@ -139,7 +208,9 @@ if ($Auto) {
     }
     New-Item -ItemType Directory (Split-Path $marca) -Force | Out-Null
     Set-Content $marca $agora.ToString('o')
-    if (-not ($crashes.Count -or $javaCrash.Count -or $travas.Count -or $fechouDoNada)) { exit 0 }
+    # problema de multiplayer só conta ao fechar o jogo (ao abrir seria o mesmo log de novo)
+    $mpGrave = $mp.grave -and -not $Inicio
+    if (-not ($crashes.Count -or $javaCrash.Count -or $travas.Count -or $fechouDoNada -or $mpGrave)) { exit 0 }
 }
 
 $tmp = Join-Path $env:TEMP "logs-modpack-$stamp"
@@ -260,6 +331,9 @@ function Enviar-Discord {
         $titulo = "Travamento: $nick ($($travas.Count)x)"; $cor = 15844367
         $principal = $travas[-1].FullName
         $resumo = ((Ler $principal) -split "`r?`n" | Select-Object -First 2) -join "`n"
+    } elseif ($Auto -and $mp.grave) {
+        $titulo = "Multiplayer: $nick ($($mp.papel))"; $cor = 10181046
+        $resumo = if ($mp.papel -eq 'hospedando') { 'O servidor (o PC de quem hospedou) ficou atrasado: os outros param de se ver mexendo, mas o FPS fica normal.' } else { 'Problema pra entrar ou ficar no mundo de outra pessoa.' }
     } else {
         $titulo = "Relatório manual: $nick"; $cor = 3447003
         $resumo = 'Mandado pelo enviar-logs.bat.'
@@ -275,7 +349,8 @@ function Enviar-Discord {
         if ($u) { $links += "[$(if ($Inicio) { 'log da sessão (' + (Split-Path $logSessao -Leaf) + ')' } else { 'latest.log' })]($u)" }
     }
 
-    $campos = @()
+    $campos = @(@{ name = 'jogador'; value = $nick; inline = $true })
+    if ($mp.papel) { $campos += @{ name = "multiplayer ($($mp.papel))"; value = $mp.texto; inline = $false } }
     foreach ($k in $pc.Keys) {
         if ($k -eq 'discos') { continue }
         $v = Limpar ([string]$pc[$k])
@@ -289,7 +364,7 @@ function Enviar-Discord {
     $resumo = Limpar $resumo
     if ($resumo.Length -gt 3500) { $resumo = $resumo.Substring(0, 3500) }
     $payload = @{
-        username = 'Relatórios do pack'
+        username = "Relatório de $nick"
         embeds = @(@{
             title = $titulo
             description = '```' + "`n" + $resumo + "`n" + '```'

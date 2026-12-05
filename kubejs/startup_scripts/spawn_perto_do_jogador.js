@@ -30,7 +30,8 @@ NativeEvents.onEvent($SPJ_EventPriority.LOW, $SPJ_SpawnPlacementCheck, e => {
     let pos = e.getPos()
     let x = pos.getX(), y = pos.getY(), z = pos.getZ()
     let lugarSuperficie = null
-    let jogadores = level.players()
+    // no KubeJS, level.players é a lista (o campo), não o método players()
+    let jogadores = typeof level.players === 'function' ? level.players() : level.players
     if (jogadores.isEmpty()) return
     for (let i = 0; i < jogadores.size(); i++) {
       let p = jogadores.get(i)

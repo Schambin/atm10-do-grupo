@@ -19,7 +19,14 @@
     "dev.gigaherz.toolbelt.slot.BeltSlotScreen": true,
     "vazkii.akashictome.client.TomeScreen": true,
     "vazkii.patchouli.client.book.gui.GuiBookLanding": true,
-    "com.li64.tide.client.gui.screens.journal.FishingJournal": true
+    "com.li64.tide.client.gui.screens.journal.FishingJournal": true,
+    "net.minecraft.client.gui.screens.options.OptionsScreen": true,
+    "net.minecraft.client.gui.screens.options.controls.ControlsScreen": true,
+    "net.minecraft.client.gui.screens.options.MouseSettingsScreen": true,
+    "com.blamejared.controlling.client.NewKeyBindsScreen": true,
+    "yesman.epicfight.client.gui.screen.EmoteEditScreen": true,
+    "com.darkere.crashutils.Screens.CUScreen": true,
+    "net.irisshaders.iris.gui.screen.ShaderPackScreen": true
   },
   "hideBackground": {
     "dev.ftb.mods.ftblibrary.ui.ScreenWrapper": true,
@@ -32,6 +39,7 @@
     "rearth.oritech.client.ui.AugmentSelectionScreen": true,
     "dev.gigaherz.toolbelt.slot.BeltSlotScreen": true,
     "vazkii.akashictome.client.TomeScreen": true,
-    "com.li64.tide.client.gui.screens.journal.FishingJournal": true
+    "com.li64.tide.client.gui.screens.journal.FishingJournal": true,
+    "com.darkere.crashutils.Screens.CUScreen": true
   }
 }
