@@ -82,6 +82,9 @@ O `enviar-logs.ps1` (fonte: `pack/raiz-extras/`) roda de dois jeitos:
   - ao fechar o jogo (shutdown hook, roda também depois de um crash-report), com `-EsperarPid`;
   - ao abrir, com `-Inicio` (olha a sessão anterior) e `-Morreu` se o `logs/.sessao-aberta` ficou
     pra trás: o jogo foi morto sem shutdown hook (falta de RAM, Matar no Prism, crash do Java).
+    Com `-Inicio` ele também olha o log compactado da sessão anterior: sem `Stopping!`, a sessão
+    foi morta, mesmo que tenha sido no carregamento, antes de o ThreadWatch carregar. O
+    `logs/.ultimo-log-visto` evita mandar o mesmo log duas vezes.
   Ele só manda alguma coisa se apareceu crash-report, `hs_err_pid` ou travamento do ThreadWatch
   depois do último relatório (`logs/.ultimo-relatorio`), ou com `-Morreu`.
 - **Manual**: dois cliques no `enviar-logs.bat`. Cria o zip na Área de Trabalho e manda também

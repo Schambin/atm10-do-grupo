@@ -112,7 +112,7 @@ if ($Inicio) {
 }
 
 # ---- no modo automático: só segue se aconteceu alguma coisa nesta sessão ----
-$crashes = @(); $javaCrash = @(); $travas = @(); $fechouDoNada = $false
+$crashes = @(); $javaCrash = @(); $travas = @(); $fechouDoNada = $false; $ultimaLinha = $null
 if ($Auto) {
     if (-not $Webhook) { exit 0 }
     $marca = Join-Path $inst 'logs\.ultimo-relatorio'
@@ -121,6 +121,21 @@ if ($Auto) {
     $javaCrash = Novos '.' 'hs_err_pid*.log'
     $travas = Novos 'logs' 'travamento-*.txt'
     $fechouDoNada = [bool]$Morreu
+    if ($Inicio -and $logSessao) {
+        # sessão anterior sem 'Stopping!' = morta à força. Pega também quando morreu no carregamento,
+        # antes de o ThreadWatch existir (aí o .sessao-aberta nem chegou a ser criado)
+        $visto = Join-Path $inst 'logs\.ultimo-log-visto'
+        $id = "$(Split-Path $logSessao -Leaf) $((Get-Item $logSessao).Length)"
+        $jaVisto = (Test-Path $visto) -and ((Get-Content $visto -Raw).Trim() -eq $id)
+        Set-Content $visto $id
+        if (-not $jaVisto) {
+            $textoAnt = Ler $logSessao
+            if (-not $textoAnt.Contains('Stopping!')) {
+                $fechouDoNada = $true
+                $ultimaLinha = (($textoAnt.TrimEnd() -split "`r?`n") | Select-Object -Last 1)
+            }
+        }
+    }
     New-Item -ItemType Directory (Split-Path $marca) -Force | Out-Null
     Set-Content $marca $agora.ToString('o')
     if (-not ($crashes.Count -or $javaCrash.Count -or $travas.Count -or $fechouDoNada)) { exit 0 }
@@ -239,6 +254,7 @@ function Enviar-Discord {
     } elseif ($fechouDoNada) {
         $titulo = "O jogo fechou do nada: $nick"; $cor = 15105570
         $resumo = 'Sem crash-report. Pode ser falta de RAM, o Windows matando o processo, o jogo fechado à força (Matar no Prism, Gerenciador de Tarefas) ou o PC desligado com o jogo aberto.'
+        if ($ultimaLinha) { $resumo += "`n`nÚltima linha do log:`n" + $ultimaLinha.Substring(0, [math]::Min(300, $ultimaLinha.Length)) }
     } elseif ($travas.Count) {
         $titulo = "Travamento: $nick ($($travas.Count)x)"; $cor = 15844367
         $principal = $travas[-1].FullName
