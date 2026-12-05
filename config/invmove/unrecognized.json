@@ -26,7 +26,8 @@
     "com.blamejared.controlling.client.NewKeyBindsScreen": true,
     "yesman.epicfight.client.gui.screen.EmoteEditScreen": true,
     "com.darkere.crashutils.Screens.CUScreen": true,
-    "net.irisshaders.iris.gui.screen.ShaderPackScreen": true
+    "net.irisshaders.iris.gui.screen.ShaderPackScreen": true,
+    "net.createmod.ponder.foundation.ui.PonderUI": true
   },
   "hideBackground": {
     "dev.ftb.mods.ftblibrary.ui.ScreenWrapper": true,

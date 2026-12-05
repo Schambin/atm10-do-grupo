@@ -981,13 +981,13 @@
     "curseForgeHash": 396013338,
     "modrinthHash": "b4900c9a46123e2c7d6bfd653abbced92aab560b"
   },
-  "consertos-0.2.0.jar": {
-    "jarName": "consertos-0.2.0.jar",
+  "consertos-0.3.0.jar": {
+    "jarName": "consertos-0.3.0.jar",
     "modId": "consertos",
     "name": "Consertos",
-    "version": "0.2.0",
-    "curseForgeHash": 2241300833,
-    "modrinthHash": "934066e59783c2bc1e585e27e0b9f596dceef6aa"
+    "version": "0.3.0",
+    "curseForgeHash": 3191332954,
+    "modrinthHash": "e6dc95e379c6dc4183fc3d6399a43d3a1fea78b9"
   },
   "ConstructionSticks-1.21.1-1.5.0.jar": {
     "jarName": "ConstructionSticks-1.21.1-1.5.0.jar",
@@ -4747,6 +4747,14 @@
     "version": "21.1.0",
     "curseForgeHash": 3680155991,
     "modrinthHash": "bdf3f78f90b94e7557421421721d1ae5d355f689"
+  },
+  "upgrader-neoforge-1.2.1+1.21.1.jar": {
+    "jarName": "upgrader-neoforge-1.2.1+1.21.1.jar",
+    "modId": "upgrader",
+    "name": "Upgrader",
+    "version": "1.2.1",
+    "curseForgeHash": 3931309451,
+    "modrinthHash": "c08acda11a8df871365f3bfabadf150689d922cc"
   },
   "uranus-2.4.1-bugfix-1.21.1-neoforge.jar": {
     "jarName": "uranus-2.4.1-bugfix-1.21.1-neoforge.jar",
