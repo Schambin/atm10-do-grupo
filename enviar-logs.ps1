@@ -312,6 +312,9 @@ function Resumo-Crash([string]$arq) {
 function Enviar-Discord {
     $nick = Primeiro (Join-Path $inst 'logs\debug.log') 'Setting user: (\S+)'
     if (-not $nick) { $nick = Primeiro $latest 'Setting user: (\S+)' }
+    # logo ao abrir (-Inicio) o jogo ainda não chegou no 'Setting user'; o nick já está nos argumentos da 1ª linha
+    if (-not $nick) { $nick = Primeiro (Join-Path $inst 'logs\debug.log') '--username, ([^,\s]+)' }
+    if (-not $nick) { $nick = Primeiro $latest '--username, ([^,\s]+)' }
     if (-not $nick) { $nick = 'alguém' }
 
     $principal = $null
