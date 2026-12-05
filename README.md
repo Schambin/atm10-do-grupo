@@ -59,7 +59,7 @@ confere este repositório e baixa só o que mudou. Se nada mudou, ela some em 1�
 - **Lag (ou qualquer outro problema):** com o jogo fechado, dois cliques no `enviar-logs.bat`, na pasta
   `minecraft` da instância. Ele cria um zip na Área de Trabalho e também manda para o Discord.
 
-Não vai senha, token da conta nem o nome de usuário do Windows.
+Não vai senha, token da conta, ID do Xbox nem o nome de usuário do Windows.
 
 ## De onde vem cada mod
 

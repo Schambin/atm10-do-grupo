@@ -51,6 +51,7 @@ if (-not $Webhook -and (Test-Path $arqDat)) {
 function Limpar([string]$texto) {
     # token da conta Microsoft e afins nunca vão
     $texto = [regex]::Replace($texto, '(--accessToken[,= ]+)[^,\]\s]+', '$1***')
+    $texto = [regex]::Replace($texto, '(--xuid[,= ]+)[^,\]\s]+', '$1***')
     $texto = [regex]::Replace($texto, 'eyJ[A-Za-z0-9_\-]{10,}\.[A-Za-z0-9_\-]+\.[A-Za-z0-9_\-]*', '***')
     $texto = [regex]::Replace($texto, '(?i)((?:access|refresh|xbl|xsts)?_?token|session(?:id)?)("?\s*[:=]\s*"?)[A-Za-z0-9_\-\.]{16,}', '$1$2***')
     # nome de usuário do Windows nos caminhos (C:\Users\fulano\...)

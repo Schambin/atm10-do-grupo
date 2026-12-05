@@ -92,7 +92,7 @@ O `enviar-logs.ps1` (fonte: `pack/raiz-extras/`) roda de dois jeitos:
 
 Vão para o Discord: o zip dos logs, os links do mclo.gs (crash-report e as últimas 20 mil linhas
 do log da sessão) e o resumo do PC (CPU, RAM, GPU, RAM do jogo, Java, bateria, programas pesados).
-Token da conta, nome de usuário do Windows e o próprio webhook são apagados antes do envio.
+Token da conta, ID do Xbox, nome de usuário do Windows e o próprio webhook são apagados antes do envio.
 
 O webhook fica em `pack/webhook-discord.txt` (pasta do projeto, fora deste repositório). O
 `montar_packwiz.py` grava o `relatorio.dat` (o webhook invertido, com XOR e base64; chave no script)

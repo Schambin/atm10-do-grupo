@@ -4540,13 +4540,13 @@
     "curseForgeHash": 3095448222,
     "modrinthHash": "c1aff07b124b56aa8f45e746e76d48697b7147ee"
   },
-  "threadwatch-0.2.0.jar": {
-    "jarName": "threadwatch-0.2.0.jar",
+  "threadwatch-0.3.0.jar": {
+    "jarName": "threadwatch-0.3.0.jar",
     "modId": "threadwatch",
     "name": "Thread Watch",
-    "version": "0.2.0",
-    "curseForgeHash": 3448293551,
-    "modrinthHash": "b56196b420fcfadf775c604fc00d937b15d4e2d3"
+    "version": "0.3.0",
+    "curseForgeHash": 2151122059,
+    "modrinthHash": "0395a7e6c7e452feb3e60025bc7a266dea0162f7"
   },
   "tiab-neoforge-6.5.4.jar": {
     "jarName": "tiab-neoforge-6.5.4.jar",

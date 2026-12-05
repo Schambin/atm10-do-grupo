@@ -127,7 +127,7 @@
 		compass: true
 		
 		# Enable minimap
-		# Default: false
+		# Default: true
 		enabled: true
 		
 		# Show entities on minimap
@@ -138,63 +138,63 @@
 		# Default: true
 		entity_heads: true
 		entity_icon: {
-			"zombie_variants:cave_zombie": true
-			"born_in_chaos_v1:corpse_fish": true
-			"minecraft:cod": false
-			"born_in_chaos_v1:door_knight": true
-			"hybrid_aquatic:basking_shark": true
-			"born_in_chaos_v1:bonescaller": true
-			"ars_nouveau:drygmy": true
-			"tide:ocean_perch": true
-			"luminous_monsters:miner_skeleton": true
-			"born_in_chaos_v1:skeleton_demoman": true
-			"born_in_chaos_v1:zombie_fisherman": true
-			"spawn:pilot_fish": true
-			"born_in_chaos_v1:baby_spider": true
-			"born_in_chaos_v1:phantom_creeper": true
-			"minecraft:salmon": false
-			"minecraft:villager": true
-			"aquaculture:pollock": false
-			"productivebees:reed_bee": true
-			"productivebees:sweat_bee": true
-			"luminous_monsters:icy_skeleton": true
-			"minecraft:bat": true
-			"graveyard:skeleton_creeper": true
-			"minecraft:wolf": true
-			"goety:wraith": true
-			"aquaculture:blackfish": false
-			"alexsmobs:lobster": true
-			"vampirism:advanced_vampire": true
-			"vampirism:advanced_vampire_imob": true
-			"goety:web_spider": true
-			"luminous_monsters:miner_zombie": true
-			"born_in_chaos_v1:barrel_zombie": true
-			"livingthings:mantaray": true
-			"species:wicked": true
-			"spawn:coastal_crab": true
-			"livingthings:shark": true
-			"minecraft:rabbit": true
-			"born_in_chaos_v1:zombie_bruiser": true
-			"iceandfire:hippocampus": true
-			"tide:tuna": true
-			"vampirism:vampire_imob": true
-			"hybrid_aquatic:orca": true
-			"aquaculture:jellyfish": false
-			"aquaculture:atlantic_herring": false
-			"hybrid_aquatic:sea_urchin": true
-			"born_in_chaos_v1:restless_spirit": true
 			"hybrid_aquatic:nomura_jellyfish": true
 			"born_in_chaos_v1:decaying_zombie": true
+			"iceandfire:hippocampus": true
+			"vampirism:advanced_vampire_imob": true
+			"livingthings:shark": true
+			"livingthings:mantaray": true
+			"spawn:coastal_crab": true
 			"born_in_chaos_v1:corpse_fly": true
+			"tide:tuna": true
+			"born_in_chaos_v1:phantom_creeper": true
 			"irons_spellbooks:necromancer": true
-			"vampirism:vampire": true
 			"alexsmobs:seal": true
-			"minecraft:polar_bear": true
-			"luminous_monsters:icy_zombie": true
-			"hybrid_aquatic:lions_mane_jellyfish": true
-			"born_in_chaos_v1:mother_spider": true
-			"aquaculture:red_grouper": false
+			"hybrid_aquatic:basking_shark": true
+			"minecraft:rabbit": true
+			"aquaculture:pollock": false
+			"minecraft:wolf": true
+			"aquaculture:atlantic_herring": false
 			"minecraft:glow_squid": true
+			"born_in_chaos_v1:restless_spirit": true
+			"born_in_chaos_v1:barrel_zombie": true
+			"born_in_chaos_v1:zombie_fisherman": true
+			"hybrid_aquatic:orca": true
+			"luminous_monsters:miner_skeleton": true
+			"spawn:pilot_fish": true
+			"born_in_chaos_v1:skeleton_demoman": true
+			"alexsmobs:lobster": true
+			"productivebees:sweat_bee": true
+			"goety:wraith": true
+			"minecraft:salmon": false
+			"graveyard:skeleton_creeper": true
+			"hybrid_aquatic:lions_mane_jellyfish": true
+			"zombie_variants:cave_zombie": true
+			"aquaculture:blackfish": false
+			"vampirism:advanced_vampire": true
+			"luminous_monsters:icy_skeleton": true
+			"luminous_monsters:miner_zombie": true
+			"born_in_chaos_v1:baby_spider": true
+			"aquaculture:red_grouper": false
+			"tide:ocean_perch": true
+			"luminous_monsters:icy_zombie": true
+			"minecraft:villager": true
+			"minecraft:cod": false
+			"born_in_chaos_v1:bonescaller": true
+			"minecraft:bat": true
+			"born_in_chaos_v1:zombie_bruiser": true
+			"ars_nouveau:drygmy": true
+			"hybrid_aquatic:sea_urchin": true
+			"born_in_chaos_v1:mother_spider": true
+			"vampirism:vampire": true
+			"born_in_chaos_v1:corpse_fish": true
+			"species:wicked": true
+			"born_in_chaos_v1:door_knight": true
+			"goety:web_spider": true
+			"minecraft:polar_bear": true
+			"productivebees:reed_bee": true
+			"vampirism:vampire_imob": true
+			"aquaculture:jellyfish": false
 		}
 		
 		# Minimap font scaling (values not a multiple of 0.5 may look bad)
@@ -221,6 +221,7 @@
 			"ftbchunks:game_time"
 			"ftbchunks:real_time"
 			"ftbchunks:debug"
+			"seasonhud:season"
 		]
 		info_settings: { }
 		
