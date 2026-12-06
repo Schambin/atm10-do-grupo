@@ -13,7 +13,8 @@
 const RAIO = 64
 const RAIO2 = RAIO * RAIO
 const $LivingEntity = Java.loadClass('net.minecraft.world.entity.LivingEntity')
-const $Util = Java.loadClass('net.minecraft.Util')
+// Não carregar net.minecraft.Util aqui: o KubeJS bloqueia a classe ("not allowed by class filter")
+// e o script inteiro deixa de rodar. Foi o que deixou os mobs imortais de 05ef6d0 até 06/12 à tarde.
 let $Limbs = null
 try { $Limbs = Java.loadClass('com.example.shsremains.Limbs') } catch (x) { console.warn('fix_remains_sem_cabeca: Limbs indisponível, usando getNbt(): ' + x) }
 
@@ -33,14 +34,16 @@ function semCabeca(e) {
 
 let remainsTick = 0
 let remainsLogados = {}
+let remainsZerados = {}
 let remainsCustoNs = 0
 let remainsCustoN = 0
 ServerEvents.tick(event => {
   if (++remainsTick % 20 != 0) return
-  let t0 = $Util.getNanos()
+  let t0 = Date.now()
   let jogadores = event.server.getPlayerList().getPlayers()
   if (jogadores.isEmpty()) return
   let vistos = {}
+  let zerados = {}
   let matar = []
   let remover = []
   for (let i = 0; i < jogadores.size(); i++) {
@@ -55,11 +58,21 @@ ServerEvents.tick(event => {
       vistos[id] = true
       let vida = e.getHealth()
       if (vida != vida) { matar.push([e, 'vida NaN']); continue }
-      if (vida <= 0) { if (e.deathTime > 100) remover.push(e); continue }
+      if (vida <= 0) {
+        // vida 0: ou está morrendo de verdade (deathTime anda e o jogo remove), ou ficou preso.
+        // Preso = 5 passadas seguidas (5 s) com vida 0, andando o deathTime ou não.
+        let n = (remainsZerados[id] || 0) + 1
+        zerados[id] = n
+        // Só mob comum (até 100 de vida) com o deathTime parado em 0: chefe com animação longa de morte
+        // (dragão, chefes do Cataclysm) fica de fora, senão perderia o drop.
+        if (e.deathTime > 100 || (n >= 5 && e.deathTime == 0 && e.getMaxHealth() <= 100)) remover.push(e)
+        continue
+      }
       if (!semCabeca(e)) continue
       matar.push([e, 'sem cabeça, vida ' + vida + '/' + e.getMaxHealth()])
     }
   }
+  remainsZerados = zerados
   matar.forEach(par => {
     let e = par[0]
     let id = '' + e
@@ -75,9 +88,9 @@ ServerEvents.tick(event => {
       try { e.discard() } catch (x2) { console.error('fix_remains_sem_cabeca: discard falhou: ' + x2) }
     }
   })
-  remover.forEach(e => { console.info('fix_remains_sem_cabeca: removendo ' + e + ' preso morrendo'); try { e.discard() } catch (x) { console.error('fix_remains_sem_cabeca: ' + x) } })
+  remover.forEach(e => { console.info('fix_remains_sem_cabeca: removendo ' + e + ' preso com vida 0'); try { e.die(e.damageSources().generic()) } catch (x) {} try { e.discard() } catch (x) { console.error('fix_remains_sem_cabeca: ' + x) } })
   // custo medido: a cada 5 min escreve no log a média por passada
-  remainsCustoNs += Number($Util.getNanos() - t0)
+  remainsCustoNs += (Date.now() - t0) * 1e6
   remainsCustoN++
   if (remainsCustoN >= 300) {
     console.info('fix_remains_sem_cabeca: custo médio ' + (remainsCustoNs / remainsCustoN / 1e6).toFixed(3) + ' ms por passada (' + remainsCustoN + ' passadas)')

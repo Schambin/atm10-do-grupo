@@ -51,7 +51,15 @@
   let T = 0 // ticks do servidor desde que o script carregou
   const tocou = {}       // uid -> último tick em que dano/cura/morte/respawn mexeu na vida
   const morreuNoTick = {} // uid -> último tick com LivingDeathEvent
-  function marcar(p) { try { tocou[String(p.getStringUUID())] = T } catch (e) {} }
+  // No KubeJS o getStringUUID() do jogo se chama getStringUuid(): com o nome errado toda a conta por
+  // jogador falhava calada (06/12/2026) e o relatório dizia "vida mudou sem dano" pra qualquer golpe.
+  function uuidDe(x) {
+    if (typeof x.getStringUuid === 'function') return String(x.getStringUuid())
+    if (typeof x.getStringUUID === 'function') return String(x.getStringUUID())
+    if (typeof x.getUuid === 'function') return String(x.getUuid())
+    return String(x.getUUID())
+  }
+  function marcar(p) { try { tocou[String(uuidDe(p))] = T } catch (e) {} }
 
   // ---------- formatação ----------
   function n(x) {
@@ -60,7 +68,7 @@
     if (!isFinite(v)) return String(v)
     return v.toFixed(2)
   }
-  function uid(e) { try { return String(e.getStringUUID()) } catch (x) { return '?' } }
+  function uid(e) { try { return String(uuidDe(e)) } catch (x) { return '?' } }
   function nome(p) { try { return String(p.getName().getString()) } catch (e) { return '?' } }
   function ehJogador(e) { try { return e != null && $Player != null && e instanceof $Player } catch (x) { return false } }
   function mundo(e) { let l = e.level; return typeof l === 'function' ? e.level() : l }  // no KubeJS level é propriedade
@@ -131,7 +139,7 @@
     try {
       let m = $RD.deathTimes
       if (m == null) return ' respawnDelay=?'
-      let u = $UUID.fromString(String(p.getStringUUID()))
+      let u = $UUID.fromString(String(uuidDe(p)))
       return m.containsKey(u) ? ` respawnDelay=ESPERANDO(desde ${m.get(u)})` : ' respawnDelay=nao'
     } catch (e) { return ` respawnDelay=? (${e})` }
   }
