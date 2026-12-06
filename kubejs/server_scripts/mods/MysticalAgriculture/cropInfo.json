@@ -47,7 +47,6 @@
 		"grains_of_infinity",
 		"marble",
 		"limestone",
-		"basalt",
 		"menril",
 		"iron",
 		"copper",
@@ -135,6 +134,7 @@
 	],
 	"disabled": [
 		"mystical_flower",
+		"basalt",
 		"blizz",
 		"blitz",
 		"basalz",

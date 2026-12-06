@@ -56,8 +56,10 @@ ServerEvents.tick(event => {
       if (vistos[id]) continue
       if (e.distanceToSqr(p) >= RAIO2) continue
       vistos[id] = true
+      // isNaN, não `vida != vida`: no Rhino do KubeJS a comparação não detecta NaN guardado em variável
+      // (06/12/2026: zumbi com vida NaN só era pego quando também estava sem cabeça).
       let vida = e.getHealth()
-      if (vida != vida) { matar.push([e, 'vida NaN']); continue }
+      if (isNaN(vida)) { matar.push([e, 'vida NaN']); continue }
       if (vida <= 0) {
         // vida 0: ou está morrendo de verdade (deathTime anda e o jogo remove), ou ficou preso.
         // Preso = 5 passadas seguidas (5 s) com vida 0, andando o deathTime ou não.
@@ -82,7 +84,7 @@ ServerEvents.tick(event => {
       passo = 'die'; try { e.die(e.damageSources().generic()) } catch (x) { console.info('fix_remains_sem_cabeca: die falhou: ' + x) }
       passo = 'getHealth'; let v = e.getHealth()
       if (!remainsLogados[id]) { remainsLogados[id] = true; console.info('fix_remains_sem_cabeca: matando ' + id + ' (' + par[1] + '), vida agora ' + v) }
-      if (v != v || v > 0) { passo = 'discard'; e.discard() }
+      if (isNaN(v) || v > 0) { passo = 'discard'; e.discard() }
     } catch (err) {
       console.error('fix_remains_sem_cabeca: erro em ' + passo + ': ' + err)
       try { e.discard() } catch (x2) { console.error('fix_remains_sem_cabeca: discard falhou: ' + x2) }

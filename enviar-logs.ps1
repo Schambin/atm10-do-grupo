@@ -236,16 +236,27 @@ New-Item -ItemType Directory $tmp | Out-Null
 $script:n = 0
 Write-Host 'Juntando os logs...'
 # sessão atual / última sessão
+# o debug.log (o maior arquivo do zip) só vai em relatório manual, de crash ou de jogo que fechou do nada;
+# em relatório de travamento, de multiplayer ou do diagnóstico de morte o latest.log basta
+$levaDebug = (-not $Auto) -or $crashes.Count -or $javaCrash.Count -or $crashNoLog -or $fechouDoNada
 foreach ($nome in 'latest.log', 'debug.log', 'threadwatch.log', 'stderr_stream.log') {
+    if ($nome -eq 'debug.log' -and -not $levaDebug) { continue }
     $f = Join-Path $inst "logs\$nome"
     if (Test-Path $f) { Copiar (Get-Item $f) 'logs' }
 }
 # sessões anteriores (se o jogo foi aberto de novo depois do problema)
 Recentes 'logs' '20*.log.gz' 2 | Sort-Object LastWriteTime -Descending | Select-Object -First 3 | ForEach-Object { Copiar $_ 'logs\anteriores' }
 # travamentos (ThreadWatch), crashes do jogo e do Java
-Recentes 'logs' 'travamento-*.txt' 7 | ForEach-Object { Copiar $_ 'travamentos' }
+# só os desta sessão (os novos desde o último relatório) e, no mínimo, os 5 mais recentes; teto de 15.
+# Antes iam todos os dos últimos 7 dias: dezenas de arquivos velhos, uns 24 MB por zip.
+$travZip = @(Recentes 'logs' 'travamento-*.txt' 7 | Sort-Object LastWriteTime -Descending)
+$qtdTrav = [math]::Min(15, [math]::Max(5, $travas.Count))
+$travZip | Select-Object -First $qtdTrav | ForEach-Object { Copiar $_ 'travamentos' }
+if ($travZip.Count -gt $qtdTrav) { Write-Host "  (travamentos: $qtdTrav de $($travZip.Count) dos últimos 7 dias)" }
 # perfil por mod (ThreadWatch 0.5): quanto tempo cada mod ocupou na abertura, na entrada e jogando
 Recentes 'logs' 'perfil-*.txt' 2 | ForEach-Object { Copiar $_ 'perfil' }
+# engasgos (ThreadWatch 0.6): travadas curtas da tela jogando, com a tela aberta e o mod
+Recentes 'logs' 'engasgos-*.txt' 2 | ForEach-Object { Copiar $_ 'engasgos' }
 Recentes 'crash-reports' '*.txt' 7 | ForEach-Object { Copiar $_ 'crash-reports' }
 Recentes '.' 'hs_err_pid*.log' 7 | ForEach-Object { Copiar $_ 'crash-java' }
 Recentes 'logs\kubejs' '*.log' 2 | ForEach-Object { Copiar $_ 'kubejs' }

@@ -3,12 +3,53 @@
 // /kill não faz nada) e o save guarda vida 0, então reentrar não resolve.
 // Com o Respawn Delay ninguém entra no mundo com vida 0 de forma normal
 // (quem morre vira espectador com vida cheia), então ao entrar:
-// vida <= 0 ou NaN -> vida cheia.
-PlayerEvents.loggedIn(event => {
-  let p = event.player
-  let vida = p.getHealth()
-  if (vida == vida && vida > 0) return
-  p.setHealth(p.getMaxHealth())
-  try { p.deathTime = 0 } catch (e) {}
-  console.info(`[fix_vida_zerada] ${p.getName().getString()} entrou com vida ${vida}; vida restaurada`)
-})
+// vida <= 0 ou NaN -> vida cheia. Absorção NaN -> 0.
+//
+// Contenção durante o jogo (06/12/2026): só para NaN (vida ou absorção), nunca para vida <= 0
+// normal, para não impedir ninguém de morrer. Com vida NaN o jogador fica imortal; com absorção
+// NaN o próximo golpe transforma a vida em NaN. A cada 20 ticks: absorção 0, vida cheia, deathTime 0.
+// DESLIGADA até ser provada num mundo descartável: trocar CONTENCAO_NO_JOGO para true.
+//
+// No Rhino do KubeJS `v != v` não detecta NaN guardado em variável; usar isNaN.
+(function () {
+  const CONTENCAO_NO_JOGO = false
+  const TAG = '[fix_vida_zerada]'
+
+  function nan(x) { return isNaN(Number(x)) }
+  function nome(p) { try { return String(p.getName().getString()) } catch (e) { return '?' } }
+  function hora() { try { return new Date().toTimeString().substring(0, 8) } catch (e) { return '?' } }
+
+  function restaurar(p, motivo) {
+    let vida = Number(p.getHealth())
+    let ab = Number(p.getAbsorptionAmount())
+    let mx = Number(p.getMaxHealth())
+    if (nan(ab)) p.setAbsorptionAmount(0)   // antes da vida: absorção NaN contamina a vida no próximo golpe
+    if (nan(vida) || vida <= 0) {
+      p.setHealth(nan(mx) || mx <= 0 ? 20 : mx)
+      try { p.deathTime = 0 } catch (e) {}
+    }
+    console.info(`${TAG} ${hora()} ${nome(p)} ${motivo}: vida ${vida}/${mx} abs ${ab} -> vida ${Number(p.getHealth())} abs ${Number(p.getAbsorptionAmount())}`)
+  }
+
+  PlayerEvents.loggedIn(event => {
+    let p = event.player
+    let vida = Number(p.getHealth())
+    if (!nan(vida) && vida > 0 && !nan(p.getAbsorptionAmount())) return
+    restaurar(p, 'entrou com vida ruim; vida restaurada')
+  })
+
+  let t = 0
+  ServerEvents.tick(event => {
+    if (!CONTENCAO_NO_JOGO) return
+    t++
+    if (t % 20 != 0) return
+    let lista
+    try { lista = event.server.getPlayerList().getPlayers() } catch (e) { return }
+    for (let i = 0; i < lista.size(); i++) {
+      let p = lista.get(i)
+      try {
+        if (nan(p.getHealth()) || nan(p.getAbsorptionAmount())) restaurar(p, 'NaN durante o jogo; contencao aplicada')
+      } catch (e) { console.warn(`${TAG} erro na contencao de ${nome(p)}: ${e}`) }
+    }
+  })
+})()

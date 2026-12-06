@@ -20,7 +20,11 @@
     if ($HR == null) return ''
     try { return $HR.isKnockedOut(p) ? ' caido=SIM' : ' caido=nao' } catch (e) { return ' caido=?' }
   }
-  function n(x) { let v = Number(x); return v != v ? 'NaN' : v.toFixed(2) }
+  // No Rhino do KubeJS `v != v` dá false para um NaN guardado em variável (provado fora do jogo em
+  // 06/12/2026 com o rhino-2101.2.8): por isso o ANOMALIA nunca disparou com vida NaN. Usar isNaN.
+  function nan(x) { return isNaN(Number(x)) }
+  function n(x) { let v = Number(x); return nan(v) ? 'NaN' : v.toFixed(2) }
+  function meio(x) { let v = Number(x); return nan(v) ? 'NaN' : (Math.round(v * 2) / 2).toFixed(1) }
   function tela(s) { return s == null ? 'nenhuma' : String(s).replace(/@[0-9a-f]+$/, '') }
   function modo(mc) { try { return String(mc.gameMode.getPlayerMode().getName()) } catch (e) { return '?' } }
   function estado(mc, p) {
@@ -88,7 +92,7 @@
       let agora = tela(mc.screen)
       if (agora != telaAtual) {
         let durou = t - telaDesde
-        if (telaAtual != 'nenhuma' && durou <= 5 && pode()) {
+        if (telaAtual != 'nenhuma' && durou <= 5 && telaAtual.indexOf('ChatScreen') < 0 && pode()) {
           L(`TELA ${telaAtual} fechou sozinha depois de ${durou} ticks -> ${agora} | ${estado(mc, p)}`)
         } else if ((agora.indexOf('DeathScreen') >= 0 || telaAtual.indexOf('DeathScreen') >= 0) && pode()) {
           L(`TELA ${telaAtual} -> ${agora} | ${estado(mc, p)}`)
@@ -99,17 +103,19 @@
 
       if (t % 10 != 0) return
       let v = Number(p.getHealth())
-      let vidaArred = v != v ? 'NaN' : (Math.round(v * 2) / 2).toFixed(1)
-      let chave = `vida=${vidaArred} morrendo=${p.isDeadOrDying()} vivo=${p.isAlive()} removido=${p.isRemoved()} modo=${modo(mc)}${caido(p)}`
+      let ab = Number(p.getAbsorptionAmount())
+      let chave = `vida=${meio(v)} abs=${meio(ab)} morrendo=${p.isDeadOrDying()} vivo=${p.isAlive()} removido=${p.isRemoved()} modo=${modo(mc)}${caido(p)}`
       if (chave != ultimo) {
         if (pode()) L(`ESTADO ${chave}`)
         ultimo = chave
       }
-      if (v != v || v <= 0) {
+      if (nan(v) || v <= 0 || nan(ab)) {
         if (mortoDesde < 0) mortoDesde = t
         let ha = t - mortoDesde
         if (ha >= 40 && (ha - 40) % 200 == 0 && agora.indexOf('DeathScreen') < 0) {
-          L(`ANOMALIA: vida <= 0 ha ${ha} ticks sem tela de morte (inventario vai fechar sozinho) | ${estado(mc, p)} | tela=${agora}`)
+          let oque = nan(v) ? 'vida NaN' : (v <= 0 ? 'vida <= 0' : 'absorcao NaN (vida ainda normal)')
+          if (nan(ab) && nan(v)) oque += ' e absorcao NaN'
+          L(`ANOMALIA: ${oque} ha ${ha} ticks sem tela de morte (inventario vai fechar sozinho) | ${estado(mc, p)} | tela=${agora}`)
         }
       } else mortoDesde = -1
     } catch (x) {

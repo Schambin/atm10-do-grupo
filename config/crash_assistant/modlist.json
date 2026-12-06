@@ -2517,21 +2517,13 @@
     "curseForgeHash": 3222086979,
     "modrinthHash": "363f10ce1d8918381a125cc1e8d800caf1bcb40e"
   },
-  "jeileve-0.1.0.jar": {
-    "jarName": "jeileve-0.1.0.jar",
+  "jeileve-0.2.0.jar": {
+    "jarName": "jeileve-0.2.0.jar",
     "modId": "jeileve",
     "name": "JEI Leve",
-    "version": "0.1.0",
-    "curseForgeHash": 3018020231,
-    "modrinthHash": "61c25f1b4980b8096893ef3ed1accff65c053c5f"
-  },
-  "jeistuff-1.21.1-1.4.0.jar": {
-    "jarName": "jeistuff-1.21.1-1.4.0.jar",
-    "modId": "jeistuff",
-    "name": "Just Enough Stuff",
-    "version": "1.21.1-1.4.0",
-    "curseForgeHash": 200877816,
-    "modrinthHash": "b82df5cb3d805af4a4f27d38e30750f0ae48d09d"
+    "version": "0.2.0",
+    "curseForgeHash": 3909512522,
+    "modrinthHash": "649e5bc91bd20f4a7d4f952fa58121bc391e56f9"
   },
   "jumpboat-1.21.0-1.0.5.jar": {
     "jarName": "jumpboat-1.21.0-1.0.5.jar",
@@ -4460,13 +4452,13 @@
     "curseForgeHash": 3095448222,
     "modrinthHash": "c1aff07b124b56aa8f45e746e76d48697b7147ee"
   },
-  "threadwatch-0.5.0.jar": {
-    "jarName": "threadwatch-0.5.0.jar",
+  "threadwatch-0.6.0.jar": {
+    "jarName": "threadwatch-0.6.0.jar",
     "modId": "threadwatch",
     "name": "Thread Watch",
-    "version": "0.5.0",
-    "curseForgeHash": 573620715,
-    "modrinthHash": "2fae61a2079121fa98b142b85fe9c0b644090915"
+    "version": "0.6.0",
+    "curseForgeHash": 312981466,
+    "modrinthHash": "66a9dfcf900b332128926b85a834cc5c54eadcaf"
   },
   "tiab-neoforge-6.5.4.jar": {
     "jarName": "tiab-neoforge-6.5.4.jar",

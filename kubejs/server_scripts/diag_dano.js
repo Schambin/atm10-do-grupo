@@ -62,9 +62,12 @@
   function marcar(p) { try { tocou[String(uuidDe(p))] = T } catch (e) {} }
 
   // ---------- formatação ----------
+  // No Rhino do KubeJS `v != v` dá false para um NaN guardado em variável (provado fora do jogo em
+  // 06/12/2026 com o rhino-2101.2.8): nenhum alarme de NaN deste script disparava. Usar isNaN.
+  function nan(x) { return isNaN(Number(x)) }
   function n(x) {
     let v = Number(x)
-    if (v != v) return 'NaN'
+    if (nan(v)) return 'NaN'
     if (!isFinite(v)) return String(v)
     return v.toFixed(2)
   }
@@ -310,7 +313,7 @@
     if (d != null) d.fim = true
     marcar(p)
     let vd = Number(p.getHealth())
-    if (vd != vd || vd <= 0) {
+    if (nan(vd) || vd <= 0) {
       if (d != null) d.letal = true
       let k = `letal:${nome(p)}`
       if (ultimoTrace[k] == null || T - ultimoTrace[k] > 1200) {
@@ -336,7 +339,8 @@
     try { s += ` invulDepois=${e.getPostAttackInvulnerabilityTicks()}t` } catch (x) {}
     s += ` | vida ${d != null ? n(d.vida0) : '?'} -> ${n(p.getHealth())} abs=${n(p.getAbsorptionAmount())}`
     let v = Number(p.getHealth())
-    if (v != v) s += ' | ANOMALIA: vida virou NaN'
+    if (nan(v)) s += ' | ANOMALIA: vida virou NaN'
+    if (nan(p.getAbsorptionAmount())) s += ' | ANOMALIA: absorcao virou NaN'
     L(s)
   })
 
@@ -393,7 +397,7 @@
       else s = `MORTE CANCELADA entre ${ultima} e ${ORDEM[ORDEM.indexOf(ultima) + 1]} (passou por ${m.passou.join(',')})`
       s += ` | ${nome(p)} depois: ${estado(p)}`
       let v = Number(p.getHealth())
-      if (ultima !== 'LOWEST' && (v != v || v <= 0)) s += ' | ANOMALIA: morte cancelada mas a vida ficou <= 0 (vira "morto-vivo": nao toma dano, inventario fecha, /kill nao funciona)'
+      if (ultima !== 'LOWEST' && (nan(v) || v <= 0)) s += ' | ANOMALIA: morte cancelada mas a vida ficou <= 0 (vira "morto-vivo": nao toma dano, inventario fecha, /kill nao funciona)'
       L(s)
     })
     mortesPendentes = resto
@@ -454,7 +458,7 @@
     let chave = `cura:${nome(p)}`
     let v = Number(p.getHealth())
     // cura vinda de vida <= 0 é sempre registrada; o resto entra no resumo
-    if ((v != v || v <= 0) || pode(chave, 8, 400)) L(`CURA ${nome(p)}: +${n(e.getAmount())} (vida ${n(v)})`)
+    if ((nan(v) || v <= 0) || pode(chave, 8, 400)) L(`CURA ${nome(p)}: +${n(e.getAmount())} (vida ${n(v)})`)
     else somar(chave, 'cura', e.getAmount())
   })
 
@@ -539,6 +543,7 @@
   const ultimo = {}
   const mortoDesde = {}
   const vidaUlt = {}
+  const nanAviso = {}   // uid -> tick do último aviso de NaN
   let relogioUlt = 0
   ServerEvents.tick(e => {
     if (!vivo()) return
@@ -559,8 +564,17 @@
         let v = Number(p.getHealth())
         let antes = vidaUlt[id]
         vidaUlt[id] = v
+        // vida ou absorção NaN: avisa no tick em que aparece e depois a cada 100 ticks
+        let ab = Number(p.getAbsorptionAmount())
+        if (nan(v) || nan(ab)) {
+          if (nanAviso[id] == null || T - nanAviso[id] >= 100) {
+            nanAviso[id] = T
+            let oque = nan(v) ? (nan(ab) ? 'vida NaN e absorcao NaN' : 'vida NaN') : 'vida NaN no proximo golpe: absorcao NaN'
+            W(`ANOMALIA ${nome(p)}: ${oque} | ${estado(p)}`)
+          }
+        } else delete nanAviso[id]
         if (antes == null) continue
-        let mudou = (v != v) != (antes != antes) || (v == v && antes == antes && Math.abs(v - antes) > 0.01)
+        let mudou = nan(v) != nan(antes) || (!nan(v) && !nan(antes) && Math.abs(v - antes) > 0.01)
         if (mudou && (tocou[id] == null || tocou[id] < T - 1) && pode(`vidaDireta:${nome(p)}`, 15, 400)) {
           W(`VIDA mudou sem dano/cura/morte em ${nome(p)}: ${n(antes)} -> ${n(v)} (algum mod mexeu direto na vida) | ${estado(p)}`)
         }
@@ -585,19 +599,16 @@
       let k = nome(p)
       try {
         let v = Number(p.getHealth())
-        let vidaArred = v != v ? 'NaN' : (Math.round(v * 2) / 2).toFixed(1)
+        let vidaArred = nan(v) ? 'NaN' : (Math.round(v * 2) / 2).toFixed(1)
         let chave = `vida=${vidaArred}/${n(p.getMaxHealth())} morrendo=${p.isDeadOrDying()} vivo=${p.isAlive()} removido=${p.isRemoved()} modo=${modo(p)}${nocaute(p)}${esperaRespawn(p).replace(/\(desde.*\)/, '')} dim=${dim(p)} menu=${menu(p)}`
         if (ultimo[k] !== chave) {
           if (pode(`estado:${k}`, 30, 400)) L(`ESTADO ${k}: ${chave}`)
           ultimo[k] = chave
         }
-        // anomalias
-        if (v != v) {
-          if (T % 100 == 0) W(`ANOMALIA ${k}: vida NaN | ${estado(p)}`)
-        }
+        // anomalias (o aviso de vida/absorção NaN fica no laço de todo tick, acima)
         let mx = Number(p.getMaxHealth())
-        if ((mx != mx || mx <= 0) && T % 200 == 0) W(`ANOMALIA ${k}: vida maxima ${n(mx)}`)
-        if ((v != v || v <= 0) && !p.isRemoved()) {
+        if ((nan(mx) || mx <= 0) && T % 200 == 0) W(`ANOMALIA ${k}: vida maxima ${n(mx)}`)
+        if ((nan(v) || v <= 0) && !p.isRemoved()) {
           if (mortoDesde[k] == null) mortoDesde[k] = T
           let ha = T - mortoDesde[k]
           if (ha >= 40 && (ha - 40) % 200 == 0) {
