@@ -24657,11 +24657,6 @@ hash = "1e2775ddbb374398b9bc96af25d64f29db816e96d869ab2be92e9c33540dd583"
 metafile = true
 
 [[files]]
-file = "mods/nullpresence-1.0.3-neoforge1.21.1.pw.toml"
-hash = "2f5d21a60d7faae6076542fc98fac9415b3c2aaea89d9de447ebd18c338795be"
-metafile = true
-
-[[files]]
 file = "mods/nyfsspiders-neoforge-1.21.1-3.0.2.pw.toml"
 hash = "67a7e295f73786d7aac4adad50228eff8dcbad4d425aa2ca4f4c2ddcc558bcc3"
 metafile = true
