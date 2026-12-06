@@ -21517,7 +21517,7 @@ hash = "f9584b9a7ecdc9c084c100cfafbf582f084a1947be4d2b97e9f1bb01074584ad"
 
 [[files]]
 file = "kubejs/server_scripts/diag_dano.js"
-hash = "5984c400f607fa1a670b92969bcceff9607c881c0ec70504a4e9db198f7a3601"
+hash = "3796b2dcfe297d531f23e03064aef396c5999ba5dd9329645ca3871c51ac37f4"
 
 [[files]]
 file = "kubejs/server_scripts/epicfight_ajustes.js"
@@ -21529,7 +21529,7 @@ hash = "10399b1d65ab86332bc27a1c098e240c21a13fd447929e59c2befc1bd3cf535a"
 
 [[files]]
 file = "kubejs/server_scripts/fix_remains_sem_cabeca.js"
-hash = "4d6d4175acd0d86dfe4a97b6612a6e7c1e1800d06496ef407876ccfa0c034e0f"
+hash = "a2ab0609387b679d001cef1eb63d5358b71885ffa964656623687e2302c6671e"
 
 [[files]]
 file = "kubejs/server_scripts/fix_species_tide_monk.js"

@@ -63,10 +63,13 @@
   function uid(e) { try { return String(e.getStringUUID()) } catch (x) { return '?' } }
   function nome(p) { try { return String(p.getName().getString()) } catch (e) { return '?' } }
   function ehJogador(e) { try { return e != null && $Player != null && e instanceof $Player } catch (x) { return false } }
-  function noServidor(e) { try { return !e.level().isClientSide() } catch (x) { return false } }
+  function mundo(e) { let l = e.level; return typeof l === 'function' ? e.level() : l }  // no KubeJS level é propriedade
+  // isClientSide e dimension também podem vir como campo/propriedade em vez de função
+  function prop(o, k) { let v = o[k]; return typeof v === 'function' ? o[k]() : v }
+  function noServidor(e) { try { return prop(mundo(e), 'isClientSide') == false } catch (x) { return false } }
   function vec(v) { try { return `${n(v.x())},${n(v.y())},${n(v.z())}` } catch (e) { return String(v) } }
   function pos(e) { try { return `${Math.floor(e.getX())},${Math.floor(e.getY())},${Math.floor(e.getZ())}` } catch (x) { return '?' } }
-  function dim(e) { try { return String(e.level().dimension().location()) } catch (x) { return '?' } }
+  function dim(e) { try { let d = prop(mundo(e), 'dimension'); if (d && typeof d.location === 'function') d = d.location(); return String(d) } catch (x) { return '?' } }
   function ent(e) {
     if (e == null) return '-'
     try {

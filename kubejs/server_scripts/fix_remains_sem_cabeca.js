@@ -17,6 +17,13 @@ const $Util = Java.loadClass('net.minecraft.Util')
 let $Limbs = null
 try { $Limbs = Java.loadClass('com.example.shsremains.Limbs') } catch (x) { console.warn('fix_remains_sem_cabeca: Limbs indisponível, usando getNbt(): ' + x) }
 
+// No KubeJS, p.level() dá "Cannot call property level": lá level é propriedade (p.level).
+// Esse erro deixou o script inteiro sem efeito (06/12/2026, 14:20 até a correção).
+function mundoDe(e) {
+  let l = e.level
+  return typeof l === 'function' ? e.level() : l
+}
+
 function semCabeca(e) {
   if ($Limbs != null) return ($Limbs.lost(e) & 1) != 0
   let nbt = e.getNbt()
@@ -38,7 +45,7 @@ ServerEvents.tick(event => {
   let remover = []
   for (let i = 0; i < jogadores.size(); i++) {
     let p = jogadores.get(i)
-    let lista = p.level().getEntitiesOfClass($LivingEntity, p.getBoundingBox().inflate(RAIO))
+    let lista = mundoDe(p).getEntitiesOfClass($LivingEntity, p.getBoundingBox().inflate(RAIO))
     for (let j = 0; j < lista.size(); j++) {
       let e = lista.get(j)
       if (e.isPlayer() || e.isRemoved()) continue
