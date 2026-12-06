@@ -25089,11 +25089,6 @@ hash = "0ef48baddd8f67f923ed3e82beca19f583d85f171fd6c7fd8e42ac822c85a7ce"
 metafile = true
 
 [[files]]
-file = "mods/sophisticatedstorageinmotion-1.21.1-0.10.38.395.pw.toml"
-hash = "24ad944db12175cc5e8be8e9cb91ade394116a07c8ba6fe6cc185ee82a7a6881"
-metafile = true
-
-[[files]]
 file = "mods/soulplied_energistics-1.0.3.pw.toml"
 hash = "e342fd17fd38de4d0367e8d6b308df7b113e3a8d0d01e0b55048e53ee0177a8a"
 metafile = true
