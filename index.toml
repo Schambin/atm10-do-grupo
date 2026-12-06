@@ -21549,6 +21549,10 @@ file = "kubejs/server_scripts/fix_vampiro_skin_apoiador.js"
 hash = "74416c8ce6102a76927c6067926493acdabb4763f0f473d9d929d47f2779ab67"
 
 [[files]]
+file = "kubejs/server_scripts/fix_vida_zerada.js"
+hash = "3f94a2f75ce2bf2809359abaf789cff3d8466714b04218512598558ef7b7497c"
+
+[[files]]
 file = "kubejs/server_scripts/modpack/atm_alloy_tools.js"
 hash = "7410a92499757fd00ed5b275cc54c98dc07334c792372e6dc303b6a7c60fae63"
 
