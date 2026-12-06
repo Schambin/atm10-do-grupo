@@ -12,8 +12,8 @@
 			image: "atm:textures/questpics/helper_arrow.png"
 			rotation: 0.0d
 			width: 1.2d
-			x: -18.2d
-			y: -0.75d
+			x: -17.19d
+			y: -1.5d
 		}
 		{
 			height: 2.59d
@@ -21,9 +21,9 @@
 			image: "nossa:textures/questpics/painel_na_cap1_faixa.png"
 			order: -2
 			rotation: 0.0d
-			width: 43.29d
+			width: 40.92d
 			x: 0.6d
-			y: -0.75d
+			y: -1.5d
 		}
 		{
 			height: 3.07d
@@ -32,8 +32,8 @@
 			order: 1
 			rotation: 0.0d
 			width: 10.57d
-			x: -1.53d
-			y: -6.24d
+			x: -1.52d
+			y: -5.49d
 		}
 		{
 			height: 2d
@@ -41,8 +41,8 @@
 			image: "minecraft:textures/item/wooden_pickaxe.png"
 			rotation: 0.0d
 			width: 2d
-			x: -24.05d
-			y: -0.75d
+			x: -23.04d
+			y: -1.5d
 		}
 		{
 			height: 2.5d
@@ -50,8 +50,8 @@
 			image: "minecraft:textures/item/totem_of_undying.png"
 			rotation: 0.0d
 			width: 2.5d
-			x: 21.85d
-			y: -0.75d
+			x: 20.84d
+			y: -1.5d
 		}
 	]
 	order_index: 0
@@ -83,8 +83,8 @@
 				item: { count: 1, id: "minecraft:crafting_table" }
 				type: "item"
 			}]
-			x: -16.5d
-			y: -0.75d
+			x: -15.49d
+			y: -1.5d
 		}
 		{
 			dependencies: ["511942CED822A4D2"]
@@ -111,8 +111,8 @@
 				id: "1F0F8C389205D0FD"
 				type: "checkmark"
 			}]
-			x: -16.5d
-			y: -2.5d
+			x: -15.49d
+			y: -3.25d
 		}
 		{
 			dependencies: ["511942CED822A4D2"]
@@ -138,35 +138,8 @@
 				icon: { id: "minecraft:red_bed" }
 				type: "advancement"
 			}]
-			x: -3.71d
-			y: -0.75d
-		}
-		{
-			dependencies: ["791BB02AF24B9E81"]
-			id: "2DA5EA7EDF39E0A6"
-			rewards: [
-				{
-					id: "3BC7103E8183A63B"
-					type: "xp"
-					xp: 50
-				}
-				{
-					id: "1359AAE4CBD9CE9B"
-					table_id: 8808844538809129561L
-					type: "random"
-				}
-				{
-					id: "4A33371CCAFF6D21"
-					item: { count: 1, id: "minecraft:golden_apple" }
-					type: "item"
-				}
-			]
-			tasks: [{
-				id: "1FA8C3C587A3C163"
-				type: "checkmark"
-			}]
-			x: -6.75d
-			y: -2.5d
+			x: -2.7d
+			y: -1.5d
 		}
 		{
 			dependencies: ["791BB02AF24B9E81"]
@@ -191,7 +164,7 @@
 				type: "item"
 			}]
 			x: 4.54d
-			y: -0.75d
+			y: -1.5d
 		}
 		{
 			dependencies: ["47AA467DB37DC554"]
@@ -223,8 +196,8 @@
 				item: { count: 1, id: "waystones:waystone" }
 				type: "item"
 			}]
-			x: 3.52d
-			y: 1.0d
+			x: 4.54d
+			y: 0.25d
 		}
 		{
 			dependencies: ["791BB02AF24B9E81"]
@@ -247,7 +220,7 @@
 				type: "structure"
 			}]
 			x: -4.73d
-			y: -2.5d
+			y: -3.25d
 		}
 		{
 			dependencies: ["791BB02AF24B9E81"]
@@ -272,7 +245,7 @@
 				type: "advancement"
 			}]
 			x: -2.7d
-			y: -2.5d
+			y: -3.25d
 		}
 		{
 			dependencies: ["47AA467DB37DC554"]
@@ -298,8 +271,8 @@
 				icon: { id: "minecraft:iron_chestplate" }
 				type: "advancement"
 			}]
-			x: 8.25d
-			y: -0.75d
+			x: 7.24d
+			y: -1.5d
 		}
 		{
 			dependencies: ["2CD8137BC8D64F69"]
@@ -328,8 +301,8 @@
 				item: { count: 1, id: "minecraft:diamond" }
 				type: "item"
 			}]
-			x: 10.8d
-			y: -0.75d
+			x: 9.79d
+			y: -1.5d
 		}
 		{
 			dependencies: ["6C55A287DE8B65A9"]
@@ -360,8 +333,8 @@
 				icon: { id: "minecraft:enchanted_book" }
 				type: "advancement"
 			}]
-			x: 13.35d
-			y: -0.75d
+			x: 12.34d
+			y: -1.5d
 		}
 		{
 			dependencies: ["2255C16E2E8A65AA"]
@@ -403,8 +376,8 @@
 				icon: { id: "minecraft:white_banner" }
 				type: "advancement"
 			}]
-			x: 16.5d
-			y: -0.75d
+			x: 15.49d
+			y: -1.5d
 		}
 		{
 			dependencies: ["791BB02AF24B9E81"]
@@ -428,85 +401,8 @@
 				icon: { id: "tombstone:decorative_grave_normal" }
 				type: "advancement"
 			}]
-			x: -0.67d
-			y: -2.5d
-		}
-		{
-			dependencies: ["47AA467DB37DC554"]
-			id: "1E7B8958347C9FDE"
-			rewards: [
-				{
-					id: "57B1A7E37B595BDE"
-					type: "xp"
-					xp: 50
-				}
-				{
-					id: "629660ABCC80EAC6"
-					table_id: 8808844538809129561L
-					type: "random"
-				}
-			]
-			shape: "pentagon"
-			tasks: [{
-				id: "74547A94403EFF38"
-				item: { count: 1, id: "legendarysurvivaloverhaul:thermometer" }
-				type: "item"
-			}]
-			x: 4.54d
-			y: -2.5d
-		}
-		{
-			dependencies: ["47AA467DB37DC554"]
-			id: "5CEEBFB595C9F550"
-			rewards: [
-				{
-					id: "6D26632B85FC965D"
-					type: "xp"
-					xp: 50
-				}
-				{
-					id: "173EF0CC49784F44"
-					table_id: 8808844538809129561L
-					type: "random"
-				}
-			]
-			tasks: [{
-				id: "3C5843E2CACA9CBF"
-				item: { count: 1, id: "legendarysurvivaloverhaul:purified_water_bottle" }
-				type: "item"
-			}]
-			x: 5.55d
-			y: 1.0d
-		}
-		{
-			dependencies: ["1E7B8958347C9FDE"]
-			id: "517500BED3AFD10C"
-			rewards: [
-				{
-					id: "7EFA00378D068CEE"
-					type: "xp"
-					xp: 150
-				}
-				{
-					id: "16F7578BFCE2F92A"
-					table_id: 8808844538809129561L
-					type: "random"
-				}
-				{
-					id: "340BC56AD91273D6"
-					table_id: 8808844538809129561L
-					type: "random"
-				}
-			]
-			tasks: [{
-				id: "28ED0186BDB3974A"
-				advancement: "legendarysurvivaloverhaul:main/sew_a_coat"
-				criterion: ""
-				icon: { id: "legendarysurvivaloverhaul:cooling_coat_1" }
-				type: "advancement"
-			}]
-			x: 4.54d
-			y: -4.0d
+			x: -0.68d
+			y: -3.25d
 		}
 		{
 			dependencies: ["2CD8137BC8D64F69"]
@@ -540,8 +436,8 @@
 					type: "item"
 				}
 			]
-			x: 8.25d
-			y: 1.0d
+			x: 7.24d
+			y: 0.25d
 		}
 		{
 			dependencies: ["2255C16E2E8A65AA"]
@@ -568,8 +464,8 @@
 				item: { count: 1, id: "minecraft:enchanting_table" }
 				type: "item"
 			}]
-			x: 13.35d
-			y: 1.0d
+			x: 12.34d
+			y: 0.25d
 		}
 		{
 			dependencies: ["2CD8137BC8D64F69"]
@@ -598,8 +494,8 @@
 				icon: { id: "minecraft:oak_sapling" }
 				type: "advancement"
 			}]
-			x: 8.25d
-			y: -2.5d
+			x: 7.24d
+			y: -3.25d
 		}
 		{
 			dependencies: ["511942CED822A4D2"]
@@ -624,8 +520,8 @@
 				icon: { id: "tide:angelfish" }
 				type: "advancement"
 			}]
-			x: -16.5d
-			y: 1.0d
+			x: -15.49d
+			y: 0.25d
 		}
 		{
 			dependencies: ["45F881F154E994F3"]
@@ -649,8 +545,8 @@
 				icon: { id: "tide:bait" }
 				type: "advancement"
 			}]
-			x: -22.05d
-			y: 2.5d
+			x: -21.04d
+			y: 1.75d
 		}
 		{
 			dependencies: ["45F881F154E994F3"]
@@ -674,8 +570,8 @@
 				icon: { id: "tide:wooden_crate" }
 				type: "advancement"
 			}]
-			x: -20.55d
-			y: 2.5d
+			x: -19.54d
+			y: 1.75d
 		}
 		{
 			dependencies: ["45F881F154E994F3"]
@@ -699,8 +595,8 @@
 				icon: { id: "spawn:casting_net" }
 				type: "advancement"
 			}]
-			x: -17.02d
-			y: 2.5d
+			x: -16.01d
+			y: 1.75d
 		}
 		{
 			dependencies: ["45F881F154E994F3"]
@@ -724,8 +620,8 @@
 				icon: { id: "tide:devils_hole_pupfish" }
 				type: "advancement"
 			}]
-			x: -19.05d
-			y: 2.5d
+			x: -18.04d
+			y: 1.75d
 		}
 		{
 			dependencies: ["45F881F154E994F3"]
@@ -749,8 +645,8 @@
 				icon: { id: "hybrid_aquatic:cooked_clam" }
 				type: "advancement"
 			}]
-			x: -15.0d
-			y: 2.5d
+			x: -13.99d
+			y: 1.75d
 		}
 		{
 			dependencies: ["45F881F154E994F3"]
@@ -772,8 +668,8 @@
 				item: { count: 1, id: "aquaculture:message_in_a_bottle" }
 				type: "item"
 			}]
-			x: -12.97d
-			y: 2.5d
+			x: -11.96d
+			y: 1.75d
 		}
 		{
 			dependencies: ["45F881F154E994F3"]
@@ -795,8 +691,8 @@
 				item: { count: 1, id: "aquaculture:tackle_box" }
 				type: "item"
 			}]
-			x: -10.95d
-			y: 2.5d
+			x: -9.94d
+			y: 1.75d
 		}
 		{
 			dependencies: ["791BB02AF24B9E81"]
@@ -818,8 +714,8 @@
 				id: "255CE504DB80E9D1"
 				type: "checkmark"
 			}]
-			x: -3.71d
-			y: 1.0d
+			x: -2.7d
+			y: 0.25d
 		}
 		{
 			dependencies: ["5B55B82DFAD179C4"]
@@ -842,8 +738,8 @@
 				item: { count: 1, id: "transmog:transmogrification_table" }
 				type: "item"
 			}]
-			x: -8.25d
-			y: 2.5d
+			x: -7.24d
+			y: 1.75d
 		}
 		{
 			dependencies: ["5B55B82DFAD179C4"]
@@ -865,8 +761,8 @@
 				item: { count: 1, id: "sereneseasons:calendar" }
 				type: "item"
 			}]
-			x: -6.23d
-			y: 2.5d
+			x: -5.21d
+			y: 1.75d
 		}
 		{
 			dependencies: ["5B55B82DFAD179C4"]
@@ -894,8 +790,8 @@
 				item: { count: 1, id: "epicfight:skillbook" }
 				type: "item"
 			}]
-			x: -1.2d
-			y: 2.5d
+			x: -0.19d
+			y: 1.75d
 		}
 		{
 			dependencies: ["5B55B82DFAD179C4"]
@@ -917,8 +813,8 @@
 				item: { count: 1, id: "crittersandcompanions:silk_lead" }
 				type: "item"
 			}]
-			x: -4.73d
-			y: 2.5d
+			x: -3.71d
+			y: 1.75d
 		}
 		{
 			dependencies: ["5B55B82DFAD179C4"]
@@ -940,8 +836,8 @@
 				item: { count: 1, id: "immersive_melodies:lute" }
 				type: "item"
 			}]
-			x: -3.23d
-			y: 2.5d
+			x: -2.21d
+			y: 1.75d
 		}
 		{
 			dependencies: ["5B55B82DFAD179C4"]
@@ -963,8 +859,8 @@
 				item: { count: 1, id: "sophisticatedbackpacks:backpack" }
 				type: "item"
 			}]
-			x: -6.23d
-			y: 4.0d
+			x: -5.21d
+			y: 3.25d
 		}
 		{
 			dependencies: ["5B55B82DFAD179C4"]
@@ -987,8 +883,8 @@
 				item: { count: 1, id: "comforts:sleeping_bag_red" }
 				type: "item"
 			}]
-			x: 0.83d
-			y: 2.5d
+			x: 1.84d
+			y: 1.75d
 		}
 		{
 			dependencies: ["1ED650948E938E26"]
@@ -1010,8 +906,8 @@
 				item: { count: 1, id: "comforts:hammock_red" }
 				type: "item"
 			}]
-			x: 0.83d
-			y: 4.0d
+			x: 1.84d
+			y: 3.25d
 		}
 		{
 			dependencies: ["3E37B206E81030C5"]
@@ -1035,8 +931,8 @@
 				icon: { id: "minecraft:netherite_sword" }
 				type: "advancement"
 			}]
-			x: -8.25d
-			y: 4.0d
+			x: -7.24d
+			y: 3.25d
 		}
 		{
 			dependencies: ["5B55B82DFAD179C4"]
@@ -1058,8 +954,8 @@
 				item: { count: 1, id: "wildernature:bounty_board" }
 				type: "item"
 			}]
-			x: -4.73d
-			y: 4.0d
+			x: -3.71d
+			y: 3.25d
 		}
 		{
 			dependencies: ["66AEF368206CD7A5"]
@@ -1084,8 +980,8 @@
 				item: { count: 1, id: "dummmmmmy:target_dummy" }
 				type: "item"
 			}]
-			x: -1.2d
-			y: 4.0d
+			x: -0.19d
+			y: 3.25d
 		}
 	]
 }

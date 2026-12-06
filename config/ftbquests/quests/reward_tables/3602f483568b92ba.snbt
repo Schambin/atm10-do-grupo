@@ -84,7 +84,6 @@
 			}
 		}
 		{ id: "06D2A4E15D28E567", item: { count: 1, id: "mekanism:personal_chest" } }
-		{ id: "28FE168D0366D40F", item: { count: 1, id: "chisel:chisel" } }
 		{ id: "542842FD5155A559", item: { count: 1, id: "minecraft:lava_bucket" } }
 	]
 	use_title: true

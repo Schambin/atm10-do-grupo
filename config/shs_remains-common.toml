@@ -110,7 +110,7 @@ frostIndoorsMinutes = 8.0
 #hand) stay in it instead of falling out: searching the body (SHIFT + RMB) gives them out, butchering
 #it (like a zombie) gives rotten flesh and bones, and what nobody took falls out when it disappears.
 #With the game rule keepInventory the player keeps their things and the body holds nothing.
-playerCorpses = true
+playerCorpses = false
 #A player's body disappears after this many seconds; the things still in it fall to the ground. 0 = never
 # Default: 180
 # Range: 0 ~ 86400
@@ -185,12 +185,12 @@ butcherySkins = true
 #gunpowder. A creeper that blew itself up (or was killed by a blast) leaves a body with gunpowder.
 creeperCharge = true
 #Every mob leaves a body (except the excluded ones). Off: only the mobs in the lists below.
-allMobs = true
+allMobs = false
 #Comma separated entity ids that never leave a body
 excludedMobs = "minecraft:ender_dragon,minecraft:wither,minecraft:slime,minecraft:magma_cube"
 #Comma separated entity ids that leave an animal corpse (meat and bones).
 #With allMobs every animal, fish and other creature counts as one too.
-animals = "minecraft:cow,minecraft:mooshroom,minecraft:pig,minecraft:sheep,minecraft:chicken,minecraft:rabbit"
+animals = ""
 #Mobs of Mowzie's Mobs leave a body of this mod (lying as their own death animation left them) to
 #butcher. Off: they die as Mowzie's Mobs means them to (some leave only a mask, a boss its own
 #remains) and drop their loot the usual way.
@@ -199,18 +199,18 @@ mowziesMobsBodies = false
 #bodies fall over whole with the simple death animation, with or without the ragdoll on: their
 #models are not built for it. The entity tag #shs_remains:no_body keeps their small bugs and the
 #segments of long mobs from leaving a body; those die and drop their loot as usual.
-animalMods = "naturalist,alexsmobs"
+animalMods = ""
 #Comma separated entity ids that leave a zombie corpse (rotten flesh and bones)
-zombies = "minecraft:zombie,minecraft:husk,minecraft:drowned,minecraft:zombie_villager,minecraft:zombified_piglin,minecraft:zoglin"
+zombies = ""
 #Comma separated entity ids of villagers and their evil kin: butchering gives bones and their drops
-humanoids = "minecraft:villager,minecraft:wandering_trader,minecraft:pillager,minecraft:vindicator,minecraft:evoker,minecraft:illusioner,minecraft:witch"
+humanoids = ""
 #Comma separated entity ids of mobs that are nothing but bones: only a bone cleaver or a knife in the
 #item tag #shs_remains:bone_knives (the netherite knife of Farmer's Delight) butchers them, for bones
 #and their drops. Every mob in the entity tag #minecraft:skeletons counts too.
-skeletons = "minecraft:skeleton,minecraft:stray,minecraft:wither_skeleton,minecraft:bogged,minecraft:skeleton_horse"
+skeletons = ""
 #Comma separated entity ids whose body can be searched for loot (SHIFT + RMB).
 #Every one of them has its own loot table (key K in game, or config/shs_remains_search_loot.json).
-inspectable = "minecraft:zombie,minecraft:husk,minecraft:drowned,minecraft:zombie_villager,minecraft:zombified_piglin,minecraft:villager,minecraft:wandering_trader,minecraft:pillager,minecraft:vindicator,minecraft:evoker,minecraft:illusioner,minecraft:witch"
+inspectable = ""
 #Comma separated words: an item of any mod that has durability and one of them in its id butchers
 #flesh like the small knife (and cuts when it hits). Empty = off. Items in the item tag
 ##shs_remains:knives always do; it holds #c:tools/knife and #farmersdelight:tools/knives.
@@ -248,7 +248,7 @@ bipedKnockback = 0.0
 #A player who goes about with blood on the hands (from butchering, from punching with bare fists)
 #for too long gets sick: nausea, again and again, until the hands are washed in water. The blood
 #then stays on the hands until it is washed off (it no longer fades by itself).
-bloodyHandsNausea = true
+bloodyHandsNausea = false
 #How long the hands may stay bloody before the nausea starts (ticks; 24000 = one game day)
 # Default: 24000
 # Range: 200 ~ 2400000
@@ -278,7 +278,7 @@ washAtSinksByName = true
 #Grazing animals (cows, sheep, pigs, chickens, goats, horses...) that see a dead body of their own
 #kind take fright: they call out and run, the herd with them, and keep away from that place for a
 #few minutes while the body lies there
-animalsFearCorpses = true
+animalsFearCorpses = false
 #How far away (blocks) a grazing animal sees a dead body of its own kind
 # Default: 10
 # Range: 3 ~ 32
@@ -286,7 +286,7 @@ corpseFearRange = 10
 #The smell of blood: wild wolves and foxes come to fresh bodies and stalk a bloody or wounded player
 #(they do not attack for it), zombies smell such a player through walls and come for them, and
 #grazing animals keep away from fresh bodies and from a bloody player
-bloodScent = true
+bloodScent = false
 #How far away (blocks) wolves, foxes and zombies smell fresh blood
 # Default: 24
 # Range: 4 ~ 64
@@ -294,7 +294,7 @@ bloodScentRange = 24
 #Wild wolves and foxes eat the bodies of animals left lying about: bite by bite the body comes
 #apart (less meat is left on it), and at the end only bones are left. Only fresh bodies: once
 #one has begun to spoil, they leave it.
-scavengers = true
+scavengers = false
 #Seconds between two bites of a wolf or a fox at a body (a whole body takes about 25 bites)
 # Default: 1.5
 # Range: 0.25 ~ 30.0
@@ -302,7 +302,7 @@ scavengeBiteSeconds = 1.5
 #A grazing animal hurt below woundedHealth limps (walks and runs slower), leaves a trail of blood
 #drops on the ground that can be followed, and once its fright is over it hides: under trees, in
 #tall grass, under a roof, away from players. It slowly heals once it stops bleeding.
-woundedAnimals = true
+woundedAnimals = false
 #Below this share of its health an animal counts as wounded (0.5 = half)
 # Default: 0.5
 # Range: 0.05 ~ 1.0
@@ -320,4 +320,4 @@ bloodTrailSeconds = 300
 #(1 to 4 half hearts). 0: never.
 # Default: 0.55
 # Range: 0.0 ~ 1.0
-retaliateChance = 0.55
+retaliateChance = 0.0

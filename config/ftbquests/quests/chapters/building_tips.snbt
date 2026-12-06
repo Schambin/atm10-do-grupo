@@ -5,7 +5,7 @@
 	filename: "building_tips"
 	group: ""
 	icon: {
-		id: "framedblocks:framed_cube"
+		id: "minecraft:bricks"
 	}
 	id: "7A5C327771634A7D"
 	images: [
@@ -924,26 +924,6 @@
 			y: -8.5d
 		}
 		{
-			dependencies: ["44688FC2E34FF09F"]
-			id: "5EB488C393B084C4"
-			rewards: [{
-				count: 3
-				id: "5952C4F2ED429192"
-				item: {
-					count: 1
-					id: "minecraft:iron_ingot"
-				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "6B88E31AEDD27E1F"
-				item: { count: 1, id: "rechiseled:chisel" }
-				type: "item"
-			}]
-			x: 11.0d
-			y: -9.0d
-		}
-		{
 			dependencies: ["22D2CFDDB06C720C"]
 			icon: {
 				id: "buildinggadgets2:gadget_building"
@@ -1481,26 +1461,6 @@
 			y: -3.0d
 		}
 		{
-			dependencies: ["44688FC2E34FF09F"]
-			id: "09F49ED309152E24"
-			rewards: [{
-				count: 3
-				id: "228D94A73D22EC48"
-				item: {
-					count: 1
-					id: "minecraft:iron_ingot"
-				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "6B1A8416D7F6EE4D"
-				item: { count: 1, id: "chisel:chisel" }
-				type: "item"
-			}]
-			x: 9.5d
-			y: -10.0d
-		}
-		{
 			dependencies: ["0FE30548F25FEDB1"]
 			icon: {
 				id: "bigreactors:basic_reactorglass"
@@ -1666,28 +1626,6 @@
 			}]
 			x: 11.5d
 			y: 4.0d
-		}
-		{
-			dependencies: ["44688FC2E34FF09F"]
-			icon: {
-				id: "framedblocks:framed_cube"
-			}
-			id: "3E4B27759C973006"
-			rewards: [{
-				id: "6D7110ABC692CA7B"
-				item: {
-					count: 1
-					id: "framedblocks:framing_saw"
-				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "16EF7FF802D5A2BB"
-				item: { components: { "ftbfiltersystem:filter": "or(mod(framedblocks))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
-			x: 8.0d
-			y: -9.0d
 		}
 		{
 			dependencies: ["61BE7882EE0E6FAF"]

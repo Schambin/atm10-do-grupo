@@ -106,7 +106,7 @@ hash = "61fef8ec6fb8e50c9e5b5ef18a858c14b75eb4612e12fa09f2ecde5ab75959c8"
 
 [[files]]
 file = "config/Mekanism/client.toml"
-hash = "c80cd45738e85b91b6ac5a40eea865e2c67c2e3cd015641d0757c7eda5ec29f5"
+hash = "925746cc42b7cc6f4443257d61bb2f92b1786f80fef4c082a0350cedf0a98df2"
 
 [[files]]
 file = "config/Mekanism/common.toml"
@@ -1550,7 +1550,7 @@ hash = "dee286337f4d870b63bb0a4c8d9add6385b363f1edd04209e6a74ff9fd7d9d6e"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles-mixin.properties"
-hash = "4eb01d63d64b48fc32d48482fea96c8c1dcd499a144be38cd4d85d5485742502"
+hash = "ca53ffb81824c132f0fabe316245da6462834faf0750739352a3264b5a5d914c"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles.json"
@@ -3194,7 +3194,7 @@ hash = "67a11cc2d8aca6ffd1e7acff1fa4b71e73d222d52ef6633901831186db30f52b"
 
 [[files]]
 file = "config/crash_assistant/modlist.json"
-hash = "adc1e4f7976482b362338348938b69ffe574d7d7de8b6ddcfc68984ba57af2d7"
+hash = "a573a4d224ca7f29c5ab4bd4afac058afaf4edebdac8741e821242272203a7f0"
 
 [[files]]
 file = "config/crashutilities-server.toml"
@@ -4274,7 +4274,7 @@ hash = "13dbc96f13757679e9723a28f1e6a287468514249fd876fc2de4745e2d9cb5bb"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "953be1c08566eaa2f6dfb7ea4be7d45a9bda250795ee777fa62a9b9b2c82a26c"
+hash = "f7e33fa8dd0b6fde2d259d6ddba189ccb4242f41d8104d3331236ee949629197"
 
 [[files]]
 file = "config/fancymenu/assets/akliz_color.png"
@@ -4618,7 +4618,7 @@ hash = "fa09b59aa2306f65132f5280474ab310ce748b2ae66ab067e7812aa03d6e8c2c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/building_tips.snbt"
-hash = "ca69bf500ca39fe81b8ba30c705c25dc4382dbd8ef61a1d0585cb61399ddc5a4"
+hash = "5848e106042bba0e7be64ff02724d8ba362823216891b816de11c0fac6995bb1"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/cataclysm.snbt"
@@ -4634,7 +4634,7 @@ hash = "764fefdddfe2d5ef4e9341b081a999509e86f427ab601565cc1254f0fba17215"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/create_addons.snbt"
-hash = "40f0a2c9396c2a70fc103d55be7b734e68e713d74490cdd49a5733df1062a1a6"
+hash = "568275c952610cbf078e578e3dc932ffd416dfbca7a1349f1175f565f7ed6993"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/deeper_and_darker.snbt"
@@ -4750,7 +4750,7 @@ hash = "5d8974d01a4199c1904f0ed3b9eb24aa2ceff03473335dd4a2f344a3811ebe23"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/na_cap1.snbt"
-hash = "fd35e2b0121341bb6e1e6f786b1e60f03a68dc0307be7c9b8feb69d9bcf76dcb"
+hash = "2b96a2c2429a6bf67d159fa6ab6d40dc6421c0733fdee6d595e82006c78d6af0"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/na_cap2.snbt"
@@ -4886,7 +4886,7 @@ hash = "6bd501bab5da4a5e1e6fe453bccbc596312bd614fca062c742b9f9dc0ebf0ae2"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "a25f72694804e4b8f94a3fbc55447a9bffa33797e6ddd8d5bcd33c472724b93e"
+hash = "80c61ec5faa3f544729c14de9dd7731a46134b94a313d7143fc5f5e2b4f34c35"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapter.snbt_merged"
@@ -6890,7 +6890,7 @@ hash = "0966302d481432352108bb2083b9f546c62014927e18939722d3b97751d00752"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br.snbt"
-hash = "1f512f22f7c59ad379b1cff5f94958047a06cd138854604f730f435b3c0fbb75"
+hash = "69e761fa72c77dfa4b7b38e4b0a3087f7b61f926e34ee35818806e9d2632c63e"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br/chapter.snbt_merged"
@@ -8314,7 +8314,7 @@ hash = "0b21128a14925344f7a678f94f7e5c5aa17f3a81c7ae962b7aba43aa0218d4d8"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/3602f483568b92ba.snbt"
-hash = "fe1c9a916f32a374cf89ce64401490bc7637974ac8183876c7f741ec3dee4255"
+hash = "251482f31e28818088393f4d16fd982258675790bca21c88ba44cbac4e3cdd84"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/37f912bdb7c8e6b6.snbt"
@@ -8742,7 +8742,7 @@ hash = "53a3cceaef2395485bc3482e368163e0bf6d13146479d1f8fca844bd5c3c666c"
 
 [[files]]
 file = "config/hordes-common.toml"
-hash = "95a6063840d7e055cb650a53a747089b96ab3ff321b09c4d542d9c3909ea2312"
+hash = "e857cd046bb2c2a93f32d6648e6c2be755d45647fe3b0587cf8b6cfeab83b667"
 
 [[files]]
 file = "config/hordes/assets/hordes/attributes.json"
@@ -9014,7 +9014,7 @@ hash = "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
 
 [[files]]
 file = "config/incontrol/spawner.json"
-hash = "6efaddf6ebb7a50d1eee972df43cb69e8bb2378a30d980bc3779641d5bf8f710"
+hash = "fb1eab9133bf148e5fe1354a11397068e2c8d9f70a61355ebf6a96ab788a4295"
 
 [[files]]
 file = "config/industrialforegoing/client-config.toml"
@@ -9114,7 +9114,7 @@ hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
 
 [[files]]
 file = "config/iris.properties"
-hash = "9e6200c13f2bbb257132a3df73d438bcbdae43cd79d9dedb14738618e7d65d8e"
+hash = "6b3dc0ac529d6153cd93b13182063f7c9fa6a45d9798c351013e604f173b0281"
 preserve = true
 
 [[files]]
@@ -10027,7 +10027,7 @@ hash = "eb884c5f76913c93dcdc0fe5d0ec96850d637d900d5242aedd6c6f5f3cc55971"
 
 [[files]]
 file = "config/packetfixer.properties"
-hash = "495a0c113a0810616e3ab027274f7d7362c880e632820ecdfe8f83a37d627216"
+hash = "aeb6c0fdfb674cfda61429fd7e410f6e07c0c9d64e8548d7547d75aacb50a87d"
 
 [[files]]
 file = "config/packmenu.cfg"
@@ -10383,7 +10383,7 @@ hash = "06156f0195c53858ed12d6683a2e8afa30c52f364aa63f97dbebbf71a4dc2e9e"
 
 [[files]]
 file = "config/rsls.properties"
-hash = "2e7c969776df413113c1f63b68834ee8456aac3189919e7058368c7ed4f313f6"
+hash = "f84421caef8600f1094f0a8b065d2992fe7d37e193a5d5e62fc52213f58faf2b"
 
 [[files]]
 file = "config/sable-client.toml"
@@ -10471,7 +10471,7 @@ hash = "8f82aa98b2f9eef4b6512650a5d95b38e050e317a4e37582cf64d95ce190d64e"
 
 [[files]]
 file = "config/shs_remains-common.toml"
-hash = "ff82d0cca9b8822187bd64ada6a1c637f1c86005ee1f2dc7f9ea32ace7f323c2"
+hash = "afd285b2779e2e234f284cbee5010df60090138a1bcecf897c580d0c4f89c80b"
 
 [[files]]
 file = "config/shs_remains_search_loot.json"
@@ -11121,7 +11121,8 @@ hash = "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
 
 [[files]]
 file = "config/voicechat/voicechat-client.properties"
-hash = "c178564ede4fac093ae29276ee7eddcf89353e38d85327f7aa2c4006ab19e508"
+hash = "6d778d0f6636a9ac0dacd48092e57f0e48dfdeafe1ab0b95f293bb82a408c424"
+preserve = true
 
 [[files]]
 file = "config/voicechat/voicechat-server.properties"
@@ -19069,7 +19070,7 @@ hash = "1eb5e3e7174e23f6acf2c648eae2501c0030ed044fb0158277de521a3e756ac1"
 
 [[files]]
 file = "kubejs/assets/nossa/textures/questpics/painel_na_cap1_faixa.png"
-hash = "a1d131798a15559c8560bb5756910dad9286849e70f01351200c0e269f864b1d"
+hash = "565cc769077b3bed75f3bdeffc5e06abe45b3cd0d202831d93a71e49af836800"
 
 [[files]]
 file = "kubejs/assets/nossa/textures/questpics/painel_na_cap2_faixa.png"
@@ -21976,10 +21977,6 @@ file = "kubejs/server_scripts/mods/Productive Bees/Tags.js"
 hash = "44f076614725dde291f12cb02d9180c35c56cbac582926f9f3cebaeb83407239"
 
 [[files]]
-file = "kubejs/server_scripts/mods/Rechiseled/recipes.js"
-hash = "331347cfd23bda4b156c5cc5ecd1f5c4f9d98afbeb9b8c1e78ee393aeebe4743"
-
-[[files]]
 file = "kubejs/server_scripts/mods/Regions Unexplored/Recipes.js"
 hash = "8b83bf40ac5b7acc007b3456baa9e55023da377f182621936ef205c1e339793e"
 
@@ -22178,6 +22175,10 @@ hash = "edc91c05fa9aea960d413b91fa27aeb7bdb6ec069ac43da6dc3015a0c70557be"
 [[files]]
 file = "kubejs/server_scripts/pregen_adaptativo.js"
 hash = "b27a5139342af696319ae559441b3327d2ed15a1589977f55ff773c0b9d4a2e4"
+
+[[files]]
+file = "kubejs/server_scripts/remains_sem_corpo.js"
+hash = "52e85fbf73ddf913b6323bcbc0ed42f704b27f8c255b644132a7369e017dcc26"
 
 [[files]]
 file = "kubejs/server_scripts/sem_serra_hexerei.js"
@@ -22661,11 +22662,6 @@ metafile = true
 [[files]]
 file = "mods/FluxNetworks-1.21.1-8.0.0.pw.toml"
 hash = "ad8209e472d463c9fcd19ca708fcd9c1a4a1bc69c9f0ca22efeacb414e9ab7a8"
-metafile = true
-
-[[files]]
-file = "mods/FramedBlocks-10.6.3.pw.toml"
-hash = "be4d309355c854d8b20aa36276f134270a5c4c1abe6cac955b41deabf83cecb3"
 metafile = true
 
 [[files]]
@@ -23509,11 +23505,6 @@ hash = "16431ebe23e08d1d98e28e51ad76b675f2a7ed8a79234b68cb9c122a768cae5f"
 metafile = true
 
 [[files]]
-file = "mods/chisel-neoforge-2.0.1+mc1.21.1.pw.toml"
-hash = "6266716a1098ed2a27b392ebcd45a5cc163733045ed86308b8eecb5978093674"
-metafile = true
-
-[[files]]
 file = "mods/chromacarvings-1.21.1-0.2.0.pw.toml"
 hash = "b613fb7592db20e20b1a083d9fd30cfbdf88a370d5fcfd2cc2de6b7621cbeeb1"
 metafile = true
@@ -24098,11 +24089,6 @@ hash = "d2a5dbd90b927d700febdfb08bd2ce5ef1ab5684fa1eee5ca2dc5e1a412f6551"
 metafile = true
 
 [[files]]
-file = "mods/hardcorerevival-neoforge-1.21.1-21.1.22.pw.toml"
-hash = "e3cf2df4cb0d6b4a300e2ab0ddaff23ba8d9df8f33c279e21243843f53f623e0"
-metafile = true
-
-[[files]]
 file = "mods/hardenedarmadillos-1.21.1-0.2.0.pw.toml"
 hash = "0eaf07b3e07f59e5101a8724c23969495aaa649c6714e0ececff27e5550f2646"
 metafile = true
@@ -24349,11 +24335,6 @@ metafile = true
 [[files]]
 file = "mods/laserio-1.9.11.pw.toml"
 hash = "0d7ce37fd00f170025118f0e3fbeef7f4e7147c332b1a5a4e924950eb5e36bc0"
-metafile = true
-
-[[files]]
-file = "mods/legendarysurvivaloverhaul-1.21.1-2.4.7.2.pw.toml"
-hash = "6dde8e48d6968496269fb03607d742461226df8d21cc262501eeeebec31292e0"
 metafile = true
 
 [[files]]
@@ -24824,16 +24805,6 @@ metafile = true
 [[files]]
 file = "mods/rebind_narrator-1.21.1-neoforge-2026.08.31.pw.toml"
 hash = "677aef260db791759c11414987cb26c1a6a803b6419baf9fced02a013a722ec0"
-metafile = true
-
-[[files]]
-file = "mods/rechiseled-1.2.6-neoforge-mc1.21.pw.toml"
-hash = "ae8e448fe3c56667203cd20d9e96058594a8e263d96bc64fbcaebd07b89d23c9"
-metafile = true
-
-[[files]]
-file = "mods/rechiseledcreate-1.1.1-neoforge-mc1.21.pw.toml"
-hash = "5117690c5af416704847834d5797e493206c30ba5e963a3e08123717834b29f3"
 metafile = true
 
 [[files]]

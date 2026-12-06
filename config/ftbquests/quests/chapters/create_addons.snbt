@@ -2432,24 +2432,6 @@
 			y: -12.5d
 		}
 		{
-			dependencies: ["4755E9E19D89FBDE"]
-			id: "2CF78ADBB4D009D0"
-			optional: true
-			rewards: [{
-				id: "69244C308F6E9994"
-				type: "xp"
-				xp: 100
-			}]
-			shape: "rsquare"
-			tasks: [{
-				id: "2E6E3863283A10E0"
-				item: { count: 1, id: "framedblocks:framed_cube" }
-				type: "item"
-			}]
-			x: 0.5d
-			y: -16.5d
-		}
-		{
 			id: "32FDE2C1E535B1D6"
 			rewards: [
 				{

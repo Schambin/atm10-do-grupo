@@ -13667,6 +13667,46 @@
 	quest.70DF6F7483E03B24.quest_subtitle: "Achem a Venus Bullet"
 	quest.1E4700F0B38E664B.title: "Aquele que permanece"
 	quest.1E4700F0B38E664B.quest_subtitle: "O TemPad sem limite"
+	quest.2DA5EA7EDF39E0A6.title: "Ninguém fica pra trás"
+	quest.2DA5EA7EDF39E0A6.quest_subtitle: "Como levantar um amigo caído"
+	quest.2DA5EA7EDF39E0A6.quest_desc: [
+		"Aqui ninguém morre na hora: quem toma o golpe final &ccai no chão&r, brilhando, e tem &c2 minutos&r pra ser salvo."
+		""
+		"&6&l» Como levantar&r"
+		"• Chegue a até &b3 blocos&r e segure o botão direito no amigo por uns 2 segundos."
+		"• Ele volta com &cmeio coração&r, pouca fome, fraqueza e fome por um tempo. Protejam ele até se recuperar."
+		""
+		"&6&l» Cuidado&r"
+		"• &cLava mata direto&r, sem chance de reviver."
+		"• Quem está caído pode desistir e aceitar a morte."
+		""
+		"&7Marque como feita quando todo mundo entender.&r"
+	]
+	quest.1E7B8958347C9FDE.title: "Febre ou frio?"
+	quest.1E7B8958347C9FDE.quest_subtitle: "Faça um termômetro"
+	quest.1E7B8958347C9FDE.quest_desc: [
+		"Aqui a temperatura importa: deserto cozinha, neve congela, e as estações mudam tudo."
+		"Faça um &eThermometer&r (vidro, ouro, redstone e ferro). Botão direito mostra a temperatura do lugar; equipado como acessório, mostra a do seu corpo."
+	]
+	quest.5CEEBFB595C9F550.title: "Água fervida"
+	quest.5CEEBFB595C9F550.quest_subtitle: "Água do rio dá dor de barriga"
+	quest.5CEEBFB595C9F550.quest_desc: [
+		"Sede é de verdade aqui, e água crua pode te deixar doente."
+		"Asse uma &egarrafa d'água&r na fornalha pra virar &ePurified Water Bottle&r. Depois façam um &eCanteen&r (ferro e couro) pra carregar mais: ele também é purificado na fornalha."
+	]
+	quest.517500BED3AFD10C.title: "Roupa de frio"
+	quest.517500BED3AFD10C.quest_subtitle: "Costure um casaco na mesa de costura"
+	quest.517500BED3AFD10C.quest_desc: [
+		"A &eSewing Table&r costura um casaco por dentro de uma peça de armadura. Pra completar, &acosture qualquer casaco numa armadura&r."
+		"{image:legendarysurvivaloverhaul:textures/item/coat/heating_coat_1.png width:32 height:32 align:center}"
+		"&6&l» O que precisa&r"
+		"• &eWarm String&r (pro frio): linha + folha de &eSun Fern&r, que nasce em &bbiomas quentes&r."
+		"• &eCold String&r (pro calor): linha + folha de &eIce Fern&r, que nasce em &bbiomas frios&r."
+		"• Com a linha faça o casaco (&eWarming&r, &eCooling&r ou &eThermal&r, que serve pros dois)."
+		""
+		"&6&l» Como&r"
+		"Na mesa de costura, ponha a armadura e o casaco. Vale ouro antes de ir pra neve ou pro deserto."
+	]
 	chapter_group.6FF33BA7F41B8566.title: "Nossa Aventura"
 	reward_table.7A3F4D6FD15B9A59.title: "Trouxa do Andarilho"
 	reward_table.157CBCC84120D083.title: "Baú do Pioneiro"
@@ -13714,21 +13754,6 @@
 	quest.791BB02AF24B9E81.quest_desc: [
 		"As noites aqui são bem mais perigosas que no vanilla. Arrumem lã e madeira e &edurmam numa cama&r antes de escurecer: é isso que completa a quest."
 		"&7Dormir também marca o ponto onde você renasce.&r"
-	]
-	quest.2DA5EA7EDF39E0A6.title: "Ninguém fica pra trás"
-	quest.2DA5EA7EDF39E0A6.quest_subtitle: "Como levantar um amigo caído"
-	quest.2DA5EA7EDF39E0A6.quest_desc: [
-		"Aqui ninguém morre na hora: quem toma o golpe final &ccai no chão&r, brilhando, e tem &c2 minutos&r pra ser salvo."
-		""
-		"&6&l» Como levantar&r"
-		"• Chegue a até &b3 blocos&r e segure o botão direito no amigo por uns 2 segundos."
-		"• Ele volta com &cmeio coração&r, pouca fome, fraqueza e fome por um tempo. Protejam ele até se recuperar."
-		""
-		"&6&l» Cuidado&r"
-		"• &cLava mata direto&r, sem chance de reviver."
-		"• Quem está caído pode desistir e aceitar a morte."
-		""
-		"&7Marque como feita quando todo mundo entender.&r"
 	]
 	quest.47AA467DB37DC554.title: "Idade do Ferro"
 	quest.47AA467DB37DC554.quest_subtitle: "Fornalha ligada, ferramenta melhor"
@@ -13788,31 +13813,6 @@
 		"Quando alguém morre de vez, nasce um &etúmulo&r no lugar com todos os itens dentro. A quest completa na primeira morte."
 		""
 		"Volte lá e clique no túmulo pra pegar tudo de volta. Ele não some com o tempo e ninguém mais consegue abrir o seu."
-	]
-	quest.1E7B8958347C9FDE.title: "Febre ou frio?"
-	quest.1E7B8958347C9FDE.quest_subtitle: "Faça um termômetro"
-	quest.1E7B8958347C9FDE.quest_desc: [
-		"Aqui a temperatura importa: deserto cozinha, neve congela, e as estações mudam tudo."
-		"Faça um &eThermometer&r (vidro, ouro, redstone e ferro). Botão direito mostra a temperatura do lugar; equipado como acessório, mostra a do seu corpo."
-	]
-	quest.5CEEBFB595C9F550.title: "Água fervida"
-	quest.5CEEBFB595C9F550.quest_subtitle: "Água do rio dá dor de barriga"
-	quest.5CEEBFB595C9F550.quest_desc: [
-		"Sede é de verdade aqui, e água crua pode te deixar doente."
-		"Asse uma &egarrafa d'água&r na fornalha pra virar &ePurified Water Bottle&r. Depois façam um &eCanteen&r (ferro e couro) pra carregar mais: ele também é purificado na fornalha."
-	]
-	quest.517500BED3AFD10C.title: "Roupa de frio"
-	quest.517500BED3AFD10C.quest_subtitle: "Costure um casaco na mesa de costura"
-	quest.517500BED3AFD10C.quest_desc: [
-		"A &eSewing Table&r costura um casaco por dentro de uma peça de armadura. Pra completar, &acosture qualquer casaco numa armadura&r."
-		"{image:legendarysurvivaloverhaul:textures/item/coat/heating_coat_1.png width:32 height:32 align:center}"
-		"&6&l» O que precisa&r"
-		"• &eWarm String&r (pro frio): linha + folha de &eSun Fern&r, que nasce em &bbiomas quentes&r."
-		"• &eCold String&r (pro calor): linha + folha de &eIce Fern&r, que nasce em &bbiomas frios&r."
-		"• Com a linha faça o casaco (&eWarming&r, &eCooling&r ou &eThermal&r, que serve pros dois)."
-		""
-		"&6&l» Como&r"
-		"Na mesa de costura, ponha a armadura e o casaco. Vale ouro antes de ir pra neve ou pro deserto."
 	]
 	quest.4A2C58C4E9D1B0E7.title: "Coração extra"
 	quest.4A2C58C4E9D1B0E7.quest_subtitle: "Baubley Heart Canisters: mais vida pra sempre"

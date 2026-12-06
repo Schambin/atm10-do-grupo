@@ -949,13 +949,13 @@
     "curseForgeHash": 396013338,
     "modrinthHash": "b4900c9a46123e2c7d6bfd653abbced92aab560b"
   },
-  "consertos-0.5.0.jar": {
-    "jarName": "consertos-0.5.0.jar",
+  "consertos-0.7.0.jar": {
+    "jarName": "consertos-0.7.0.jar",
     "modId": "consertos",
     "name": "Consertos",
-    "version": "0.5.0",
-    "curseForgeHash": 285941993,
-    "modrinthHash": "ef957c88c8e8e0ebf46ecbed11d842737c6de8ad"
+    "version": "0.7.0",
+    "curseForgeHash": 3108055395,
+    "modrinthHash": "dc748ad6a5128f4eee1ba876beb7b6e90c5672e6"
   },
   "ConstructionSticks-1.21.1-1.5.0.jar": {
     "jarName": "ConstructionSticks-1.21.1-1.5.0.jar",
@@ -4540,13 +4540,13 @@
     "curseForgeHash": 931902769,
     "modrinthHash": "6916fb787c0c3da859166b57a9aaac287d7ed144"
   },
-  "tidystructures-0.1.0.jar": {
-    "jarName": "tidystructures-0.1.0.jar",
+  "tidystructures-0.1.1.jar": {
+    "jarName": "tidystructures-0.1.1.jar",
     "modId": "tidystructures",
     "name": "Tidy Structures",
-    "version": "0.1.0",
-    "curseForgeHash": 1676673559,
-    "modrinthHash": "2c07cbc1b07646d6ba350d680dd947d8a98d65d4"
+    "version": "0.1.1",
+    "curseForgeHash": 3265778896,
+    "modrinthHash": "ff5bc5be86faa21046d639cc8ba81e96010cbb50"
   },
   "TinySkeletons-v21.1.0-1.21.1-NeoForge.jar": {
     "jarName": "TinySkeletons-v21.1.0-1.21.1-NeoForge.jar",
