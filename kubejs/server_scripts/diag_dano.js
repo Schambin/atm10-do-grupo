@@ -34,8 +34,22 @@
   const $DTT = cls('net.minecraft.tags.DamageTypeTags')
   const $HR = cls('net.blay09.mods.hardcorerevival.api.HardcoreRevivalAPI')
   const $RD = cls('com.serilum.respawndelay_common_neoforge.events.RespawningEvent')
+  const $Totem = cls('net.neoforged.neoforge.event.entity.living.LivingUseTotemEvent')
+  const $Cura = cls('net.neoforged.neoforge.event.entity.living.LivingHealEvent')
+  const $Attr = cls('net.minecraft.world.entity.ai.attributes.Attributes')
+  const $Slot = cls('net.minecraft.world.entity.EquipmentSlot')
+  const $Curios = cls('top.theillusivec4.curios.api.CuriosApi')
+  const $GameRules = cls('net.minecraft.world.level.GameRules')
+  const $Balm = cls('net.blay09.mods.balm.api.Balm')
+  const $HRSeraCaido = cls('net.blay09.mods.hardcorerevival.api.PlayerAboutToKnockOutEvent')
+  const $HRCaiu = cls('net.blay09.mods.hardcorerevival.api.PlayerKnockedOutEvent')
+  const $HRReviveu = cls('net.blay09.mods.hardcorerevival.api.PlayerRevivedEvent')
+  const $HRResgatado = cls('net.blay09.mods.hardcorerevival.api.PlayerRescuedEvent')
 
   let T = 0 // ticks do servidor desde que o script carregou
+  const tocou = {}       // uid -> último tick em que dano/cura/morte/respawn mexeu na vida
+  const morreuNoTick = {} // uid -> último tick com LivingDeathEvent
+  function marcar(p) { try { tocou[String(p.getStringUUID())] = T } catch (e) {} }
 
   // ---------- formatação ----------
   function n(x) {
@@ -135,6 +149,76 @@
     return s
   }
 
+  // Ficha completa: equipamento, curios, atributos de vida, último dano, dados salvos.
+  function pilha(st) {
+    try {
+      if (st == null || st.isEmpty()) return null
+      let s = `${st.getCount()}x ${st.getItem()}`
+      try { let nm = String(st.getHoverName().getString()); if (s.indexOf(nm) < 0) s += ` "${nm}"` } catch (e) {}
+      return s
+    } catch (e) { return String(st) }
+  }
+  function atributo(p, nomeAttr) {
+    try {
+      let a = p.getAttribute($Attr[nomeAttr])
+      if (a == null) return `${nomeAttr}=ausente`
+      let mods = []
+      let it = a.getModifiers().iterator()
+      while (it.hasNext()) {
+        let m = it.next()
+        mods.push(`${m.id()} ${m.operation()} ${n(m.amount())}`)
+      }
+      return `${nomeAttr}: base=${n(a.getBaseValue())} final=${n(a.getValue())}${mods.length ? ' mods=[' + mods.join('; ') + ']' : ''}`
+    } catch (e) { return `${nomeAttr}=? (${e})` }
+  }
+  function ficha(p, motivo) {
+    let k = nome(p)
+    L(`FICHA ${k} (${motivo}) | ${estado(p)}`)
+    L(`FICHA ${k} efeitos: ${efeitos(p)}`)
+    try {
+      let eq = []
+      let vals = $Slot.values()
+      for (let i = 0; i < vals.length; i++) {
+        let s = pilha(p.getItemBySlot(vals[i]))
+        if (s != null) eq.push(`${vals[i]}=${s}`)
+      }
+      L(`FICHA ${k} equipamento: ${eq.length ? eq.join(', ') : 'nada'}`)
+    } catch (e) { L(`FICHA ${k} equipamento: ? (${e})`) }
+    if ($Curios != null) {
+      try {
+        let opt = $Curios.getCuriosInventory(p)
+        if (opt.isPresent()) {
+          let h = opt.get().getEquippedCurios()
+          let c = []
+          for (let i = 0; i < h.getSlots(); i++) { let s = pilha(h.getStackInSlot(i)); if (s != null) c.push(s) }
+          L(`FICHA ${k} curios: ${c.length ? c.join(', ') : 'nada'}`)
+        }
+      } catch (e) { L(`FICHA ${k} curios: ? (${e})`) }
+    }
+    L(`FICHA ${k} ${atributo(p, 'MAX_HEALTH')}`)
+    L(`FICHA ${k} ${atributo(p, 'ARMOR')} | ${atributo(p, 'ARMOR_TOUGHNESS')}`)
+    try {
+      let src = p.getLastDamageSource()
+      L(`FICHA ${k} ultimo dano registrado: ${src == null ? 'nenhum' : fonte(src)} | ultimo atacante: ${ent(p.getLastHurtByMob())} | credito de kill: ${ent(p.getKillCredit())}`)
+    } catch (e) {}
+    try { L(`FICHA ${k} combate: ${p.getCombatTracker().getDeathMessage().getString()}`) } catch (e) {}
+    try {
+      let d = String(p.getPersistentData())
+      L(`FICHA ${k} dados salvos de mods (${d.length} chars): ${d.length > 4000 ? d.substring(0, 4000) + '...' : d}`)
+    } catch (e) {}
+    try { L(`FICHA ${k} comida=${p.getFoodData().getFoodLevel()} saturacao=${n(p.getFoodData().getSaturationLevel())} ar=${p.getAirSupply()} fogo=${p.getRemainingFireTicks()} congelado=${p.getTicksFrozen()}`) } catch (e) {}
+  }
+  function regras(server) {
+    try {
+      let g = server.getGameRules()
+      let r = []
+      let nomes = ['RULE_KEEPINVENTORY', 'RULE_NATURAL_REGENERATION', 'RULE_DO_IMMEDIATE_RESPAWN', 'RULE_SHOWDEATHMESSAGES', 'RULE_FALL_DAMAGE', 'RULE_FIRE_DAMAGE', 'RULE_DROWNING_DAMAGE', 'RULE_FREEZE_DAMAGE']
+      nomes.forEach(x => { try { r.push(`${x.replace('RULE_', '').toLowerCase()}=${g.getBoolean($GameRules[x])}`) } catch (e) {} })
+      let lvl = server.overworld()
+      L(`MUNDO: dificuldade=${lvl.getDifficulty()} hardcore=${server.isHardcore()} lan=${server.isPublished()} jogadores=${server.getPlayerCount()} | ${r.join(' ')}`)
+    } catch (e) { L(`MUNDO: ? (${e})`) }
+  }
+
   // ---------- limite de linhas ----------
   const baldes = {}
   function pode(chave, max, janela) {
@@ -174,10 +258,13 @@
   // ---------- dano ----------
   const ORDEM = ['HIGHEST', 'HIGH', 'NORMAL', 'LOW', 'LOWEST']
   let danosPendentes = [] // golpes que entraram e ainda não tiveram resultado
+  const ultimoTrace = {}
+  const fichaFeita = {}
 
   ouvir('HIGHEST', $Incoming, e => {
     let p = e.getEntity()
     if (!ehJogador(p) || !noServidor(p)) return
+    marcar(p)
     let src = e.getSource()
     let d = { p: p, id: uid(p), t: T, src: src, bruto: Number(e.getAmount()), vida0: Number(p.getHealth()), lowest: null, fim: false }
     danosPendentes.push(d)
@@ -207,6 +294,17 @@
       if (danosPendentes[i].id == uid(p) && !danosPendentes[i].fim) { d = danosPendentes[i]; break }
     }
     if (d != null) d.fim = true
+    marcar(p)
+    let vd = Number(p.getHealth())
+    if (vd != vd || vd <= 0) {
+      if (d != null) d.letal = true
+      let k = `letal:${nome(p)}`
+      if (ultimoTrace[k] == null || T - ultimoTrace[k] > 1200) {
+        ultimoTrace[k] = T
+        L(`DANO LETAL em ${nome(p)} (vida ${n(vd)}): pilha de chamadas do dano (mostra mixins de mods no caminho do hurt/die):`)
+        console.trace()
+      }
+    }
     if (d != null && !d.logado) return
     let red = []
     try {
@@ -239,15 +337,20 @@
 
   // ---------- morte ----------
   let mortesPendentes = []
-  let ultimoTrace = {}
   ORDEM.forEach(pr => {
     ouvir(pr, $Morte, e => {
       let p = e.getEntity()
       if (!ehJogador(p) || !noServidor(p)) return
       if (pr === 'HIGHEST') {
         mortesPendentes.push({ p: p, id: uid(p), t: T, passou: ['HIGHEST'], vida0: Number(p.getHealth()) })
+        morreuNoTick[uid(p)] = T
+        marcar(p)
         L(`MORTE tentativa: ${nome(p)} | ${fonte(e.getSource())} | ${estado(p)} | efeitos: ${efeitos(p)}`)
         let k = nome(p)
+        if (fichaFeita['morte:' + k] == null || T - fichaFeita['morte:' + k] > 6000) {
+          fichaFeita['morte:' + k] = T
+          ficha(p, 'tentativa de morte')
+        }
         if (ultimoTrace[k] == null || T - ultimoTrace[k] > 1200) {
           ultimoTrace[k] = T
           L(`pilha de chamadas da morte de ${k} (quem chamou die()):`)
@@ -285,6 +388,10 @@
     let resto = []
     danosPendentes.forEach(d => {
       if (d.t >= T) { resto.push(d); return }
+      if (d.letal && morreuNoTick[d.id] != d.t) {
+        let v = Number(d.p.getHealth())
+        W(`ANOMALIA ${nome(d.p)}: dano deixou a vida em ${n(v)} e o evento de morte NAO disparou (algum mod impediu o die() por mixin, ou foi salvo por totem/item) | ${fonte(d.src)} | ${estado(d.p)}`)
+      }
       if (!d.fim && d.logado) {
         L(`DANO em ${nome(d.p)} nao chegou ao fim (${d.lowest == null ? 'cancelado por algum mod antes da LOWEST' : 'passou da LOWEST mas foi zerado/bloqueado depois'}) | vida ${n(d.vida0)} -> ${n(d.p.getHealth())}`)
       }
@@ -319,7 +426,43 @@
     L(`EFEITO acabou ${nome(p)}: ${efTxt(e.getEffectInstance())}`)
   })
 
+  // ---------- totem, cura ----------
+  ouvir('LOWEST', $Totem, e => {
+    let p = e.getEntity()
+    if (!ehJogador(p) || !noServidor(p)) return
+    marcar(p)
+    L(`TOTEM salvou ${nome(p)}: item=${pilha(e.getTotem())} mao=${e.getHandHolding()} | ${fonte(e.getSource())} | ${estado(p)}`)
+  })
+  ouvir('LOWEST', $Cura, e => {
+    let p = e.getEntity()
+    if (!ehJogador(p) || !noServidor(p)) return
+    marcar(p)
+    let chave = `cura:${nome(p)}`
+    let v = Number(p.getHealth())
+    // cura vinda de vida <= 0 é sempre registrada; o resto entra no resumo
+    if ((v != v || v <= 0) || pode(chave, 8, 400)) L(`CURA ${nome(p)}: +${n(e.getAmount())} (vida ${n(v)})`)
+    else somar(chave, 'cura', e.getAmount())
+  })
+
+  // ---------- Hardcore Revival (eventos do Balm) ----------
+  if ($Balm != null) {
+    let balm = function (classe, fn) {
+      if (classe == null) return
+      try {
+        $Balm.getEvents().onEvent(classe, e => {
+          if (!vivo()) return
+          try { fn(e) } catch (x) { W(`erro no handler ${classe}: ${x}`) }
+        })
+      } catch (x) { W(`nao deu pra ouvir ${classe}: ${x}`) }
+    }
+    balm($HRSeraCaido, e => { let p = e.getPlayer(); marcar(p); L(`CAIDO (vai cair) ${nome(p)} | ${fonte(e.getSource())} | ${estado(p)}`) })
+    balm($HRCaiu, e => { let p = e.getPlayer(); marcar(p); L(`CAIDO ${nome(p)} caiu | ${fonte(e.getSource())} | ${estado(p)}`) })
+    balm($HRReviveu, e => { let p = e.getPlayer(); marcar(p); L(`CAIDO ${nome(p)} levantou (reviveu) | ${estado(p)}`) })
+    balm($HRResgatado, e => { let p = e.getPlayer(); marcar(p); L(`CAIDO ${nome(p)} resgatado por ${nome(e.getRescuer())} | ${estado(p)}`) })
+  }
+
   // ---------- comandos, modo, dimensão, clone ----------
+  let posComando = null // depois de um comando, registra o estado de todos no tick seguinte
   ouvir('LOWEST', $Cmd, e => {
     let r = e.getParseResults()
     let quem = '?'
@@ -327,6 +470,7 @@
     let txt = '?'
     try { txt = String(r.getReader().getString()) } catch (x) {}
     L(`COMANDO por ${quem}: /${txt}`)
+    if (pode('comando', 20, 400)) posComando = { t: T, txt: txt }
   })
   ouvir(null, $Modo, e => {
     let p = e.getEntity()
@@ -341,13 +485,17 @@
     let p = e.getEntity()
     if (!noServidor(p)) return
     let o = e.getOriginal()
+    marcar(p)
     L(`CLONE ${nome(p)}: porMorte=${e.isWasDeath()} | velho: vida=${n(o.getHealth())} | novo: ${estado(p)}`)
   })
 
   PlayerEvents.loggedIn(e => {
     if (!vivo()) return
     let p = e.player
+    marcar(p)
     L(`ENTROU ${nome(p)} | ${estado(p)} | efeitos: ${efeitos(p)}`)
+    try { regras(p.getServer()) } catch (x) {}
+    ficha(p, 'entrou no mundo')
   })
   PlayerEvents.loggedOut(e => {
     if (!vivo()) return
@@ -357,6 +505,7 @@
   PlayerEvents.respawned(e => {
     if (!vivo()) return
     let p = e.player
+    marcar(p)
     L(`RENASCEU ${nome(p)} | ${estado(p)}`)
   })
   try {
@@ -375,11 +524,40 @@
   // ---------- vigia de estado (a cada 10 ticks, só registra quando muda) ----------
   const ultimo = {}
   const mortoDesde = {}
+  const vidaUlt = {}
+  let relogioUlt = 0
   ServerEvents.tick(e => {
     if (!vivo()) return
     T++
+    // servidor travado: muito tempo entre um tick e outro (pausa do jogo sem LAN também conta)
+    let agora = Date.now()
+    if (relogioUlt > 0 && agora - relogioUlt > 3000) W(`SERVIDOR ficou ${agora - relogioUlt} ms sem completar um tick (travou ou o jogo foi pausado)`)
+    relogioUlt = agora
     try { fecharDanos() } catch (x) { W(`erro fecharDanos: ${x}`) }
     try { fecharMortes() } catch (x) { W(`erro fecharMortes: ${x}`) }
+    let todos
+    try { todos = e.server.getPlayerList().getPlayers() } catch (x) { return }
+    // vida que mudou sem nenhum evento de dano/cura/morte: algum mod chamou setHealth direto
+    for (let i = 0; i < todos.size(); i++) {
+      let p = todos.get(i)
+      try {
+        let id = uid(p)
+        let v = Number(p.getHealth())
+        let antes = vidaUlt[id]
+        vidaUlt[id] = v
+        if (antes == null) continue
+        let mudou = (v != v) != (antes != antes) || (v == v && antes == antes && Math.abs(v - antes) > 0.01)
+        if (mudou && (tocou[id] == null || tocou[id] < T - 1) && pode(`vidaDireta:${nome(p)}`, 15, 400)) {
+          W(`VIDA mudou sem dano/cura/morte em ${nome(p)}: ${n(antes)} -> ${n(v)} (algum mod mexeu direto na vida) | ${estado(p)}`)
+        }
+      } catch (x) {}
+    }
+    if (posComando != null && posComando.t < T) {
+      for (let i = 0; i < todos.size(); i++) {
+        try { L(`POS-COMANDO (/${posComando.txt}) ${nome(todos.get(i))}: ${estado(todos.get(i))}`) } catch (x) {}
+      }
+      posComando = null
+    }
     if (T % 10 != 0) return
     if (T % 200 == 0) {
       for (let k in baldes) {
@@ -410,6 +588,7 @@
           let ha = T - mortoDesde[k]
           if (ha >= 40 && (ha - 40) % 200 == 0) {
             W(`ANOMALIA ${k}: vida <= 0 ha ${ha} ticks e o jogo nao terminou a morte (morto-vivo) | ${estado(p)} | efeitos: ${efeitos(p)}`)
+            if (ha == 40) ficha(p, 'morto-vivo')
           }
         } else delete mortoDesde[k]
         if ($RD != null && esperaRespawn(p).indexOf('ESPERANDO') >= 0 && !p.isSpectator() && T % 200 == 0) {

@@ -13,13 +13,20 @@
   let $MC
   try { $MC = Java.loadClass('net.minecraft.client.Minecraft') } catch (e) { L(`sem acesso ao Minecraft: ${e}`); return }
 
+  let $HR = null
+  try { $HR = Java.loadClass('net.blay09.mods.hardcorerevival.api.HardcoreRevivalAPI') } catch (e) {}
+  function caido(p) {
+    if ($HR == null) return ''
+    try { return $HR.isKnockedOut(p) ? ' caido=SIM' : ' caido=nao' } catch (e) { return ' caido=?' }
+  }
   function n(x) { let v = Number(x); return v != v ? 'NaN' : v.toFixed(2) }
   function tela(s) { return s == null ? 'nenhuma' : String(s).replace(/@[0-9a-f]+$/, '') }
   function modo(mc) { try { return String(mc.gameMode.getPlayerMode().getName()) } catch (e) { return '?' } }
   function estado(mc, p) {
     let s = `vida=${n(p.getHealth())}/${n(p.getMaxHealth())} abs=${n(p.getAbsorptionAmount())}`
     try { s += ` morrendo=${p.isDeadOrDying()} vivo=${p.isAlive()} removido=${p.isRemoved()} deathTime=${p.deathTime}` } catch (e) {}
-    s += ` modo=${modo(mc)}`
+    s += ` modo=${modo(mc)}${caido(p)}`
+    try { s += ` hurtTime=${p.hurtTime} invulTicks=${p.invulnerableTime}` } catch (e) {}
     try { s += ` dim=${p.level().dimension().location()} pos=${Math.floor(p.getX())},${Math.floor(p.getY())},${Math.floor(p.getZ())}` } catch (e) {}
     return s
   }
@@ -29,6 +36,9 @@
   let linhas = 0, janela = 0, omitidas = 0
   let ultimo = ''
   let mortoDesde = -1
+  let golpes = 0, golpesDesde = 0, hurtAnt = 0
+  let entidadeId = -1
+  let relogioUlt = 0
   function pode() {
     if (t - janela >= 400) {
       if (omitidas > 0) L(`(${omitidas} linhas omitidas nos ultimos ${t - janela} ticks)`)
@@ -44,8 +54,35 @@
     try {
       let mc = $MC.getInstance()
       let p = mc.player
-      if (p == null) { telaAtual = 'nenhuma'; ultimo = ''; mortoDesde = -1; return }
+      if (p == null) { telaAtual = 'nenhuma'; ultimo = ''; mortoDesde = -1; entidadeId = -1; relogioUlt = 0; return }
       t++
+
+      // jogo travado no cliente
+      let agoraMs = Date.now()
+      if (relogioUlt > 0 && agoraMs - relogioUlt > 3000 && pode()) L(`CLIENTE ficou ${agoraMs - relogioUlt} ms sem tick (travou ou foi pausado) | ${estado(mc, p)}`)
+      relogioUlt = agoraMs
+
+      // entidade nova = respawn, troca de dimensão ou reentrada
+      let idAgora = p.getId()
+      if (idAgora != entidadeId) {
+        if (entidadeId >= 0 && pode()) L(`ENTIDADE do jogador trocou (${entidadeId} -> ${idAgora}) | ${estado(mc, p)}`)
+        entidadeId = idAgora
+      }
+
+      // golpes que o cliente mostra (animação de dano)
+      let ht = 0
+      try { ht = Number(p.hurtTime) } catch (x) {}
+      if (ht > hurtAnt) golpes++
+      hurtAnt = ht
+      if (t - golpesDesde >= 200) {
+        if (golpes > 0 && pode()) {
+          let ult = '?'
+          try { let src = p.getLastDamageSource(); ult = src == null ? 'nenhum' : String(src.getMsgId()) } catch (x) {}
+          L(`GOLPES: ${golpes} animacoes de dano nos ultimos ${t - golpesDesde} ticks | ultimo dano conhecido=${ult} | ${estado(mc, p)}`)
+        }
+        golpes = 0
+        golpesDesde = t
+      }
 
       let agora = tela(mc.screen)
       if (agora != telaAtual) {
@@ -62,7 +99,7 @@
       if (t % 10 != 0) return
       let v = Number(p.getHealth())
       let vidaArred = v != v ? 'NaN' : (Math.round(v * 2) / 2).toFixed(1)
-      let chave = `vida=${vidaArred} morrendo=${p.isDeadOrDying()} vivo=${p.isAlive()} removido=${p.isRemoved()} modo=${modo(mc)}`
+      let chave = `vida=${vidaArred} morrendo=${p.isDeadOrDying()} vivo=${p.isAlive()} removido=${p.isRemoved()} modo=${modo(mc)}${caido(p)}`
       if (chave != ultimo) {
         if (pode()) L(`ESTADO ${chave}`)
         ultimo = chave

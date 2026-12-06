@@ -19970,7 +19970,7 @@ hash = "cbd351f5323b79d8cf3eb1e511cf475ecbf1adde8ebb148ec4f6b4ebed49d4ed"
 
 [[files]]
 file = "kubejs/client_scripts/diag_cliente.js"
-hash = "ff216bc9293874a6aec2d4d6ac7015a7f70243836696d758e6b9fea19eb49c4c"
+hash = "d7a88082a62e5c37688c9dbba93504cfca5d00fc673af33a353089f8d6d656b0"
 
 [[files]]
 file = "kubejs/client_scripts/ponder/fission_mek.js"
@@ -21534,7 +21534,7 @@ hash = "f9584b9a7ecdc9c084c100cfafbf582f084a1947be4d2b97e9f1bb01074584ad"
 
 [[files]]
 file = "kubejs/server_scripts/diag_dano.js"
-hash = "18b25c7818b751263c561cdb4021d1448a41149cc3ad41d9337fd7d1e968206c"
+hash = "cb6e2bbba5b85d22b04240e0fcfbfe65734d50470896ce3debc5ddaa0904462b"
 
 [[files]]
 file = "kubejs/server_scripts/epicfight_ajustes.js"
