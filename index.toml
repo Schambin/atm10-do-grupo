@@ -11225,7 +11225,7 @@ hash = "b7af3dcd21b25a166fa429e6fdff9a2c37e7dbff36af9e4cf3086be6c9221735"
 
 [[files]]
 file = "enviar-logs.ps1"
-hash = "d92d69c63c278f068877540f61f407d3c43864abf20e1bc5dc20f8f7b84941d0"
+hash = "7264f380e8d8d1d7cc325dd2b8f91f9e3b2241d0cd9193bec035d6633e71dba0"
 
 [[files]]
 file = "kubejs/README.txt"

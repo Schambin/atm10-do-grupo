@@ -186,6 +186,7 @@ $mp = Analisar-Multiplayer $logSessao
 
 # ---- no modo automático: só segue se aconteceu alguma coisa nesta sessão ----
 $crashes = @(); $javaCrash = @(); $travas = @(); $fechouDoNada = $false; $ultimaLinha = $null
+$crashNoLog = $null; $quando = $null
 if ($Auto) {
     if (-not $Webhook) { exit 0 }
     $marca = Join-Path $inst 'logs\.ultimo-relatorio'
@@ -206,6 +207,18 @@ if ($Auto) {
             if (-not $textoAnt.Contains('Stopping!')) {
                 $fechouDoNada = $true
                 $ultimaLinha = (($textoAnt.TrimEnd() -split "`r?`n") | Select-Object -Last 1)
+                # horário da sessão, pra ninguém achar que é o jogo que acabou de abrir
+                $horas = [regex]::Matches($textoAnt, '(?m)^\[(?:\d\d\w{3}\d{4} )?(\d\d:\d\d):\d\d')
+                $dia = if ((Split-Path $logSessao -Leaf) -match '^\d{4}-(\d\d)-(\d\d)') { "$($Matches[2])/$($Matches[1]) " } else { '' }
+                if ($horas.Count) { $quando = "sessão de $dia$($horas[0].Groups[1].Value)–$($horas[$horas.Count - 1].Groups[1].Value)" }
+                # o crash-report às vezes só sai no log (o jogo trava antes de salvar o arquivo)
+                $iCrash = $textoAnt.IndexOf('---- Minecraft Crash Report ----')
+                if ($iCrash -ge 0) {
+                    $crashNoLog = Join-Path $env:TEMP "crash-no-log-$stamp.txt"
+                    $trecho = $textoAnt.Substring($iCrash)
+                    if ($trecho.Length -gt 400000) { $trecho = $trecho.Substring(0, 400000) }
+                    [IO.File]::WriteAllText($crashNoLog, $trecho, (New-Object Text.UTF8Encoding($false)))
+                }
             }
         }
     }
@@ -368,9 +381,16 @@ function Enviar-Discord {
         $titulo = "Crash do Java: $nick"; $cor = 15158332
         $principal = $javaCrash[-1].FullName
         $resumo = ((Ler $principal) -split "`r?`n" | Where-Object { $_ -match '^#\s+\S' } | Select-Object -First 4) -join "`n"
+    } elseif ($crashNoLog) {
+        $titulo = "Crash ($(if ($quando) { $quando } else { 'sessão anterior' })): $nick"; $cor = 15158332
+        $principal = $crashNoLog
+        $resumo = 'Isso é da última vez que o jogo foi aberto, não do jogo aberto agora. O crash-report saiu só no log: o jogo travou antes de salvar o arquivo em crash-reports.'
+        $rc = Resumo-Crash $crashNoLog
+        if ($rc) { $resumo += "`n`n" + $rc }
     } elseif ($fechouDoNada) {
-        $titulo = "O jogo fechou do nada: $nick"; $cor = 15105570
+        $titulo = "O jogo fechou do nada$(if ($quando) { " ($quando)" }): $nick"; $cor = 15105570
         $resumo = 'Sem crash-report. Pode ser falta de RAM, o Windows matando o processo, o jogo fechado à força (Matar no Prism, Gerenciador de Tarefas) ou o PC desligado com o jogo aberto.'
+        if ($Inicio) { $resumo = 'Isso é da última vez que o jogo foi aberto, não do jogo aberto agora. ' + $resumo }
         if ($ultimaLinha) { $resumo += "`n`nÚltima linha do log:`n" + $ultimaLinha.Substring(0, [math]::Min(300, $ultimaLinha.Length)) }
     } elseif ($travas.Count) {
         $titulo = "Travamento: $nick ($($travas.Count)x)"; $cor = 15844367
@@ -463,6 +483,7 @@ if ($Webhook) {
 }
 
 if ($script:diagArq) { Remove-Item $script:diagArq -Force -ErrorAction SilentlyContinue }
+if ($crashNoLog) { Remove-Item $crashNoLog -Force -ErrorAction SilentlyContinue }
 if ($Auto) {
     Remove-Item $zip -Force -ErrorAction SilentlyContinue
     exit 0
