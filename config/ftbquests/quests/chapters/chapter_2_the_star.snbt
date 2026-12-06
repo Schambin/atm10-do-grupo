@@ -674,7 +674,7 @@
 							"minecraft:custom_name": "\"Allthemodium Block\""
 						}
 						count: 1
-						id: "chipped:smooth_yellow_concrete"
+						id: "minecraft:yellow_concrete"
 					}
 					type: "item"
 				}
@@ -685,7 +685,7 @@
 							"minecraft:custom_name": "\"Vibranium Block\""
 						}
 						count: 1
-						id: "chipped:cyan_concrete_bricks"
+						id: "minecraft:cyan_concrete"
 					}
 					type: "item"
 				}
@@ -696,7 +696,7 @@
 							"minecraft:custom_name": "\"Unobtainium Block\""
 						}
 						count: 1
-						id: "chipped:purple_concrete_panel"
+						id: "minecraft:purple_concrete"
 					}
 					type: "item"
 				}

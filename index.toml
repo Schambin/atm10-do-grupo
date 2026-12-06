@@ -4638,7 +4638,7 @@ hash = "fa09b59aa2306f65132f5280474ab310ce748b2ae66ab067e7812aa03d6e8c2c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/building_tips.snbt"
-hash = "b10a9b2dbc2777307fb6d269471bb77bf4098d25f64d2503c622c26b46d44b2c"
+hash = "ca69bf500ca39fe81b8ba30c705c25dc4382dbd8ef61a1d0585cb61399ddc5a4"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/cataclysm.snbt"
@@ -4646,7 +4646,7 @@ hash = "d7bff53354e538f5f683da53a15ebf776f564e09da41682a9357badd58d7138c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/chapter_2_the_star.snbt"
-hash = "ca19331608c6649ddc9277281c9a4b511f7350fe98534e009a3d56de26e9ade8"
+hash = "b8709f0f40f88e74c5c9a82a2c37ed2f1830ab458fdc9556fd945d715a2969e6"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/create.snbt"
@@ -4710,7 +4710,7 @@ hash = "eb0ea88892577c33c877693e9f5426d56f902c5cdf1de4267ce43bcafab15348"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/industrial_foregoing.snbt"
-hash = "ff6daf3cb18d976ad31808a2b68fea7d384f39a164baf5ba1da10658d49a59f0"
+hash = "d6fa4c1e6ef8ac81c89c203db695ab7e3ee037e023680c881dcebeabba819301"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/integrated_dynamics.snbt"
@@ -4866,7 +4866,7 @@ hash = "136d650874e29facd4230c02634f20061c2af86f4fa060fc65a8be4274722c9e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/storage.snbt"
-hash = "4ff3dc4f906dc1f9106fea2ea3bb784ed1f1656652989e892ca7af2f63de6d45"
+hash = "f9481e56ebaf10d5e08fec36550f43552a541b8aeb71eccd9f421fd34f34d2d4"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/theurgy.snbt"
@@ -8334,7 +8334,7 @@ hash = "0b21128a14925344f7a678f94f7e5c5aa17f3a81c7ae962b7aba43aa0218d4d8"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/3602f483568b92ba.snbt"
-hash = "9193bb7fa05d7930bbbb89d62b89b7a11609df3dd4ff9ee76fec1e4ce924b8c7"
+hash = "fe1c9a916f32a374cf89ce64401490bc7637974ac8183876c7f741ec3dee4255"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/37f912bdb7c8e6b6.snbt"
@@ -23514,11 +23514,6 @@ hash = "16431ebe23e08d1d98e28e51ad76b675f2a7ed8a79234b68cb9c122a768cae5f"
 metafile = true
 
 [[files]]
-file = "mods/chipped-neoforge-1.21.1-4.0.2.pw.toml"
-hash = "3024466ae43de66612dc5ec4cfe5b3a273f71cee29fc6940308798a817d561b6"
-metafile = true
-
-[[files]]
 file = "mods/chisel-neoforge-2.0.1+mc1.21.1.pw.toml"
 hash = "6266716a1098ed2a27b392ebcd45a5cc163733045ed86308b8eecb5978093674"
 metafile = true
@@ -24839,11 +24834,6 @@ metafile = true
 [[files]]
 file = "mods/rechiseled-1.2.6-neoforge-mc1.21.pw.toml"
 hash = "ae8e448fe3c56667203cd20d9e96058594a8e263d96bc64fbcaebd07b89d23c9"
-metafile = true
-
-[[files]]
-file = "mods/rechiseled_chipped-2.0-1.21.1.pw.toml"
-hash = "6575070ac547acae946f3d692b299b2d58a2fac7ed58cd18fd1d90f6c868aa6f"
 metafile = true
 
 [[files]]

@@ -2092,23 +2092,6 @@
 			y: 7.5d
 		}
 		{
-			dependencies: ["1FE052F643401232"]
-			id: "696E063016CAD1B9"
-			optional: true
-			rewards: [{
-				id: "0FE50C397940995B"
-				type: "xp"
-				xp: 10
-			}]
-			tasks: [{
-				id: "593CD1E685B4DDAA"
-				item: { components: { "ftbfiltersystem:filter": "or(item(sophisticatedbackpacks:chipped/botanist_workbench_upgrade)item(sophisticatedbackpacks:chipped/glassblower_upgrade)item(sophisticatedbackpacks:chipped/carpenters_table_upgrade)item(sophisticatedbackpacks:chipped/loom_table_upgrade)item(sophisticatedbackpacks:chipped/mason_table_upgrade)item(sophisticatedbackpacks:chipped/alchemy_bench_upgrade)item(sophisticatedbackpacks:chipped/tinkering_table_upgrade))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
-			x: 17.5d
-			y: 5.0d
-		}
-		{
 			id: "209DC1E9AD4C5A84"
 			invisible: true
 			optional: true

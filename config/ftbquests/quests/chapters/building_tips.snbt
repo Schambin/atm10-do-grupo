@@ -944,28 +944,6 @@
 			y: -9.0d
 		}
 		{
-			dependencies: ["44688FC2E34FF09F"]
-			icon: {
-				id: "chipped:botanist_workbench"
-			}
-			id: "28FDB2D13D0DDE8E"
-			rewards: [{
-				id: "6A4886FA200C2410"
-				item: {
-					count: 1
-					id: "minecraft:crafting_table"
-				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "0138936FB4DD8A88"
-				item: { components: { "ftbfiltersystem:filter": "or(item(chipped:botanist_workbench)item(chipped:glassblower)item(chipped:carpenters_table)item(chipped:loom_table)item(chipped:mason_table)item(chipped:alchemy_bench)item(chipped:tinkering_table)item(chipped:watering_can)item(chipped:alchemy_book)item(chipped:saw)item(chipped:needles)item(chipped:chisel)item(chipped:multimeter))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
-			x: 8.5d
-			y: -7.0d
-		}
-		{
 			dependencies: ["22D2CFDDB06C720C"]
 			icon: {
 				id: "buildinggadgets2:gadget_building"
@@ -1252,49 +1230,6 @@
 			y: -3.0d
 		}
 		{
-			dependencies: ["2094D1CE4BA66091"]
-			icon: {
-				id: "chipped:reinforced_shroomlight"
-			}
-			id: "106884349C9FF3BA"
-			rewards: [
-				{
-					count: 10
-					id: "6D1513E170292C9B"
-					item: {
-						count: 1
-						id: "minecraft:ochre_froglight"
-					}
-					type: "item"
-				}
-				{
-					count: 10
-					id: "17540418EC34A14F"
-					item: {
-						count: 1
-						id: "minecraft:verdant_froglight"
-					}
-					type: "item"
-				}
-				{
-					count: 10
-					id: "13FA6BBB734A88B7"
-					item: {
-						count: 1
-						id: "minecraft:pearlescent_froglight"
-					}
-					type: "item"
-				}
-			]
-			tasks: [{
-				id: "4E28970476CABACD"
-				item: { components: { "ftbfiltersystem:filter": "or(item_tag(chipped:glowstone)item_tag(chipped:shroomlight)item_tag(chipped:redstone_lamp)item_tag(chipped:ochre_froglight)item_tag(chipped:pearlescent_froglight)item_tag(chipped:verdant_froglight)item_tag(chipped:redstone_torch)item_tag(chipped:torch)item_tag(chipped:soul_lantern)item_tag(chipped:lantern))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
-			x: 13.5d
-			y: -5.0d
-		}
-		{
 			dependencies: ["7C2ED69E07988DF4"]
 			icon: {
 				id: "minecraft:torch"
@@ -1374,28 +1309,6 @@
 			}]
 			x: -3.0d
 			y: -4.5d
-		}
-		{
-			dependencies: ["61BE7882EE0E6FAF"]
-			icon: {
-				id: "chipped:bundled_oak_log"
-			}
-			id: "35C46E6E27C9CB1A"
-			rewards: [{
-				id: "3E3209519A6FBB68"
-				item: {
-					count: 1
-					id: "chipped:saw"
-				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "720CE629EA4E37D0"
-				item: { components: { "ftbfiltersystem:filter": "or(item_tag(chipped:acacia_log)item_tag(chipped:birch_log)item_tag(chipped:cherry_log)item_tag(chipped:dark_oak_log)item_tag(chipped:jungle_log)item_tag(chipped:mangrove_log)item_tag(chipped:oak_log)item_tag(chipped:spruce_log)item_tag(chipped:warped_stem)item_tag(chipped:crimson_stem))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
-			x: -5.5d
-			y: -6.5d
 		}
 		{
 			dependencies: ["61BE7882EE0E6FAF"]
@@ -1565,29 +1478,6 @@
 				type: "item"
 			}]
 			x: -8.0d
-			y: -3.0d
-		}
-		{
-			dependencies: ["0FE30548F25FEDB1"]
-			icon: {
-				id: "chipped:small_light_blue_stained_glass_pane"
-			}
-			id: "7CF13A4941F608E5"
-			rewards: [{
-				count: 16
-				id: "5397DC1F400C915F"
-				item: {
-					count: 1
-					id: "minecraft:glass"
-				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "76C92D826994D92B"
-				item: { components: { "ftbfiltersystem:filter": "or(item_tag(chipped:black_stained_glass)item_tag(chipped:black_stained_glass_pane)item_tag(chipped:blue_stained_glass)item_tag(chipped:blue_stained_glass_pane)item_tag(chipped:brown_stained_glass)item_tag(chipped:brown_stained_glass_pane)item_tag(chipped:cyan_stained_glass)item_tag(chipped:cyan_stained_glass_pane)item_tag(chipped:glass)item_tag(chipped:glass_pane)item_tag(chipped:gray_stained_glass)item_tag(chipped:gray_stained_glass_pane)item_tag(chipped:green_stained_glass)item_tag(chipped:green_stained_glass_pane)item_tag(chipped:light_blue_stained_glass)item_tag(chipped:light_blue_stained_glass_pane)item_tag(chipped:light_gray_stained_glass)item_tag(chipped:light_gray_stained_glass_pane)item_tag(chipped:lime_stained_glass)item_tag(chipped:lime_stained_glass_pane)item_tag(chipped:magenta_stained_glass)item_tag(chipped:magenta_stained_glass_pane)item_tag(chipped:orange_stained_glass)item_tag(chipped:orange_stained_glass_pane)item_tag(chipped:pink_stained_glass)item_tag(chipped:pink_stained_glass_pane)item_tag(chipped:purple_stained_glass)item_tag(chipped:purple_stained_glass_pane)item_tag(chipped:red_stained_glass)item_tag(chipped:red_stained_glass_pane)item_tag(chipped:white_stained_glass)item_tag(chipped:white_stained_glass_pane)item_tag(chipped:yellow_stained_glass)item_tag(chipped:yellow_stained_glass_pane))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
-			x: -10.0d
 			y: -3.0d
 		}
 		{
@@ -1992,28 +1882,6 @@
 			y: -0.5d
 		}
 		{
-			dependencies: ["09955CF85F579E0F"]
-			icon: {
-				id: "chipped:creeper_cobblestone_carving"
-			}
-			id: "1972B36F72808D55"
-			rewards: [{
-				id: "08DE7FBC4C5D9B73"
-				item: {
-					count: 1
-					id: "chipped:chisel"
-				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "2BECEC3EFA8F6DA3"
-				item: { components: { "ftbfiltersystem:filter": "or(item_tag(chipped:andesite)item_tag(chipped:basalt)item_tag(chipped:blackstone)item_tag(chipped:calcite)item_tag(chipped:cobblestone)item_tag(chipped:deepslate)item_tag(chipped:diorite)item_tag(chipped:granite)item_tag(chipped:stone)item_tag(chipped:tuff))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
-			x: -0.5d
-			y: -3.5d
-		}
-		{
 			dependencies: ["3ED8365BAD406CC5"]
 			icon: {
 				id: "storagedelight:spruce_drawer"
@@ -2226,204 +2094,6 @@
 			}]
 			x: -2.5d
 			y: 4.0d
-		}
-		{
-			dependencies: ["0A21773B773F34F8"]
-			icon: {
-				id: "chipped:cross_haired_orange_wool"
-			}
-			id: "6607E5CDB3D17D67"
-			rewards: [{
-				id: "0AC1EE99124364C0"
-				item: {
-					count: 1
-					id: "chipped:needles"
-				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "773B7F8C77B21B28"
-				item: { components: { "ftbfiltersystem:filter": "and(item_tag(minecraft:wool)mod(chipped))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
-			x: -0.5d
-			y: 2.0d
-		}
-		{
-			dependencies: ["0A21773B773F34F8"]
-			icon: {
-				id: "chipped:stop_red_concrete"
-			}
-			id: "3FD9DC6B7844A79C"
-			rewards: [{
-				id: "7AB55E2576DD219A"
-				item: {
-					count: 1
-					id: "chipped:watering_can"
-				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "389B5B0F35B89FC8"
-				item: { components: { "ftbfiltersystem:filter": "or(item_tag(chipped:black_concrete)item_tag(chipped:blue_concrete)item_tag(chipped:brown_concrete)item_tag(chipped:cyan_concrete)item_tag(chipped:gray_concrete)item_tag(chipped:green_concrete)item_tag(chipped:light_blue_concrete)item_tag(chipped:light_gray_concrete)item_tag(chipped:lime_concrete)item_tag(chipped:magenta_concrete)item_tag(chipped:orange_concrete)item_tag(chipped:pink_concrete)item_tag(chipped:purple_concrete)item_tag(chipped:red_concrete)item_tag(chipped:white_concrete)item_tag(chipped:yellow_concrete))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
-			x: -1.5d
-			y: 1.5d
-		}
-		{
-			dependencies: ["0A21773B773F34F8"]
-			icon: {
-				id: "chipped:purple_glazed_terracotta_tiles"
-			}
-			id: "6BC78AF7C9D93F11"
-			rewards: [{
-				id: "66A090B2E7871B0E"
-				item: {
-					count: 1
-					id: "chipped:alchemy_book"
-				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "41602F0D9097E74F"
-				item: { components: { "ftbfiltersystem:filter": "or(item_tag(chipped:black_glazed_terracotta)item_tag(chipped:black_terracotta)item_tag(chipped:blue_glazed_terracotta)item_tag(chipped:blue_terracotta)item_tag(chipped:brown_glazed_terracotta)item_tag(chipped:brown_terracotta)item_tag(chipped:cyan_glazed_terracotta)item_tag(chipped:cyan_terracotta)item_tag(chipped:gray_glazed_terracotta)item_tag(chipped:gray_terracotta)item_tag(chipped:green_glazed_terracotta)item_tag(chipped:green_terracotta)item_tag(chipped:light_blue_glazed_terracotta)item_tag(chipped:light_blue_terracotta)item_tag(chipped:light_gray_glazed_terracotta)item_tag(chipped:light_gray_terracotta)item_tag(chipped:lime_glazed_terracotta)item_tag(chipped:lime_terracotta)item_tag(chipped:magenta_glazed_terracotta)item_tag(chipped:magenta_terracotta)item_tag(chipped:orange_glazed_terracotta)item_tag(chipped:orange_terracotta)item_tag(chipped:pink_glazed_terracotta)item_tag(chipped:pink_terracotta)item_tag(chipped:purple_glazed_terracotta)item_tag(chipped:purple_terracotta)item_tag(chipped:red_glazed_terracotta)item_tag(chipped:red_terracotta)item_tag(chipped:white_glazed_terracotta)item_tag(chipped:white_terracotta)item_tag(chipped:yellow_glazed_terracotta)item_tag(chipped:yellow_terracotta))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
-			x: -3.0d
-			y: 3.0d
-		}
-		{
-			dependencies: ["0596F6C70758EEC0"]
-			icon: {
-				id: "rechiseled:amethyst_block_bordered_diagonal_tiles"
-			}
-			id: "3497C2E05DF5A87C"
-			rewards: [
-				{
-					id: "06CEE001120093E8"
-					item: {
-						count: 1
-						id: "minecraft:redstone_block"
-					}
-					type: "item"
-				}
-				{
-					id: "0F263F73458E8C1A"
-					item: {
-						count: 1
-						id: "minecraft:lapis_block"
-					}
-					type: "item"
-				}
-				{
-					count: 4
-					id: "28111616B1136DA6"
-					item: {
-						count: 1
-						id: "minecraft:amethyst_block"
-					}
-					type: "item"
-				}
-				{
-					count: 4
-					id: "289392DA9F79BE65"
-					item: {
-						count: 1
-						id: "minecraft:quartz_block"
-					}
-					type: "item"
-				}
-			]
-			tasks: [{
-				id: "41FF171C7D97B574"
-				item: { components: { "ftbfiltersystem:filter": "or(item_tag(chipped:amethyst_block)item_tag(chipped:diamond_block)item_tag(chipped:emerald_block)item_tag(chipped:lapis_block)item_tag(chipped:quartz_block)item_tag(chipped:redstone_block))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
-			x: -6.5d
-			y: 4.5d
-		}
-		{
-			dependencies: ["0596F6C70758EEC0"]
-			icon: {
-				id: "chipped:embossed_gold_block"
-			}
-			id: "23631A4A743D4F0C"
-			rewards: [
-				{
-					count: 3
-					id: "6CFA6ECF64B0F11F"
-					item: {
-						count: 1
-						id: "minecraft:iron_ingot"
-					}
-					random_bonus: 2
-					type: "item"
-				}
-				{
-					count: 3
-					id: "1C7F617A451B33EB"
-					item: {
-						count: 1
-						id: "minecraft:gold_ingot"
-					}
-					random_bonus: 2
-					type: "item"
-				}
-			]
-			tasks: [{
-				id: "2E92D23F149C142D"
-				item: { components: { "ftbfiltersystem:filter": "or(item_tag(chipped:gold_block)item_tag(chipped:iron_block))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
-			x: -5.5d
-			y: 3.5d
-		}
-		{
-			dependencies: ["0596F6C70758EEC0"]
-			icon: {
-				id: "minecraft:netherite_block"
-			}
-			id: "11C43962B06D5092"
-			rewards: [{
-				count: 4
-				id: "6DF3A98E432E53F7"
-				item: {
-					count: 1
-					id: "minecraft:ancient_debris"
-				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "1A7078C3984DD910"
-				item: { components: { "ftbfiltersystem:filter": "or(item_tag(chipped:netherite_block))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
-			x: -8.5d
-			y: 3.5d
-		}
-		{
-			dependencies: ["0596F6C70758EEC0"]
-			icon: {
-				id: "chipped:pressed_waxed_oxidized_copper"
-			}
-			id: "7DA8ACE06DE8097F"
-			rewards: [{
-				count: 8
-				id: "49DC77C3E16658E1"
-				item: {
-					count: 1
-					id: "minecraft:copper_block"
-				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "074BDA389D0FB989"
-				item: { components: { "ftbfiltersystem:filter": "or(item_tag(chipped:waxed_copper_block)item_tag(chipped:waxed_exposed_copper_block)item_tag(chipped:waxed_oxidized_copper)item_tag(chipped:waxed_weathered_copper))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
-			x: -7.5d
-			y: 4.5d
 		}
 		{
 			dependencies: ["0596F6C70758EEC0"]
