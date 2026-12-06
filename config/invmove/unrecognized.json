@@ -27,7 +27,8 @@
     "yesman.epicfight.client.gui.screen.EmoteEditScreen": true,
     "com.darkere.crashutils.Screens.CUScreen": true,
     "net.irisshaders.iris.gui.screen.ShaderPackScreen": true,
-    "net.createmod.ponder.foundation.ui.PonderUI": true
+    "net.createmod.ponder.foundation.ui.PonderUI": true,
+    "net.blay09.mods.hardcorerevival.client.KnockoutScreen": true
   },
   "hideBackground": {
     "dev.ftb.mods.ftblibrary.ui.ScreenWrapper": true,
@@ -41,6 +42,7 @@
     "dev.gigaherz.toolbelt.slot.BeltSlotScreen": true,
     "vazkii.akashictome.client.TomeScreen": true,
     "com.li64.tide.client.gui.screens.journal.FishingJournal": true,
-    "com.darkere.crashutils.Screens.CUScreen": true
+    "com.darkere.crashutils.Screens.CUScreen": true,
+    "net.blay09.mods.hardcorerevival.client.KnockoutScreen": true
   }
 }

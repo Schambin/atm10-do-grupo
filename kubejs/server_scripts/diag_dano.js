@@ -9,9 +9,10 @@
   function W(msg) { console.warn(`${TAG} ${msg}`) }
 
   // Se o script for recarregado (/reload), os listeners antigos param de registrar.
-  global.diagDanoGen = (global.diagDanoGen || 0) + 1
-  const GEN = Number(global.diagDanoGen)
-  function vivo() { return Number(global.diagDanoGen) == GEN }
+  const GERACAO = global.diagGeracao || {}  // criado em startup_scripts/diag_geracao.js
+  GERACAO.dano = (GERACAO.dano || 0) + 1
+  const GEN = Number(GERACAO.dano)
+  function vivo() { return Number(GERACAO.dano) == GEN }
 
   const faltando = []
   function cls(nome) {
@@ -19,6 +20,7 @@
   }
   const $Prio = cls('net.neoforged.bus.api.EventPriority')
   const $Player = cls('net.minecraft.world.entity.player.Player')
+  const $UUID = cls('java.util.UUID')
   const $Incoming = cls('net.neoforged.neoforge.event.entity.living.LivingIncomingDamageEvent')
   const $DanoPost = cls('net.neoforged.neoforge.event.entity.living.LivingDamageEvent$Post')
   const $Reducao = cls('net.neoforged.neoforge.common.damagesource.DamageContainer$Reduction')
@@ -126,7 +128,8 @@
     try {
       let m = $RD.deathTimes
       if (m == null) return ' respawnDelay=?'
-      return m.containsKey(p.getUUID()) ? ` respawnDelay=ESPERANDO(desde ${m.get(p.getUUID())})` : ' respawnDelay=nao'
+      let u = $UUID.fromString(String(p.getStringUUID()))
+      return m.containsKey(u) ? ` respawnDelay=ESPERANDO(desde ${m.get(u)})` : ' respawnDelay=nao'
     } catch (e) { return ` respawnDelay=? (${e})` }
   }
   function menu(p) {

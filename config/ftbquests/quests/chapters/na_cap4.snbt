@@ -21,8 +21,8 @@
 			image: "nossa:textures/questpics/painel_na_cap4_faixa.png"
 			order: -2
 			rotation: 0.0d
-			width: 37.44d
-			x: 0.0d
+			width: 38.85d
+			x: 0.6d
 			y: -0.75d
 		}
 		{
@@ -32,7 +32,7 @@
 			order: 1
 			rotation: 0.0d
 			width: 14.77d
-			x: -1.01d
+			x: 0.24d
 			y: -8.04d
 		}
 		{
@@ -50,7 +50,7 @@
 			image: "atm:textures/questpics/iceandfire/iaf_firedragon.png"
 			rotation: 0.0d
 			width: 7d
-			x: 19.71d
+			x: 22.21d
 			y: -0.75d
 		}
 		{
@@ -59,7 +59,7 @@
 			image: "atm:textures/questpics/iceandfire/iaf_icedragon.png"
 			rotation: 0.0d
 			width: 7d
-			x: 27.31d
+			x: 29.81d
 			y: -0.75d
 		}
 	]
@@ -1232,39 +1232,6 @@
 			}]
 			x: -0.62d
 			y: 2.5d
-		}
-		{
-			dependencies: ["2D5E6240F7ADE4C1"]
-			id: "1E4700F0B38E664B"
-			optional: true
-			rewards: [
-				{
-					id: "1408988F056C9B52"
-					type: "xp"
-					xp: 1000
-				}
-				{
-					id: "7D2DD5ADFF5FA018"
-					table_id: 6637308053530122162L
-					type: "random"
-				}
-				{
-					id: "41F1D4319F6DCF28"
-					table_id: 6637308053530122162L
-					type: "random"
-				}
-			]
-			shape: "gear"
-			size: 1.15d
-			tasks: [{
-				id: "1FAE056F07E464B6"
-				advancement: "tempad:he_who_remains"
-				criterion: ""
-				icon: { id: "tempad:he_who_remains_tempad" }
-				type: "advancement"
-			}]
-			x: -0.62d
-			y: 4.0d
 		}
 		{
 			dependencies: ["72904DF16319CCC1", "502AB2AE22CB9D06"]

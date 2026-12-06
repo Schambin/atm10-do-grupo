@@ -145,7 +145,7 @@
 			order: 1
 			rotation: 0.0d
 			width: 6.67d
-			x: 7.97d
+			x: 8.47d
 			y: -17.69d
 		}
 	]
@@ -1033,7 +1033,7 @@
 			]
 			tasks: [{
 				id: "6CBF751ED82CBEFE"
-				item: { count: 1, id: "hexerei:broom_thruster_brush" }
+				item: { count: 1, id: "hexerei:moon_dust_brush" }
 				type: "item"
 			}]
 			x: 2.8d
@@ -1428,7 +1428,7 @@
 				id: "7E6040561D07044D"
 				type: "checkmark"
 			}]
-			x: 19.94d
+			x: 20.94d
 			y: 0.0d
 		}
 	]

@@ -556,7 +556,6 @@
 		}
 		{
 			dependencies: ["34F1F5276CB7F95A"]
-			hide_dependency_lines: true
 			id: "75BCE604648AD097"
 			optional: true
 			rewards: [
@@ -1824,7 +1823,6 @@
 		}
 		{
 			dependencies: ["34F1F5276CB7F95A"]
-			hide_dependency_lines: true
 			id: "103373140BC57C69"
 			rewards: [
 				{

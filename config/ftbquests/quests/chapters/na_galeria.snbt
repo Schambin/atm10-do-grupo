@@ -21,8 +21,8 @@
 			image: "nossa:textures/questpics/painel_na_galeria_faixa.png"
 			order: -2
 			rotation: 0.0d
-			width: 34.47d
-			x: 0.0d
+			width: 35.88d
+			x: 0.6d
 			y: 0.0d
 		}
 		{
@@ -32,7 +32,7 @@
 			order: 1
 			rotation: 0.0d
 			width: 16.12d
-			x: -2.02d
+			x: -0.77d
 			y: -6.83d
 		}
 		{
@@ -50,7 +50,7 @@
 			image: "minecraft:textures/item/ender_pearl.png"
 			rotation: 0.0d
 			width: 2.5d
-			x: 16.2d
+			x: 18.7d
 			y: 0.0d
 		}
 	]

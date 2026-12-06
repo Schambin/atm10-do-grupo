@@ -581,30 +581,6 @@
     "curseForgeHash": 572311811,
     "modrinthHash": "0f0903bf03f2dda02bf4c12f96c2bd52acb492c7"
   },
-  "bibliobiomes-1.21.1-1.6.1.jar": {
-    "jarName": "bibliobiomes-1.21.1-1.6.1.jar",
-    "modId": "bibliobiomes",
-    "name": "Bibliobiomes Legacy",
-    "version": "1.6.1",
-    "curseForgeHash": 996368862,
-    "modrinthHash": "9a895a17fdfb2efbd44f3b19098dc42cf7f77926"
-  },
-  "bibliocraft-1.21.1-1.6.5.jar": {
-    "jarName": "bibliocraft-1.21.1-1.6.5.jar",
-    "modId": "bibliocraft",
-    "name": "Bibliocraft Legacy",
-    "version": "1.6.5",
-    "curseForgeHash": 1548790180,
-    "modrinthHash": "efb35984af1950ead43dc3d2827b3817df277725"
-  },
-  "bibliowoods-1.21.1-1.6.2.jar": {
-    "jarName": "bibliowoods-1.21.1-1.6.2.jar",
-    "modId": "bibliowoods",
-    "name": "Bibliowoods Legacy",
-    "version": "1.6.2",
-    "curseForgeHash": 839477551,
-    "modrinthHash": "793fc1b9c21a8eb902cf881616e589337013a392"
-  },
   "biolith-neoforge-3.0.14.jar": {
     "jarName": "biolith-neoforge-3.0.14.jar",
     "modId": "biolith",
@@ -780,14 +756,6 @@
     "version": "0.15.7",
     "curseForgeHash": 602608061,
     "modrinthHash": "536b2af675229d2a33eb4cf5afbe7148a62d5f3f"
-  },
-  "chipped-neoforge-1.21.1-4.0.2.jar": {
-    "jarName": "chipped-neoforge-1.21.1-4.0.2.jar",
-    "modId": "chipped",
-    "name": "Chipped",
-    "version": "4.0.2",
-    "curseForgeHash": 527531260,
-    "modrinthHash": "6f5395f58139802edfde7cb9170279f92f291971"
   },
   "chisel-neoforge-2.0.1+mc1.21.1.jar": {
     "jarName": "chisel-neoforge-2.0.1+mc1.21.1.jar",
@@ -981,13 +949,13 @@
     "curseForgeHash": 396013338,
     "modrinthHash": "b4900c9a46123e2c7d6bfd653abbced92aab560b"
   },
-  "consertos-0.3.0.jar": {
-    "jarName": "consertos-0.3.0.jar",
+  "consertos-0.5.0.jar": {
+    "jarName": "consertos-0.5.0.jar",
     "modId": "consertos",
     "name": "Consertos",
-    "version": "0.3.0",
-    "curseForgeHash": 3191332954,
-    "modrinthHash": "e6dc95e379c6dc4183fc3d6399a43d3a1fea78b9"
+    "version": "0.5.0",
+    "curseForgeHash": 285941993,
+    "modrinthHash": "ef957c88c8e8e0ebf46ecbed11d842737c6de8ad"
   },
   "ConstructionSticks-1.21.1-1.5.0.jar": {
     "jarName": "ConstructionSticks-1.21.1-1.5.0.jar",
@@ -3799,14 +3767,6 @@
     "curseForgeHash": 1497346203,
     "modrinthHash": "a7ca83d2f99520233bfa9ce769a157fe05201639"
   },
-  "rechiseled_chipped-2.0-1.21.1.jar": {
-    "jarName": "rechiseled_chipped-2.0-1.21.1.jar",
-    "modId": "rechiseled_chipped",
-    "name": "Rechiseled: Chipped",
-    "version": "1.3",
-    "curseForgeHash": 948778208,
-    "modrinthHash": "bed4eb5415d67251ba6b0eca5d56eb0f5963a265"
-  },
   "rechiseledcreate-1.1.1-neoforge-mc1.21.jar": {
     "jarName": "rechiseledcreate-1.1.1-neoforge-mc1.21.jar",
     "modId": "rechiseledcreate",
@@ -4284,14 +4244,6 @@
     "curseForgeHash": 694304419,
     "modrinthHash": "f5ecb7f95b7a915f047e10ab016edba1c1ee703c"
   },
-  "sophisticatedstorageinmotion-1.21.1-0.10.38.395.jar": {
-    "jarName": "sophisticatedstorageinmotion-1.21.1-0.10.38.395.jar",
-    "modId": "sophisticatedstorageinmotion",
-    "name": "Sophisticated Storage In Motion",
-    "version": "0.10.38",
-    "curseForgeHash": 498733072,
-    "modrinthHash": "0de98b31356c155f812082f57d4d49bebf6c5ff8"
-  },
   "soulplied_energistics-1.0.3.jar": {
     "jarName": "soulplied_energistics-1.0.3.jar",
     "modId": "soulplied_energistics",
@@ -4556,13 +4508,13 @@
     "curseForgeHash": 3095448222,
     "modrinthHash": "c1aff07b124b56aa8f45e746e76d48697b7147ee"
   },
-  "threadwatch-0.3.0.jar": {
-    "jarName": "threadwatch-0.3.0.jar",
+  "threadwatch-0.5.0.jar": {
+    "jarName": "threadwatch-0.5.0.jar",
     "modId": "threadwatch",
     "name": "Thread Watch",
-    "version": "0.3.0",
-    "curseForgeHash": 2151122059,
-    "modrinthHash": "0395a7e6c7e452feb3e60025bc7a266dea0162f7"
+    "version": "0.5.0",
+    "curseForgeHash": 573620715,
+    "modrinthHash": "2fae61a2079121fa98b142b85fe9c0b644090915"
   },
   "tiab-neoforge-6.5.4.jar": {
     "jarName": "tiab-neoforge-6.5.4.jar",

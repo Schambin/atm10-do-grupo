@@ -42,8 +42,10 @@ O `pack.toml` (nome e versão) também, mas o hash do `[index]` é sempre o scri
 4. **Jar dentro do repositório**: só os nossos mods, sem fonte externa (`tidystructures`, `threadwatch`, `consertos`,
    `tfseguro`, `jeileve`, `semanuncio`, `semtravachunk`, `smartepic`; fonte em `extras/<id>/` na pasta do projeto).
 
-As shaderpacks ficam de fora. O `options.txt` leva `preserve = true` no index: ele só é instalado
-se o jogador ainda não tiver um.
+As shaderpacks ficam de fora. O `options.txt`, o `config/iris.properties` (shader ligado) e as opções de
+vídeo do Sodium levam `preserve = true` no index (`PRESERVAR` no `montar_packwiz.py`): só são instalados
+se o jogador ainda não tiver. Arquivos que o jogo gera em cada PC (`sodium-fingerprint.json`, índice de
+busca do Ars Nouveau) ficam fora (`IGNORAR_CAMINHOS`).
 
 ## Armadilhas já encontradas
 

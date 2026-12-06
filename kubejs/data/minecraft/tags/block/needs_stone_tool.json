@@ -53,7 +53,7 @@
     "modern_industrialization:cupronickel_coil",
     "modern_industrialization:deepslate_antimony_ore",
     "modern_industrialization:deepslate_bauxite_ore",
-    "modern_industrialization:deepslate_iridium_ore",
+    { "id": "modern_industrialization:deepslate_iridium_ore", "required": false },
     "modern_industrialization:deepslate_lead_ore",
     "modern_industrialization:deepslate_lignite_coal_ore",
     "modern_industrialization:deepslate_monazite_ore",

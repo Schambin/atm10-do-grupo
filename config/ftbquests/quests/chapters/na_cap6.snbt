@@ -21,8 +21,8 @@
 			image: "nossa:textures/questpics/painel_na_cap6_faixa.png"
 			order: -2
 			rotation: 0.0d
-			width: 37.65d
-			x: 0.0d
+			width: 39.06d
+			x: 0.6d
 			y: 0.0d
 		}
 		{
@@ -32,7 +32,7 @@
 			order: 1
 			rotation: 0.0d
 			width: 17.47d
-			x: -2.14d
+			x: -0.89d
 			y: -6.99d
 		}
 		{
@@ -50,7 +50,7 @@
 			image: "atm:textures/questpics/wither.png"
 			rotation: 0.0d
 			width: 5d
-			x: 18.8d
+			x: 21.3d
 			y: 0.0d
 		}
 	]
@@ -1798,13 +1798,28 @@
 			]
 			shape: "diamond"
 			size: 0.9d
-			tasks: [{
-				id: "7F4769C6AF5C1B0A"
-				advancement: "nova_structures:nether/find_nether_skeleton"
-				criterion: ""
-				icon: { id: "minecraft:skeleton_skull" }
-				type: "advancement"
-			}]
+			tasks: [
+				{
+					id: "7F4769C6AF5C1B0A"
+					structure: "nova_structures:nether_port"
+					type: "structure"
+				}
+				{
+					id: "495CEE40DFBFE6F2"
+					structure: "nova_structures:nether_keep"
+					type: "structure"
+				}
+				{
+					id: "13817FF734062469"
+					structure: "nova_structures:nether_skeleton_tower_waste"
+					type: "structure"
+				}
+				{
+					id: "4BC38856882D3137"
+					structure: "nova_structures:skeleton_camp_waste"
+					type: "structure"
+				}
+			]
 			x: 3.3d
 			y: -1.75d
 		}

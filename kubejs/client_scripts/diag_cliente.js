@@ -7,8 +7,9 @@
   const TAG = '[diag-cliente]'
   function L(msg) { console.info(`${TAG} ${msg}`) }
 
-  global.diagClienteGen = (global.diagClienteGen || 0) + 1
-  const GEN = Number(global.diagClienteGen)
+  const GERACAO = global.diagGeracao || {}  // criado em startup_scripts/diag_geracao.js
+  GERACAO.cliente = (GERACAO.cliente || 0) + 1
+  const GEN = Number(GERACAO.cliente)
 
   let $MC
   try { $MC = Java.loadClass('net.minecraft.client.Minecraft') } catch (e) { L(`sem acesso ao Minecraft: ${e}`); return }
@@ -50,7 +51,7 @@
   }
 
   ClientEvents.tick(e => {
-    if (Number(global.diagClienteGen) != GEN) return
+    if (Number(GERACAO.cliente) != GEN) return
     try {
       let mc = $MC.getInstance()
       let p = mc.player

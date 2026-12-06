@@ -21,8 +21,8 @@
 			image: "nossa:textures/questpics/painel_na_cap8_faixa.png"
 			order: -2
 			rotation: 0.0d
-			width: 21.62d
-			x: 0.0d
+			width: 23.04d
+			x: 0.6d
 			y: -0.75d
 		}
 		{
@@ -32,7 +32,7 @@
 			order: 1
 			rotation: 0.0d
 			width: 11.62d
-			x: -1.26d
+			x: -0.01d
 			y: -6.24d
 		}
 		{
@@ -50,7 +50,7 @@
 			image: "atm:textures/questpics/enderdragon.png"
 			rotation: 0.0d
 			width: 5d
-			x: 11.99d
+			x: 14.49d
 			y: -0.75d
 		}
 	]
@@ -826,7 +826,7 @@
 			size: 1.25d
 			tasks: [{
 				id: "40E9385AE7BDF28D"
-				structure: "minecraft:stronghold"
+				structure: "betterstrongholds:stronghold"
 				type: "structure"
 			}]
 			x: -3.43d

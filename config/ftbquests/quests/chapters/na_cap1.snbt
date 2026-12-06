@@ -21,8 +21,8 @@
 			image: "nossa:textures/questpics/painel_na_cap1_faixa.png"
 			order: -2
 			rotation: 0.0d
-			width: 41.88d
-			x: 0.0d
+			width: 43.29d
+			x: 0.6d
 			y: -0.75d
 		}
 		{
@@ -32,7 +32,7 @@
 			order: 1
 			rotation: 0.0d
 			width: 10.57d
-			x: -2.78d
+			x: -1.53d
 			y: -6.24d
 		}
 		{
@@ -50,7 +50,7 @@
 			image: "minecraft:textures/item/totem_of_undying.png"
 			rotation: 0.0d
 			width: 2.5d
-			x: 19.35d
+			x: 21.85d
 			y: -0.75d
 		}
 	]

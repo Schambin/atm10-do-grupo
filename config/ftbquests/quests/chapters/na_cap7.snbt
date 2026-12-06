@@ -21,8 +21,8 @@
 			image: "nossa:textures/questpics/painel_na_cap7_faixa.png"
 			order: -2
 			rotation: 0.0d
-			width: 24.54d
-			x: 0.0d
+			width: 25.95d
+			x: 0.6d
 			y: 0.75d
 		}
 		{
@@ -32,7 +32,7 @@
 			order: 1
 			rotation: 0.0d
 			width: 13.28d
-			x: -1.52d
+			x: -0.27d
 			y: -6.24d
 		}
 		{
@@ -50,7 +50,7 @@
 			image: "atm:textures/questpics/aether/aether_cloud1.png"
 			rotation: 0.0d
 			width: 5d
-			x: 13.23d
+			x: 15.73d
 			y: 0.75d
 		}
 		{
@@ -59,7 +59,7 @@
 			image: "atm:textures/questpics/aether/aether_mobs.png"
 			rotation: 0.0d
 			width: 6d
-			x: 19.33d
+			x: 21.83d
 			y: 0.75d
 		}
 	]

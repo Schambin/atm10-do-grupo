@@ -21,8 +21,8 @@
 			image: "nossa:textures/questpics/painel_na_pescaria_faixa.png"
 			order: -2
 			rotation: 0.0d
-			width: 35.04d
-			x: 0.0d
+			width: 36.45d
+			x: 0.6d
 			y: 0.0d
 		}
 		{
@@ -32,7 +32,7 @@
 			order: 1
 			rotation: 0.0d
 			width: 11.47d
-			x: -2.27d
+			x: -1.02d
 			y: -6.83d
 		}
 		{
@@ -50,7 +50,7 @@
 			image: "minecraft:textures/item/nautilus_shell.png"
 			rotation: 0.0d
 			width: 2.5d
-			x: 16.44d
+			x: 18.94d
 			y: 0.0d
 		}
 	]

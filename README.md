@@ -38,7 +38,7 @@ confere este repositório e baixa só o que mudou. Se nada mudou, ela some em 1�
 | Mod removido | Apagado da pasta automaticamente |
 | Versão nova de um mod | A antiga é trocada pela nova |
 | Config, quest ou script alterado | O arquivo é substituído pelo do pack. Se o jogador tinha mexido nesse mesmo arquivo, a mudança dele se perde |
-| `options.txt` | Só vem na primeira instalação e depois nunca é mexido |
+| `options.txt`, shader e vídeo do Sodium (`iris.properties`, `sodium-options.json`, `sodium-extra-options.json`) | Só vêm na primeira instalação e depois nunca são mexidos: o shader e o vídeo que cada um escolheu ficam |
 | Smart Moving Reborn | Exceção: vem dentro do zip do Prism (veja abaixo). Se a versão mudar, mande o zip de novo |
 
 ### Cuidados
@@ -62,6 +62,10 @@ confere este repositório e baixa só o que mudou. Se nada mudou, ela some em 1�
   param de se mexer na tela) ou se quem tentou entrar não conseguiu conectar ou caiu, o relatório
   vai sozinho, com quem entrou, o atraso e o erro de conexão.
 
+- **Lentidão pra abrir ou entrar no mundo:** o ThreadWatch também mede quanto tempo cada mod gastou
+  (abertura, entrada no mundo e a sessão jogando) e grava em `logs/perfil-<data>.txt`. O `enviar-logs.bat`
+  manda os 2 mais recentes. Pra desligar: `perfil=false` em `config/threadwatch.properties`.
+
 Não vai senha, token da conta, ID do Xbox nem o nome de usuário do Windows.
 
 **RAM do jogo:** ao abrir, o jogo avisa (em português) se a memória separada pra ele está muito acima
@@ -72,8 +76,8 @@ deixa o Windows sem memória e o jogo trava ou fecha do nada. O relatório do Di
 
 - **CurseForge**, quando o autor permite download por outros programas (a grande maioria).
 - **Modrinth**, quando o autor bloqueia no CurseForge, mas o mesmo arquivo existe lá.
-- **Dentro deste repositório**, no caso dos nossos mods (Tidy Structures, ThreadWatch, TF Seguro, JEI Leve,
-  Sem Anúncio, Sem Trava de Chunk e Smart Moving + Epic Fight).
+- **Dentro deste repositório**, no caso dos nossos mods (Tidy Structures, ThreadWatch, Consertos, TF Seguro,
+  JEI Leve, Sem Anúncio, Sem Trava de Chunk e Smart Moving + Epic Fight).
 - **Dentro do zip do Prism**: o Smart Moving Reborn, que o autor bloqueou pra download por outros
   programas e não está no Modrinth. Se ficasse no pack online, o instalador cancelaria a instalação inteira.
 - **Shaders** ficam de fora: cada um coloca o seu em `shaderpacks/`.

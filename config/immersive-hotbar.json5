@@ -1,5 +1,5 @@
 {
-	smoothHotbarScrolling: false,
+	smoothHotbarScrolling: true,
 	hotbarScrollSpeed: 1.0,
 	hotbarScrollWraparound: true,
 	hotbarScrollBouncy: false,

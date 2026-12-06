@@ -21,8 +21,8 @@
 			image: "nossa:textures/questpics/painel_na_bestiario_faixa.png"
 			order: -2
 			rotation: 0.0d
-			width: 51.46d
-			x: 0.0d
+			width: 52.87d
+			x: 0.6d
 			y: 0.0d
 		}
 		{
@@ -32,7 +32,7 @@
 			order: 1
 			rotation: 0.0d
 			width: 6.67d
-			x: -1.76d
+			x: -0.51d
 			y: -7.14d
 		}
 		{
@@ -50,7 +50,7 @@
 			image: "atm:textures/questpics/gettingstarted/sniffer3.png"
 			rotation: 0.0d
 			width: 3.5d
-			x: 23.92d
+			x: 26.42d
 			y: 0.0d
 		}
 	]

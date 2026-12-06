@@ -231,6 +231,8 @@ foreach ($nome in 'latest.log', 'debug.log', 'threadwatch.log', 'stderr_stream.l
 Recentes 'logs' '20*.log.gz' 2 | Sort-Object LastWriteTime -Descending | Select-Object -First 3 | ForEach-Object { Copiar $_ 'logs\anteriores' }
 # travamentos (ThreadWatch), crashes do jogo e do Java
 Recentes 'logs' 'travamento-*.txt' 7 | ForEach-Object { Copiar $_ 'travamentos' }
+# perfil por mod (ThreadWatch 0.5): quanto tempo cada mod ocupou na abertura, na entrada e jogando
+Recentes 'logs' 'perfil-*.txt' 2 | ForEach-Object { Copiar $_ 'perfil' }
 Recentes 'crash-reports' '*.txt' 7 | ForEach-Object { Copiar $_ 'crash-reports' }
 Recentes '.' 'hs_err_pid*.log' 7 | ForEach-Object { Copiar $_ 'crash-java' }
 Recentes 'logs\kubejs' '*.log' 2 | ForEach-Object { Copiar $_ 'kubejs' }

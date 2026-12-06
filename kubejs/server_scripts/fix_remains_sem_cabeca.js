@@ -1,55 +1,80 @@
 // sH's Remains: quando a cabeça cai, o mod tenta matar o mob UMA vez com hurt(Float.MAX).
 // Às vezes isso falha e o mob fica imortal sem cabeça.
 // Obs.: no KubeJS, entity.getPersistentData() é a memória do próprio KubeJS. A marca do
-// Remains (shs_remains:lost_limbs, bit 1 = cabeça) fica no NBT em "NeoForgeData".
+// Remains (shs_remains:lost_limbs, bit 1 = cabeça) fica no NBT em "NeoForgeData", e o
+// próprio mod lê com Limbs.lost(entity) — é isso que usamos (bem mais leve que getNbt()).
 // A cada 20 ticks, olha os mobs até 64 blocos de algum jogador:
 //  - sem cabeça e não morrendo  -> morre de verdade (drops normais)
 //  - vida NaN                   -> idem
 //  - preso "morrendo" > 5 s     -> removido
-const RAIO2 = 64 * 64
+// Desempenho (06/12/2026): antes varria TODAS as entidades de TODAS as dimensões e chamava
+// getNbt() (salva o mob inteiro em NBT) em cada mob perto. Agora pega só os mobs em volta
+// de cada jogador (índice de posição do próprio jogo) e lê só o número da marca.
+const RAIO = 64
+const RAIO2 = RAIO * RAIO
+const $LivingEntity = Java.loadClass('net.minecraft.world.entity.LivingEntity')
+const $Util = Java.loadClass('net.minecraft.Util')
+let $Limbs = null
+try { $Limbs = Java.loadClass('com.example.shsremains.Limbs') } catch (x) { console.warn('fix_remains_sem_cabeca: Limbs indisponível, usando getNbt(): ' + x) }
+
+function semCabeca(e) {
+  if ($Limbs != null) return ($Limbs.lost(e) & 1) != 0
+  let nbt = e.getNbt()
+  if (!nbt || !nbt.contains('NeoForgeData')) return false
+  return (nbt.getCompound('NeoForgeData').getInt('shs_remains:lost_limbs') & 1) != 0
+}
+
 let remainsTick = 0
 let remainsLogados = {}
+let remainsCustoNs = 0
+let remainsCustoN = 0
 ServerEvents.tick(event => {
   if (++remainsTick % 20 != 0) return
+  let t0 = $Util.getNanos()
   let jogadores = event.server.getPlayerList().getPlayers()
   if (jogadores.isEmpty()) return
-  event.server.getAllLevels().forEach(level => {
-    let perto = []
-    // comparar mundos no Rhino dá erro; checa distância de todos os jogadores (só performance)
-    jogadores.forEach(p => perto.push(p))
-    let it = level.getAllEntities().iterator()
-    let matar = []
-    let remover = []
-    while (it.hasNext()) {
-      let e = it.next()
-      if (!e.isLiving() || e.isPlayer() || e.isRemoved()) continue
-      let proximo = false
-      for (let p of perto) { if (e.distanceToSqr(p) < RAIO2) { proximo = true; break } }
-      if (!proximo) continue
+  let vistos = {}
+  let matar = []
+  let remover = []
+  for (let i = 0; i < jogadores.size(); i++) {
+    let p = jogadores.get(i)
+    let lista = p.level().getEntitiesOfClass($LivingEntity, p.getBoundingBox().inflate(RAIO))
+    for (let j = 0; j < lista.size(); j++) {
+      let e = lista.get(j)
+      if (e.isPlayer() || e.isRemoved()) continue
+      let id = e.getId()
+      if (vistos[id]) continue
+      if (e.distanceToSqr(p) >= RAIO2) continue
+      vistos[id] = true
       let vida = e.getHealth()
       if (vida != vida) { matar.push([e, 'vida NaN']); continue }
       if (vida <= 0) { if (e.deathTime > 100) remover.push(e); continue }
-      let nbt = e.getNbt()
-      if (!nbt || !nbt.contains('NeoForgeData')) continue
-      let nf = nbt.getCompound('NeoForgeData')
-      if ((nf.getInt('shs_remains:lost_limbs') & 1) == 0) continue
+      if (!semCabeca(e)) continue
       matar.push([e, 'sem cabeça, vida ' + vida + '/' + e.getMaxHealth()])
     }
-    matar.forEach(par => {
-      let e = par[0]
-      let id = '' + e
-      let passo = ''
-      try {
-        passo = 'setHealth'; e.setHealth(0)
-        passo = 'die'; try { e.die(e.damageSources().generic()) } catch (x) { console.info('fix_remains_sem_cabeca: die falhou: ' + x) }
-        passo = 'getHealth'; let v = e.getHealth()
-        if (!remainsLogados[id]) { remainsLogados[id] = true; console.info('fix_remains_sem_cabeca: matando ' + id + ' (' + par[1] + '), vida agora ' + v) }
-        if (v != v || v > 0) { passo = 'discard'; e.discard() }
-      } catch (err) {
-        console.error('fix_remains_sem_cabeca: erro em ' + passo + ': ' + err)
-        try { e.discard() } catch (x2) { console.error('fix_remains_sem_cabeca: discard falhou: ' + x2) }
-      }
-    })
-    remover.forEach(e => { console.info('fix_remains_sem_cabeca: removendo ' + e + ' preso morrendo'); try { e.discard() } catch (x) { console.error('fix_remains_sem_cabeca: ' + x) } })
+  }
+  matar.forEach(par => {
+    let e = par[0]
+    let id = '' + e
+    let passo = ''
+    try {
+      passo = 'setHealth'; e.setHealth(0)
+      passo = 'die'; try { e.die(e.damageSources().generic()) } catch (x) { console.info('fix_remains_sem_cabeca: die falhou: ' + x) }
+      passo = 'getHealth'; let v = e.getHealth()
+      if (!remainsLogados[id]) { remainsLogados[id] = true; console.info('fix_remains_sem_cabeca: matando ' + id + ' (' + par[1] + '), vida agora ' + v) }
+      if (v != v || v > 0) { passo = 'discard'; e.discard() }
+    } catch (err) {
+      console.error('fix_remains_sem_cabeca: erro em ' + passo + ': ' + err)
+      try { e.discard() } catch (x2) { console.error('fix_remains_sem_cabeca: discard falhou: ' + x2) }
+    }
   })
+  remover.forEach(e => { console.info('fix_remains_sem_cabeca: removendo ' + e + ' preso morrendo'); try { e.discard() } catch (x) { console.error('fix_remains_sem_cabeca: ' + x) } })
+  // custo medido: a cada 5 min escreve no log a média por passada
+  remainsCustoNs += Number($Util.getNanos() - t0)
+  remainsCustoN++
+  if (remainsCustoN >= 300) {
+    console.info('fix_remains_sem_cabeca: custo médio ' + (remainsCustoNs / remainsCustoN / 1e6).toFixed(3) + ' ms por passada (' + remainsCustoN + ' passadas)')
+    remainsCustoNs = 0
+    remainsCustoN = 0
+  }
 })
