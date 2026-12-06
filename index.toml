@@ -19969,6 +19969,10 @@ file = "kubejs/client_scripts/crashing_items.js"
 hash = "cbd351f5323b79d8cf3eb1e511cf475ecbf1adde8ebb148ec4f6b4ebed49d4ed"
 
 [[files]]
+file = "kubejs/client_scripts/diag_cliente.js"
+hash = "ff216bc9293874a6aec2d4d6ac7015a7f70243836696d758e6b9fea19eb49c4c"
+
+[[files]]
 file = "kubejs/client_scripts/ponder/fission_mek.js"
 hash = "a9b563726261630a1e5697cd159d43a191b6db4d92950441a0bc597daadfbbe4"
 
@@ -21527,6 +21531,10 @@ hash = "61fa75750035b021a2f1397aae541238c8c1c83c33d5a6750c1c2a877c20f159"
 [[files]]
 file = "kubejs/server_scripts/debug/freeze_server.js"
 hash = "f9584b9a7ecdc9c084c100cfafbf582f084a1947be4d2b97e9f1bb01074584ad"
+
+[[files]]
+file = "kubejs/server_scripts/diag_dano.js"
+hash = "18b25c7818b751263c561cdb4021d1448a41149cc3ad41d9337fd7d1e968206c"
 
 [[files]]
 file = "kubejs/server_scripts/epicfight_ajustes.js"
