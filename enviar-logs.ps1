@@ -8,6 +8,8 @@
 #        fechou do nada (-Morreu); se fechou normal, não faz nada. Ao fechar, manda também se
 #        o multiplayer deu problema: o servidor de quem hospedou atrasou muito, ou quem tentou
 #        entrar não conseguiu conectar / caiu.
+# -Diag: o ThreadWatch chama com o jogo aberto quando os scripts de diagnóstico ([diag]) acusam
+#        o jogador "morto-vivo" (vida 0 sem morrer), e de novo ao fechar se isso aconteceu.
 #
 # Todo relatório traz um resumo de multiplayer (se teve): quem hospedou, quem entrou e por qual
 # IP (Radmin e rede local aparecem, IP público fica escondido), atraso do servidor, quedas.
@@ -23,7 +25,8 @@ param(
     [switch]$Inicio,         # chamado ao abrir o jogo: o log da sessão anterior já virou .log.gz
     [switch]$Morreu,         # a sessão anterior não fechou direito (sem crash-report nenhum)
     [int]$EsperarPid = 0,    # chamado ao fechar: espera o jogo terminar de fechar
-    [string]$Java = ''
+    [string]$Java = '',
+    [switch]$Diag            # bug de morte detectado pelo diagnóstico do KubeJS
 )
 $ErrorActionPreference = 'Continue'
 [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
@@ -210,7 +213,7 @@ if ($Auto) {
     Set-Content $marca $agora.ToString('o')
     # problema de multiplayer só conta ao fechar o jogo (ao abrir seria o mesmo log de novo)
     $mpGrave = $mp.grave -and -not $Inicio
-    if (-not ($crashes.Count -or $javaCrash.Count -or $travas.Count -or $fechouDoNada -or $mpGrave)) { exit 0 }
+    if (-not ($crashes.Count -or $javaCrash.Count -or $travas.Count -or $fechouDoNada -or $mpGrave -or $Diag)) { exit 0 }
 }
 
 $tmp = Join-Path $env:TEMP "logs-modpack-$stamp"
@@ -305,6 +308,27 @@ if (-not $Auto) {
     Write-Host "  $zip  ($([math]::Round($mb, 1)) MB)"
 }
 
+# ---- linhas do diagnóstico de morte (scripts [diag] do KubeJS) ----
+$script:diagAnom = @(); $script:diagArq = $null
+if ($Diag -and (Test-Path $latest)) {
+    try {
+        # linhas [diag] e o que vem logo abaixo delas sem cabeçalho de log (pilhas do console.trace)
+        $dl = New-Object Collections.Generic.List[string]; $dentro = $false
+        foreach ($l in ((Ler $latest) -split "`r?`n")) {
+            if ($l.Contains('[diag')) { $dl.Add($l); $dentro = $true }
+            elseif ($dentro -and $l -and $l -notmatch '^\[\d') { $dl.Add($l) }
+            else { $dentro = $false }
+        }
+        $dl = @($dl | Select-Object -Last 20000)
+        $script:diagAnom = @($dl | Where-Object { $_.Contains('[diag') -and $_.Contains('ANOMALIA') } | ForEach-Object {
+            $x = Limpar ($_ -replace '^.*?\[diag', '[diag'); if ($x.Length -gt 700) { $x.Substring(0, 700) + '...' } else { $x } })
+        if ($dl.Count) {
+            $script:diagArq = Join-Path $env:TEMP "diag-$stamp.log"
+            [IO.File]::WriteAllText($script:diagArq, ($dl -join "`n"), (New-Object Text.UTF8Encoding($false)))
+        }
+    } catch {}
+}
+
 # ---- Discord ----
 function Subir-Mclogs([string]$arq, [int]$ultimas = 20000) {
     # mclo.gs aceita até 25 mil linhas: manda o fim do log, que é onde está o problema
@@ -350,6 +374,11 @@ function Enviar-Discord {
         $titulo = "Travamento: $nick ($($travas.Count)x)"; $cor = 15844367
         $principal = $travas[-1].FullName
         $resumo = ((Ler $principal) -split "`r?`n" | Select-Object -First 2) -join "`n"
+    } elseif ($Diag) {
+        $titulo = "Bug de morte (vida 0 sem morrer), no jogo de $nick"; $cor = 10038562
+        $resumo = 'O diagnóstico pegou alguém com vida 0 sem morrer.'
+        if ($EsperarPid) { $resumo += ' (relatório de quando o jogo fechou, com a sessão inteira)' }
+        if ($script:diagAnom) { $resumo += "`n`n" + (($script:diagAnom | Select-Object -Last 4) -join "`n`n") }
     } elseif ($Auto -and $mp.grave) {
         $titulo = "Multiplayer: $nick ($($mp.papel))"; $cor = 10181046
         $resumo = if ($mp.papel -eq 'hospedando') { 'O servidor (o PC de quem hospedou) ficou atrasado: os outros param de se ver mexendo, mas o FPS fica normal.' } else { 'Problema pra entrar ou ficar no mundo de outra pessoa.' }
@@ -359,6 +388,10 @@ function Enviar-Discord {
     }
 
     $links = @()
+    if ($script:diagArq) {
+        $u = Subir-Mclogs $script:diagArq
+        if ($u) { $links += "[só as linhas do diagnóstico]($u)" }
+    }
     if ($principal) {
         $u = Subir-Mclogs $principal
         if ($u) { $links += "[$(Split-Path $principal -Leaf)]($u)" }
@@ -427,6 +460,7 @@ if ($Webhook) {
     Write-Host 'Manda esse arquivo no grupo. (Não vai senha nem token da conta nele.)'
 }
 
+if ($script:diagArq) { Remove-Item $script:diagArq -Force -ErrorAction SilentlyContinue }
 if ($Auto) {
     Remove-Item $zip -Force -ErrorAction SilentlyContinue
     exit 0

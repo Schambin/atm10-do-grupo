@@ -11242,7 +11242,7 @@ hash = "b7af3dcd21b25a166fa429e6fdff9a2c37e7dbff36af9e4cf3086be6c9221735"
 
 [[files]]
 file = "enviar-logs.ps1"
-hash = "b52a418a1031b0696cfc32e3baf852e957c6adfbff9aeea44543ec547cd27d74"
+hash = "36a30532a3fa34ff7139b1e0d0f55d37b3988a2a840eb300caf8d34be26ec104"
 
 [[files]]
 file = "kubejs/README.txt"
@@ -25231,8 +25231,8 @@ hash = "f909ef0be750564936dc5e9f5990db8c69daee0f7b220c869592531ccdad8e44"
 metafile = true
 
 [[files]]
-file = "mods/threadwatch-0.3.0.jar"
-hash = "34870663d2671d4f9ed5607c95ce295b0dc0314e76e237f3d699968d68f8bec2"
+file = "mods/threadwatch-0.4.0.jar"
+hash = "8f6cdaa6cab9b557285508fc5982d0c5ffd496f964d3ed224fd2a15b4974855f"
 
 [[files]]
 file = "mods/tiab-neoforge-6.5.4.pw.toml"
