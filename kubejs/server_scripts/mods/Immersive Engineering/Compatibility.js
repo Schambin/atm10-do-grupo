@@ -102,7 +102,7 @@ ServerEvents.recipes(allthemods => {
     let crop = {seed: `${seed}_seeds`, render: `${seed}_crop`, result: `fresh_${seed}`}
     hSeeds.push(crop)
   })
-  hSeeds.forEach(crop => {
+  if (Platform.isLoaded('herbsandharvest')) hSeeds.forEach(crop => {
     let mod = 'herbsandharvest:'
     cloche(crop, mod)
   })

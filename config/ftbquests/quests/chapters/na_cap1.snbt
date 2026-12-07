@@ -3,7 +3,9 @@
 	default_quest_shape: ""
 	filename: "na_cap1"
 	group: "6FF33BA7F41B8566"
-	icon: { id: "minecraft:crafting_table" }
+	icon: {
+		id: "minecraft:crafting_table"
+	}
 	id: "2411D91B44E96943"
 	images: [
 		{
@@ -36,11 +38,11 @@
 			y: -5.49d
 		}
 		{
-			height: 2d
+			height: 2.0d
 			id: "5E9CF280E8F1B695"
 			image: "minecraft:textures/item/wooden_pickaxe.png"
 			rotation: 0.0d
-			width: 2d
+			width: 2.0d
 			x: -23.04d
 			y: -1.5d
 		}
@@ -71,8 +73,12 @@
 					type: "random"
 				}
 				{
+					count: 8
 					id: "14CE2C9061C13D53"
-					item: { count: 8, id: "minecraft:bread" }
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
 					type: "item"
 				}
 			]
@@ -88,7 +94,9 @@
 		}
 		{
 			dependencies: ["511942CED822A4D2"]
-			icon: { id: "akashictome:tome" }
+			icon: {
+				id: "akashictome:tome"
+			}
 			id: "3696949E2B974A37"
 			rewards: [
 				{
@@ -103,7 +111,412 @@
 				}
 				{
 					id: "168C209238BD56D7"
-					item: { components: { "akashictome:tool_content": [{ components: { "akashictome:defined_mod": "ad_astra", "patchouli:book": "ad_astra:astrodux" }, count: 1, id: "patchouli:guide_book" }, { components: { "akashictome:defined_mod": "allthemodium", "patchouli:book": "allthemodium:allthemodium_book" }, count: 1, id: "patchouli:guide_book" }, { components: { "akashictome:defined_mod": "apotheosis", "patchouli:book": "apotheosis:apoth_chronicle" }, count: 1, id: "patchouli:guide_book" }, { components: { "akashictome:defined_mod": "buildinggadgets2", "patchouli:book": "buildinggadgets2:buildinggadgets2book" }, count: 1, id: "patchouli:guide_book" }, { components: { "akashictome:defined_mod": "enderio", "patchouli:book": "enderio:guide" }, count: 1, id: "patchouli:guide_book" }, { components: { "akashictome:defined_mod": "bigreactors", "patchouli:book": "bigreactors:erguide" }, count: 1, id: "patchouli:guide_book" }, { components: { "akashictome:defined_mod": "goety", "patchouli:book": "goety:black_book" }, count: 1, id: "patchouli:guide_book" }, { components: { "akashictome:defined_mod": "goety_witches_brew", "patchouli:book": "goety:witches_brew" }, count: 1, id: "patchouli:guide_book" }, { components: { "akashictome:defined_mod": "industrialforegoing", "patchouli:book": "industrialforegoing:industrial_foregoing" }, count: 1, id: "patchouli:guide_book" }, { components: { "akashictome:defined_mod": "irons_spellbooks", "patchouli:book": "irons_spellbooks:iss_guide_book" }, count: 1, id: "patchouli:guide_book" }, { components: { "akashictome:defined_mod": "justdirethings", "patchouli:book": "justdirethings:justdirethingsbook" }, count: 1, id: "patchouli:guide_book" }, { components: { "akashictome:defined_mod": "laserio", "patchouli:book": "laserio:laseriobook" }, count: 1, id: "patchouli:guide_book" }, { components: { "akashictome:defined_mod": "merrymaking", "patchouli:book": "merrymaking:merrymanual" }, count: 1, id: "patchouli:guide_book" }, { components: { "akashictome:defined_mod": "modularrouters", "patchouli:book": "modularrouters:book" }, count: 1, id: "patchouli:guide_book" }, { components: { "akashictome:defined_mod": "modularbees", "patchouli:book": "modularbees:modular_guide" }, count: 1, id: "patchouli:guide_book" }, { components: { "akashictome:defined_mod": "mysticalagriculture", "patchouli:book": "mysticalagriculture:guide" }, count: 1, id: "patchouli:guide_book" }, { components: { "akashictome:defined_mod": "naturesaura", "patchouli:book": "naturesaura:book" }, count: 1, id: "patchouli:guide_book" }, { components: { "akashictome:defined_mod": "pneumaticcraft", "patchouli:book": "pneumaticcraft:book" }, count: 1, id: "patchouli:guide_book" }, { components: { "akashictome:defined_mod": "productivebees", "patchouli:book": "productivebees:guide" }, count: 1, id: "patchouli:guide_book" }, { components: { "akashictome:defined_mod": "productivemetalworks", "patchouli:book": "productivemetalworks:guide" }, count: 1, id: "patchouli:guide_book" }, { components: { "akashictome:defined_mod": "productivetrees", "patchouli:book": "productivetrees:guide" }, count: 1, id: "patchouli:guide_book" }, { components: { "akashictome:defined_mod": "sushigocrafting", "patchouli:book": "sushigocrafting:sushigocrafting" }, count: 1, id: "patchouli:guide_book" }, { components: { "akashictome:defined_mod": "actuallyadditions" }, count: 1, id: "actuallyadditions:booklet" }, { components: { "akashictome:defined_mod": "livingthings" }, count: 1, id: "livingthings:lexicon" }, { components: { "akashictome:defined_mod": "rftoolsbase" }, count: 1, id: "rftoolsbase:manual" }, { components: { "akashictome:defined_mod": "neovitae", "modonomicon:book_id": "neovitae:guide" }, count: 1, id: "neovitae:guide_book" }, { components: { "akashictome:defined_mod": "occultism", "modonomicon:book_id": "occultism:dictionary_of_spirits" }, count: 1, id: "occultism:dictionary_of_spirits" }, { components: { "akashictome:defined_mod": "pastel", "modonomicon:book_id": "pastel:guidebook" }, count: 1, id: "pastel:guidebook" }, { components: { "akashictome:defined_mod": "theurgy", "modonomicon:book_id": "theurgy:the_hermetica" }, count: 1, id: "modonomicon:modonomicon" }, { components: { "akashictome:defined_mod": "ae2" }, count: 1, id: "ae2:guide" }, { components: { "akashictome:defined_mod": "modern_industrialization" }, count: 1, id: "modern_industrialization:guidebook" }, { components: { "akashictome:defined_mod": "energymeter", "guideme:guide_id": "energymeter:guide" }, count: 1, id: "guideme:guide" }, { components: { "akashictome:defined_mod": "extended_industrialization", "guideme:guide_id": "extended_industrialization:guide" }, count: 1, id: "guideme:guide" }, { components: { "akashictome:defined_mod": "powah" }, count: 1, id: "powah:book" }, { components: { "akashictome:defined_mod": "aether" }, count: 1, id: "aether:book_of_lore" }, { components: { "akashictome:defined_mod": "alexscaves" }, count: 1, id: "alexscaves:cave_book" }, { components: { "akashictome:defined_mod": "alexsmobs" }, count: 1, id: "alexsmobs:animal_dictionary" }, { components: { "akashictome:defined_mod": "ars_nouveau" }, count: 1, id: "ars_nouveau:worn_notebook" }, { components: { "akashictome:defined_mod": "astralsorcery" }, count: 1, id: "astralsorcery:tome" }, { components: { "akashictome:defined_mod": "auroral" }, count: 1, id: "auroral:guide" }, { components: { "akashictome:defined_mod": "draconicevolution" }, count: 1, id: "draconicevolution:info_tablet" }, { components: { "akashictome:defined_mod": "eternal_starlight" }, count: 1, id: "eternal_starlight:book" }, { components: { "akashictome:defined_mod": "evilcraft" }, count: 1, id: "evilcraft:origins_of_darkness" }, { components: { "akashictome:defined_mod": "herbsandharvest" }, count: 1, id: "herbsandharvest:guide_book" }, { components: { "akashictome:defined_mod": "hexerei" }, count: 1, id: "hexerei:book_of_shadows" }, { components: { "akashictome:defined_mod": "iceandfire" }, count: 1, id: "iceandfire:bestiary" }, { components: { "akashictome:defined_mod": "immersiveengineering" }, count: 1, id: "immersiveengineering:manual" }, { components: { "akashictome:defined_mod": "integrateddynamics" }, count: 1, id: "integrateddynamics:on_the_dynamics_of_integration" }, { components: { "akashictome:defined_mod": "irons_jewelry" }, count: 1, id: "irons_jewelry:jewelcrafting_guide" }, { components: { "akashictome:defined_mod": "mahoutsukai" }, count: 1, id: "mahoutsukai:guidebook" }, { components: { "akashictome:defined_mod": "malum" }, count: 1, id: "malum:encyclopedia_arcana" }, { components: { "akashictome:defined_mod": "silentgear" }, count: 1, id: "silentgear:guide_book" }, { components: { "akashictome:defined_mod": "solcarrot" }, count: 1, id: "solcarrot:food_book" }, { components: { "akashictome:defined_mod": "tide" }, count: 1, id: "tide:fishing_journal" }, { components: { "akashictome:defined_mod": "vampirism" }, count: 1, id: "vampirism:guidebook" }, { components: { "akashictome:defined_mod": "wildernature" }, count: 1, id: "wildernature:field_guide" }] }, count: 1, id: "akashictome:tome" }
+					item: {
+						components: {
+							"akashictome:tool_content": [
+								{
+									components: {
+										"akashictome:defined_mod": "ad_astra"
+										"patchouli:book": "ad_astra:astrodux"
+									}
+									count: 1
+									id: "patchouli:guide_book"
+								}
+								{
+									components: {
+										"akashictome:defined_mod": "allthemodium"
+										"patchouli:book": "allthemodium:allthemodium_book"
+									}
+									count: 1
+									id: "patchouli:guide_book"
+								}
+								{
+									components: {
+										"akashictome:defined_mod": "apotheosis"
+										"patchouli:book": "apotheosis:apoth_chronicle"
+									}
+									count: 1
+									id: "patchouli:guide_book"
+								}
+								{
+									components: {
+										"akashictome:defined_mod": "buildinggadgets2"
+										"patchouli:book": "buildinggadgets2:buildinggadgets2book"
+									}
+									count: 1
+									id: "patchouli:guide_book"
+								}
+								{
+									components: {
+										"akashictome:defined_mod": "enderio"
+										"patchouli:book": "enderio:guide"
+									}
+									count: 1
+									id: "patchouli:guide_book"
+								}
+								{
+									components: {
+										"akashictome:defined_mod": "bigreactors"
+										"patchouli:book": "bigreactors:erguide"
+									}
+									count: 1
+									id: "patchouli:guide_book"
+								}
+								{
+									components: {
+										"akashictome:defined_mod": "goety"
+										"patchouli:book": "goety:black_book"
+									}
+									count: 1
+									id: "patchouli:guide_book"
+								}
+								{
+									components: {
+										"akashictome:defined_mod": "goety_witches_brew"
+										"patchouli:book": "goety:witches_brew"
+									}
+									count: 1
+									id: "patchouli:guide_book"
+								}
+								{
+									components: {
+										"akashictome:defined_mod": "industrialforegoing"
+										"patchouli:book": "industrialforegoing:industrial_foregoing"
+									}
+									count: 1
+									id: "patchouli:guide_book"
+								}
+								{
+									components: {
+										"akashictome:defined_mod": "irons_spellbooks"
+										"patchouli:book": "irons_spellbooks:iss_guide_book"
+									}
+									count: 1
+									id: "patchouli:guide_book"
+								}
+								{
+									components: {
+										"akashictome:defined_mod": "justdirethings"
+										"patchouli:book": "justdirethings:justdirethingsbook"
+									}
+									count: 1
+									id: "patchouli:guide_book"
+								}
+								{
+									components: {
+										"akashictome:defined_mod": "laserio"
+										"patchouli:book": "laserio:laseriobook"
+									}
+									count: 1
+									id: "patchouli:guide_book"
+								}
+								{
+									components: {
+										"akashictome:defined_mod": "modularrouters"
+										"patchouli:book": "modularrouters:book"
+									}
+									count: 1
+									id: "patchouli:guide_book"
+								}
+								{
+									components: {
+										"akashictome:defined_mod": "modularbees"
+										"patchouli:book": "modularbees:modular_guide"
+									}
+									count: 1
+									id: "patchouli:guide_book"
+								}
+								{
+									components: {
+										"akashictome:defined_mod": "mysticalagriculture"
+										"patchouli:book": "mysticalagriculture:guide"
+									}
+									count: 1
+									id: "patchouli:guide_book"
+								}
+								{
+									components: {
+										"akashictome:defined_mod": "naturesaura"
+										"patchouli:book": "naturesaura:book"
+									}
+									count: 1
+									id: "patchouli:guide_book"
+								}
+								{
+									components: {
+										"akashictome:defined_mod": "pneumaticcraft"
+										"patchouli:book": "pneumaticcraft:book"
+									}
+									count: 1
+									id: "patchouli:guide_book"
+								}
+								{
+									components: {
+										"akashictome:defined_mod": "productivebees"
+										"patchouli:book": "productivebees:guide"
+									}
+									count: 1
+									id: "patchouli:guide_book"
+								}
+								{
+									components: {
+										"akashictome:defined_mod": "productivemetalworks"
+										"patchouli:book": "productivemetalworks:guide"
+									}
+									count: 1
+									id: "patchouli:guide_book"
+								}
+								{
+									components: {
+										"akashictome:defined_mod": "productivetrees"
+										"patchouli:book": "productivetrees:guide"
+									}
+									count: 1
+									id: "patchouli:guide_book"
+								}
+								{
+									components: {
+										"akashictome:defined_mod": "sushigocrafting"
+										"patchouli:book": "sushigocrafting:sushigocrafting"
+									}
+									count: 1
+									id: "patchouli:guide_book"
+								}
+								{
+									components: {
+										"akashictome:defined_mod": "actuallyadditions"
+									}
+									count: 1
+									id: "actuallyadditions:booklet"
+								}
+								{
+									components: {
+										"akashictome:defined_mod": "livingthings"
+									}
+									count: 1
+									id: "livingthings:lexicon"
+								}
+								{
+									components: {
+										"akashictome:defined_mod": "rftoolsbase"
+									}
+									count: 1
+									id: "rftoolsbase:manual"
+								}
+								{
+									components: {
+										"akashictome:defined_mod": "neovitae"
+										"modonomicon:book_id": "neovitae:guide"
+									}
+									count: 1
+									id: "neovitae:guide_book"
+								}
+								{
+									components: {
+										"akashictome:defined_mod": "occultism"
+										"modonomicon:book_id": "occultism:dictionary_of_spirits"
+									}
+									count: 1
+									id: "occultism:dictionary_of_spirits"
+								}
+								{
+									components: {
+										"akashictome:defined_mod": "pastel"
+										"modonomicon:book_id": "pastel:guidebook"
+									}
+									count: 1
+									id: "pastel:guidebook"
+								}
+								{
+									components: {
+										"akashictome:defined_mod": "theurgy"
+										"modonomicon:book_id": "theurgy:the_hermetica"
+									}
+									count: 1
+									id: "modonomicon:modonomicon"
+								}
+								{
+									components: {
+										"akashictome:defined_mod": "ae2"
+									}
+									count: 1
+									id: "ae2:guide"
+								}
+								{
+									components: {
+										"akashictome:defined_mod": "modern_industrialization"
+									}
+									count: 1
+									id: "modern_industrialization:guidebook"
+								}
+								{
+									components: {
+										"akashictome:defined_mod": "energymeter"
+										"guideme:guide_id": "energymeter:guide"
+									}
+									count: 1
+									id: "guideme:guide"
+								}
+								{
+									components: {
+										"akashictome:defined_mod": "extended_industrialization"
+										"guideme:guide_id": "extended_industrialization:guide"
+									}
+									count: 1
+									id: "guideme:guide"
+								}
+								{
+									components: {
+										"akashictome:defined_mod": "powah"
+									}
+									count: 1
+									id: "powah:book"
+								}
+								{
+									components: {
+										"akashictome:defined_mod": "aether"
+									}
+									count: 1
+									id: "aether:book_of_lore"
+								}
+								{
+									components: {
+										"akashictome:defined_mod": "alexscaves"
+									}
+									count: 1
+									id: "alexscaves:cave_book"
+								}
+								{
+									components: {
+										"akashictome:defined_mod": "alexsmobs"
+									}
+									count: 1
+									id: "alexsmobs:animal_dictionary"
+								}
+								{
+									components: {
+										"akashictome:defined_mod": "ars_nouveau"
+									}
+									count: 1
+									id: "ars_nouveau:worn_notebook"
+								}
+								{
+									components: {
+										"akashictome:defined_mod": "astralsorcery"
+									}
+									count: 1
+									id: "astralsorcery:tome"
+								}
+								{
+									components: {
+										"akashictome:defined_mod": "auroral"
+									}
+									count: 1
+									id: "auroral:guide"
+								}
+								{
+									components: {
+										"akashictome:defined_mod": "draconicevolution"
+									}
+									count: 1
+									id: "draconicevolution:info_tablet"
+								}
+								{
+									components: {
+										"akashictome:defined_mod": "eternal_starlight"
+									}
+									count: 1
+									id: "eternal_starlight:book"
+								}
+								{
+									components: {
+										"akashictome:defined_mod": "evilcraft"
+									}
+									count: 1
+									id: "evilcraft:origins_of_darkness"
+								}
+								{
+									components: {
+										"akashictome:defined_mod": "hexerei"
+									}
+									count: 1
+									id: "hexerei:book_of_shadows"
+								}
+								{
+									components: {
+										"akashictome:defined_mod": "iceandfire"
+									}
+									count: 1
+									id: "iceandfire:bestiary"
+								}
+								{
+									components: {
+										"akashictome:defined_mod": "immersiveengineering"
+									}
+									count: 1
+									id: "immersiveengineering:manual"
+								}
+								{
+									components: {
+										"akashictome:defined_mod": "integrateddynamics"
+									}
+									count: 1
+									id: "integrateddynamics:on_the_dynamics_of_integration"
+								}
+								{
+									components: {
+										"akashictome:defined_mod": "irons_jewelry"
+									}
+									count: 1
+									id: "irons_jewelry:jewelcrafting_guide"
+								}
+								{
+									components: {
+										"akashictome:defined_mod": "mahoutsukai"
+									}
+									count: 1
+									id: "mahoutsukai:guidebook"
+								}
+								{
+									components: {
+										"akashictome:defined_mod": "malum"
+									}
+									count: 1
+									id: "malum:encyclopedia_arcana"
+								}
+								{
+									components: {
+										"akashictome:defined_mod": "silentgear"
+									}
+									count: 1
+									id: "silentgear:guide_book"
+								}
+								{
+									components: {
+										"akashictome:defined_mod": "solcarrot"
+									}
+									count: 1
+									id: "solcarrot:food_book"
+								}
+								{
+									components: {
+										"akashictome:defined_mod": "tide"
+									}
+									count: 1
+									id: "tide:fishing_journal"
+								}
+								{
+									components: {
+										"akashictome:defined_mod": "wildernature"
+									}
+									count: 1
+									id: "wildernature:field_guide"
+								}
+							]
+						}
+						count: 1
+						id: "akashictome:tome"
+					}
 					type: "item"
 				}
 			]
@@ -132,10 +545,12 @@
 			shape: "rsquare"
 			size: 1.25d
 			tasks: [{
-				id: "43177670F8D487AA"
 				advancement: "minecraft:adventure/sleep_in_bed"
 				criterion: ""
-				icon: { id: "minecraft:red_bed" }
+				icon: {
+					id: "minecraft:red_bed"
+				}
+				id: "43177670F8D487AA"
 				type: "advancement"
 			}]
 			x: -2.7d
@@ -187,7 +602,10 @@
 				}
 				{
 					id: "1A0853AC4ACEA370"
-					item: { count: 1, id: "waystones:warp_stone" }
+					item: {
+						count: 1
+						id: "waystones:warp_stone"
+					}
 					type: "item"
 				}
 			]
@@ -238,10 +656,12 @@
 				}
 			]
 			tasks: [{
-				id: "3AE7AD6A80D8E4EB"
 				advancement: "minecraft:husbandry/tame_an_animal"
 				criterion: ""
-				icon: { id: "minecraft:lead" }
+				icon: {
+					id: "minecraft:lead"
+				}
+				id: "3AE7AD6A80D8E4EB"
 				type: "advancement"
 			}]
 			x: -2.7d
@@ -265,10 +685,12 @@
 			shape: "rsquare"
 			size: 1.25d
 			tasks: [{
-				id: "5732F6B6E50B9796"
 				advancement: "minecraft:story/obtain_armor"
 				criterion: ""
-				icon: { id: "minecraft:iron_chestplate" }
+				icon: {
+					id: "minecraft:iron_chestplate"
+				}
+				id: "5732F6B6E50B9796"
 				type: "advancement"
 			}]
 			x: 7.24d
@@ -327,10 +749,12 @@
 			shape: "rsquare"
 			size: 1.25d
 			tasks: [{
-				id: "3C39138427666182"
 				advancement: "minecraft:story/enchant_item"
 				criterion: ""
-				icon: { id: "minecraft:enchanted_book" }
+				icon: {
+					id: "minecraft:enchanted_book"
+				}
+				id: "3C39138427666182"
 				type: "advancement"
 			}]
 			x: 12.34d
@@ -338,7 +762,9 @@
 		}
 		{
 			dependencies: ["2255C16E2E8A65AA"]
-			icon: { id: "minecraft:white_banner" }
+			icon: {
+				id: "minecraft:white_banner"
+			}
 			id: "16CF3D90E2AC26AE"
 			rewards: [
 				{
@@ -363,17 +789,22 @@
 				}
 				{
 					id: "23FB685C8F9FA5DF"
-					item: { count: 1, id: "minecraft:totem_of_undying" }
+					item: {
+						count: 1
+						id: "minecraft:totem_of_undying"
+					}
 					type: "item"
 				}
 			]
 			shape: "gear"
 			size: 2.0d
 			tasks: [{
-				id: "7911801A8E352E8A"
 				advancement: "minecraft:adventure/hero_of_the_village"
 				criterion: ""
-				icon: { id: "minecraft:white_banner" }
+				icon: {
+					id: "minecraft:white_banner"
+				}
+				id: "7911801A8E352E8A"
 				type: "advancement"
 			}]
 			x: 15.49d
@@ -395,10 +826,12 @@
 				}
 			]
 			tasks: [{
-				id: "30FAFFF225D02478"
 				advancement: "tombstone:adventure/first_grave"
 				criterion: ""
-				icon: { id: "tombstone:decorative_grave_normal" }
+				icon: {
+					id: "tombstone:decorative_grave_normal"
+				}
+				id: "30FAFFF225D02478"
 				type: "advancement"
 			}]
 			x: -0.68d
@@ -488,10 +921,12 @@
 				}
 			]
 			tasks: [{
-				id: "67ACE3D16BB705A5"
 				advancement: "apotheosis:progression/haven"
 				criterion: ""
-				icon: { id: "minecraft:oak_sapling" }
+				icon: {
+					id: "minecraft:oak_sapling"
+				}
+				id: "67ACE3D16BB705A5"
 				type: "advancement"
 			}]
 			x: 7.24d
@@ -514,10 +949,12 @@
 			]
 			shape: "pentagon"
 			tasks: [{
-				id: "62F94239A9AECB08"
 				advancement: "tide:root"
 				criterion: ""
-				icon: { id: "tide:angelfish" }
+				icon: {
+					id: "tide:angelfish"
+				}
+				id: "62F94239A9AECB08"
 				type: "advancement"
 			}]
 			x: -15.49d
@@ -539,10 +976,12 @@
 				}
 			]
 			tasks: [{
-				id: "2CAC2D851363BEE2"
 				advancement: "tide:get_bait"
 				criterion: ""
-				icon: { id: "tide:bait" }
+				icon: {
+					id: "tide:bait"
+				}
+				id: "2CAC2D851363BEE2"
 				type: "advancement"
 			}]
 			x: -21.04d
@@ -564,10 +1003,12 @@
 				}
 			]
 			tasks: [{
-				id: "128CD00D7ACADB55"
 				advancement: "tide:pull_crate"
 				criterion: ""
-				icon: { id: "tide:wooden_crate" }
+				icon: {
+					id: "tide:wooden_crate"
+				}
+				id: "128CD00D7ACADB55"
 				type: "advancement"
 			}]
 			x: -19.54d
@@ -589,10 +1030,12 @@
 				}
 			]
 			tasks: [{
-				id: "48A596B854BD24E0"
 				advancement: "spawn:husbandry/catch_with_net"
 				criterion: ""
-				icon: { id: "spawn:casting_net" }
+				icon: {
+					id: "spawn:casting_net"
+				}
+				id: "48A596B854BD24E0"
 				type: "advancement"
 			}]
 			x: -16.01d
@@ -614,10 +1057,12 @@
 				}
 			]
 			tasks: [{
-				id: "1E996B4547114E7D"
 				advancement: "tide:release_pupfish"
 				criterion: ""
-				icon: { id: "tide:devils_hole_pupfish" }
+				icon: {
+					id: "tide:devils_hole_pupfish"
+				}
+				id: "1E996B4547114E7D"
 				type: "advancement"
 			}]
 			x: -18.04d
@@ -639,10 +1084,12 @@
 				}
 			]
 			tasks: [{
-				id: "70D34EB8CBC43DE8"
 				advancement: "hybrid_aquatic:plant_clam"
 				criterion: ""
-				icon: { id: "hybrid_aquatic:cooked_clam" }
+				icon: {
+					id: "hybrid_aquatic:cooked_clam"
+				}
+				id: "70D34EB8CBC43DE8"
 				type: "advancement"
 			}]
 			x: -13.99d
@@ -925,10 +1372,12 @@
 				}
 			]
 			tasks: [{
-				id: "405296A4080290B5"
 				advancement: "tooltrims:adventure/shiny_tools"
 				criterion: ""
-				icon: { id: "minecraft:netherite_sword" }
+				icon: {
+					id: "minecraft:netherite_sword"
+				}
+				id: "405296A4080290B5"
 				type: "advancement"
 			}]
 			x: -7.24d

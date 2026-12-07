@@ -990,27 +990,6 @@
 		{
 			dependencies: ["3ED8365BAD406CC5"]
 			hide_dependent_lines: true
-			icon: {
-				id: "mcwfurnitures:oak_striped_chair"
-			}
-			id: "55160BAFFD9E2988"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "3A6B1E88C99ABFFD"
-				table_id: 1234064663422651404L
-				type: "choice"
-			}]
-			tasks: [{
-				id: "30933620783092A5"
-				item: { components: { "ftbfiltersystem:filter": "or(mod(mcwfurnitures))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
-			x: 9.5d
-			y: 4.0d
-		}
-		{
-			dependencies: ["3ED8365BAD406CC5"]
-			hide_dependent_lines: true
 			hide_details_until_startable: false
 			icon: {
 				id: "mcwholidays:colorful_decorated_christmas_tree_top"
@@ -1503,40 +1482,6 @@
 			}]
 			x: 0.0d
 			y: -2.0d
-		}
-		{
-			dependencies: ["3ED8365BAD406CC5"]
-			icon: {
-				id: "handcrafted:yellow_crockery_combo"
-			}
-			id: "2B4801CD3E90BD40"
-			rewards: [
-				{
-					count: 16
-					id: "652045C20AD4FE94"
-					item: {
-						count: 1
-						id: "minecraft:terracotta"
-					}
-					type: "item"
-				}
-				{
-					count: 16
-					id: "5E7CF11BAD87BD1C"
-					item: {
-						count: 1
-						id: "minecraft:string"
-					}
-					type: "item"
-				}
-			]
-			tasks: [{
-				id: "3C4997133CCECBE0"
-				item: { components: { "ftbfiltersystem:filter": "and(mod(handcrafted))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
-			x: 11.5d
-			y: 2.0d
 		}
 		{
 			dependencies: ["3ED8365BAD406CC5"]
@@ -2206,9 +2151,6 @@
 		}
 		{
 			dependencies: ["0052E5592A6BBEC1"]
-			icon: {
-				id: "mcwfurnitures:oak_chair"
-			}
 			id: "7C2ED69E07988DF4"
 			rewards: [{
 				count: 3
@@ -2254,7 +2196,6 @@
 				"3D1D5CB45D81A6E4"
 				"027E6E294D9E1375"
 				"3889D0255074CE85"
-				"55160BAFFD9E2988"
 				"156605859D553276"
 			]
 			hide_until_deps_complete: true

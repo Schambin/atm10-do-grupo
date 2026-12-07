@@ -162,7 +162,7 @@ RecipeViewerEvents.removeEntries('item', allthemods => {
 
 })
 
-RecipeViewerEvents.addInformation('item', allthemods => {
+if (false) RecipeViewerEvents.addInformation('item', allthemods => {  // desligado: foi pro tooltip (descricoes_no_tooltip.js)
     allthemods.add('justdirethings:polymorphic_catalyst', [
         '§8Drop a §cPolymorphic Catalyst§8 into §1Water§8 to get Polymorphic Fluid'
     ])
@@ -171,7 +171,7 @@ RecipeViewerEvents.addInformation('item', allthemods => {
     ])
 })
 
-RecipeViewerEvents.addInformation('fluid', allthemods => {
+if (false) RecipeViewerEvents.addInformation('fluid', allthemods => {  // desligado: foi pro tooltip (descricoes_no_tooltip.js)
     allthemods.add("advanced_ae:quantum_infusion_source", [
         '§8In the Reaction Chamber: §e4000mb of Water§8 + §e1x Quantum Infused Dust§8 = §b1000mb of Quantum Infusion'
     ])

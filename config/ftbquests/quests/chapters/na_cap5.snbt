@@ -3,7 +3,9 @@
 	default_quest_shape: ""
 	filename: "na_cap5"
 	group: "6FF33BA7F41B8566"
-	icon: { id: "minecraft:enchanted_book" }
+	icon: {
+		id: "minecraft:enchanted_book"
+	}
 	id: "1EA82CC7BEE47464"
 	images: [
 		{
@@ -259,11 +261,11 @@
 			y: -35.74d
 		}
 		{
-			height: 2d
+			height: 2.0d
 			id: "1AEA3F48CFFD6760"
 			image: "minecraft:textures/item/enchanted_book.png"
 			rotation: 0.0d
-			width: 2d
+			width: 2.0d
 			x: -12.9d
 			y: 0.0d
 		}
@@ -375,10 +377,12 @@
 			shape: "rsquare"
 			size: 1.25d
 			tasks: [{
-				id: "2D23EC0368822BFD"
 				advancement: "goety:goety/servant_kill_mob"
 				criterion: ""
-				icon: { id: "minecraft:stone_sword" }
+				icon: {
+					id: "minecraft:stone_sword"
+				}
+				id: "2D23EC0368822BFD"
 				type: "advancement"
 			}]
 			x: 7.52d
@@ -407,10 +411,12 @@
 			shape: "rsquare"
 			size: 1.25d
 			tasks: [{
-				id: "23BE89A462FFF7A3"
 				advancement: "goety:goety/find_crypt"
 				criterion: ""
-				icon: { id: "goety:crypt_stone_chiseled" }
+				icon: {
+					id: "goety:crypt_stone_chiseled"
+				}
+				id: "23BE89A462FFF7A3"
 				type: "advancement"
 			}]
 			x: 11.5d
@@ -439,10 +445,12 @@
 			shape: "rsquare"
 			size: 1.25d
 			tasks: [{
-				id: "1C268472158530AE"
 				advancement: "goety:goety/kill_a_skull_lord"
 				criterion: ""
-				icon: { id: "minecraft:skeleton_skull" }
+				icon: {
+					id: "minecraft:skeleton_skull"
+				}
+				id: "1C268472158530AE"
 				type: "advancement"
 			}]
 			x: 14.05d
@@ -470,10 +478,12 @@
 			]
 			shape: "pentagon"
 			tasks: [{
-				id: "1ADB68A2D761E331"
 				advancement: "goety:goety/summon_redstone_golem"
 				criterion: ""
-				icon: { id: "minecraft:redstone_block" }
+				icon: {
+					id: "minecraft:redstone_block"
+				}
+				id: "1ADB68A2D761E331"
 				type: "advancement"
 			}]
 			x: 5.5d
@@ -504,18 +514,24 @@
 					type: "random"
 				}
 				{
+					count: 2
 					id: "4ABA958E115E69CE"
-					item: { count: 2, id: "minecraft:totem_of_undying" }
+					item: {
+						count: 1
+						id: "minecraft:totem_of_undying"
+					}
 					type: "item"
 				}
 			]
 			shape: "gear"
 			size: 2.0d
 			tasks: [{
-				id: "3045A367BE4C33F9"
 				advancement: "goety:goety/kill_a_apostle"
 				criterion: ""
-				icon: { id: "goety:unholy_blood" }
+				icon: {
+					id: "goety:unholy_blood"
+				}
+				id: "3045A367BE4C33F9"
 				type: "advancement"
 			}]
 			x: 17.2d
@@ -545,10 +561,12 @@
 			shape: "gear"
 			size: 1.15d
 			tasks: [{
-				id: "35E2B38A900E7B0E"
 				advancement: "goety:goety/become_lich"
 				criterion: ""
-				icon: { id: "goety:undeath_potion" }
+				icon: {
+					id: "goety:undeath_potion"
+				}
+				id: "35E2B38A900E7B0E"
 				type: "advancement"
 			}]
 			x: 17.2d
@@ -573,10 +591,12 @@
 			shape: "diamond"
 			size: 0.9d
 			tasks: [{
-				id: "700F8BE463EF769A"
 				advancement: "vampirism:main/vampire_forest"
 				criterion: ""
-				icon: { id: "minecraft:oak_log" }
+				icon: {
+					id: "minecraft:oak_log"
+				}
+				id: "700F8BE463EF769A"
 				type: "advancement"
 			}]
 			x: 4.3d
@@ -606,10 +626,12 @@
 			shape: "rsquare"
 			size: 1.25d
 			tasks: [{
-				id: "2B5B1EE18B16E170"
 				advancement: "vampirism:vampire/become_vampire"
 				criterion: ""
-				icon: { id: "vampirism:vampire_fang" }
+				icon: {
+					id: "vampirism:vampire_fang"
+				}
+				id: "2B5B1EE18B16E170"
 				type: "advancement"
 			}]
 			x: 9.51d
@@ -636,10 +658,12 @@
 				}
 			]
 			tasks: [{
-				id: "512B02E6C956639F"
 				advancement: "vampirism:vampire/bat"
 				criterion: ""
-				icon: { id: "minecraft:feather" }
+				icon: {
+					id: "minecraft:feather"
+				}
+				id: "512B02E6C956639F"
 				type: "advancement"
 			}]
 			x: 8.5d
@@ -668,10 +692,12 @@
 			]
 			shape: "pentagon"
 			tasks: [{
-				id: "3C819D919909ECA8"
 				advancement: "vampirism:hunter/become_hunter"
 				criterion: ""
-				icon: { id: "vampirism:garlic" }
+				icon: {
+					id: "vampirism:garlic"
+				}
+				id: "3C819D919909ECA8"
 				type: "advancement"
 			}]
 			x: 4.3d
@@ -693,17 +719,22 @@
 				}
 			]
 			tasks: [{
-				id: "1646CA0506FB9ACD"
 				advancement: "vampirism:hunter/stake"
 				criterion: ""
-				icon: { id: "vampirism:stake" }
+				icon: {
+					id: "vampirism:stake"
+				}
+				id: "1646CA0506FB9ACD"
 				type: "advancement"
 			}]
 			x: 2.8d
 			y: -10.51d
 		}
 		{
-			dependencies: ["1077BF9985F835F4", "599731744119FDC7"]
+			dependencies: [
+				"1077BF9985F835F4"
+				"599731744119FDC7"
+			]
 			dependency_requirement: "one_completed"
 			id: "4A883F52C5CA3C13"
 			rewards: [
@@ -726,10 +757,12 @@
 			shape: "hexagon"
 			size: 1.25d
 			tasks: [{
-				id: "7A0E0CA046FAA03C"
 				advancement: "vampirism:main/regicide"
 				criterion: ""
-				icon: { id: "vampirism:pure_blood_0" }
+				icon: {
+					id: "vampirism:pure_blood_0"
+				}
+				id: "7A0E0CA046FAA03C"
 				type: "advancement"
 			}]
 			x: 12.66d
@@ -753,10 +786,12 @@
 			shape: "rsquare"
 			size: 1.25d
 			tasks: [{
-				id: "10118DD6FC95BF1E"
 				advancement: "pastel:collect_pigment"
 				criterion: ""
-				icon: { id: "pastel:orange_pigment" }
+				icon: {
+					id: "pastel:orange_pigment"
+				}
+				id: "10118DD6FC95BF1E"
 				type: "advancement"
 			}]
 			x: 2.8d
@@ -785,10 +820,12 @@
 			shape: "rsquare"
 			size: 1.25d
 			tasks: [{
-				id: "601EFA73C6CCD322"
 				advancement: "pastel:build_basic_pedestal_structure"
 				criterion: ""
-				icon: { id: "pastel:chiseled_polished_basalt" }
+				icon: {
+					id: "pastel:chiseled_polished_basalt"
+				}
+				id: "601EFA73C6CCD322"
 				type: "advancement"
 			}]
 			x: 5.35d
@@ -817,10 +854,12 @@
 			shape: "rsquare"
 			size: 1.25d
 			tasks: [{
-				id: "71DFC83D31C79A74"
 				advancement: "pastel:build_fusion_shrine"
 				criterion: ""
-				icon: { id: "pastel:fusion_shrine_basalt" }
+				icon: {
+					id: "pastel:fusion_shrine_basalt"
+				}
+				id: "71DFC83D31C79A74"
 				type: "advancement"
 			}]
 			x: 7.9d
@@ -847,10 +886,12 @@
 				}
 			]
 			tasks: [{
-				id: "5DD93E0D15500324"
 				advancement: "pastel:catch_shooting_star"
 				criterion: ""
-				icon: { id: "pastel:glistering_shooting_star" }
+				icon: {
+					id: "pastel:glistering_shooting_star"
+				}
+				id: "5DD93E0D15500324"
 				type: "advancement"
 			}]
 			x: 2.8d
@@ -879,10 +920,12 @@
 			shape: "rsquare"
 			size: 1.25d
 			tasks: [{
-				id: "58D4D82D9F797934"
 				advancement: "pastel:find_preservation_ruins"
 				criterion: ""
-				icon: { id: "pastel:preservation_stone" }
+				icon: {
+					id: "pastel:preservation_stone"
+				}
+				id: "58D4D82D9F797934"
 				type: "advancement"
 			}]
 			x: 10.45d
@@ -911,8 +954,8 @@
 			shape: "hexagon"
 			size: 1.25d
 			tasks: [{
-				id: "3C26C42ECA038E6E"
 				dimension: "pastel:deeper_down"
+				id: "3C26C42ECA038E6E"
 				type: "dimension"
 			}]
 			x: 13.6d
@@ -991,10 +1034,12 @@
 			shape: "rsquare"
 			size: 1.25d
 			tasks: [{
-				id: "1FF9E99EFBF55D7B"
 				advancement: "astralsorcery:constellation"
 				criterion: ""
-				icon: { id: "astralsorcery:constellation_paper" }
+				icon: {
+					id: "astralsorcery:constellation_paper"
+				}
+				id: "1FF9E99EFBF55D7B"
 				type: "advancement"
 			}]
 			x: 8.05d
@@ -1080,10 +1125,12 @@
 			shape: "rsquare"
 			size: 1.25d
 			tasks: [{
-				id: "55B15A0644579B66"
 				advancement: "astralsorcery:attune_player"
 				criterion: ""
-				icon: { id: "astralsorcery:shifting_star" }
+				icon: {
+					id: "astralsorcery:shifting_star"
+				}
+				id: "55B15A0644579B66"
 				type: "advancement"
 			}]
 			x: 10.6d
@@ -1112,10 +1159,12 @@
 			shape: "rsquare"
 			size: 1.25d
 			tasks: [{
-				id: "14634074A09CEEAB"
 				advancement: "astralsorcery:perk_level_10"
 				criterion: ""
-				icon: { id: "astralsorcery:perk_seal" }
+				icon: {
+					id: "astralsorcery:perk_seal"
+				}
+				id: "14634074A09CEEAB"
 				type: "advancement"
 			}]
 			x: 13.15d
@@ -1144,10 +1193,12 @@
 			shape: "hexagon"
 			size: 1.25d
 			tasks: [{
-				id: "7792053323819E7E"
 				advancement: "astralsorcery:perk_level_30"
 				criterion: ""
-				icon: { id: "astralsorcery:perk_seal" }
+				icon: {
+					id: "astralsorcery:perk_seal"
+				}
+				id: "7792053323819E7E"
 				type: "advancement"
 			}]
 			x: 16.3d
@@ -1232,10 +1283,12 @@
 			]
 			shape: "pentagon"
 			tasks: [{
-				id: "52ED8D700FD34998"
 				advancement: "goety:goety/find_dark_manor"
 				criterion: ""
-				icon: { id: "goety:cragrocks" }
+				icon: {
+					id: "goety:cragrocks"
+				}
+				id: "52ED8D700FD34998"
 				type: "advancement"
 			}]
 			x: 6.51d
@@ -1263,10 +1316,12 @@
 			]
 			shape: "pentagon"
 			tasks: [{
-				id: "596AEE08C2E4DA54"
 				advancement: "goety:goety/find_sorcerous_keep"
 				criterion: ""
-				icon: { id: "goety:cragrocks" }
+				icon: {
+					id: "goety:cragrocks"
+				}
+				id: "596AEE08C2E4DA54"
 				type: "advancement"
 			}]
 			x: 7.52d
@@ -1294,10 +1349,12 @@
 			]
 			shape: "pentagon"
 			tasks: [{
-				id: "3AFB51406CFEF697"
 				advancement: "goety:goety/find_wind_shrine"
 				criterion: ""
-				icon: { id: "goety:slate_patterned_marble" }
+				icon: {
+					id: "goety:slate_patterned_marble"
+				}
+				id: "3AFB51406CFEF697"
 				type: "advancement"
 			}]
 			x: 8.54d
@@ -1326,10 +1383,12 @@
 			shape: "hexagon"
 			size: 1.15d
 			tasks: [{
-				id: "156A1CB408E8A6F0"
 				advancement: "goety:goety/kill_a_vizier"
 				criterion: ""
-				icon: { id: "goety:soul_ruby" }
+				icon: {
+					id: "goety:soul_ruby"
+				}
+				id: "156A1CB408E8A6F0"
 				type: "advancement"
 			}]
 			x: 6.51d
@@ -1356,10 +1415,12 @@
 				}
 			]
 			tasks: [{
-				id: "74E7B2B9485E63CA"
 				advancement: "goety:goety/kill_a_minister"
 				criterion: ""
-				icon: { id: "goety:ominous_orb" }
+				icon: {
+					id: "goety:ominous_orb"
+				}
+				id: "74E7B2B9485E63CA"
 				type: "advancement"
 			}]
 			x: 7.52d
@@ -1387,10 +1448,12 @@
 			]
 			shape: "pentagon"
 			tasks: [{
-				id: "35A951EE8032B117"
 				advancement: "goety:goety/kill_a_hurricane"
 				criterion: ""
-				icon: { id: "goety:hurricane_core" }
+				icon: {
+					id: "goety:hurricane_core"
+				}
+				id: "35A951EE8032B117"
 				type: "advancement"
 			}]
 			x: 8.54d
@@ -1446,10 +1509,12 @@
 			]
 			shape: "pentagon"
 			tasks: [{
-				id: "1D99382253648484"
 				advancement: "goety:goety/summon_grave_golem"
 				criterion: ""
-				icon: { id: "goety:skull_pile" }
+				icon: {
+					id: "goety:skull_pile"
+				}
+				id: "1D99382253648484"
 				type: "advancement"
 			}]
 			x: 5.5d
@@ -1478,10 +1543,12 @@
 			shape: "hexagon"
 			size: 1.15d
 			tasks: [{
-				id: "6EEC81D02EAD7E9B"
 				advancement: "goety:goety/summon_redstone_monstrosity"
 				criterion: ""
-				icon: { id: "goety:redstone_monstrosity_head" }
+				icon: {
+					id: "goety:redstone_monstrosity_head"
+				}
+				id: "6EEC81D02EAD7E9B"
 				type: "advancement"
 			}]
 			x: 5.5d
@@ -1506,10 +1573,12 @@
 			shape: "diamond"
 			size: 0.9d
 			tasks: [{
-				id: "1F5EDD4C77666C93"
 				advancement: "goety:goety/ride_hoglin_servant"
 				criterion: ""
-				icon: { id: "minecraft:porkchop" }
+				icon: {
+					id: "minecraft:porkchop"
+				}
+				id: "1F5EDD4C77666C93"
 				type: "advancement"
 			}]
 			x: 9.55d
@@ -1561,10 +1630,12 @@
 				}
 			]
 			tasks: [{
-				id: "7250B677343B79BE"
 				advancement: "vampirism:vampire/first_blood"
 				criterion: ""
-				icon: { id: "vampirism:blood_bottle" }
+				icon: {
+					id: "vampirism:blood_bottle"
+				}
+				id: "7250B677343B79BE"
 				type: "advancement"
 			}]
 			x: 9.51d
@@ -1591,10 +1662,12 @@
 				}
 			]
 			tasks: [{
-				id: "1E86EECAB4E5AD05"
 				advancement: "vampirism:hunter/technology"
 				criterion: ""
-				icon: { id: "vampirism:basic_tech_crossbow" }
+				icon: {
+					id: "vampirism:basic_tech_crossbow"
+				}
+				id: "1E86EECAB4E5AD05"
 				type: "advancement"
 			}]
 			x: 4.3d
@@ -1621,17 +1694,22 @@
 				}
 			]
 			tasks: [{
-				id: "66064251987C5024"
 				advancement: "vampirism:hunter/cure_vampire_villager"
 				criterion: ""
-				icon: { id: "minecraft:golden_apple" }
+				icon: {
+					id: "minecraft:golden_apple"
+				}
+				id: "66064251987C5024"
 				type: "advancement"
 			}]
 			x: 5.8d
 			y: -10.51d
 		}
 		{
-			dependencies: ["1077BF9985F835F4", "599731744119FDC7"]
+			dependencies: [
+				"1077BF9985F835F4"
+				"599731744119FDC7"
+			]
 			dependency_requirement: "one_completed"
 			id: "7A59AB3980B13743"
 			rewards: [
@@ -1654,10 +1732,12 @@
 			shape: "hexagon"
 			size: 1.15d
 			tasks: [{
-				id: "14A1A54BEAC98E50"
 				advancement: "vampirism:minion/become_lord"
 				criterion: ""
-				icon: { id: "minecraft:paper" }
+				icon: {
+					id: "minecraft:paper"
+				}
+				id: "14A1A54BEAC98E50"
 				type: "advancement"
 			}]
 			x: 10.52d
@@ -1684,10 +1764,12 @@
 				}
 			]
 			tasks: [{
-				id: "253ECB775D757949"
 				advancement: "vampirism:minion/collect_blood"
 				criterion: ""
-				icon: { id: "vampirism:blood_bottle" }
+				icon: {
+					id: "vampirism:blood_bottle"
+				}
+				id: "253ECB775D757949"
 				type: "advancement"
 			}]
 			x: 10.52d
@@ -1717,10 +1799,12 @@
 			shape: "hexagon"
 			size: 1.15d
 			tasks: [{
-				id: "6DF5A37731E2A862"
 				advancement: "vampirism:vampire/kill_mother"
 				criterion: ""
-				icon: { id: "vampirism:mother_core" }
+				icon: {
+					id: "vampirism:mother_core"
+				}
+				id: "6DF5A37731E2A862"
 				type: "advancement"
 			}]
 			x: 4.3d
@@ -1750,10 +1834,12 @@
 			shape: "rsquare"
 			size: 1.25d
 			tasks: [{
-				id: "140A9F66CB1EEA19"
 				advancement: "ars_additions:find_ruined_portal"
 				criterion: ""
-				icon: { id: "ars_nouveau:gilded_sourcestone_large_bricks" }
+				icon: {
+					id: "ars_nouveau:gilded_sourcestone_large_bricks"
+				}
+				id: "140A9F66CB1EEA19"
 				type: "advancement"
 			}]
 			x: 7.75d
@@ -1782,10 +1868,12 @@
 			shape: "rsquare"
 			size: 1.25d
 			tasks: [{
-				id: "439800DA9691F390"
 				advancement: "ars_additions:create_ruined_portal"
 				criterion: ""
-				icon: { id: "ars_additions:exploration_warp_scroll" }
+				icon: {
+					id: "ars_additions:exploration_warp_scroll"
+				}
+				id: "439800DA9691F390"
 				type: "advancement"
 			}]
 			x: 10.9d
@@ -1896,10 +1984,12 @@
 			shape: "rsquare"
 			size: 1.25d
 			tasks: [{
-				id: "71858479F470C62F"
 				advancement: "tombstone:adventure/first_pray"
 				criterion: ""
-				icon: { id: "tombstone:advancement_3" }
+				icon: {
+					id: "tombstone:advancement_3"
+				}
+				id: "71858479F470C62F"
 				type: "advancement"
 			}]
 			x: 3.81d
@@ -1956,10 +2046,12 @@
 			]
 			shape: "pentagon"
 			tasks: [{
-				id: "50FDCC3AA8C67921"
 				advancement: "tombstone:adventure/capture_soul"
 				criterion: ""
-				icon: { id: "tombstone:receptacle_of_familiar" }
+				icon: {
+					id: "tombstone:receptacle_of_familiar"
+				}
+				id: "50FDCC3AA8C67921"
 				type: "advancement"
 			}]
 			x: 2.8d
@@ -1986,10 +2078,12 @@
 				}
 			]
 			tasks: [{
-				id: "1A8104F12FF834FC"
 				advancement: "tombstone:adventure/revive_familiar"
 				criterion: ""
-				icon: { id: "tombstone:advancement_7" }
+				icon: {
+					id: "tombstone:advancement_7"
+				}
+				id: "1A8104F12FF834FC"
 				type: "advancement"
 			}]
 			x: 2.8d
@@ -2045,10 +2139,12 @@
 				}
 			]
 			tasks: [{
-				id: "2C8C35E55A8CB1E9"
 				advancement: "tombstone:adventure/prevent_death_voodoo_poppet"
 				criterion: ""
-				icon: { id: "tombstone:voodoo_poppet" }
+				icon: {
+					id: "tombstone:voodoo_poppet"
+				}
+				id: "2C8C35E55A8CB1E9"
 				type: "advancement"
 			}]
 			x: 3.81d
@@ -2072,10 +2168,12 @@
 			shape: "rsquare"
 			size: 1.25d
 			tasks: [{
-				id: "69F65E7A1B21CA34"
 				advancement: "tombstone:adventure/talk_grave_guardian"
 				criterion: ""
-				icon: { id: "minecraft:skeleton_skull" }
+				icon: {
+					id: "minecraft:skeleton_skull"
+				}
+				id: "69F65E7A1B21CA34"
 				type: "advancement"
 			}]
 			x: 6.77d
@@ -2104,10 +2202,12 @@
 			shape: "rsquare"
 			size: 1.25d
 			tasks: [{
-				id: "742A5FE2197EE863"
 				advancement: "tombstone:adventure/trade_grave_guardian"
 				criterion: ""
-				icon: { id: "tombstone:essence_of_undeath" }
+				icon: {
+					id: "tombstone:essence_of_undeath"
+				}
+				id: "742A5FE2197EE863"
 				type: "advancement"
 			}]
 			x: 9.32d
@@ -2163,17 +2263,22 @@
 				}
 			]
 			tasks: [{
-				id: "3096F05E89FD7866"
 				advancement: "tombstone:adventure/use_lost_tablet"
 				criterion: ""
-				icon: { id: "tombstone:lost_tablet" }
+				icon: {
+					id: "tombstone:lost_tablet"
+				}
+				id: "3096F05E89FD7866"
 				type: "advancement"
 			}]
 			x: 4.82d
 			y: 16.31d
 		}
 		{
-			dependencies: ["288E15BE2EEA9693", "1BAFD7F9C3110FF1"]
+			dependencies: [
+				"288E15BE2EEA9693"
+				"1BAFD7F9C3110FF1"
+			]
 			id: "4F1ED5160E80079E"
 			rewards: [
 				{
@@ -2195,10 +2300,12 @@
 			shape: "hexagon"
 			size: 1.25d
 			tasks: [{
-				id: "6EA1D2D44CC40E59"
 				advancement: "tombstone:adventure/tomb_raider"
 				criterion: ""
-				icon: { id: "minecraft:iron_shovel" }
+				icon: {
+					id: "minecraft:iron_shovel"
+				}
+				id: "6EA1D2D44CC40E59"
 				type: "advancement"
 			}]
 			x: 12.47d

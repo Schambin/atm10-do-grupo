@@ -3,7 +3,9 @@
 	default_quest_shape: ""
 	filename: "na_bruxaria"
 	group: "6FF33BA7F41B8566"
-	icon: { id: "hexerei:mixing_cauldron" }
+	icon: {
+		id: "hexerei:mixing_cauldron"
+	}
 	id: "1065671B8F1C5AA5"
 	images: [
 		{
@@ -170,8 +172,8 @@
 			shape: "octagon"
 			size: 1.5d
 			tasks: [{
-				id: "486C2EF4CF3D159E"
 				entity: "minecraft:witch"
+				id: "486C2EF4CF3D159E"
 				type: "kill"
 				value: 1L
 			}]
@@ -786,7 +788,9 @@
 		}
 		{
 			dependencies: ["19BFEE9B28F98011"]
-			icon: { id: "hexerei:crow_spawn_egg" }
+			icon: {
+				id: "hexerei:crow_spawn_egg"
+			}
 			id: "3F4EDC3DEBC78BA7"
 			rewards: [
 				{
@@ -842,7 +846,9 @@
 		}
 		{
 			dependencies: ["19BFEE9B28F98011"]
-			icon: { id: "hexerei:owl_spawn_egg" }
+			icon: {
+				id: "hexerei:owl_spawn_egg"
+			}
 			id: "2FB9DE5452921128"
 			rewards: [
 				{
@@ -1154,8 +1160,8 @@
 				}
 			]
 			tasks: [{
-				id: "7B4E262A6507F59A"
 				entity: "enchanted:mandrake"
+				id: "7B4E262A6507F59A"
 				type: "kill"
 				value: 1L
 			}]
@@ -1209,7 +1215,10 @@
 			y: 12.5d
 		}
 		{
-			dependencies: ["3FB5625A80C0E407", "10174FBFBFDA24C7"]
+			dependencies: [
+				"3FB5625A80C0E407"
+				"10174FBFBFDA24C7"
+			]
 			id: "1BCE9A8E9F67C3A0"
 			rewards: [
 				{
@@ -1393,7 +1402,11 @@
 			y: 10.75d
 		}
 		{
-			dependencies: ["353129332059449C", "71C6543A11241934", "103856F761A7D026"]
+			dependencies: [
+				"353129332059449C"
+				"71C6543A11241934"
+				"103856F761A7D026"
+			]
 			id: "1F0EDB59856A46C1"
 			rewards: [
 				{
@@ -1418,7 +1431,10 @@
 				}
 				{
 					id: "10888D2BCEECF702"
-					item: { count: 1, id: "minecraft:totem_of_undying" }
+					item: {
+						count: 1
+						id: "minecraft:totem_of_undying"
+					}
 					type: "item"
 				}
 			]

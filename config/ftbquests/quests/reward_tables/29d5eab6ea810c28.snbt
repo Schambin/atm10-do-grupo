@@ -1,17 +1,208 @@
 {
-	icon: { id: "minecraft:netherite_scrap" }
+	icon: {
+		id: "minecraft:netherite_scrap"
+	}
 	id: "29D5EAB6EA810C28"
 	loot_size: 1
-	order_index: 912
+	order_index: 70
 	rewards: [
-		{ count: 2, id: "3B1B64AB3C1600B1", item: { count: 1, id: "minecraft:netherite_scrap" }, random_bonus: 1, weight: 6.0f }
-		{ count: 2, id: "1A3A36FED0503D1F", item: { count: 1, id: "minecraft:ancient_debris" }, random_bonus: 1, weight: 5.0f }
-		{ id: "5682BBFE78CAC372", item: { count: 1, id: "minecraft:netherite_upgrade_smithing_template" }, weight: 4.0f }
-		{ id: "62D586747E1FC530", item: { count: 1, id: "artifacts:obsidian_skull" }, weight: 3.0f }
-		{ id: "258FE586827F678B", item: { count: 1, id: "artifacts:strider_shoes" }, weight: 3.0f }
-		{ id: "10727667A48E3004", item: { count: 1, id: "artifacts:fire_gauntlet" }, weight: 2.0f }
-		{ id: "189CBC5341B7A9F4", item: { count: 1, id: "artifacts:flame_pendant" }, weight: 2.0f }
-		{ count: 3, id: "708440E8E48EB7C0", item: { count: 1, id: "minecraft:golden_apple" }, random_bonus: 1, weight: 4.0f }
-		{ id: "37F5570FD7E2A471", item: { count: 1, id: "minecraft:enchanted_golden_apple" }, weight: 1.0f }
+		{
+			count: 2
+			id: "3B1B64AB3C1600B1"
+			item: {
+				count: 1
+				id: "minecraft:netherite_scrap"
+			}
+			random_bonus: 1
+			weight: 6.0f
+		}
+		{
+			count: 2
+			id: "1A3A36FED0503D1F"
+			item: {
+				count: 1
+				id: "minecraft:ancient_debris"
+			}
+			random_bonus: 1
+			weight: 5.0f
+		}
+		{
+			id: "5682BBFE78CAC372"
+			item: {
+				count: 1
+				id: "minecraft:netherite_upgrade_smithing_template"
+			}
+			weight: 4.0f
+		}
+		{
+			id: "62D586747E1FC530"
+			item: {
+				components: {
+					"relics:data": {
+						abilities: {
+							abilities: {
+								lava: {
+									lock: {
+										breaks: 5
+									}
+									points: 0
+									stats: {
+										damage_reduction: {
+											initialQuality: 2
+										}
+										duration: {
+											initialQuality: 7
+										}
+										low_reserve_speed_bonus: {
+											initialQuality: 9
+										}
+									}
+								}
+							}
+							synergies: { }
+						}
+						leveling: { }
+						statistic: { }
+					}
+				}
+				count: 1
+				id: "artifacts:obsidian_skull"
+			}
+			weight: 3.0f
+		}
+		{
+			id: "258FE586827F678B"
+			item: {
+				components: {
+					"relics:data": {
+						abilities: {
+							abilities: {
+								lava_stride: {
+									lock: {
+										breaks: 5
+									}
+									points: 0
+									stats: {
+										jump_bonus: {
+											initialQuality: 3
+										}
+										recovery_time: {
+											initialQuality: 3
+										}
+										speed_penalty: {
+											initialQuality: 6
+										}
+									}
+								}
+							}
+							synergies: { }
+						}
+						leveling: { }
+						statistic: { }
+					}
+				}
+				count: 1
+				id: "artifacts:strider_shoes"
+			}
+			weight: 3.0f
+		}
+		{
+			id: "10727667A48E3004"
+			item: {
+				components: {
+					"relics:data": {
+						abilities: {
+							abilities: {
+								flame: {
+									lock: {
+										breaks: 5
+									}
+									points: 0
+									stats: {
+										burning_damage_bonus: {
+											initialQuality: 1
+										}
+										fire_duration: {
+											initialQuality: 9
+										}
+										spark_count: {
+											initialQuality: 5
+										}
+										spark_damage: {
+											initialQuality: 9
+										}
+										spark_fire_duration: {
+											initialQuality: 7
+										}
+										spread_fire_duration: {
+											initialQuality: 2
+										}
+										spread_radius: {
+											initialQuality: 4
+										}
+									}
+								}
+							}
+							synergies: { }
+						}
+						leveling: { }
+						statistic: { }
+					}
+				}
+				count: 1
+				id: "artifacts:fire_gauntlet"
+			}
+			weight: 2.0f
+		}
+		{
+			id: "189CBC5341B7A9F4"
+			item: {
+				components: {
+					"relics:data": {
+						abilities: {
+							abilities: {
+								fire: {
+									lock: {
+										breaks: 5
+									}
+									points: 0
+									stats: {
+										burning_damage_bonus: {
+											initialQuality: 3
+										}
+										chance: {
+											initialQuality: 3
+										}
+										fire_duration: {
+											initialQuality: 4
+										}
+										healing: {
+											initialQuality: 5
+										}
+									}
+								}
+							}
+							synergies: { }
+						}
+						leveling: { }
+						statistic: { }
+					}
+				}
+				count: 1
+				id: "artifacts:flame_pendant"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 3
+			id: "708440E8E48EB7C0"
+			item: {
+				count: 1
+				id: "minecraft:golden_apple"
+			}
+			random_bonus: 1
+			weight: 4.0f
+		}
+		{ id: "37F5570FD7E2A471", item: { count: 1, id: "minecraft:enchanted_golden_apple" } }
 	]
 }

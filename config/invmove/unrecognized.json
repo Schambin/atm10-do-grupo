@@ -28,7 +28,9 @@
     "com.darkere.crashutils.Screens.CUScreen": true,
     "net.irisshaders.iris.gui.screen.ShaderPackScreen": true,
     "net.createmod.ponder.foundation.ui.PonderUI": true,
-    "net.blay09.mods.hardcorerevival.client.KnockoutScreen": true
+    "net.blay09.mods.hardcorerevival.client.KnockoutScreen": true,
+    "earth.terrarium.pastel.inventories.BlackHoleChestScreen": true,
+    "ovh.corail.tombstone.gui.ScreenReadableScroll": true
   },
   "hideBackground": {
     "dev.ftb.mods.ftblibrary.ui.ScreenWrapper": true,
@@ -43,6 +45,7 @@
     "vazkii.akashictome.client.TomeScreen": true,
     "com.li64.tide.client.gui.screens.journal.FishingJournal": true,
     "com.darkere.crashutils.Screens.CUScreen": true,
-    "net.blay09.mods.hardcorerevival.client.KnockoutScreen": true
+    "net.blay09.mods.hardcorerevival.client.KnockoutScreen": true,
+    "earth.terrarium.pastel.inventories.BlackHoleChestScreen": true
   }
 }

@@ -1,18 +1,234 @@
 {
-	icon: { id: "minecraft:chest" }
+	icon: {
+		id: "minecraft:chest"
+	}
 	id: "7279892548859689"
 	loot_size: 1
-	order_index: 904
+	order_index: 62
 	rewards: [
-		{ id: "751FA44D36D0CA89", item: { count: 1, id: "artifacts:cowboy_hat" }, weight: 3.0f }
-		{ id: "45318A321C916E99", item: { count: 1, id: "artifacts:running_shoes" }, weight: 3.0f }
-		{ id: "39B68196D84754F2", item: { count: 1, id: "artifacts:snowshoes" }, weight: 2.0f }
-		{ id: "18125EF8CAA76D8B", item: { count: 1, id: "artifacts:cloud_in_a_bottle" }, weight: 3.0f }
-		{ id: "1931B4A7CA081455", item: { count: 1, id: "artifacts:anglers_hat" }, weight: 2.0f }
-		{ id: "5CE6DB94690EC4C9", item: { count: 1, id: "minecraft:diamond_horse_armor" }, weight: 3.0f }
-		{ count: 2, id: "4676C3A7F552747F", item: { count: 1, id: "minecraft:golden_apple" }, random_bonus: 1, weight: 5.0f }
-		{ id: "7896AF92F42F25AF", item: { count: 1, id: "sophisticatedbackpacks:iron_backpack" }, weight: 3.0f }
-		{ id: "5603E85DC243DFDD", item: { count: 1, id: "waystones:warp_stone" }, weight: 2.0f }
-		{ count: 8, id: "4A93E692F9881CDE", item: { count: 1, id: "minecraft:experience_bottle" }, random_bonus: 4, weight: 5.0f }
+		{
+			id: "751FA44D36D0CA89"
+			item: {
+				components: {
+					"relics:data": {
+						abilities: {
+							abilities: {
+								riding: {
+									lock: {
+										breaks: 5
+									}
+									points: 0
+									stats: {
+										absorption: {
+											initialQuality: 8
+										}
+										amount: {
+											initialQuality: 2
+										}
+										reach: {
+											initialQuality: 10
+										}
+									}
+								}
+							}
+							synergies: { }
+						}
+						leveling: { }
+						statistic: { }
+					}
+				}
+				count: 1
+				id: "artifacts:cowboy_hat"
+			}
+			weight: 3.0f
+		}
+		{
+			id: "45318A321C916E99"
+			item: {
+				components: {
+					"relics:data": {
+						abilities: {
+							abilities: {
+								runner: {
+									lock: {
+										breaks: 5
+									}
+									points: 0
+									stats: {
+										jump_charge_bonus: {
+											initialQuality: 4
+										}
+										max_speed_bonus: {
+											initialQuality: 10
+										}
+										max_step_bonus: {
+											initialQuality: 10
+										}
+									}
+								}
+							}
+							synergies: { }
+						}
+						leveling: { }
+						statistic: { }
+					}
+				}
+				count: 1
+				id: "artifacts:running_shoes"
+			}
+			weight: 3.0f
+		}
+		{
+			id: "39B68196D84754F2"
+			item: {
+				components: {
+					"relics:data": {
+						abilities: {
+							abilities: {
+								snow: {
+									lock: {
+										breaks: 5
+									}
+									points: 0
+									stats: {
+										linger_duration: {
+											initialQuality: 3
+										}
+										speed_bonus: {
+											initialQuality: 4
+										}
+									}
+								}
+							}
+							synergies: { }
+						}
+						leveling: { }
+						statistic: { }
+					}
+				}
+				count: 1
+				id: "artifacts:snowshoes"
+			}
+			weight: 2.0f
+		}
+		{
+			id: "18125EF8CAA76D8B"
+			item: {
+				components: {
+					"relics:data": {
+						abilities: {
+							abilities: {
+								jump: {
+									lock: {
+										breaks: 5
+									}
+									points: 0
+									stats: {
+										count: {
+											initialQuality: 5
+										}
+										slow_fall_duration: {
+											initialQuality: 9
+										}
+										updraft_bonus: {
+											initialQuality: 4
+										}
+									}
+								}
+							}
+							synergies: { }
+						}
+						leveling: { }
+						statistic: { }
+					}
+				}
+				count: 1
+				id: "artifacts:cloud_in_a_bottle"
+			}
+			weight: 3.0f
+		}
+		{
+			id: "1931B4A7CA081455"
+			item: {
+				components: {
+					"relics:data": {
+						abilities: {
+							abilities: {
+								catch: {
+									lock: {
+										breaks: 5
+									}
+									points: 0
+									stats: {
+										chance: {
+											initialQuality: 4
+										}
+										heal: {
+											initialQuality: 6
+										}
+										max_casts: {
+											initialQuality: 7
+										}
+										treasure_chance: {
+											initialQuality: 6
+										}
+									}
+								}
+							}
+							synergies: { }
+						}
+						leveling: { }
+						statistic: { }
+					}
+				}
+				count: 1
+				id: "artifacts:anglers_hat"
+			}
+			weight: 2.0f
+		}
+		{
+			id: "5CE6DB94690EC4C9"
+			item: {
+				count: 1
+				id: "minecraft:diamond_horse_armor"
+			}
+			weight: 3.0f
+		}
+		{
+			count: 2
+			id: "4676C3A7F552747F"
+			item: {
+				count: 1
+				id: "minecraft:golden_apple"
+			}
+			random_bonus: 1
+			weight: 5.0f
+		}
+		{
+			id: "7896AF92F42F25AF"
+			item: {
+				count: 1
+				id: "sophisticatedbackpacks:iron_backpack"
+			}
+			weight: 3.0f
+		}
+		{
+			id: "5603E85DC243DFDD"
+			item: {
+				count: 1
+				id: "waystones:warp_stone"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 8
+			id: "4A93E692F9881CDE"
+			item: {
+				count: 1
+				id: "minecraft:experience_bottle"
+			}
+			random_bonus: 4
+			weight: 5.0f
+		}
 	]
 }

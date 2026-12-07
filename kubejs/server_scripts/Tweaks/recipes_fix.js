@@ -76,7 +76,7 @@ KubeJSTweaks.beforeRecipes(event => {
       entry.addConditionsFromKey("ingredients")
     })
 
-  event.getEntry(["merrymaking:aged_pine_mantel", "merrymaking:exposed_pine_mantel", "merrymaking:pine_mantel", "merrymaking:weathered_pine_mantel"])
+  if (Platform.isLoaded("merrymaking")) event.getEntry(["merrymaking:aged_pine_mantel", "merrymaking:exposed_pine_mantel", "merrymaking:pine_mantel", "merrymaking:weathered_pine_mantel"])
     .forEach(entry => {
       entry.addConditionsFromKey("key")
     })

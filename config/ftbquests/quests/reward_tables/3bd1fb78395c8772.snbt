@@ -1,17 +1,145 @@
 {
-	icon: { id: "aether:golden_feather" }
+	icon: {
+		id: "aether:golden_feather"
+	}
 	id: "3BD1FB78395C8772"
 	loot_size: 1
-	order_index: 914
+	order_index: 72
 	rewards: [
-		{ count: 2, id: "7180B0410E677B44", item: { count: 1, id: "aether:enchanted_gravitite" }, random_bonus: 1, weight: 5.0f }
-		{ id: "30E4DBB886F32D74", item: { count: 1, id: "aether:golden_feather" }, weight: 2.0f }
-		{ id: "6E93FD511FEB7966", item: { count: 1, id: "aether:cloud_staff" }, weight: 3.0f }
-		{ id: "4ADF2F7AE80E6F8E", item: { count: 1, id: "aether:regeneration_stone" }, weight: 3.0f }
-		{ id: "2A724A96E3596007", item: { count: 1, id: "aether:zanite_ring" }, weight: 3.0f }
-		{ id: "3F4B87C87AF32F98", item: { count: 1, id: "aether:ice_ring" }, weight: 2.0f }
-		{ count: 8, id: "2929CF4FBEE091A1", item: { count: 1, id: "aether:lightning_knife" }, random_bonus: 4, weight: 3.0f }
-		{ id: "1A27041B1D9C94A3", item: { count: 1, id: "artifacts:helium_flamingo" }, weight: 2.0f }
-		{ id: "1CFED69B7D59C2EB", item: { count: 1, id: "artifacts:cloud_in_a_bottle" }, weight: 3.0f }
+		{
+			count: 2
+			id: "7180B0410E677B44"
+			item: {
+				count: 1
+				id: "aether:enchanted_gravitite"
+			}
+			random_bonus: 1
+			weight: 5.0f
+		}
+		{
+			id: "30E4DBB886F32D74"
+			item: {
+				count: 1
+				id: "aether:golden_feather"
+			}
+			weight: 2.0f
+		}
+		{
+			id: "6E93FD511FEB7966"
+			item: {
+				count: 1
+				id: "aether:cloud_staff"
+			}
+			weight: 3.0f
+		}
+		{
+			id: "4ADF2F7AE80E6F8E"
+			item: {
+				count: 1
+				id: "aether:regeneration_stone"
+			}
+			weight: 3.0f
+		}
+		{
+			id: "2A724A96E3596007"
+			item: {
+				count: 1
+				id: "aether:zanite_ring"
+			}
+			weight: 3.0f
+		}
+		{
+			id: "3F4B87C87AF32F98"
+			item: {
+				count: 1
+				id: "aether:ice_ring"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 8
+			id: "2929CF4FBEE091A1"
+			item: {
+				count: 1
+				id: "aether:lightning_knife"
+			}
+			random_bonus: 4
+			weight: 3.0f
+		}
+		{
+			id: "1A27041B1D9C94A3"
+			item: {
+				components: {
+					"relics:data": {
+						abilities: {
+							abilities: {
+								flying: {
+									lock: {
+										breaks: 5
+									}
+									points: 0
+									stats: {
+										ranged_damage_bonus: {
+											initialQuality: 5
+										}
+										resistance: {
+											initialQuality: 8
+										}
+										speed_bonus: {
+											initialQuality: 9
+										}
+										time: {
+											initialQuality: 3
+										}
+									}
+								}
+							}
+							synergies: { }
+						}
+						leveling: { }
+						statistic: { }
+					}
+				}
+				count: 1
+				id: "artifacts:helium_flamingo"
+			}
+			weight: 2.0f
+		}
+		{
+			id: "1CFED69B7D59C2EB"
+			item: {
+				components: {
+					"relics:data": {
+						abilities: {
+							abilities: {
+								jump: {
+									lock: {
+										breaks: 5
+									}
+									points: 0
+									stats: {
+										count: {
+											initialQuality: 7
+										}
+										slow_fall_duration: {
+											initialQuality: 3
+										}
+										updraft_bonus: {
+											initialQuality: 2
+										}
+									}
+								}
+							}
+							synergies: { }
+						}
+						leveling: { }
+						statistic: { }
+					}
+				}
+				count: 1
+				id: "artifacts:cloud_in_a_bottle"
+			}
+			weight: 3.0f
+		}
 	]
 }

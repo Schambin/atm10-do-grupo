@@ -8,11 +8,12 @@
 // Contenção durante o jogo (06/12/2026): só para NaN (vida ou absorção), nunca para vida <= 0
 // normal, para não impedir ninguém de morrer. Com vida NaN o jogador fica imortal; com absorção
 // NaN o próximo golpe transforma a vida em NaN. A cada 20 ticks: absorção 0, vida cheia, deathTime 0.
-// DESLIGADA até ser provada num mundo descartável: trocar CONTENCAO_NO_JOGO para true.
+// Ligada em 06/12/2026 a pedido do dono: no teste das 17:31 o sH's Remains deixou 3 zumbis com vida NaN,
+// ou seja, a fonte do NaN continua no pack. Lógica provada em simulação no Rhino; para desligar, false.
 //
 // No Rhino do KubeJS `v != v` não detecta NaN guardado em variável; usar isNaN.
 (function () {
-  const CONTENCAO_NO_JOGO = false
+  const CONTENCAO_NO_JOGO = true
   const TAG = '[fix_vida_zerada]'
 
   function nan(x) { return isNaN(Number(x)) }

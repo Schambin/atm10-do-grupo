@@ -117,10 +117,19 @@
     } catch (e) {}
     return s
   }
+  // No KubeJS p.getActiveEffects() devolve o mapa efeito -> instância, não a lista (visto no jogo em
+  // 06/12/2026: "Cannot find function iterator in object {...}"). Aceita os dois formatos.
+  function listaEfeitos(p) {
+    let ae = p.getActiveEffects()
+    if (ae == null) return null
+    if (typeof ae.iterator === 'function') return ae.iterator()
+    return ae.values().iterator()
+  }
   function efeitos(p) {
     try {
       let a = []
-      let it = p.getActiveEffects().iterator()
+      let it = listaEfeitos(p)
+      if (it == null) return 'nenhum'
       while (it.hasNext()) {
         let i = it.next()
         let id
@@ -146,11 +155,21 @@
       return m.containsKey(u) ? ` respawnDelay=ESPERANDO(desde ${m.get(u)})` : ' respawnDelay=nao'
     } catch (e) { return ` respawnDelay=? (${e})` }
   }
+  // O campo saía sempre "?" (visto no jogo em 06/12/2026). Tenta o campo e o getter do KubeJS, e
+  // escreve o motivo no log uma vez só, para a próxima sessão dizer qual dos dois funciona.
+  let menuAvisado = false
   function menu(p) {
     try {
-      if (p.containerMenu == null || p.containerMenu.equals(p.inventoryMenu)) return 'inventario'
-      return String(p.containerMenu).replace(/@[0-9a-f]+$/, '')
-    } catch (e) { return '?' }
+      let m = p.containerMenu
+      if (m === undefined && typeof p.getOpenInventory === 'function') m = p.getOpenInventory()
+      let inv = p.inventoryMenu
+      if (inv === undefined && typeof p.getInventoryMenu === 'function') inv = p.getInventoryMenu()
+      if (m == null || m === inv || (inv != null && m.equals(inv))) return 'inventario'
+      return String(m).replace(/@[0-9a-f]+$/, '')
+    } catch (e) {
+      if (!menuAvisado) { menuAvisado = true; L(`campo menu indisponivel: ${e}`) }
+      return '?'
+    }
   }
   function estado(p) {
     let s = `vida=${n(p.getHealth())}/${n(p.getMaxHealth())} abs=${n(p.getAbsorptionAmount())}`

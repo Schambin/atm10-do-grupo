@@ -7,7 +7,8 @@
 #        (-Inicio, olha a sessão anterior). Só manda alguma coisa se o jogo crashou, travou ou
 #        fechou do nada (-Morreu); se fechou normal, não faz nada. Ao fechar, manda também se
 #        o multiplayer deu problema: o servidor de quem hospedou atrasou muito, ou quem tentou
-#        entrar não conseguiu conectar / caiu.
+#        entrar não conseguiu conectar / caiu. Quem hospedou manda sempre ao fechar, mesmo sem problema,
+#        pra gente acompanhar o desempenho do PC que segura o mundo.
 # -Diag: o ThreadWatch chama com o jogo aberto quando os scripts de diagnóstico ([diag]) acusam
 #        o jogador "morto-vivo" (vida 0 sem morrer), e de novo ao fechar se isso aconteceu.
 #
@@ -184,6 +185,17 @@ if ($Inicio) {
 }
 $mp = Analisar-Multiplayer $logSessao
 
+# resumo de desempenho (ThreadWatch 0.7): tempos de carga, memória, atrasos do servidor e quem causou.
+# Lido já no começo: ao abrir o jogo, o da sessão nova só aparece depois de 30 s.
+$desempenho = $null
+$arqResumo = Get-ChildItem (Join-Path $inst 'logs') -Filter 'resumo-*.txt' -File -ErrorAction SilentlyContinue | Sort-Object Name | Select-Object -Last 1
+if ($arqResumo -and $arqResumo.LastWriteTime -gt $agora.AddDays(-2)) {
+    try {
+        $desempenho = (Limpar (Ler $arqResumo.FullName)).Trim()
+        if ($desempenho.Length -gt 1000) { $desempenho = $desempenho.Substring(0, 997) + '...' }
+    } catch {}
+}
+
 # ---- no modo automático: só segue se aconteceu alguma coisa nesta sessão ----
 $crashes = @(); $javaCrash = @(); $travas = @(); $fechouDoNada = $false; $ultimaLinha = $null
 $crashNoLog = $null; $quando = $null
@@ -226,7 +238,8 @@ if ($Auto) {
     Set-Content $marca $agora.ToString('o')
     # problema de multiplayer só conta ao fechar o jogo (ao abrir seria o mesmo log de novo)
     $mpGrave = $mp.grave -and -not $Inicio
-    if (-not ($crashes.Count -or $javaCrash.Count -or $travas.Count -or $fechouDoNada -or $mpGrave -or $Diag)) { exit 0 }
+    $hospedou = $mp.papel -eq 'hospedando' -and $EsperarPid
+    if (-not ($crashes.Count -or $javaCrash.Count -or $travas.Count -or $fechouDoNada -or $mpGrave -or $Diag -or $hospedou)) { exit 0 }
 }
 
 $tmp = Join-Path $env:TEMP "logs-modpack-$stamp"
@@ -257,6 +270,9 @@ if ($travZip.Count -gt $qtdTrav) { Write-Host "  (travamentos: $qtdTrav de $($tr
 Recentes 'logs' 'perfil-*.txt' 2 | ForEach-Object { Copiar $_ 'perfil' }
 # engasgos (ThreadWatch 0.6): travadas curtas da tela jogando, com a tela aberta e o mod
 Recentes 'logs' 'engasgos-*.txt' 2 | ForEach-Object { Copiar $_ 'engasgos' }
+# sessão (ThreadWatch 0.7): memória, CPU, limpezas e atrasos do servidor ao longo da partida
+Recentes 'logs' 'sessao-*.txt' 2 | ForEach-Object { Copiar $_ 'sessao' }
+Recentes 'logs' 'resumo-*.txt' 2 | ForEach-Object { Copiar $_ 'sessao' }
 Recentes 'crash-reports' '*.txt' 7 | ForEach-Object { Copiar $_ 'crash-reports' }
 Recentes '.' 'hs_err_pid*.log' 7 | ForEach-Object { Copiar $_ 'crash-java' }
 Recentes 'logs\kubejs' '*.log' 2 | ForEach-Object { Copiar $_ 'kubejs' }
@@ -313,6 +329,10 @@ try {
     if ($bat) { $pc['bateria'] = if ($bat.BatteryStatus -eq 2) { 'na tomada' } else { "na bateria ($($bat.EstimatedChargeRemaining)%)" } }
     $disco = Get-CimInstance Win32_LogicalDisk -Filter 'DriveType=3' | ForEach-Object { "{0} {1:N0} GB livres" -f $_.DeviceID, ($_.FreeSpace / 1GB) }
     $pc['discos'] = $disco -join ', '
+    $pag = @(Get-CimInstance Win32_PageFileUsage -ErrorAction SilentlyContinue)
+    if ($pag.Count) {
+        $pc['paginação'] = "{0:N1} GB em uso, pico {1:N1} GB, tamanho {2:N1} GB" -f (($pag | Measure-Object CurrentUsage -Sum).Sum / 1024), (($pag | Measure-Object PeakUsage -Sum).Sum / 1024), (($pag | Measure-Object AllocatedBaseSize -Sum).Sum / 1024)
+    }
     $pesados = Get-Process | Sort-Object WorkingSet64 -Descending | Select-Object -First 12 | ForEach-Object { "{0} {1:N0} MB" -f $_.ProcessName, ($_.WorkingSet64 / 1MB) }
     $linhas = @("gerado em: $($agora.ToString('yyyy-MM-dd HH:mm:ss'))")
     foreach ($k in $pc.Keys) { $linhas += "${k}: $($pc[$k])" }
@@ -415,6 +435,9 @@ function Enviar-Discord {
     } elseif ($Auto -and $mp.grave) {
         $titulo = "Multiplayer: $nick ($($mp.papel))"; $cor = 10181046
         $resumo = if ($mp.papel -eq 'hospedando') { 'O servidor (o PC de quem hospedou) ficou atrasado: os outros param de se ver mexendo, mas o FPS fica normal.' } else { 'Problema pra entrar ou ficar no mundo de outra pessoa.' }
+    } elseif ($Auto) {
+        $titulo = "Hospedou sem problema: $nick"; $cor = 3066993
+        $resumo = 'O jogo fechou normal. Relatório de rotina de quem hospedou, pra acompanhar o desempenho.'
     } else {
         $titulo = "Relatório manual: $nick"; $cor = 3447003
         $resumo = 'Mandado pelo enviar-logs.bat.'
@@ -436,6 +459,7 @@ function Enviar-Discord {
 
     $campos = @(@{ name = 'jogador'; value = $nick; inline = $true })
     if ($mp.papel) { $campos += @{ name = "multiplayer ($($mp.papel))"; value = $mp.texto; inline = $false } }
+    if ($desempenho) { $campos += @{ name = 'desempenho'; value = $desempenho; inline = $false } }
     foreach ($k in $pc.Keys) {
         if ($k -eq 'discos') { continue }
         $v = Limpar ([string]$pc[$k])

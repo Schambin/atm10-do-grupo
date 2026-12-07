@@ -13738,6 +13738,11 @@
 		"&6&l» Como&r"
 		"Na mesa de costura, ponha a armadura e o casaco. Vale ouro antes de ir pra neve ou pro deserto."
 	]
+	quest.1073F31ECD386803.title: "Batedeira de manteiga"
+	quest.1073F31ECD386803.quest_subtitle: "Herbs and Harvest: manteiga, queijo e doces"
+	quest.26647FB9D27CB37D.title: "Tábua de frios"
+	quest.18BF76B47C1975A1.title: "Floresta negra"
+	quest.18BF76B47C1975A1.quest_subtitle: "O bolo mais chique do pack"
 	chapter_group.6FF33BA7F41B8566.title: "Nossa Aventura"
 	reward_table.7A3F4D6FD15B9A59.title: "Trouxa do Andarilho"
 	reward_table.157CBCC84120D083.title: "Baú do Pioneiro"
@@ -14004,11 +14009,6 @@
 	quest.7D2AF4F6AEB9652F.title: "Nigiri"
 	quest.75969B6DE6345E7C.title: "Califórnia"
 	quest.75969B6DE6345E7C.quest_subtitle: "O rolo mais famoso"
-	quest.1073F31ECD386803.title: "Batedeira de manteiga"
-	quest.1073F31ECD386803.quest_subtitle: "Herbs and Harvest: manteiga, queijo e doces"
-	quest.26647FB9D27CB37D.title: "Tábua de frios"
-	quest.18BF76B47C1975A1.title: "Floresta negra"
-	quest.18BF76B47C1975A1.quest_subtitle: "O bolo mais chique do pack"
 	quest.62AE6D545E765942.title: "Diário de comida"
 	quest.62AE6D545E765942.quest_subtitle: "Spice of Life: comida nova = mais vida"
 	quest.62AE6D545E765942.quest_desc: [
