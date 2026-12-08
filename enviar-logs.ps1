@@ -4,11 +4,12 @@
 # Discord estiver configurado, manda também pro canal do grupo.
 #
 # -Auto: o mod ThreadWatch roda sozinho quando o jogo fecha (-EsperarPid) e quando abre
-#        (-Inicio, olha a sessão anterior). Só manda alguma coisa se o jogo crashou, travou ou
-#        fechou do nada (-Morreu); se fechou normal, não faz nada. Ao fechar, manda também se
-#        o multiplayer deu problema: o servidor de quem hospedou atrasou muito, ou quem tentou
-#        entrar não conseguiu conectar / caiu. Quem hospedou manda sempre ao fechar, mesmo sem problema,
-#        pra gente acompanhar o desempenho do PC que segura o mundo.
+#        (-Inicio, olha a sessão anterior). Ao fechar, manda sempre que a pessoa entrou num mundo
+#        (sozinha, hospedando ou no mundo de outro): se não deu problema, vai um relatório leve, só com
+#        os arquivos da sessão. Crash, travamento, jogo que fechou do nada (-Morreu) e problema de
+#        multiplayer vão completos. Quem só abriu o menu e fechou não manda nada.
+#        Se o envio não terminou (PC desligado logo depois, sem internet), vai na próxima vez que o
+#        jogo abrir ou fechar (logs\.relatorio-pendente).
 # -Diag: o ThreadWatch chama com o jogo aberto quando os scripts de diagnóstico ([diag]) acusam
 #        o jogador "morto-vivo" (vida 0 sem morrer), e de novo ao fechar se isso aconteceu.
 #
@@ -34,6 +35,7 @@ $ErrorActionPreference = 'Continue'
 $inst = $PSScriptRoot
 $agora = Get-Date
 $stamp = $agora.ToString('yyyy-MM-dd_HH-mm')
+if ($Auto) { $stamp += "-$PID" }  # fechar e abrir no mesmo minuto: um envio não apaga os arquivos do outro
 
 if ($EsperarPid) {
     # o jogo ainda está terminando de fechar (gravando log, crash-report)
@@ -199,10 +201,28 @@ if ($arqResumo -and $arqResumo.LastWriteTime -gt $agora.AddDays(-2)) {
 # ---- no modo automático: só segue se aconteceu alguma coisa nesta sessão ----
 $crashes = @(); $javaCrash = @(); $travas = @(); $fechouDoNada = $false; $ultimaLinha = $null
 $crashNoLog = $null; $quando = $null
+$leve = $false; $atrasado = $false; $meuPendente = $false
 if ($Auto) {
     if (-not $Webhook) { exit 0 }
     $marca = Join-Path $inst 'logs\.ultimo-relatorio'
     $desde = if (Test-Path $marca) { (Get-Item $marca).LastWriteTime } else { $agora.AddHours(-3) }
+    # envio que não terminou da outra vez: recomeça de onde ele começou (o arquivo guarda pid|desde)
+    $pendente = Join-Path $inst 'logs\.relatorio-pendente'
+    $outroEnviando = $false
+    if (($EsperarPid -or $Inicio) -and (Test-Path $pendente)) {
+        try {
+            $pd = (Get-Content $pendente -Raw).Trim() -split '\|'
+            $outro = Get-Process -Id ([int]$pd[0]) -ErrorAction SilentlyContinue
+            $d = New-Object DateTime ([long]$pd[1])
+            if ($outro -and $outro.ProcessName -eq 'powershell') {
+                $outroEnviando = $true   # fechou e já abriu de novo: o outro ainda está mandando
+            } elseif ($d -gt $agora.AddDays(-2)) {
+                $atrasado = $true
+                if ($d -lt $desde) { $desde = $d }
+            }
+        } catch {}
+        if (-not $outroEnviando -and -not $atrasado) { Remove-Item $pendente -Force -ErrorAction SilentlyContinue }
+    }
     $crashes = Novos 'crash-reports' '*.txt'
     $javaCrash = Novos '.' 'hs_err_pid*.log'
     $travas = Novos 'logs' 'travamento-*.txt'
@@ -239,7 +259,15 @@ if ($Auto) {
     # problema de multiplayer só conta ao fechar o jogo (ao abrir seria o mesmo log de novo)
     $mpGrave = $mp.grave -and -not $Inicio
     $hospedou = $mp.papel -eq 'hospedando' -and $EsperarPid
-    if (-not ($crashes.Count -or $javaCrash.Count -or $travas.Count -or $fechouDoNada -or $mpGrave -or $Diag -or $hospedou)) { exit 0 }
+    # a linha "jogando:" do resumo só existe se a pessoa entrou num mundo
+    $jogou = $EsperarPid -and $desempenho -match '(?m)^jogando:'
+    $problema = $crashes.Count -or $javaCrash.Count -or $travas.Count -or $fechouDoNada -or $mpGrave -or $Diag -or $atrasado
+    if (-not ($problema -or $hospedou -or $jogou)) { exit 0 }
+    $leve = -not $problema
+    if (($EsperarPid -or $Inicio) -and -not $outroEnviando) {
+        Set-Content $pendente "$PID|$($desde.Ticks)"
+        $meuPendente = $true
+    }
 }
 
 $tmp = Join-Path $env:TEMP "logs-modpack-$stamp"
@@ -258,25 +286,33 @@ foreach ($nome in 'latest.log', 'debug.log', 'threadwatch.log', 'stderr_stream.l
     if (Test-Path $f) { Copiar (Get-Item $f) 'logs' }
 }
 # sessões anteriores (se o jogo foi aberto de novo depois do problema)
-Recentes 'logs' '20*.log.gz' 2 | Sort-Object LastWriteTime -Descending | Select-Object -First 3 | ForEach-Object { Copiar $_ 'logs\anteriores' }
+if (-not $leve) {
+    Recentes 'logs' '20*.log.gz' 2 | Sort-Object LastWriteTime -Descending | Select-Object -First 3 | ForEach-Object { Copiar $_ 'logs\anteriores' }
+}
+function Medidas([string]$filtro) {
+    # relatório leve: só o que é desta sessão
+    if ($leve) { Novos 'logs' $filtro } else { Recentes 'logs' $filtro 2 }
+}
 # travamentos (ThreadWatch), crashes do jogo e do Java
 # só os desta sessão (os novos desde o último relatório) e, no mínimo, os 5 mais recentes; teto de 15.
 # Antes iam todos os dos últimos 7 dias: dezenas de arquivos velhos, uns 24 MB por zip.
-$travZip = @(Recentes 'logs' 'travamento-*.txt' 7 | Sort-Object LastWriteTime -Descending)
+$travZip = @(if (-not $leve) { Recentes 'logs' 'travamento-*.txt' 7 | Sort-Object LastWriteTime -Descending })
 $qtdTrav = [math]::Min(15, [math]::Max(5, $travas.Count))
 $travZip | Select-Object -First $qtdTrav | ForEach-Object { Copiar $_ 'travamentos' }
 if ($travZip.Count -gt $qtdTrav) { Write-Host "  (travamentos: $qtdTrav de $($travZip.Count) dos últimos 7 dias)" }
 # perfil por mod (ThreadWatch 0.5): quanto tempo cada mod ocupou na abertura, na entrada e jogando
-Recentes 'logs' 'perfil-*.txt' 2 | ForEach-Object { Copiar $_ 'perfil' }
+Medidas 'perfil-*.txt' | ForEach-Object { Copiar $_ 'perfil' }
 # engasgos (ThreadWatch 0.6): travadas curtas da tela jogando, com a tela aberta e o mod
-Recentes 'logs' 'engasgos-*.txt' 2 | ForEach-Object { Copiar $_ 'engasgos' }
+Medidas 'engasgos-*.txt' | ForEach-Object { Copiar $_ 'engasgos' }
 # sessão (ThreadWatch 0.7): memória, CPU, limpezas e atrasos do servidor ao longo da partida
-Recentes 'logs' 'sessao-*.txt' 2 | ForEach-Object { Copiar $_ 'sessao' }
-Recentes 'logs' 'resumo-*.txt' 2 | ForEach-Object { Copiar $_ 'sessao' }
-Recentes 'crash-reports' '*.txt' 7 | ForEach-Object { Copiar $_ 'crash-reports' }
-Recentes '.' 'hs_err_pid*.log' 7 | ForEach-Object { Copiar $_ 'crash-java' }
+Medidas 'sessao-*.txt' | ForEach-Object { Copiar $_ 'sessao' }
+Medidas 'resumo-*.txt' | ForEach-Object { Copiar $_ 'sessao' }
 Recentes 'logs\kubejs' '*.log' 2 | ForEach-Object { Copiar $_ 'kubejs' }
-Recentes 'logs\crash_assistant' '*' 7 | ForEach-Object { Copiar $_ 'crash_assistant' }
+if (-not $leve) {
+    Recentes 'crash-reports' '*.txt' 7 | ForEach-Object { Copiar $_ 'crash-reports' }
+    Recentes '.' 'hs_err_pid*.log' 7 | ForEach-Object { Copiar $_ 'crash-java' }
+    Recentes 'logs\crash_assistant' '*' 7 | ForEach-Object { Copiar $_ 'crash_assistant' }
+}
 
 # lista de mods (pra ver se o pack de quem mandou está igual ao nosso)
 $mods = Join-Path $inst 'mods'
@@ -436,8 +472,9 @@ function Enviar-Discord {
         $titulo = "Multiplayer: $nick ($($mp.papel))"; $cor = 10181046
         $resumo = if ($mp.papel -eq 'hospedando') { 'O servidor (o PC de quem hospedou) ficou atrasado: os outros param de se ver mexendo, mas o FPS fica normal.' } else { 'Problema pra entrar ou ficar no mundo de outra pessoa.' }
     } elseif ($Auto) {
-        $titulo = "Hospedou sem problema: $nick"; $cor = 3066993
-        $resumo = 'O jogo fechou normal. Relatório de rotina de quem hospedou, pra acompanhar o desempenho.'
+        $onde = if ($mp.papel -eq 'hospedando') { 'hospedando' } elseif ($mp.papel) { 'no mundo de outra pessoa' } else { 'singleplayer' }
+        $titulo = "Sessão ($onde): $nick"; $cor = 3066993
+        $resumo = if ($atrasado) { 'O relatório não saiu quando o jogo fechou (PC desligado logo depois ou sem internet) e foi agora.' } else { 'O jogo fechou normal. Relatório de rotina, pra acompanhar o desempenho.' }
     } else {
         $titulo = "Relatório manual: $nick"; $cor = 3447003
         $resumo = 'Mandado pelo enviar-logs.bat.'
@@ -452,7 +489,8 @@ function Enviar-Discord {
         $u = Subir-Mclogs $principal
         if ($u) { $links += "[$(Split-Path $principal -Leaf)]($u)" }
     }
-    if ($logSessao -and (Test-Path $logSessao)) {
+    # no relatório leve o log já vai no zip; link só se o zip não couber no Discord
+    if ($logSessao -and (Test-Path $logSessao) -and -not ($leve -and (Get-Item $zip).Length -lt 9MB)) {
         $u = Subir-Mclogs $logSessao
         if ($u) { $links += "[$(if ($Inicio) { 'log da sessão (' + (Split-Path $logSessao -Leaf) + ')' } else { 'latest.log' })]($u)" }
     }
@@ -506,6 +544,7 @@ function Enviar-Discord {
 if ($Webhook) {
     try {
         $anexou = Enviar-Discord
+        if ($meuPendente) { Remove-Item $pendente -Force -ErrorAction SilentlyContinue }
         if (-not $Auto) {
             Write-Host 'Também mandei pro canal do Discord do grupo.'
             if (-not $anexou) { Write-Host '(o zip passou de 9 MB e foi só o resumo; manda o arquivo no grupo)' }
