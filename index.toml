@@ -23550,8 +23550,8 @@ hash = "89340330d49ebf646a46af0da4cd457c98e0dca4337490981421d86bfcd2fd94"
 metafile = true
 
 [[files]]
-file = "mods/consertos-0.14.0.jar"
-hash = "2331d453a62344334179e00ca674dd162959b6c9607c8eb9f78bd60876425621"
+file = "mods/consertos-0.15.0.jar"
+hash = "318483264102444474912673428ae6c49d9b032ad71822c44a1deb6b4ae9388b"
 
 [[files]]
 file = "mods/cookingforblockheads-neoforge-1.21.1-21.1.24.pw.toml"
@@ -25128,8 +25128,8 @@ hash = "38215b59c30354df6625e5ea9750be05481ca34dde2f16bb404b5f15c94d6b96"
 metafile = true
 
 [[files]]
-file = "mods/tidystructures-0.1.2.jar"
-hash = "e6cbce9792159cd0e4daddb2c49b938bd9d68d13f12f73d33275ed6a179cd01c"
+file = "mods/tidystructures-0.3.3.jar"
+hash = "4e1fd0885ed25bec6320cae395c778e27221f5a0d2c20d1a8945a449fcf655d1"
 
 [[files]]
 file = "mods/titanium-1.21-4.0.52.pw.toml"
