@@ -933,13 +933,13 @@
     "curseForgeHash": 396013338,
     "modrinthHash": "b4900c9a46123e2c7d6bfd653abbced92aab560b"
   },
-  "consertos-0.12.0.jar": {
-    "jarName": "consertos-0.12.0.jar",
+  "consertos-0.13.0.jar": {
+    "jarName": "consertos-0.13.0.jar",
     "modId": "consertos",
     "name": "Consertos",
-    "version": "0.12.0",
-    "curseForgeHash": 1060173709,
-    "modrinthHash": "ca5dfab2a38eb60d6e7cc3ac54d318e309816af7"
+    "version": "0.13.0",
+    "curseForgeHash": 4059159645,
+    "modrinthHash": "9f4c8eaac6be5b31fe0f3e6ea71468e599607115"
   },
   "ConstructionSticks-1.21.1-1.5.0.jar": {
     "jarName": "ConstructionSticks-1.21.1-1.5.0.jar",
@@ -4367,13 +4367,13 @@
     "curseForgeHash": 3095448222,
     "modrinthHash": "c1aff07b124b56aa8f45e746e76d48697b7147ee"
   },
-  "threadwatch-0.8.1.jar": {
-    "jarName": "threadwatch-0.8.1.jar",
+  "threadwatch-0.9.0.jar": {
+    "jarName": "threadwatch-0.9.0.jar",
     "modId": "threadwatch",
     "name": "Thread Watch",
-    "version": "0.8.1",
-    "curseForgeHash": 1073505677,
-    "modrinthHash": "e9594e71058ac66380017216770dc96645f966a3"
+    "version": "0.9.0",
+    "curseForgeHash": 870623708,
+    "modrinthHash": "8ef8fdc277c711994c90ef9c33d46fc09b399d5c"
   },
   "tiab-neoforge-6.5.4.jar": {
     "jarName": "tiab-neoforge-6.5.4.jar",

@@ -30,7 +30,9 @@
     "net.createmod.ponder.foundation.ui.PonderUI": true,
     "net.blay09.mods.hardcorerevival.client.KnockoutScreen": true,
     "earth.terrarium.pastel.inventories.BlackHoleChestScreen": true,
-    "ovh.corail.tombstone.gui.ScreenReadableScroll": true
+    "ovh.corail.tombstone.gui.ScreenReadableScroll": true,
+    "me.guivnf.mods.hats.client.gui.HatsScreen": true,
+    "cn.leolezury.eternalstarlight.common.client.gui.screen.GatekeeperDialogueScreen": true
   },
   "hideBackground": {
     "dev.ftb.mods.ftblibrary.ui.ScreenWrapper": true,
@@ -46,6 +48,7 @@
     "com.li64.tide.client.gui.screens.journal.FishingJournal": true,
     "com.darkere.crashutils.Screens.CUScreen": true,
     "net.blay09.mods.hardcorerevival.client.KnockoutScreen": true,
-    "earth.terrarium.pastel.inventories.BlackHoleChestScreen": true
+    "earth.terrarium.pastel.inventories.BlackHoleChestScreen": true,
+    "me.guivnf.mods.hats.client.gui.HatsScreen": true
   }
 }
