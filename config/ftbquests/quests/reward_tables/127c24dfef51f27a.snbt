@@ -1,103 +1,17 @@
 {
-	icon: {
-		id: "minecraft:bow"
-	}
+	icon: { id: "minecraft:bow" }
 	id: "127C24DFEF51F27A"
 	loot_size: 1
-	order_index: 65
+	order_index: 907
 	rewards: [
-		{
-			count: 32
-			id: "25A0E20B29C267ED"
-			item: {
-				count: 1
-				id: "minecraft:arrow"
-			}
-			random_bonus: 16
-			weight: 10.0f
-		}
-		{
-			count: 8
-			id: "12D8796322DAB7FB"
-			item: {
-				count: 1
-				id: "minecraft:spectral_arrow"
-			}
-			random_bonus: 4
-			weight: 6.0f
-		}
-		{
-			count: 2
-			id: "1BCA02DBF36A3109"
-			item: {
-				components: {
-					"minecraft:potion_contents": {
-						potion: "minecraft:strong_healing"
-					}
-				}
-				count: 1
-				id: "minecraft:splash_potion"
-			}
-			random_bonus: 1
-			weight: 7.0f
-		}
-		{
-			count: 8
-			id: "136123D66AC36146"
-			item: {
-				count: 1
-				id: "minecraft:cooked_porkchop"
-			}
-			random_bonus: 4
-			weight: 7.0f
-		}
-		{
-			count: 3
-			id: "2C09D626D17E9DA8"
-			item: {
-				count: 1
-				id: "farmersdelight:pasta_with_meatballs"
-			}
-			random_bonus: 1
-			weight: 6.0f
-		}
-		{
-			count: 4
-			id: "24FF0E633FFD9ABF"
-			item: {
-				count: 1
-				id: "minecraft:iron_ingot"
-			}
-			random_bonus: 2
-			weight: 6.0f
-		}
-		{
-			count: 8
-			id: "24C4C7447110338D"
-			item: {
-				count: 1
-				id: "minecraft:golden_carrot"
-			}
-			random_bonus: 4
-			weight: 6.0f
-		}
-		{
-			count: 2
-			id: "7C49E6A2F9D910C1"
-			item: {
-				count: 1
-				id: "minecraft:experience_bottle"
-			}
-			random_bonus: 1
-			weight: 4.0f
-		}
-		{
-			id: "44DFB78C357820C2"
-			item: {
-				count: 1
-				id: "minecraft:shield"
-			}
-			weight: 3.0f
-		}
+		{ count: 32, id: "25A0E20B29C267ED", item: { count: 1, id: "minecraft:arrow" }, random_bonus: 16, weight: 10.0f }
+		{ count: 8, id: "12D8796322DAB7FB", item: { count: 1, id: "minecraft:spectral_arrow" }, random_bonus: 4, weight: 6.0f }
+		{ count: 2, id: "1BCA02DBF36A3109", item: { components: { "minecraft:potion_contents": { potion: "minecraft:strong_healing" } }, count: 1, id: "minecraft:splash_potion" }, random_bonus: 1, weight: 7.0f }
+		{ count: 8, id: "136123D66AC36146", item: { count: 1, id: "minecraft:cooked_porkchop" }, random_bonus: 4, weight: 7.0f }
+		{ count: 3, id: "2C09D626D17E9DA8", item: { count: 1, id: "farmersdelight:pasta_with_meatballs" }, random_bonus: 1, weight: 6.0f }
+		{ count: 4, id: "24FF0E633FFD9ABF", item: { count: 1, id: "minecraft:iron_ingot" }, random_bonus: 2, weight: 6.0f }
+		{ count: 8, id: "24C4C7447110338D", item: { count: 1, id: "minecraft:golden_carrot" }, random_bonus: 4, weight: 6.0f }
+		{ count: 2, id: "7C49E6A2F9D910C1", item: { count: 1, id: "minecraft:experience_bottle" }, random_bonus: 1, weight: 4.0f }
+		{ id: "44DFB78C357820C2", item: { count: 1, id: "minecraft:shield" }, weight: 3.0f }
 	]
 }

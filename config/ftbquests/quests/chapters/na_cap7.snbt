@@ -3,9 +3,7 @@
 	default_quest_shape: ""
 	filename: "na_cap7"
 	group: "6FF33BA7F41B8566"
-	icon: {
-		id: "aether:golden_parachute"
-	}
+	icon: { id: "aether:golden_parachute" }
 	id: "69D2AFAEB8C830E9"
 	images: [
 		{
@@ -42,7 +40,7 @@
 			id: "76A9D68878AC5331"
 			image: "atm:textures/questpics/aether/aether_title.png"
 			rotation: 0.0d
-			width: 7.0d
+			width: 7d
 			x: -16.67d
 			y: 0.75d
 		}
@@ -51,7 +49,7 @@
 			id: "5A3F75EB04F038C7"
 			image: "atm:textures/questpics/aether/aether_cloud1.png"
 			rotation: 0.0d
-			width: 5.0d
+			width: 5d
 			x: 15.73d
 			y: 0.75d
 		}
@@ -60,7 +58,7 @@
 			id: "14C4A34DF532BCFA"
 			image: "atm:textures/questpics/aether/aether_mobs.png"
 			rotation: 0.0d
-			width: 6.0d
+			width: 6d
 			x: 21.83d
 			y: 0.75d
 		}
@@ -86,12 +84,10 @@
 			shape: "octagon"
 			size: 1.5d
 			tasks: [{
+				id: "2979B1A074F6F3BB"
 				advancement: "aether:enter_aether"
 				criterion: ""
-				icon: {
-					id: "minecraft:glowstone"
-				}
-				id: "2979B1A074F6F3BB"
+				icon: { id: "minecraft:glowstone" }
 				type: "advancement"
 			}]
 			x: -9.13d
@@ -185,12 +181,10 @@
 				}
 			]
 			tasks: [{
+				id: "2B1D4EE148796C60"
 				advancement: "aether:blue_aercloud"
 				criterion: ""
-				icon: {
-					id: "aether:blue_aercloud"
-				}
-				id: "2B1D4EE148796C60"
+				icon: { id: "aether:blue_aercloud" }
 				type: "advancement"
 			}]
 			x: -9.88d
@@ -212,12 +206,10 @@
 				}
 			]
 			tasks: [{
+				id: "7ED7D16CFD8B65DC"
 				advancement: "aether:mount_phyg"
 				criterion: ""
-				icon: {
-					id: "minecraft:saddle"
-				}
-				id: "7ED7D16CFD8B65DC"
+				icon: { id: "minecraft:saddle" }
 				type: "advancement"
 			}]
 			x: -8.38d
@@ -245,12 +237,10 @@
 			]
 			shape: "pentagon"
 			tasks: [{
+				id: "1EEA2E14AE9BA0A9"
 				advancement: "aether:obtain_egg"
 				criterion: ""
-				icon: {
-					id: "aether:blue_moa_egg"
-				}
-				id: "1EEA2E14AE9BA0A9"
+				icon: { id: "aether:blue_moa_egg" }
 				type: "advancement"
 			}]
 			x: -10.14d
@@ -278,12 +268,10 @@
 			]
 			shape: "pentagon"
 			tasks: [{
+				id: "3F9EE7464C372604"
 				advancement: "aether:incubate_moa"
 				criterion: ""
-				icon: {
-					id: "aether:incubator"
-				}
-				id: "3F9EE7464C372604"
+				icon: { id: "aether:incubator" }
 				type: "advancement"
 			}]
 			x: -10.14d
@@ -310,12 +298,10 @@
 				}
 			]
 			tasks: [{
+				id: "63DA192F16CBBE55"
 				advancement: "aether:black_moa"
 				criterion: ""
-				icon: {
-					id: "minecraft:feather"
-				}
-				id: "63DA192F16CBBE55"
+				icon: { id: "minecraft:feather" }
 				type: "advancement"
 			}]
 			x: -10.14d
@@ -337,12 +323,10 @@
 				}
 			]
 			tasks: [{
+				id: "178AF23EDC1A0C8C"
 				advancement: "aether:aether_sleep"
 				criterion: ""
-				icon: {
-					id: "aether:skyroot_bed"
-				}
-				id: "178AF23EDC1A0C8C"
+				icon: { id: "aether:skyroot_bed" }
 				type: "advancement"
 			}]
 			x: -6.88d
@@ -390,12 +374,10 @@
 			shape: "diamond"
 			size: 0.9d
 			tasks: [{
+				id: "5C9DDE283983F0E9"
 				advancement: "aether:loreception"
 				criterion: ""
-				icon: {
-					id: "aether:book_of_lore"
-				}
-				id: "5C9DDE283983F0E9"
+				icon: { id: "aether:book_of_lore" }
 				type: "advancement"
 			}]
 			x: -12.17d
@@ -424,12 +406,10 @@
 			shape: "rsquare"
 			size: 1.25d
 			tasks: [{
+				id: "4D2C46161E5E4D5A"
 				advancement: "aether:bronze_dungeon"
 				criterion: ""
-				icon: {
-					id: "aether:bronze_dungeon_key"
-				}
-				id: "4D2C46161E5E4D5A"
+				icon: { id: "aether:bronze_dungeon_key" }
 				type: "advancement"
 			}]
 			x: -1.44d
@@ -486,12 +466,10 @@
 			shape: "hexagon"
 			size: 1.25d
 			tasks: [{
+				id: "1632B93FE2FEBA82"
 				advancement: "aether:silver_dungeon"
 				criterion: ""
-				icon: {
-					id: "aether:silver_dungeon_key"
-				}
-				id: "1632B93FE2FEBA82"
+				icon: { id: "aether:silver_dungeon_key" }
 				type: "advancement"
 			}]
 			x: 2.27d
@@ -605,12 +583,10 @@
 			shape: "hexagon"
 			size: 1.15d
 			tasks: [{
+				id: "568D2A65DBA43D76"
 				advancement: "aether:gravitite_armor"
 				criterion: ""
-				icon: {
-					id: "aether:gravitite_chestplate"
-				}
-				id: "568D2A65DBA43D76"
+				icon: { id: "aether:gravitite_chestplate" }
 				type: "advancement"
 			}]
 			x: 3.28d
@@ -639,12 +615,10 @@
 			shape: "gear"
 			size: 1.25d
 			tasks: [{
+				id: "3FBD5201EFE97625"
 				advancement: "aether:gold_dungeon"
 				criterion: ""
-				icon: {
-					id: "aether:gold_dungeon_key"
-				}
-				id: "3FBD5201EFE97625"
+				icon: { id: "aether:gold_dungeon_key" }
 				type: "advancement"
 			}]
 			x: 5.98d
@@ -673,12 +647,10 @@
 			shape: "hexagon"
 			size: 1.15d
 			tasks: [{
+				id: "7FE9C549B0D217B8"
 				advancement: "aether:phoenix_armor"
 				criterion: ""
-				icon: {
-					id: "aether:phoenix_helmet"
-				}
-				id: "7FE9C549B0D217B8"
+				icon: { id: "aether:phoenix_helmet" }
 				type: "advancement"
 			}]
 			x: 5.98d
@@ -706,12 +678,10 @@
 			]
 			shape: "pentagon"
 			tasks: [{
+				id: "14EF76EDA031FA35"
 				advancement: "deep_aether:explore_aether"
 				criterion: ""
-				icon: {
-					id: "deep_aether:roseroot_sapling"
-				}
-				id: "14EF76EDA031FA35"
+				icon: { id: "deep_aether:roseroot_sapling" }
 				type: "advancement"
 			}]
 			x: -7.11d
@@ -742,9 +712,7 @@
 		}
 		{
 			dependencies: ["664E97307B32E00E"]
-			icon: {
-				id: "deep_aether:quail_spawn_egg"
-			}
+			icon: { id: "deep_aether:quail_spawn_egg" }
 			id: "4D3CD6522000A072"
 			rewards: [
 				{
@@ -770,10 +738,7 @@
 			y: -2.5d
 		}
 		{
-			dependencies: [
-				"664E97307B32E00E"
-				"16131E2A210A36CA"
-			]
+			dependencies: ["664E97307B32E00E", "16131E2A210A36CA"]
 			id: "4326F36BC4FFA662"
 			rewards: [
 				{
@@ -795,12 +760,10 @@
 			shape: "hexagon"
 			size: 1.15d
 			tasks: [{
+				id: "286EDF70CF2FA0BB"
 				advancement: "deep_aether:brass_dungeon"
 				criterion: ""
-				icon: {
-					id: "deep_aether:brass_dungeon_key"
-				}
-				id: "286EDF70CF2FA0BB"
+				icon: { id: "deep_aether:brass_dungeon_key" }
 				type: "advancement"
 			}]
 			x: -1.44d
@@ -829,22 +792,17 @@
 			shape: "hexagon"
 			size: 1.15d
 			tasks: [{
+				id: "60BDB1A487731367"
 				advancement: "deep_aether:stratus_armor"
 				criterion: ""
-				icon: {
-					id: "deep_aether:stratus_chestplate"
-				}
-				id: "60BDB1A487731367"
+				icon: { id: "deep_aether:stratus_chestplate" }
 				type: "advancement"
 			}]
 			x: -1.44d
 			y: -2.5d
 		}
 		{
-			dependencies: [
-				"2BE6827829E63E26"
-				"4326F36BC4FFA662"
-			]
+			dependencies: ["2BE6827829E63E26", "4326F36BC4FFA662"]
 			id: "70EF3306F275D2DB"
 			rewards: [
 				{
@@ -868,12 +826,8 @@
 					type: "random"
 				}
 				{
-					count: 2
 					id: "21833AA002D934D2"
-					item: {
-						count: 1
-						id: "minecraft:netherite_ingot"
-					}
+					item: { count: 2, id: "minecraft:netherite_ingot" }
 					type: "item"
 				}
 			]
@@ -881,39 +835,31 @@
 			size: 2.0d
 			tasks: [
 				{
+					id: "6B48BC7D7EFA2A49"
 					advancement: "aether:bronze_dungeon"
 					criterion: ""
-					icon: {
-						id: "aether:bronze_dungeon_key"
-					}
-					id: "6B48BC7D7EFA2A49"
+					icon: { id: "aether:bronze_dungeon_key" }
 					type: "advancement"
 				}
 				{
+					id: "40AD4B55E4FA1FA1"
 					advancement: "aether:silver_dungeon"
 					criterion: ""
-					icon: {
-						id: "aether:silver_dungeon_key"
-					}
-					id: "40AD4B55E4FA1FA1"
+					icon: { id: "aether:silver_dungeon_key" }
 					type: "advancement"
 				}
 				{
+					id: "2B0CBE6DA2321F92"
 					advancement: "aether:gold_dungeon"
 					criterion: ""
-					icon: {
-						id: "aether:gold_dungeon_key"
-					}
-					id: "2B0CBE6DA2321F92"
+					icon: { id: "aether:gold_dungeon_key" }
 					type: "advancement"
 				}
 				{
+					id: "655505A69E20DAA1"
 					advancement: "deep_aether:brass_dungeon"
 					criterion: ""
-					icon: {
-						id: "deep_aether:brass_dungeon_key"
-					}
-					id: "655505A69E20DAA1"
+					icon: { id: "deep_aether:brass_dungeon_key" }
 					type: "advancement"
 				}
 			]

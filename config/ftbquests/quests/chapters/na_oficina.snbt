@@ -3,9 +3,7 @@
 	default_quest_shape: ""
 	filename: "na_oficina"
 	group: "6FF33BA7F41B8566"
-	icon: {
-		id: "create:wrench"
-	}
+	icon: { id: "create:wrench" }
 	id: "4A015C952EDDE6D7"
 	images: [
 		{
@@ -133,8 +131,8 @@
 			image: "nossa:textures/questpics/painel_na_oficina_3.png"
 			order: -2
 			rotation: 0.0d
-			width: 19.39d
-			x: 9.74d
+			width: 14.61d
+			x: 7.71d
 			y: 8.47d
 		}
 		{
@@ -214,7 +212,7 @@
 			order: 1
 			rotation: 0.0d
 			width: 5.02d
-			x: 8.34d
+			x: 7.51d
 			y: -24.03d
 		}
 	]
@@ -243,7 +241,7 @@
 				item: { count: 1, id: "create:wrench" }
 				type: "item"
 			}]
-			x: 0.0d
+			x: -0.0d
 			y: 0.0d
 		}
 		{
@@ -566,12 +564,10 @@
 			shape: "rsquare"
 			size: 1.25d
 			tasks: [{
+				id: "3FAC576673397197"
 				advancement: "enderio:place_capacitor_bank"
 				criterion: ""
-				icon: {
-					id: "enderio:basic_capacitor_bank"
-				}
-				id: "3FAC576673397197"
+				icon: { id: "enderio:basic_capacitor_bank" }
 				type: "advancement"
 			}]
 			x: 11.95d
@@ -767,10 +763,7 @@
 				}
 				{
 					id: "11B8C07FFFB1C43D"
-					item: {
-						count: 1
-						id: "minecraft:netherite_ingot"
-					}
+					item: { count: 1, id: "minecraft:netherite_ingot" }
 					type: "item"
 				}
 			]
@@ -807,7 +800,7 @@
 				item: { count: 1, id: "sophisticatedstorage:iron_chest" }
 				type: "item"
 			}]
-			x: 8.54d
+			x: 6.51d
 			y: 7.5d
 		}
 		{
@@ -831,7 +824,7 @@
 				item: { count: 1, id: "pipez:item_pipe" }
 				type: "item"
 			}]
-			x: 8.54d
+			x: 6.51d
 			y: 9.24d
 		}
 		{
@@ -861,7 +854,7 @@
 				item: { count: 1, id: "enderstorage:ender_chest" }
 				type: "item"
 			}]
-			x: 13.53d
+			x: 9.47d
 			y: 7.5d
 		}
 		{
@@ -891,7 +884,7 @@
 				item: { count: 1, id: "dimstorage:dimensional_chest" }
 				type: "item"
 			}]
-			x: 16.68d
+			x: 12.62d
 			y: 7.5d
 		}
 		{
@@ -924,62 +917,6 @@
 		}
 		{
 			dependencies: ["1655466CC7ABD05F"]
-			id: "2C22FAB2A5BF1659"
-			rewards: [
-				{
-					id: "4E4DDB3DCF50AA91"
-					type: "xp"
-					xp: 150
-				}
-				{
-					id: "416CDCC5DB697C66"
-					table_id: 2197774102638703061L
-					type: "random"
-				}
-				{
-					id: "1B9C7ABEB253C49C"
-					table_id: 2197774102638703061L
-					type: "random"
-				}
-			]
-			tasks: [{
-				id: "1C4C334034DB7ED7"
-				item: { count: 1, id: "xnet:controller" }
-				type: "item"
-			}]
-			x: 7.53d
-			y: 10.74d
-		}
-		{
-			dependencies: ["1655466CC7ABD05F"]
-			id: "3C6AA804E3CD58FA"
-			rewards: [
-				{
-					id: "5D142745C9C7CADD"
-					type: "xp"
-					xp: 300
-				}
-				{
-					id: "114781A085429E93"
-					table_id: 1331980134006256250L
-					type: "random"
-				}
-				{
-					id: "462E33FCD75A2CE8"
-					table_id: 1331980134006256250L
-					type: "random"
-				}
-			]
-			tasks: [{
-				id: "62006D5F4B671368"
-				item: { count: 1, id: "sfm:manager" }
-				type: "item"
-			}]
-			x: 9.55d
-			y: 10.74d
-		}
-		{
-			dependencies: ["1655466CC7ABD05F"]
 			id: "7A78B7B9031FF209"
 			rewards: [
 				{
@@ -1003,7 +940,7 @@
 				item: { count: 1, id: "integrateddynamics:crystalized_menril_chunk" }
 				type: "item"
 			}]
-			x: 11.58d
+			x: 7.52d
 			y: 10.74d
 		}
 		{

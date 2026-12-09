@@ -3,9 +3,7 @@
 	default_quest_shape: ""
 	filename: "na_cap6"
 	group: "6FF33BA7F41B8566"
-	icon: {
-		id: "minecraft:netherrack"
-	}
+	icon: { id: "minecraft:netherrack" }
 	id: "10598516E56B335D"
 	images: [
 		{
@@ -47,11 +45,11 @@
 			y: 0.0d
 		}
 		{
-			height: 5.0d
+			height: 5d
 			id: "36CC84D1BD13A8E0"
 			image: "atm:textures/questpics/wither.png"
 			rotation: 0.0d
-			width: 5.0d
+			width: 5d
 			x: 21.3d
 			y: 0.0d
 		}
@@ -82,8 +80,8 @@
 			shape: "octagon"
 			size: 1.5d
 			tasks: [{
-				dimension: "minecraft:the_nether"
 				id: "1418D468FA576C50"
+				dimension: "minecraft:the_nether"
 				type: "dimension"
 			}]
 			x: -14.7d
@@ -112,12 +110,10 @@
 			shape: "rsquare"
 			size: 1.25d
 			tasks: [{
+				id: "342DB81A92931709"
 				advancement: "minecraft:nether/find_fortress"
 				criterion: ""
-				icon: {
-					id: "minecraft:nether_bricks"
-				}
-				id: "342DB81A92931709"
+				icon: { id: "minecraft:nether_bricks" }
 				type: "advancement"
 			}]
 			x: -3.68d
@@ -146,12 +142,10 @@
 			shape: "hexagon"
 			size: 1.15d
 			tasks: [{
+				id: "2A2E7A4AB5E3AE19"
 				advancement: "cataclysm:kill_monstrosity"
 				criterion: ""
-				icon: {
-					id: "cataclysm:infernal_forge"
-				}
-				id: "2A2E7A4AB5E3AE19"
+				icon: { id: "cataclysm:infernal_forge" }
 				type: "advancement"
 			}]
 			x: 3.08d
@@ -183,18 +177,15 @@
 				}
 				{
 					id: "1376E98A4757C7BB"
-					item: {
-						count: 1
-						id: "minecraft:beacon"
-					}
+					item: { count: 1, id: "minecraft:beacon" }
 					type: "item"
 				}
 			]
 			shape: "gear"
 			size: 2.0d
 			tasks: [{
-				entity: "minecraft:wither"
 				id: "4E882C6CF3D914F0"
+				entity: "minecraft:wither"
 				type: "kill"
 				value: 1L
 			}]
@@ -202,10 +193,7 @@
 			y: 0.0d
 		}
 		{
-			dependencies: [
-				"7F5F08ECABBBCC7C"
-				"4DE15665F430B0C0"
-			]
+			dependencies: ["7F5F08ECABBBCC7C", "4DE15665F430B0C0"]
 			id: "7E6D04DD8E12596B"
 			rewards: [
 				{
@@ -235,10 +223,7 @@
 			y: 4.75d
 		}
 		{
-			dependencies: [
-				"603C514B27D9F09C"
-				"488D83653D3B5A48"
-			]
+			dependencies: ["603C514B27D9F09C", "488D83653D3B5A48"]
 			id: "267BBD579A4847A7"
 			rewards: [
 				{
@@ -259,12 +244,10 @@
 			]
 			shape: "pentagon"
 			tasks: [{
+				id: "60411B1B764F643A"
 				advancement: "alexsmobs:alexsmobs/tame_warped_toad"
 				criterion: ""
-				icon: {
-					id: "alexsmobs:tab_icon"
-				}
-				id: "60411B1B764F643A"
+				icon: { id: "alexsmobs:tab_icon" }
 				type: "advancement"
 			}]
 			x: -6.71d
@@ -293,22 +276,17 @@
 			shape: "hexagon"
 			size: 1.15d
 			tasks: [{
+				id: "6B1FBDBCA8E3D9E4"
 				advancement: "alexsmobs:alexsmobs/laviathan_four_passengers"
 				criterion: ""
-				icon: {
-					id: "alexsmobs:tab_icon"
-				}
-				id: "6B1FBDBCA8E3D9E4"
+				icon: { id: "alexsmobs:tab_icon" }
 				type: "advancement"
 			}]
 			x: -6.71d
 			y: -3.25d
 		}
 		{
-			dependencies: [
-				"603C514B27D9F09C"
-				"4DE15665F430B0C0"
-			]
+			dependencies: ["603C514B27D9F09C", "4DE15665F430B0C0"]
 			id: "1452E1BD5C4E57AB"
 			rewards: [
 				{
@@ -336,10 +314,7 @@
 			y: 1.75d
 		}
 		{
-			dependencies: [
-				"54D237F977987BE5"
-				"488D83653D3B5A48"
-			]
+			dependencies: ["54D237F977987BE5", "488D83653D3B5A48"]
 			id: "302578D11FA0C373"
 			rewards: [
 				{
@@ -360,22 +335,17 @@
 			]
 			shape: "pentagon"
 			tasks: [{
+				id: "2532D16F061503CE"
 				advancement: "friendsandfoes:nether/kill_wildfire"
 				criterion: ""
-				icon: {
-					id: "friendsandfoes:wildfire_crown_fragment"
-				}
-				id: "2532D16F061503CE"
+				icon: { id: "friendsandfoes:wildfire_crown_fragment" }
 				type: "advancement"
 			}]
 			x: -3.68d
 			y: -1.75d
 		}
 		{
-			dependencies: [
-				"54D237F977987BE5"
-				"319C8C24BB8BBBF7"
-			]
+			dependencies: ["54D237F977987BE5", "319C8C24BB8BBBF7"]
 			id: "57FBB84443757EA1"
 			rewards: [
 				{
@@ -391,12 +361,10 @@
 			]
 			shape: "pentagon"
 			tasks: [{
+				id: "2BE5006A28CC93A9"
 				advancement: "eternalnether:root"
 				criterion: ""
-				icon: {
-					id: "eternalnether:chiseled_withered_blackstone"
-				}
-				id: "2BE5006A28CC93A9"
+				icon: { id: "eternalnether:chiseled_withered_blackstone" }
 				type: "advancement"
 			}]
 			x: -14.7d
@@ -424,12 +392,10 @@
 			]
 			shape: "pentagon"
 			tasks: [{
+				id: "61B2236D9BA952A8"
 				advancement: "eternalnether:piglin_manor"
 				criterion: ""
-				icon: {
-					id: "minecraft:crimson_planks"
-				}
-				id: "61B2236D9BA952A8"
+				icon: { id: "minecraft:crimson_planks" }
 				type: "advancement"
 			}]
 			x: -17.96d
@@ -451,12 +417,10 @@
 				}
 			]
 			tasks: [{
+				id: "7632CA5E9A608025"
 				advancement: "eternalnether:rescue_piglin_prisoner"
 				criterion: ""
-				icon: {
-					id: "eternalnether:netherite_bell"
-				}
-				id: "7632CA5E9A608025"
+				icon: { id: "eternalnether:netherite_bell" }
 				type: "advancement"
 			}]
 			x: -18.98d
@@ -483,12 +447,10 @@
 				}
 			]
 			tasks: [{
+				id: "3DEC8A3C6FE042C2"
 				advancement: "eternalnether:ride_wither_skeleton_horse"
 				criterion: ""
-				icon: {
-					id: "minecraft:saddle"
-				}
-				id: "3DEC8A3C6FE042C2"
+				icon: { id: "minecraft:saddle" }
 				type: "advancement"
 			}]
 			x: -11.93d
@@ -515,12 +477,10 @@
 				}
 			]
 			tasks: [{
+				id: "48326CA72DE60DCD"
 				advancement: "friendsandfoes:nether/find_citadel"
 				criterion: ""
-				icon: {
-					id: "minecraft:red_nether_bricks"
-				}
-				id: "48326CA72DE60DCD"
+				icon: { id: "minecraft:red_nether_bricks" }
 				type: "advancement"
 			}]
 			x: -4.69d
@@ -575,12 +535,10 @@
 				}
 			]
 			tasks: [{
+				id: "7AE48BB0A78BB7B8"
 				advancement: "eternalnether:catacomb"
 				criterion: ""
-				icon: {
-					id: "eternalnether:withered_debris"
-				}
-				id: "7AE48BB0A78BB7B8"
+				icon: { id: "eternalnether:withered_debris" }
 				type: "advancement"
 			}]
 			x: -14.93d
@@ -607,12 +565,10 @@
 				}
 			]
 			tasks: [{
+				id: "6E685EE5CFB7714E"
 				advancement: "eternalnether:citadel"
 				criterion: ""
-				icon: {
-					id: "eternalnether:chiseled_warped_nether_bricks"
-				}
-				id: "6E685EE5CFB7714E"
+				icon: { id: "eternalnether:chiseled_warped_nether_bricks" }
 				type: "advancement"
 			}]
 			x: -10.43d
@@ -639,23 +595,17 @@
 				}
 			]
 			tasks: [{
+				id: "6E43553C2EE80549"
 				advancement: "eternalnether:summon_enderman"
 				criterion: ""
-				icon: {
-					id: "minecraft:ender_pearl"
-				}
-				id: "6E43553C2EE80549"
+				icon: { id: "minecraft:ender_pearl" }
 				type: "advancement"
 			}]
 			x: -13.43d
 			y: 3.25d
 		}
 		{
-			dependencies: [
-				"3E54931BE5442A1E"
-				"4848BBAF31B2D495"
-				"402B19C78A43DE7F"
-			]
+			dependencies: ["3E54931BE5442A1E", "4848BBAF31B2D495", "402B19C78A43DE7F"]
 			id: "75BEFBF09D7A9C4E"
 			rewards: [
 				{
@@ -677,22 +627,17 @@
 			shape: "hexagon"
 			size: 1.15d
 			tasks: [{
+				id: "5B7D6E9614044541"
 				advancement: "eternalnether:explore_structures"
 				criterion: ""
-				icon: {
-					id: "minecraft:netherite_boots"
-				}
-				id: "5B7D6E9614044541"
+				icon: { id: "minecraft:netherite_boots" }
 				type: "advancement"
 			}]
 			x: -16.95d
 			y: 4.75d
 		}
 		{
-			dependencies: [
-				"467CAE786D818A47"
-				"4DE15665F430B0C0"
-			]
+			dependencies: ["467CAE786D818A47", "4DE15665F430B0C0"]
 			id: "6F24D6D7ECB807C0"
 			rewards: [
 				{
@@ -712,22 +657,17 @@
 				}
 			]
 			tasks: [{
+				id: "4CBF454FE5688F88"
 				advancement: "tide:fish_in_lava"
 				criterion: ""
-				icon: {
-					id: "tide:lavaproof_hook"
-				}
-				id: "4CBF454FE5688F88"
+				icon: { id: "tide:lavaproof_hook" }
 				type: "advancement"
 			}]
 			x: 7.58d
 			y: 1.75d
 		}
 		{
-			dependencies: [
-				"4E6AC8D4605FA7B3"
-				"4DE15665F430B0C0"
-			]
+			dependencies: ["4E6AC8D4605FA7B3", "4DE15665F430B0C0"]
 			id: "75FF9107CA15593C"
 			optional: true
 			rewards: [
@@ -750,22 +690,17 @@
 			shape: "diamond"
 			size: 0.9d
 			tasks: [{
+				id: "4F9133B46B5BC003"
 				advancement: "repurposed_structures:bastion_underground"
 				criterion: ""
-				icon: {
-					id: "minecraft:bone"
-				}
-				id: "4F9133B46B5BC003"
+				icon: { id: "minecraft:bone" }
 				type: "advancement"
 			}]
 			x: 3.08d
 			y: 3.25d
 		}
 		{
-			dependencies: [
-				"4E6AC8D4605FA7B3"
-				"4DE15665F430B0C0"
-			]
+			dependencies: ["4E6AC8D4605FA7B3", "4DE15665F430B0C0"]
 			id: "1F68115BD41576AA"
 			optional: true
 			rewards: [
@@ -788,12 +723,10 @@
 			shape: "hexagon"
 			size: 1.15d
 			tasks: [{
+				id: "39017D8D04E365D8"
 				advancement: "repurposed_structures:city_nether"
 				criterion: ""
-				icon: {
-					id: "minecraft:red_banner"
-				}
-				id: "39017D8D04E365D8"
+				icon: { id: "minecraft:red_banner" }
 				type: "advancement"
 			}]
 			x: 6.08d
@@ -845,12 +778,10 @@
 				}
 			]
 			tasks: [{
+				id: "57307B9D60D845CA"
 				advancement: "minecraft:nether/brew_potion"
 				criterion: ""
-				icon: {
-					id: "minecraft:potion"
-				}
-				id: "57307B9D60D845CA"
+				icon: { id: "minecraft:potion" }
 				type: "advancement"
 			}]
 			x: 3.08d
@@ -908,12 +839,10 @@
 			]
 			shape: "pentagon"
 			tasks: [{
+				id: "401D0032547FB739"
 				advancement: "minecraft:nether/find_bastion"
 				criterion: ""
-				icon: {
-					id: "minecraft:polished_blackstone_bricks"
-				}
-				id: "401D0032547FB739"
+				icon: { id: "minecraft:polished_blackstone_bricks" }
 				type: "advancement"
 			}]
 			x: -1.65d
@@ -935,12 +864,10 @@
 				}
 			]
 			tasks: [{
+				id: "51F00A6944C41785"
 				advancement: "minecraft:nether/distract_piglin"
 				criterion: ""
-				icon: {
-					id: "minecraft:gold_ingot"
-				}
-				id: "51F00A6944C41785"
+				icon: { id: "minecraft:gold_ingot" }
 				type: "advancement"
 			}]
 			x: -3.68d
@@ -967,12 +894,10 @@
 				}
 			]
 			tasks: [{
+				id: "56837693016AB036"
 				advancement: "minecraft:nether/loot_bastion"
 				criterion: ""
-				icon: {
-					id: "minecraft:chest"
-				}
-				id: "56837693016AB036"
+				icon: { id: "minecraft:chest" }
 				type: "advancement"
 			}]
 			x: -1.65d
@@ -1030,12 +955,10 @@
 			shape: "hexagon"
 			size: 1.15d
 			tasks: [{
+				id: "1D5B7CC94DD5C4F5"
 				advancement: "minecraft:nether/netherite_armor"
 				criterion: ""
-				icon: {
-					id: "minecraft:netherite_chestplate"
-				}
-				id: "1D5B7CC94DD5C4F5"
+				icon: { id: "minecraft:netherite_chestplate" }
 				type: "advancement"
 			}]
 			x: -7.73d
@@ -1058,12 +981,10 @@
 			]
 			shape: "pentagon"
 			tasks: [{
+				id: "782CEDCBF9BC56FD"
 				advancement: "minecraft:nether/ride_strider"
 				criterion: ""
-				icon: {
-					id: "minecraft:warped_fungus_on_a_stick"
-				}
-				id: "782CEDCBF9BC56FD"
+				icon: { id: "minecraft:warped_fungus_on_a_stick" }
 				type: "advancement"
 			}]
 			x: -17.74d
@@ -1093,12 +1014,10 @@
 			shape: "diamond"
 			size: 0.9d
 			tasks: [{
+				id: "7FFE66F7C0B5AA5A"
 				advancement: "minecraft:nether/ride_strider_in_overworld_lava"
 				criterion: ""
-				icon: {
-					id: "minecraft:warped_fungus_on_a_stick"
-				}
-				id: "7FFE66F7C0B5AA5A"
+				icon: { id: "minecraft:warped_fungus_on_a_stick" }
 				type: "advancement"
 			}]
 			x: -17.74d
@@ -1126,12 +1045,10 @@
 			]
 			shape: "pentagon"
 			tasks: [{
+				id: "4B28361FBD6A3D6C"
 				advancement: "minecraft:nether/return_to_sender"
 				criterion: ""
-				icon: {
-					id: "minecraft:fire_charge"
-				}
-				id: "4B28361FBD6A3D6C"
+				icon: { id: "minecraft:fire_charge" }
 				type: "advancement"
 			}]
 			x: -5.7d
@@ -1161,12 +1078,10 @@
 			shape: "hexagon"
 			size: 1.15d
 			tasks: [{
+				id: "5978AA41D0EF03FE"
 				advancement: "minecraft:nether/uneasy_alliance"
 				criterion: ""
-				icon: {
-					id: "minecraft:ghast_tear"
-				}
-				id: "5978AA41D0EF03FE"
+				icon: { id: "minecraft:ghast_tear" }
 				type: "advancement"
 			}]
 			x: -5.7d
@@ -1212,12 +1127,10 @@
 				}
 			]
 			tasks: [{
+				id: "45FF6E6FD3C2619B"
 				advancement: "minecraft:nether/charge_respawn_anchor"
 				criterion: ""
-				icon: {
-					id: "minecraft:respawn_anchor"
-				}
-				id: "45FF6E6FD3C2619B"
+				icon: { id: "minecraft:respawn_anchor" }
 				type: "advancement"
 			}]
 			x: -15.71d
@@ -1245,12 +1158,10 @@
 			]
 			shape: "pentagon"
 			tasks: [{
+				id: "26F0C6219CC9FE63"
 				advancement: "minecraft:nether/fast_travel"
 				criterion: ""
-				icon: {
-					id: "minecraft:map"
-				}
-				id: "26F0C6219CC9FE63"
+				icon: { id: "minecraft:map" }
 				type: "advancement"
 			}]
 			x: -0.64d
@@ -1272,12 +1183,10 @@
 				}
 			]
 			tasks: [{
+				id: "319D2A6F9AB14BD6"
 				advancement: "minecraft:nether/use_lodestone"
 				criterion: ""
-				icon: {
-					id: "minecraft:lodestone"
-				}
-				id: "319D2A6F9AB14BD6"
+				icon: { id: "minecraft:lodestone" }
 				type: "advancement"
 			}]
 			x: -0.64d
@@ -1305,12 +1214,10 @@
 			]
 			shape: "pentagon"
 			tasks: [{
+				id: "18D059AF1B8C9A38"
 				advancement: "minecraft:nether/explore_nether"
 				criterion: ""
-				icon: {
-					id: "minecraft:netherite_boots"
-				}
-				id: "18D059AF1B8C9A38"
+				icon: { id: "minecraft:netherite_boots" }
 				type: "advancement"
 			}]
 			x: 7.35d
@@ -1341,28 +1248,28 @@
 			size: 0.9d
 			tasks: [
 				{
-					biome: "biomesoplenty:crystalline_chasm"
 					id: "65922D77CB65E477"
+					biome: "biomesoplenty:crystalline_chasm"
 					type: "biome"
 				}
 				{
-					biome: "biomesoplenty:undergrowth"
 					id: "547793EBA6759867"
+					biome: "biomesoplenty:undergrowth"
 					type: "biome"
 				}
 				{
-					biome: "biomesoplenty:visceral_heap"
 					id: "1671CC97E9202B24"
+					biome: "biomesoplenty:visceral_heap"
 					type: "biome"
 				}
 				{
-					biome: "biomesoplenty:erupting_inferno"
 					id: "4985F1276FDEE605"
+					biome: "biomesoplenty:erupting_inferno"
 					type: "biome"
 				}
 				{
-					biome: "biomesoplenty:withered_abyss"
 					id: "6A6F4B102B52095B"
+					biome: "biomesoplenty:withered_abyss"
 					type: "biome"
 				}
 			]
@@ -1394,33 +1301,33 @@
 			size: 0.9d
 			tasks: [
 				{
-					biome: "regions_unexplored:blackstone_basin"
 					id: "7CAFB5C271D48DA1"
+					biome: "regions_unexplored:blackstone_basin"
 					type: "biome"
 				}
 				{
-					biome: "regions_unexplored:glistering_meadow"
 					id: "775FE0FD14339627"
+					biome: "regions_unexplored:glistering_meadow"
 					type: "biome"
 				}
 				{
-					biome: "regions_unexplored:infernal_holt"
 					id: "47ED7178102AAF79"
+					biome: "regions_unexplored:infernal_holt"
 					type: "biome"
 				}
 				{
-					biome: "regions_unexplored:mycotoxic_undergrowth"
 					id: "1585D19158BF05E8"
+					biome: "regions_unexplored:mycotoxic_undergrowth"
 					type: "biome"
 				}
 				{
-					biome: "biomeswevegone:basalt_barrera"
 					id: "4C2924AD60931A99"
+					biome: "biomeswevegone:basalt_barrera"
 					type: "biome"
 				}
 				{
-					biome: "biomeswevegone:crimson_tundra"
 					id: "5227E5B61B768079"
+					biome: "biomeswevegone:crimson_tundra"
 					type: "biome"
 				}
 			]
@@ -1429,9 +1336,7 @@
 		}
 		{
 			dependencies: ["1C80CF6FE7152DFD"]
-			icon: {
-				id: "endermanoverhaul:crimson_forest_enderman_spawn_egg"
-			}
+			icon: { id: "endermanoverhaul:crimson_forest_enderman_spawn_egg" }
 			id: "771775105D910E84"
 			rewards: [
 				{
@@ -1504,12 +1409,10 @@
 			]
 			shape: "pentagon"
 			tasks: [{
+				id: "18D7CB7D5EF58E7A"
 				advancement: "alexsmobs:alexsmobs/soul_vulture"
 				criterion: ""
-				icon: {
-					id: "alexsmobs:tab_icon"
-				}
-				id: "18D7CB7D5EF58E7A"
+				icon: { id: "alexsmobs:tab_icon" }
 				type: "advancement"
 			}]
 			x: -13.69d
@@ -1560,12 +1463,10 @@
 			]
 			shape: "pentagon"
 			tasks: [{
+				id: "1D8AB63C88B98D80"
 				advancement: "alexsmobs:alexsmobs/crimson_mosquito"
 				criterion: ""
-				icon: {
-					id: "alexsmobs:tab_icon"
-				}
-				id: "1D8AB63C88B98D80"
+				icon: { id: "alexsmobs:tab_icon" }
 				type: "advancement"
 			}]
 			x: -11.66d
@@ -1593,12 +1494,10 @@
 			]
 			shape: "pentagon"
 			tasks: [{
+				id: "57E68A874A292981"
 				advancement: "alexsmobs:alexsmobs/crimson_mosquito_sick"
 				criterion: ""
-				icon: {
-					id: "alexsmobs:fancy_item"
-				}
-				id: "57E68A874A292981"
+				icon: { id: "alexsmobs:fancy_item" }
 				type: "advancement"
 			}]
 			x: -11.66d
@@ -1627,12 +1526,10 @@
 			shape: "hexagon"
 			size: 1.15d
 			tasks: [{
+				id: "262D87132CDB95F2"
 				advancement: "alexsmobs:alexsmobs/warped_mosco_kill"
 				criterion: ""
-				icon: {
-					id: "alexsmobs:tab_icon"
-				}
-				id: "262D87132CDB95F2"
+				icon: { id: "alexsmobs:tab_icon" }
 				type: "advancement"
 			}]
 			x: -11.66d
@@ -1660,26 +1557,26 @@
 			]
 			tasks: [
 				{
-					entity: "eternalnether:wither_skeleton_knight"
 					id: "73C8B39FA9A6E550"
+					entity: "eternalnether:wither_skeleton_knight"
 					type: "kill"
 					value: 1L
 				}
 				{
-					entity: "eternalnether:wraither"
 					id: "78302B31CEDD1344"
+					entity: "eternalnether:wraither"
 					type: "kill"
 					value: 1L
 				}
 				{
-					entity: "eternalnether:corpor"
 					id: "2C7D949749B0BD7B"
+					entity: "eternalnether:corpor"
 					type: "kill"
 					value: 1L
 				}
 				{
-					entity: "eternalnether:piglin_hunter"
 					id: "11DA6D9E63CF39C5"
+					entity: "eternalnether:piglin_hunter"
 					type: "kill"
 					value: 1L
 				}
@@ -1709,14 +1606,14 @@
 			]
 			tasks: [
 				{
-					entity: "livingthings:ancient_blaze"
 					id: "25E55B6C45904264"
+					entity: "livingthings:ancient_blaze"
 					type: "kill"
 					value: 1L
 				}
 				{
-					entity: "livingthings:nether_knight"
 					id: "4B8FB3D6D3F21048"
+					entity: "livingthings:nether_knight"
 					type: "kill"
 					value: 1L
 				}
@@ -1745,12 +1642,10 @@
 				}
 			]
 			tasks: [{
+				id: "1135385BF4759D22"
 				advancement: "goety:goety/kill_a_wither_necromancer"
 				criterion: ""
-				icon: {
-					id: "goety:withered_manuscript"
-				}
-				id: "1135385BF4759D22"
+				icon: { id: "goety:withered_manuscript" }
 				type: "advancement"
 			}]
 			x: 7.58d
@@ -1777,12 +1672,10 @@
 				}
 			]
 			tasks: [{
+				id: "24B945C4E29EB78D"
 				advancement: "cataclysm:find_soul_black_smith"
 				criterion: ""
-				icon: {
-					id: "minecraft:blackstone"
-				}
-				id: "24B945C4E29EB78D"
+				icon: { id: "minecraft:blackstone" }
 				type: "advancement"
 			}]
 			x: 4.58d
@@ -1840,12 +1733,10 @@
 			shape: "hexagon"
 			size: 1.15d
 			tasks: [{
+				id: "202727FBC156F558"
 				advancement: "cataclysm:kill_ignis"
 				criterion: ""
-				icon: {
-					id: "cataclysm:bulwark_of_the_flame"
-				}
-				id: "202727FBC156F558"
+				icon: { id: "cataclysm:bulwark_of_the_flame" }
 				type: "advancement"
 			}]
 			x: 9.6d
@@ -1875,12 +1766,10 @@
 			shape: "diamond"
 			size: 0.9d
 			tasks: [{
+				id: "49E4FE862E0273FB"
 				advancement: "nova_structures:nether/find_piglins"
 				criterion: ""
-				icon: {
-					id: "minecraft:piglin_head"
-				}
-				id: "49E4FE862E0273FB"
+				icon: { id: "minecraft:piglin_head" }
 				type: "advancement"
 			}]
 			x: 0.38d
@@ -1953,12 +1842,10 @@
 			shape: "diamond"
 			size: 0.9d
 			tasks: [{
+				id: "42D526259C64B3ED"
 				advancement: "nova_structures:nether/powder_snow_keep"
 				criterion: ""
-				icon: {
-					id: "minecraft:powder_snow_bucket"
-				}
-				id: "42D526259C64B3ED"
+				icon: { id: "minecraft:powder_snow_bucket" }
 				type: "advancement"
 			}]
 			x: 3.3d

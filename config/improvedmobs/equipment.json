@@ -753,16 +753,6 @@
       "quality": 3.0370891094207764
     },
     {
-      "value": "everythingcopper:copper_axe",
-      "weight": 4189.0,
-      "quality": 1.3363810777664185
-    },
-    {
-      "value": "everythingcopper:copper_sword",
-      "weight": 4190.0,
-      "quality": 1.336361289024353
-    },
-    {
       "value": "evilcraft:spikey_claws",
       "weight": 3799.0,
       "quality": 1.380730390548706
@@ -2698,11 +2688,6 @@
       "quality": 2.1547887325286865
     },
     {
-      "value": "everythingcopper:copper_boots",
-      "weight": 1511.0,
-      "quality": 1.8771653175354004
-    },
-    {
       "value": "extended_industrialization:nano_boots",
       "weight": 0.0,
       "quality": 0.0
@@ -3753,11 +3738,6 @@
       "value": "eternal_starlight:unrealium_leggings",
       "weight": 649.0,
       "quality": 2.4880051612854004
-    },
-    {
-      "value": "everythingcopper:copper_leggings",
-      "weight": 1096.0,
-      "quality": 2.089339017868042
     },
     {
       "value": "extended_industrialization:nano_leggings",
@@ -4880,11 +4860,6 @@
       "value": "eternal_starlight:unrealium_chestplate",
       "weight": 552.0,
       "quality": 2.625875234603882
-    },
-    {
-      "value": "everythingcopper:copper_chestplate",
-      "weight": 1010.0,
-      "quality": 2.1466636657714844
     },
     {
       "value": "extended_industrialization:nano_chestplate",
@@ -6212,11 +6187,6 @@
       "value": "eternal_starlight:unrealium_helmet",
       "weight": 1301.0,
       "quality": 1.9734704494476318
-    },
-    {
-      "value": "everythingcopper:copper_helmet",
-      "weight": 1797.0,
-      "quality": 1.7720448970794678
     },
     {
       "value": "evilcraft:spectral_glasses",

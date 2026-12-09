@@ -1,115 +1,16 @@
 {
-	icon: {
-		id: "minecraft:shulker_shell"
-	}
+	icon: { id: "minecraft:shulker_shell" }
 	id: "2DC5CEEF59528365"
 	loot_size: 1
-	order_index: 74
+	order_index: 916
 	rewards: [
-		{
-			id: "17E91F9880457B63"
-			item: {
-				count: 1
-				id: "minecraft:totem_of_undying"
-			}
-			weight: 4.0f
-		}
-		{
-			count: 4
-			id: "2647E55A8CB50186"
-			item: {
-				count: 1
-				id: "minecraft:shulker_shell"
-			}
-			random_bonus: 2
-			weight: 5.0f
-		}
-		{
-			count: 4
-			id: "1CDEB4E109E60A0E"
-			item: {
-				count: 1
-				id: "minecraft:dragon_breath"
-			}
-			random_bonus: 2
-			weight: 3.0f
-		}
-		{
-			id: "70E99054CD89C358"
-			item: {
-				components: {
-					"relics:data": {
-						abilities: {
-							abilities: {
-								chorus: {
-									lock: {
-										breaks: 5
-									}
-									points: 0
-									stats: {
-										blind_duration: {
-											initialQuality: 5
-										}
-										blind_radius: {
-											initialQuality: 7
-										}
-										cooldown: {
-											initialQuality: 3
-										}
-										regen_boost: {
-											initialQuality: 2
-										}
-										regen_boost_duration: {
-											initialQuality: 4
-										}
-										vanishing_duration: {
-											initialQuality: 8
-										}
-									}
-								}
-							}
-							synergies: { }
-						}
-						leveling: { }
-						statistic: { }
-					}
-				}
-				count: 1
-				id: "artifacts:chorus_totem"
-			}
-			weight: 3.0f
-		}
-		{
-			id: "560342E6A8AF8099"
-			item: {
-				count: 1
-				id: "minecraft:netherite_ingot"
-			}
-			weight: 3.0f
-		}
-		{
-			id: "6F3E98A7C7BE4C1F"
-			item: {
-				count: 1
-				id: "minecraft:enchanted_golden_apple"
-			}
-			weight: 2.0f
-		}
-		{
-			id: "2B618557D21E3396"
-			item: {
-				count: 1
-				id: "sophisticatedbackpacks:diamond_backpack"
-			}
-			weight: 2.0f
-		}
-		{
-			id: "3C3F2E96E04171A6"
-			item: {
-				count: 1
-				id: "minecraft:diamond_block"
-			}
-			weight: 4.0f
-		}
+		{ id: "17E91F9880457B63", item: { count: 1, id: "minecraft:totem_of_undying" }, weight: 4.0f }
+		{ count: 4, id: "2647E55A8CB50186", item: { count: 1, id: "minecraft:shulker_shell" }, random_bonus: 2, weight: 5.0f }
+		{ count: 4, id: "1CDEB4E109E60A0E", item: { count: 1, id: "minecraft:dragon_breath" }, random_bonus: 2, weight: 3.0f }
+		{ id: "70E99054CD89C358", item: { count: 1, id: "artifacts:chorus_totem" }, weight: 3.0f }
+		{ id: "560342E6A8AF8099", item: { count: 1, id: "minecraft:netherite_ingot" }, weight: 3.0f }
+		{ id: "6F3E98A7C7BE4C1F", item: { count: 1, id: "minecraft:enchanted_golden_apple" }, weight: 2.0f }
+		{ id: "2B618557D21E3396", item: { count: 1, id: "sophisticatedbackpacks:diamond_backpack" }, weight: 2.0f }
+		{ id: "3C3F2E96E04171A6", item: { count: 1, id: "minecraft:diamond_block" }, weight: 4.0f }
 	]
 }

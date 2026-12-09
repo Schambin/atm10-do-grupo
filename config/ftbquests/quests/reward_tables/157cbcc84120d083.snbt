@@ -1,127 +1,14 @@
 {
-	icon: {
-		id: "minecraft:golden_apple"
-	}
+	icon: { id: "minecraft:golden_apple" }
 	id: "157CBCC84120D083"
 	loot_size: 1
-	order_index: 60
+	order_index: 902
 	rewards: [
-		{
-			count: 2
-			id: "251C3561098E10A2"
-			item: {
-				count: 1
-				id: "minecraft:golden_apple"
-			}
-			random_bonus: 1
-			weight: 6.0f
-		}
-		{
-			count: 2
-			id: "2DAB32FE2CBCC14F"
-			item: {
-				count: 1
-				id: "minecraft:diamond"
-			}
-			random_bonus: 1
-			weight: 6.0f
-		}
-		{
-			id: "453E567C105A31F4"
-			item: {
-				count: 1
-				id: "sophisticatedbackpacks:copper_backpack"
-			}
-			weight: 4.0f
-		}
-		{
-			id: "449F1BB4320AFA9D"
-			item: {
-				components: {
-					"relics:data": {
-						abilities: {
-							abilities: {
-								runner: {
-									lock: {
-										breaks: 5
-									}
-									points: 0
-									stats: {
-										jump_charge_bonus: {
-											initialQuality: 8
-										}
-										max_speed_bonus: {
-											initialQuality: 9
-										}
-										max_step_bonus: {
-											initialQuality: 8
-										}
-									}
-								}
-							}
-							synergies: { }
-						}
-						leveling: { }
-						statistic: { }
-					}
-				}
-				count: 1
-				id: "artifacts:running_shoes"
-			}
-			weight: 2.0f
-		}
-		{
-			id: "1C2A4B66D5DD8AA7"
-			item: {
-				components: {
-					"relics:data": {
-						abilities: {
-							abilities: {
-								fortune: {
-									lock: {
-										breaks: 5
-									}
-									points: 0
-									stats: {
-										chain_max_bonus_casts: {
-											initialQuality: 5
-										}
-										chain_max_casts_per_proc: {
-											initialQuality: 2
-										}
-										chance: {
-											initialQuality: 10
-										}
-										max_casts: { }
-										pity_per_fail: {
-											initialQuality: 4
-										}
-										vein_efficiency_per_block: {
-											initialQuality: 5
-										}
-									}
-								}
-							}
-							synergies: { }
-						}
-						leveling: { }
-						statistic: { }
-					}
-				}
-				count: 1
-				id: "artifacts:lucky_scarf"
-			}
-			weight: 2.0f
-		}
-		{
-			count: 8
-			id: "448EAF6667B78BBE"
-			item: {
-				count: 1
-				id: "minecraft:experience_bottle"
-			}
-			random_bonus: 4
-			weight: 5.0f
-		}
+		{ count: 2, id: "251C3561098E10A2", item: { count: 1, id: "minecraft:golden_apple" }, random_bonus: 1, weight: 6.0f }
+		{ count: 2, id: "2DAB32FE2CBCC14F", item: { count: 1, id: "minecraft:diamond" }, random_bonus: 1, weight: 6.0f }
+		{ id: "453E567C105A31F4", item: { count: 1, id: "sophisticatedbackpacks:copper_backpack" }, weight: 4.0f }
+		{ id: "449F1BB4320AFA9D", item: { count: 1, id: "artifacts:running_shoes" }, weight: 2.0f }
+		{ id: "1C2A4B66D5DD8AA7", item: { count: 1, id: "artifacts:lucky_scarf" }, weight: 2.0f }
+		{ count: 8, id: "448EAF6667B78BBE", item: { count: 1, id: "minecraft:experience_bottle" }, random_bonus: 4, weight: 5.0f }
 	]
 }

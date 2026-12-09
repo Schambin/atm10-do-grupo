@@ -83,7 +83,7 @@ ServerEvents.recipes(allthemods => {
 		    "results": [{"count": 4, "id": "minecraft:leather" }, {"count":4,"id":"pneumaticcraft:ingot_iron_compressed"}]
 	    }
     )
-	//adds Everything is Copper gear to the Salvager
+	if (Platform.isLoaded('everythingcopper')) { //adds Everything is Copper gear to the Salvager
 	//Copper Pickaxe
     allthemods.custom(
 	    {
@@ -161,7 +161,7 @@ ServerEvents.recipes(allthemods => {
 		    "results": [{"count":1, "id": "minecraft:copper_ingot" }, {"count":2,"id":"minecraft:stick"}]
 	    }
     )
-	 //Aether gloves salvaging
+	 } //Aether gloves salvaging
     //Leather Gloves
     allthemods.custom(
            { "type": "silentgear:salvaging",

@@ -1790,9 +1790,6 @@
 		{
 			dependencies: ["17419401147B5C02"]
 			hide_dependency_lines: true
-			icon: {
-				id: "luminax:red_luminax_block"
-			}
 			id: "683B58B699D4D381"
 			rewards: [{
 				id: "713068FC6AD69883"

@@ -13712,6 +13712,29 @@
 	quest.26647FB9D27CB37D.title: "Tábua de frios"
 	quest.18BF76B47C1975A1.title: "Floresta negra"
 	quest.18BF76B47C1975A1.quest_subtitle: "O bolo mais chique do pack"
+	quest.4541B22E41DCB412.title: "Câmbio!"
+	quest.4541B22E41DCB412.quest_subtitle: "Faça um walkie-talkie"
+	quest.4541B22E41DCB412.quest_desc: [
+		"Fale com o grupo a qualquer distância, sem depender da voz por proximidade."
+	]
+	quest.14D5A9C764B4C179.title: "Rádio da base"
+	quest.14D5A9C764B4C179.quest_subtitle: "Toque música pro grupo todo ouvir"
+	quest.2C22FAB2A5BF1659.title: "Rede XNet"
+	quest.2C22FAB2A5BF1659.quest_subtitle: "XNet: cabos que levam tudo por um só fio"
+	quest.3C6AA804E3CD58FA.title: "Gerente de fábrica"
+	quest.3C6AA804E3CD58FA.quest_subtitle: "Super Factory Manager: programe a logística em texto"
+	quest.2D5E6240F7ADE4C1.title: "Portal de bolso"
+	quest.2D5E6240F7ADE4C1.quest_subtitle: "Faça um TemPad"
+	quest.2D5E6240F7ADE4C1.quest_desc: [
+		"O &eTemPad&r é um celular que abre portais pra um lugar salvo. A quest pede &afazer um&r."
+		"{image:tempad:textures/item/tempad/base.png width:32 height:32 align:center}"
+		"&6&l» Receita&r"
+		"• 3 &evidros tingidos&r em cima"
+		"• &equartzo&r, &epérola do Ender&r e &elâmpada de redstone&r no meio"
+		"• &eAço Temporal&r, &eBateria de Crônons&r e &eAço Temporal&r"
+		"&6&l» Aço Temporal e bateria&r"
+		"O &eAço Temporal&r sai do &dCreate&r: ferro + &esucata de netherita&r na &eBacia&r com &eMisturador Mecânico&r, em calor &csuperaquecido&r (Queimador de Blaze com &eBolo de Blaze&r). A &eBateria de Crônons&r leva 4 ferro, 2 aço temporal, 2 &eCélulas de Crônons&r e 1 ametista."
+	]
 	chapter_group.6FF33BA7F41B8566.title: "Nossa Aventura"
 	reward_table.7A3F4D6FD15B9A59.title: "Trouxa do Andarilho"
 	reward_table.157CBCC84120D083.title: "Baú do Pioneiro"
@@ -14045,13 +14068,6 @@
 		"Ligue os baús da base num terminal só e ache qualquer coisa digitando o nome."
 	]
 	quest.4B4BED00443A5091.title: "Terminal de crafting"
-	quest.4541B22E41DCB412.title: "Câmbio!"
-	quest.4541B22E41DCB412.quest_subtitle: "Faça um walkie-talkie"
-	quest.4541B22E41DCB412.quest_desc: [
-		"Fale com o grupo a qualquer distância, sem depender da voz por proximidade."
-	]
-	quest.14D5A9C764B4C179.title: "Rádio da base"
-	quest.14D5A9C764B4C179.quest_subtitle: "Toque música pro grupo todo ouvir"
 	quest.728275D128DC329D.title: "Joalheria"
 	quest.728275D128DC329D.quest_subtitle: "Faça anéis e colares com poderes"
 	quest.1F56FD4874458623.title: "Pedal voador"
@@ -14828,10 +14844,6 @@
 		"Módulos de puxar, empurrar, quebrar, colocar... um roteador faz o trabalho de vários canos."
 		"{\"text\": \"» Abrir o capítulo Modular Routers do ATM\", \"color\": \"#55FF55\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"0AB4F9AED808DE48\"}}"
 	]
-	quest.2C22FAB2A5BF1659.title: "Rede XNet"
-	quest.2C22FAB2A5BF1659.quest_subtitle: "XNet: cabos que levam tudo por um só fio"
-	quest.3C6AA804E3CD58FA.title: "Gerente de fábrica"
-	quest.3C6AA804E3CD58FA.quest_subtitle: "Super Factory Manager: programe a logística em texto"
 	quest.7A78B7B9031FF209.title: "Menril"
 	quest.7A78B7B9031FF209.quest_subtitle: "Integrated Dynamics: redes que leem e decidem"
 	quest.7A78B7B9031FF209.quest_desc: [
@@ -15511,18 +15523,6 @@
 		"• 1 &eAeróstato de carga&r no meio e 1 &eArtes industriais&r (engrenagens) embaixo"
 		"&6&l» Dica&r"
 		"Cada peça tem receita própria: &eVela&r (carpete + fio), &eCasco&r (toras + ferro), &eMotor&r e &eArtes industriais&r. Monte tudo no JEI antes."
-	]
-	quest.2D5E6240F7ADE4C1.title: "Portal de bolso"
-	quest.2D5E6240F7ADE4C1.quest_subtitle: "Faça um TemPad"
-	quest.2D5E6240F7ADE4C1.quest_desc: [
-		"O &eTemPad&r é um celular que abre portais pra um lugar salvo. A quest pede &afazer um&r."
-		"{image:tempad:textures/item/tempad/base.png width:32 height:32 align:center}"
-		"&6&l» Receita&r"
-		"• 3 &evidros tingidos&r em cima"
-		"• &equartzo&r, &epérola do Ender&r e &elâmpada de redstone&r no meio"
-		"• &eAço Temporal&r, &eBateria de Crônons&r e &eAço Temporal&r"
-		"&6&l» Aço Temporal e bateria&r"
-		"O &eAço Temporal&r sai do &dCreate&r: ferro + &esucata de netherita&r na &eBacia&r com &eMisturador Mecânico&r, em calor &csuperaquecido&r (Queimador de Blaze com &eBolo de Blaze&r). A &eBateria de Crônons&r leva 4 ferro, 2 aço temporal, 2 &eCélulas de Crônons&r e 1 ametista."
 	]
 	quest.7DCB36ECF2BBC400.title: "Teletransporte de pedra"
 	quest.7DCB36ECF2BBC400.quest_subtitle: "Dois teleportadores ligados = viagem instantânea"

@@ -2651,48 +2651,6 @@
 			y: -6.5d
 		}
 		{
-			dependencies: ["0A21773B773F34F8"]
-			id: "7DABD82393713B5A"
-			rewards: [{
-				count: 16
-				id: "6F84DFF9389FECD8"
-				item: {
-					count: 1
-					id: "minecraft:glowstone_dust"
-				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "022D9FAD58AEE2C8"
-				item: { components: { "ftbfiltersystem:filter": "or(mod(luminax))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
-			x: -2.5d
-			y: 2.0d
-		}
-		{
-			dependencies: ["22D2CFDDB06C720C"]
-			icon: {
-				id: "constructionstick:copper_stick"
-			}
-			id: "318A2CC03D1D0B04"
-			rewards: [{
-				id: "4F473795A580D7DC"
-				item: {
-					count: 1
-					id: "constructionstick:template_angel"
-				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "3BE936F7D054FDDA"
-				item: { components: { "ftbfiltersystem:filter": "or(item(constructionstick:wooden_stick)item(constructionstick:copper_stick)item(constructionstick:iron_stick)item(constructionstick:diamond_stick)item(constructionstick:netherite_stick))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
-			x: 0.0d
-			y: -10.0d
-		}
-		{
 			dependencies: ["0FE30548F25FEDB1"]
 			id: "6258F26293B9C1C1"
 			rewards: [{
@@ -2711,26 +2669,6 @@
 			}]
 			x: -10.5d
 			y: -2.0d
-		}
-		{
-			dependencies: ["44688FC2E34FF09F"]
-			id: "69B5D716568AA9EB"
-			rewards: [{
-				count: 8
-				id: "632879890910B67D"
-				item: {
-					count: 1
-					id: "camol:camo_item"
-				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "728D00827FC3DCC1"
-				item: { count: 1, id: "camol:camo_item" }
-				type: "item"
-			}]
-			x: 11.5d
-			y: -8.0d
 		}
 	]
 }

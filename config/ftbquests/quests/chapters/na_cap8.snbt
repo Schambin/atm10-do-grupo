@@ -3,9 +3,7 @@
 	default_quest_shape: ""
 	filename: "na_cap8"
 	group: "6FF33BA7F41B8566"
-	icon: {
-		id: "endrem:witch_eye"
-	}
+	icon: { id: "endrem:witch_eye" }
 	id: "1A4AC06A4C7EA8BC"
 	images: [
 		{
@@ -38,20 +36,20 @@
 			y: -6.24d
 		}
 		{
-			height: 2.0d
+			height: 2d
 			id: "21521D38DE59B6C0"
 			image: "minecraft:textures/item/ender_eye.png"
 			rotation: 0.0d
-			width: 2.0d
+			width: 2d
 			x: -12.41d
 			y: -0.75d
 		}
 		{
-			height: 5.0d
+			height: 5d
 			id: "12ED747054581A4E"
 			image: "atm:textures/questpics/enderdragon.png"
 			rotation: 0.0d
-			width: 5.0d
+			width: 5d
 			x: 14.49d
 			y: -0.75d
 		}
@@ -77,12 +75,10 @@
 			shape: "octagon"
 			size: 1.5d
 			tasks: [{
+				id: "353329A6314BC6A8"
 				advancement: "endrem:main/root"
 				criterion: ""
-				icon: {
-					id: "endrem:ancient_portal_frame"
-				}
-				id: "353329A6314BC6A8"
+				icon: { id: "endrem:ancient_portal_frame" }
 				type: "advancement"
 			}]
 			x: -7.89d
@@ -114,10 +110,7 @@
 				}
 				{
 					id: "6AF30B33B7CDE1F3"
-					item: {
-						count: 1
-						id: "minecraft:shulker_box"
-					}
+					item: { count: 1, id: "minecraft:shulker_box" }
 					type: "item"
 				}
 			]
@@ -132,10 +125,7 @@
 			y: -0.75d
 		}
 		{
-			dependencies: [
-				"7E6D04DD8E12596B"
-				"74F966915BF192E7"
-			]
+			dependencies: ["7E6D04DD8E12596B", "74F966915BF192E7"]
 			id: "31651A43375E0CA5"
 			rewards: [
 				{
@@ -165,11 +155,7 @@
 			y: 1.0d
 		}
 		{
-			dependencies: [
-				"29A04C06405D854F"
-				"1473BCED592C0854"
-				"333158F254924660"
-			]
+			dependencies: ["29A04C06405D854F", "1473BCED592C0854", "333158F254924660"]
 			dependency_requirement: "one_completed"
 			id: "14ABE717EC229250"
 			rewards: [
@@ -192,22 +178,17 @@
 			shape: "gear"
 			size: 1.15d
 			tasks: [{
+				id: "2C7F42CB58346496"
 				advancement: "alexsmobs:alexsmobs/void_worm_kill"
 				criterion: ""
-				icon: {
-					id: "alexsmobs:void_worm_beak"
-				}
-				id: "2C7F42CB58346496"
+				icon: { id: "alexsmobs:void_worm_beak" }
 				type: "advancement"
 			}]
 			x: 2.04d
 			y: 1.0d
 		}
 		{
-			dependencies: [
-				"603C514B27D9F09C"
-				"333158F254924660"
-			]
+			dependencies: ["603C514B27D9F09C", "333158F254924660"]
 			id: "50259A022E9DF441"
 			rewards: [
 				{
@@ -227,23 +208,17 @@
 				}
 			]
 			tasks: [{
+				id: "691A16907296D25B"
 				advancement: "alexsmobs:alexsmobs/tame_cosmaw"
 				criterion: ""
-				icon: {
-					id: "alexsmobs:tab_icon"
-				}
-				id: "691A16907296D25B"
+				icon: { id: "alexsmobs:tab_icon" }
 				type: "advancement"
 			}]
 			x: -0.96d
 			y: 1.0d
 		}
 		{
-			dependencies: [
-				"29A04C06405D854F"
-				"1473BCED592C0854"
-				"333158F254924660"
-			]
+			dependencies: ["29A04C06405D854F", "1473BCED592C0854", "333158F254924660"]
 			dependency_requirement: "one_completed"
 			id: "40B94DFD238155E2"
 			rewards: [
@@ -266,25 +241,18 @@
 			shape: "hexagon"
 			size: 1.15d
 			tasks: [{
+				id: "3D2E2847542B9698"
 				advancement: "alexsmobs:alexsmobs/void_worm_summon"
 				criterion: ""
-				icon: {
-					id: "alexsmobs:tab_icon"
-				}
-				id: "3D2E2847542B9698"
+				icon: { id: "alexsmobs:tab_icon" }
 				type: "advancement"
 			}]
 			x: 0.54d
 			y: 1.0d
 		}
 		{
-			dependencies: [
-				"7E675047FA77F76D"
-				"333158F254924660"
-			]
-			icon: {
-				id: "livingthings:baby_ender_dragon_spawn_egg"
-			}
+			dependencies: ["7E675047FA77F76D", "333158F254924660"]
+			icon: { id: "livingthings:baby_ender_dragon_spawn_egg" }
 			id: "5D1860147DE28D4A"
 			rewards: [
 				{
@@ -315,10 +283,7 @@
 			y: -2.5d
 		}
 		{
-			dependencies: [
-				"6F24D6D7ECB807C0"
-				"333158F254924660"
-			]
+			dependencies: ["6F24D6D7ECB807C0", "333158F254924660"]
 			id: "7CCECBDF59482283"
 			rewards: [
 				{
@@ -340,22 +305,17 @@
 			shape: "hexagon"
 			size: 1.15d
 			tasks: [{
+				id: "429DE5DB4638D2D0"
 				advancement: "tide:fish_in_void"
 				criterion: ""
-				icon: {
-					id: "tide:void_hook"
-				}
-				id: "429DE5DB4638D2D0"
+				icon: { id: "tide:void_hook" }
 				type: "advancement"
 			}]
 			x: 0.54d
 			y: -2.5d
 		}
 		{
-			dependencies: [
-				"6F24D6D7ECB807C0"
-				"333158F254924660"
-			]
+			dependencies: ["6F24D6D7ECB807C0", "333158F254924660"]
 			id: "3E3A046212A34FFA"
 			rewards: [
 				{
@@ -377,12 +337,10 @@
 			shape: "hexagon"
 			size: 1.15d
 			tasks: [{
+				id: "473DCBC3C58DA7E0"
 				advancement: "tide:all_fishing_rods"
 				criterion: ""
-				icon: {
-					id: "tide:crystal_fishing_rod"
-				}
-				id: "473DCBC3C58DA7E0"
+				icon: { id: "tide:crystal_fishing_rod" }
 				type: "advancement"
 			}]
 			x: 2.57d
@@ -699,10 +657,7 @@
 			y: 4.0d
 		}
 		{
-			dependencies: [
-				"7832ECB3B5B930A0"
-				"5AA20E157A3A5ADD"
-			]
+			dependencies: ["7832ECB3B5B930A0", "5AA20E157A3A5ADD"]
 			dependency_requirement: "one_completed"
 			id: "2808C7F1ABF6C8AF"
 			rewards: [
@@ -900,8 +855,8 @@
 			shape: "gear"
 			size: 1.25d
 			tasks: [{
-				dimension: "minecraft:the_end"
 				id: "5E1EC74761F77641"
+				dimension: "minecraft:the_end"
 				type: "dimension"
 			}]
 			x: 0.54d
@@ -933,22 +888,17 @@
 				}
 				{
 					id: "61D952DC0034455B"
-					item: {
-						count: 1
-						id: "minecraft:shulker_box"
-					}
+					item: { count: 1, id: "minecraft:shulker_box" }
 					type: "item"
 				}
 			]
 			shape: "gear"
 			size: 2.0d
 			tasks: [{
+				id: "74A495A73B303808"
 				advancement: "minecraft:end/kill_dragon"
 				criterion: ""
-				icon: {
-					id: "minecraft:dragon_head"
-				}
-				id: "74A495A73B303808"
+				icon: { id: "minecraft:dragon_head" }
 				type: "advancement"
 			}]
 			x: 4.74d

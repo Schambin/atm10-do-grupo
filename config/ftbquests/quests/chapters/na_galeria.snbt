@@ -3,12 +3,7 @@
 	default_quest_shape: ""
 	filename: "na_galeria"
 	group: "6FF33BA7F41B8566"
-	icon: {
-		components: {
-			"ftbquests:missing_item": "mutantmonsters:chemical_x"
-		}
-		id: "ftbquests:missing_item"
-	}
+	icon: { id: "mutantmonsters:chemical_x" }
 	id: "771B92D14F207E25"
 	images: [
 		{
@@ -41,11 +36,11 @@
 			y: -6.83d
 		}
 		{
-			height: 2.0d
+			height: 2d
 			id: "1A87B71680AB3541"
 			image: "minecraft:textures/item/rotten_flesh.png"
 			rotation: 0.0d
-			width: 2.0d
+			width: 2d
 			x: -19.4d
 			y: 0.0d
 		}
@@ -80,12 +75,10 @@
 			shape: "octagon"
 			size: 1.5d
 			tasks: [{
+				id: "68E8F54396F23553"
 				advancement: "rottencreatures:root"
 				criterion: ""
-				icon: {
-					id: "minecraft:rotten_flesh"
-				}
-				id: "68E8F54396F23553"
+				icon: { id: "minecraft:rotten_flesh" }
 				type: "advancement"
 			}]
 			x: -13.35d
@@ -109,12 +102,10 @@
 			shape: "rsquare"
 			size: 1.25d
 			tasks: [{
+				id: "11FAD7604FBA0517"
 				advancement: "born_in_chaos_v1:bornin_chaos"
 				criterion: ""
-				icon: {
-					id: "born_in_chaos_v1:chaos_icon"
-				}
-				id: "11FAD7604FBA0517"
+				icon: { id: "born_in_chaos_v1:chaos_icon" }
 				type: "advancement"
 			}]
 			x: -3.56d
@@ -142,12 +133,10 @@
 			]
 			shape: "pentagon"
 			tasks: [{
+				id: "73272F96D2370CBF"
 				advancement: "born_in_chaos_v1:pumpkin_sir"
 				criterion: ""
-				icon: {
-					id: "born_in_chaos_v1:pumpkinhead_icon"
-				}
-				id: "73272F96D2370CBF"
+				icon: { id: "born_in_chaos_v1:pumpkinhead_icon" }
 				type: "advancement"
 			}]
 			x: -6.6d
@@ -174,12 +163,10 @@
 				}
 			]
 			tasks: [{
+				id: "2EA9C1251CF68B2D"
 				advancement: "born_in_chaos_v1:pumpkin_lord"
 				criterion: ""
-				icon: {
-					id: "born_in_chaos_v1:lord_pumpkinhead_icon"
-				}
-				id: "2EA9C1251CF68B2D"
+				icon: { id: "born_in_chaos_v1:lord_pumpkinhead_icon" }
 				type: "advancement"
 			}]
 			x: -6.6d
@@ -207,12 +194,10 @@
 			]
 			shape: "pentagon"
 			tasks: [{
+				id: "2D28F0A79B6D26E1"
 				advancement: "born_in_chaos_v1:wrong_santa"
 				criterion: ""
-				icon: {
-					id: "born_in_chaos_v1:krampuss_bag"
-				}
-				id: "2D28F0A79B6D26E1"
+				icon: { id: "born_in_chaos_v1:krampuss_bag" }
 				type: "advancement"
 			}]
 			x: -4.58d
@@ -239,12 +224,10 @@
 				}
 			]
 			tasks: [{
+				id: "79C487612546E057"
 				advancement: "born_in_chaos_v1:lifeturnedouttobeacomedy"
 				criterion: ""
-				icon: {
-					id: "born_in_chaos_v1:lifeturnedouttobeacomedyicon"
-				}
-				id: "79C487612546E057"
+				icon: { id: "born_in_chaos_v1:lifeturnedouttobeacomedyicon" }
 				type: "advancement"
 			}]
 			x: 2.96d
@@ -271,12 +254,10 @@
 				}
 			]
 			tasks: [{
+				id: "1F381CF71218A17B"
 				advancement: "born_in_chaos_v1:dark_forging"
 				criterion: ""
-				icon: {
-					id: "born_in_chaos_v1:dark_metal_ingot"
-				}
-				id: "1F381CF71218A17B"
+				icon: { id: "born_in_chaos_v1:dark_metal_ingot" }
 				type: "advancement"
 			}]
 			x: 4.46d
@@ -305,8 +286,8 @@
 			shape: "rsquare"
 			size: 1.25d
 			tasks: [{
-				entity: "mutantmonsters:mutant_zombie"
 				id: "415A60C933E472ED"
+				entity: "mutantmonsters:mutant_zombie"
 				type: "kill"
 				value: 1L
 			}]
@@ -335,8 +316,8 @@
 			]
 			shape: "pentagon"
 			tasks: [{
-				entity: "mutantmonsters:mutant_skeleton"
 				id: "606DD14AB0585CA2"
+				entity: "mutantmonsters:mutant_skeleton"
 				type: "kill"
 				value: 1L
 			}]
@@ -365,8 +346,8 @@
 			]
 			shape: "pentagon"
 			tasks: [{
-				entity: "mutantmonsters:mutant_creeper"
 				id: "1D3D05F4F568022E"
+				entity: "mutantmonsters:mutant_creeper"
 				type: "kill"
 				value: 1L
 			}]
@@ -374,11 +355,7 @@
 			y: -1.75d
 		}
 		{
-			dependencies: [
-				"7980C885BE94460E"
-				"23C1DA2789A76AED"
-				"66C34678B54D2CDE"
-			]
+			dependencies: ["7980C885BE94460E", "23C1DA2789A76AED", "66C34678B54D2CDE"]
 			dependency_requirement: "one_completed"
 			id: "56832B6363A35837"
 			rewards: [
@@ -404,18 +381,15 @@
 				}
 				{
 					id: "6836E6B5D264C3FE"
-					item: {
-						count: 1
-						id: "minecraft:totem_of_undying"
-					}
+					item: { count: 1, id: "minecraft:totem_of_undying" }
 					type: "item"
 				}
 			]
 			shape: "gear"
 			size: 2.0d
 			tasks: [{
-				entity: "mutantmonsters:mutant_enderman"
 				id: "60CF5D359F9A2981"
+				entity: "mutantmonsters:mutant_enderman"
 				type: "kill"
 				value: 1L
 			}]
@@ -439,12 +413,10 @@
 			]
 			shape: "pentagon"
 			tasks: [{
+				id: "41B08E76D5F723FB"
 				advancement: "rottencreatures:he_is_a_pirate"
 				criterion: ""
-				icon: {
-					id: "rottencreatures:treasure_chest"
-				}
-				id: "41B08E76D5F723FB"
+				icon: { id: "rottencreatures:treasure_chest" }
 				type: "advancement"
 			}]
 			x: -17.4d
@@ -471,22 +443,17 @@
 				}
 			]
 			tasks: [{
+				id: "1BD2446FED7FC91B"
 				advancement: "rottencreatures:kill_all_rot"
 				criterion: ""
-				icon: {
-					id: "minecraft:rotten_flesh"
-				}
-				id: "1BD2446FED7FC91B"
+				icon: { id: "minecraft:rotten_flesh" }
 				type: "advancement"
 			}]
 			x: -17.4d
 			y: -3.25d
 		}
 		{
-			dependencies: [
-				"54D237F977987BE5"
-				"386A22348A070879"
-			]
+			dependencies: ["54D237F977987BE5", "386A22348A070879"]
 			id: "32B273E524341192"
 			rewards: [
 				{
@@ -507,8 +474,8 @@
 			]
 			shape: "pentagon"
 			tasks: [{
-				entity: "illagerinvasion:invoker"
 				id: "7FD3CD6116E83D29"
+				entity: "illagerinvasion:invoker"
 				type: "kill"
 				value: 1L
 			}]
@@ -536,22 +503,17 @@
 				}
 			]
 			tasks: [{
+				id: "79DB38895BCA5FB8"
 				advancement: "friendsandfoes:adventure/the_magicians"
 				criterion: ""
-				icon: {
-					id: "minecraft:emerald"
-				}
-				id: "79DB38895BCA5FB8"
+				icon: { id: "minecraft:emerald" }
 				type: "advancement"
 			}]
 			x: -1.05d
 			y: 3.25d
 		}
 		{
-			dependencies: [
-				"54D237F977987BE5"
-				"5172D6353B7F6C02"
-			]
+			dependencies: ["54D237F977987BE5", "5172D6353B7F6C02"]
 			id: "1A24213650E24071"
 			rewards: [
 				{
@@ -567,8 +529,8 @@
 			]
 			shape: "pentagon"
 			tasks: [{
-				entity: "enderzoology:fallen_knight"
 				id: "18BEDE9CD8FE4910"
+				entity: "enderzoology:fallen_knight"
 				type: "kill"
 				value: 1L
 			}]
@@ -596,8 +558,8 @@
 				}
 			]
 			tasks: [{
-				entity: "enderzoology:wither_witch"
 				id: "1B26CC251B195DC1"
+				entity: "enderzoology:wither_witch"
 				type: "kill"
 				value: 1L
 			}]
@@ -627,12 +589,10 @@
 			shape: "rsquare"
 			size: 1.25d
 			tasks: [{
+				id: "259ED1E45495F5A5"
 				advancement: "mutantmonsters:root"
 				criterion: ""
-				icon: {
-					id: "mutantmonsters:endersoul_hand"
-				}
-				id: "259ED1E45495F5A5"
+				icon: { id: "mutantmonsters:endersoul_hand" }
 				type: "advancement"
 			}]
 			x: 5.21d
@@ -654,12 +614,10 @@
 				}
 			]
 			tasks: [{
+				id: "41BA577E2584DC7D"
 				advancement: "mutantmonsters:spider_pig_spider_pig"
 				criterion: ""
-				icon: {
-					id: "minecraft:cobweb"
-				}
-				id: "41BA577E2584DC7D"
+				icon: { id: "minecraft:cobweb" }
 				type: "advancement"
 			}]
 			x: 6.23d
@@ -686,12 +644,10 @@
 				}
 			]
 			tasks: [{
+				id: "1E73BA361FD518D2"
 				advancement: "mutantmonsters:frosty_the_snow_golem"
 				criterion: ""
-				icon: {
-					id: "minecraft:jack_o_lantern"
-				}
-				id: "1E73BA361FD518D2"
+				icon: { id: "minecraft:jack_o_lantern" }
 				type: "advancement"
 			}]
 			x: 8.25d
@@ -713,12 +669,10 @@
 				}
 			]
 			tasks: [{
+				id: "4FE4BEFAA49F1B7B"
 				advancement: "mutantmonsters:you_da_bomby"
 				criterion: ""
-				icon: {
-					id: "minecraft:creeper_head"
-				}
-				id: "4FE4BEFAA49F1B7B"
+				icon: { id: "minecraft:creeper_head" }
 				type: "advancement"
 			}]
 			x: 4.2d
@@ -745,12 +699,10 @@
 				}
 			]
 			tasks: [{
+				id: "67BEC1469133BF8A"
 				advancement: "mutantmonsters:hulk_smash"
 				criterion: ""
-				icon: {
-					id: "mutantmonsters:hulk_hammer"
-				}
-				id: "67BEC1469133BF8A"
+				icon: { id: "mutantmonsters:hulk_hammer" }
 				type: "advancement"
 			}]
 			x: 10.2d
@@ -777,12 +729,10 @@
 				}
 			]
 			tasks: [{
+				id: "4BDA8C964BB5F40F"
 				advancement: "mutantmonsters:no_bones_about_it"
 				criterion: ""
-				icon: {
-					id: "mutantmonsters:mutant_skeleton_skull"
-				}
-				id: "4BDA8C964BB5F40F"
+				icon: { id: "mutantmonsters:mutant_skeleton_skull" }
 				type: "advancement"
 			}]
 			x: 2.17d
@@ -809,12 +759,10 @@
 				}
 			]
 			tasks: [{
+				id: "5F2C89ADDE0BED0E"
 				advancement: "born_in_chaos_v1:arachnophobes_nightmare"
 				criterion: ""
-				icon: {
-					id: "born_in_chaos_v1:spider_mandible"
-				}
-				id: "5F2C89ADDE0BED0E"
+				icon: { id: "born_in_chaos_v1:spider_mandible" }
 				type: "advancement"
 			}]
 			x: 2.96d
@@ -841,12 +789,10 @@
 				}
 			]
 			tasks: [{
+				id: "7510124D6C284912"
 				advancement: "born_in_chaos_v1:big_boy"
 				criterion: ""
-				icon: {
-					id: "born_in_chaos_v1:fangofthe_hound_leader"
-				}
-				id: "7510124D6C284912"
+				icon: { id: "born_in_chaos_v1:fangofthe_hound_leader" }
 				type: "advancement"
 			}]
 			x: 4.46d
@@ -873,12 +819,10 @@
 				}
 			]
 			tasks: [{
+				id: "33E72766C262DD77"
 				advancement: "born_in_chaos_v1:dark_creator"
 				criterion: ""
-				icon: {
-					id: "born_in_chaos_v1:missionaryicon"
-				}
-				id: "33E72766C262DD77"
+				icon: { id: "born_in_chaos_v1:missionaryicon" }
 				type: "advancement"
 			}]
 			x: 5.96d
@@ -905,12 +849,10 @@
 				}
 			]
 			tasks: [{
+				id: "29B22BACD7AE3745"
 				advancement: "born_in_chaos_v1:dismantledto_bones"
 				criterion: ""
-				icon: {
-					id: "born_in_chaos_v1:orbofthe_summoner"
-				}
-				id: "29B22BACD7AE3745"
+				icon: { id: "born_in_chaos_v1:orbofthe_summoner" }
 				type: "advancement"
 			}]
 			x: 7.46d
@@ -937,12 +879,10 @@
 				}
 			]
 			tasks: [{
+				id: "1E258748AD144E97"
 				advancement: "born_in_chaos_v1:fighting_nightmares"
 				criterion: ""
-				icon: {
-					id: "born_in_chaos_v1:nightmare_stalker_skull"
-				}
-				id: "1E258748AD144E97"
+				icon: { id: "born_in_chaos_v1:nightmare_stalker_skull" }
 				type: "advancement"
 			}]
 			x: 2.96d
@@ -969,12 +909,10 @@
 				}
 			]
 			tasks: [{
+				id: "34AD92461E8A0DAE"
 				advancement: "born_in_chaos_v1:guidetothenextworld"
 				criterion: ""
-				icon: {
-					id: "born_in_chaos_v1:spirit_guideicon"
-				}
-				id: "34AD92461E8A0DAE"
+				icon: { id: "born_in_chaos_v1:spirit_guideicon" }
 				type: "advancement"
 			}]
 			x: 5.96d
@@ -1003,12 +941,10 @@
 			shape: "hexagon"
 			size: 1.15d
 			tasks: [{
+				id: "469FBD9650F3E234"
 				advancement: "born_in_chaos_v1:horror_underthe_mantle"
 				criterion: ""
-				icon: {
-					id: "born_in_chaos_v1:lifestealer_bone"
-				}
-				id: "469FBD9650F3E234"
+				icon: { id: "born_in_chaos_v1:lifestealer_bone" }
 				type: "advancement"
 			}]
 			x: 5.96d
@@ -1035,12 +971,10 @@
 				}
 			]
 			tasks: [{
+				id: "4BA526D7BF9DAA42"
 				advancement: "born_in_chaos_v1:horrorofthe_depths"
 				criterion: ""
-				icon: {
-					id: "born_in_chaos_v1:sea_terror_eye"
-				}
-				id: "4BA526D7BF9DAA42"
+				icon: { id: "born_in_chaos_v1:sea_terror_eye" }
 				type: "advancement"
 			}]
 			x: 4.46d
@@ -1067,12 +1001,10 @@
 				}
 			]
 			tasks: [{
+				id: "5DBBF0E991CC3346"
 				advancement: "born_in_chaos_v1:the_wind_darkening"
 				criterion: ""
-				icon: {
-					id: "born_in_chaos_v1:dark_charge"
-				}
-				id: "5DBBF0E991CC3346"
+				icon: { id: "born_in_chaos_v1:dark_charge" }
 				type: "advancement"
 			}]
 			x: 7.46d
@@ -1097,22 +1029,17 @@
 			shape: "diamond"
 			size: 0.9d
 			tasks: [{
+				id: "595C52624CA9349F"
 				advancement: "born_in_chaos_v1:naughty_child"
 				criterion: ""
-				icon: {
-					id: "born_in_chaos_v1:spiritual_gingerbread"
-				}
-				id: "595C52624CA9349F"
+				icon: { id: "born_in_chaos_v1:spiritual_gingerbread" }
 				type: "advancement"
 			}]
 			x: -4.58d
 			y: -3.25d
 		}
 		{
-			dependencies: [
-				"54D237F977987BE5"
-				"5172D6353B7F6C02"
-			]
+			dependencies: ["54D237F977987BE5", "5172D6353B7F6C02"]
 			id: "3DF1ED79EBA0D870"
 			rewards: [
 				{
@@ -1127,22 +1054,17 @@
 				}
 			]
 			tasks: [{
+				id: "1DE42554721EF3E2"
 				advancement: "friendsandfoes:adventure/it_bites"
 				criterion: ""
-				icon: {
-					id: "minecraft:stone_sword"
-				}
-				id: "1DE42554721EF3E2"
+				icon: { id: "minecraft:stone_sword" }
 				type: "advancement"
 			}]
 			x: -16.88d
 			y: 1.75d
 		}
 		{
-			dependencies: [
-				"54D237F977987BE5"
-				"5172D6353B7F6C02"
-			]
+			dependencies: ["54D237F977987BE5", "5172D6353B7F6C02"]
 			id: "6CBCE3F084C32CDA"
 			rewards: [
 				{
@@ -1162,22 +1084,17 @@
 				}
 			]
 			tasks: [{
+				id: "4FFECB60F901D3BF"
 				advancement: "friendsandfoes:adventure/kill_barnacle"
 				criterion: ""
-				icon: {
-					id: "friendsandfoes:barnacle_tooth"
-				}
-				id: "4FFECB60F901D3BF"
+				icon: { id: "friendsandfoes:barnacle_tooth" }
 				type: "advancement"
 			}]
 			x: -13.88d
 			y: 1.75d
 		}
 		{
-			dependencies: [
-				"54D237F977987BE5"
-				"5172D6353B7F6C02"
-			]
+			dependencies: ["54D237F977987BE5", "5172D6353B7F6C02"]
 			id: "14AA3283A321493E"
 			optional: true
 			rewards: [
@@ -1195,22 +1112,17 @@
 			shape: "diamond"
 			size: 0.9d
 			tasks: [{
+				id: "691623AD9743E1CC"
 				advancement: "friendsandfoes:adventure/activate_zombie_horse_trap"
 				criterion: ""
-				icon: {
-					id: "minecraft:chainmail_helmet"
-				}
-				id: "691623AD9743E1CC"
+				icon: { id: "minecraft:chainmail_helmet" }
 				type: "advancement"
 			}]
 			x: -15.38d
 			y: 1.75d
 		}
 		{
-			dependencies: [
-				"54D237F977987BE5"
-				"386A22348A070879"
-			]
+			dependencies: ["54D237F977987BE5", "386A22348A070879"]
 			id: "406454D1E28AC1C9"
 			rewards: [
 				{
@@ -1230,22 +1142,17 @@
 				}
 			]
 			tasks: [{
+				id: "521B6F98FB23539C"
 				advancement: "species:species/v3/survive_ghoul"
 				criterion: ""
-				icon: {
-					id: "species:ghoul_tongue"
-				}
-				id: "521B6F98FB23539C"
+				icon: { id: "species:ghoul_tongue" }
 				type: "advancement"
 			}]
 			x: -4.58d
 			y: 1.75d
 		}
 		{
-			dependencies: [
-				"54D237F977987BE5"
-				"386A22348A070879"
-			]
+			dependencies: ["54D237F977987BE5", "386A22348A070879"]
 			id: "37F6822C77319E8C"
 			rewards: [
 				{
@@ -1265,22 +1172,17 @@
 				}
 			]
 			tasks: [{
+				id: "14CA88518C836B43"
 				advancement: "species:species/v3/summon_spectre"
 				criterion: ""
-				icon: {
-					id: "species:spectralibur"
-				}
-				id: "14CA88518C836B43"
+				icon: { id: "species:spectralibur" }
 				type: "advancement"
 			}]
 			x: -3.08d
 			y: 1.75d
 		}
 		{
-			dependencies: [
-				"54D237F977987BE5"
-				"386A22348A070879"
-			]
+			dependencies: ["54D237F977987BE5", "386A22348A070879"]
 			id: "71C2E1CEC26759CA"
 			rewards: [
 				{
@@ -1300,22 +1202,17 @@
 				}
 			]
 			tasks: [{
+				id: "4E13F7FA734ACFC9"
 				advancement: "species:species/v3/cure_bewereager"
 				criterion: ""
-				icon: {
-					id: "minecraft:white_banner"
-				}
-				id: "4E13F7FA734ACFC9"
+				icon: { id: "minecraft:white_banner" }
 				type: "advancement"
 			}]
 			x: -6.08d
 			y: 1.75d
 		}
 		{
-			dependencies: [
-				"54D237F977987BE5"
-				"386A22348A070879"
-			]
+			dependencies: ["54D237F977987BE5", "386A22348A070879"]
 			id: "1580DD4748D52EB5"
 			rewards: [
 				{
@@ -1335,22 +1232,17 @@
 				}
 			]
 			tasks: [{
+				id: "712BAAD379E6B16F"
 				advancement: "species:species/v3/kill_ten_mobs_with_quake"
 				criterion: ""
-				icon: {
-					id: "species:kinetic_core"
-				}
-				id: "712BAAD379E6B16F"
+				icon: { id: "species:kinetic_core" }
 				type: "advancement"
 			}]
 			x: -6.08d
 			y: 3.25d
 		}
 		{
-			dependencies: [
-				"54D237F977987BE5"
-				"386A22348A070879"
-			]
+			dependencies: ["54D237F977987BE5", "386A22348A070879"]
 			id: "284FB8005C7A9BC1"
 			rewards: [
 				{
@@ -1370,22 +1262,17 @@
 				}
 			]
 			tasks: [{
+				id: "36C35F7EB772391B"
 				advancement: "species:species/v3/wicked_mask_wither"
 				criterion: ""
-				icon: {
-					id: "species:wicked_mask"
-				}
-				id: "36C35F7EB772391B"
+				icon: { id: "species:wicked_mask" }
 				type: "advancement"
 			}]
 			x: -4.58d
 			y: 3.25d
 		}
 		{
-			dependencies: [
-				"54D237F977987BE5"
-				"5172D6353B7F6C02"
-			]
+			dependencies: ["54D237F977987BE5", "5172D6353B7F6C02"]
 			id: "1810F0F354510D84"
 			rewards: [
 				{
@@ -1406,38 +1293,38 @@
 			]
 			tasks: [
 				{
-					entity: "zombie_variants:desert_zombie"
 					id: "12D915E1FF3F0391"
+					entity: "zombie_variants:desert_zombie"
 					type: "kill"
 					value: 1L
 				}
 				{
-					entity: "zombie_variants:frozen_zombie"
 					id: "46B0789F050238FF"
+					entity: "zombie_variants:frozen_zombie"
 					type: "kill"
 					value: 1L
 				}
 				{
-					entity: "zombie_variants:jungle_zombie"
 					id: "19988BD37D893273"
+					entity: "zombie_variants:jungle_zombie"
 					type: "kill"
 					value: 1L
 				}
 				{
-					entity: "zombie_variants:mushroom_zombie"
 					id: "457B5C496C3B383C"
+					entity: "zombie_variants:mushroom_zombie"
 					type: "kill"
 					value: 1L
 				}
 				{
-					entity: "zombie_variants:swamp_zombie"
 					id: "64CBA1D2F1F8F100"
+					entity: "zombie_variants:swamp_zombie"
 					type: "kill"
 					value: 1L
 				}
 				{
-					entity: "zombie_variants:deep_dark_zombie"
 					id: "3F51109F1C3DD1BE"
+					entity: "zombie_variants:deep_dark_zombie"
 					type: "kill"
 					value: 1L
 				}
@@ -1446,10 +1333,7 @@
 			y: 1.75d
 		}
 		{
-			dependencies: [
-				"54D237F977987BE5"
-				"5172D6353B7F6C02"
-			]
+			dependencies: ["54D237F977987BE5", "5172D6353B7F6C02"]
 			id: "1D0ED81968A017DA"
 			rewards: [
 				{
@@ -1471,26 +1355,26 @@
 			shape: "pentagon"
 			tasks: [
 				{
-					entity: "luminous_monsters:miner_zombie"
 					id: "7F39710000B5A661"
+					entity: "luminous_monsters:miner_zombie"
 					type: "kill"
 					value: 1L
 				}
 				{
-					entity: "luminous_monsters:sunken_skeleton"
 					id: "383CDB90C265C6DD"
+					entity: "luminous_monsters:sunken_skeleton"
 					type: "kill"
 					value: 1L
 				}
 				{
-					entity: "luminous_monsters:icy_skeleton"
 					id: "48C1A50F90C157C1"
+					entity: "luminous_monsters:icy_skeleton"
 					type: "kill"
 					value: 1L
 				}
 				{
-					entity: "luminous_monsters:revenant_skeleton"
 					id: "2242DD9E3339FA8F"
+					entity: "luminous_monsters:revenant_skeleton"
 					type: "kill"
 					value: 1L
 				}
@@ -1519,8 +1403,8 @@
 				}
 			]
 			tasks: [{
-				entity: "luminous_monsters:crimson_walker"
 				id: "1CE639D476DD6197"
+				entity: "luminous_monsters:crimson_walker"
 				type: "kill"
 				value: 1L
 			}]
@@ -1528,10 +1412,7 @@
 			y: -3.25d
 		}
 		{
-			dependencies: [
-				"54D237F977987BE5"
-				"386A22348A070879"
-			]
+			dependencies: ["54D237F977987BE5", "386A22348A070879"]
 			id: "4F4EA5BC3DB39670"
 			rewards: [
 				{
@@ -1553,26 +1434,26 @@
 			shape: "pentagon"
 			tasks: [
 				{
-					entity: "illagerinvasion:basher"
 					id: "7B29C52A0733094E"
+					entity: "illagerinvasion:basher"
 					type: "kill"
 					value: 1L
 				}
 				{
-					entity: "illagerinvasion:provoker"
 					id: "1A8B89156E4582D3"
+					entity: "illagerinvasion:provoker"
 					type: "kill"
 					value: 1L
 				}
 				{
-					entity: "illagerinvasion:marauder"
 					id: "75709FF8F96257B4"
+					entity: "illagerinvasion:marauder"
 					type: "kill"
 					value: 1L
 				}
 				{
-					entity: "illagerinvasion:sorcerer"
 					id: "11F8F1B72E2BE400"
+					entity: "illagerinvasion:sorcerer"
 					type: "kill"
 					value: 1L
 				}
@@ -1603,26 +1484,26 @@
 			shape: "pentagon"
 			tasks: [
 				{
-					entity: "illagerinvasion:inquisitor"
 					id: "413EA5FF6748A19E"
+					entity: "illagerinvasion:inquisitor"
 					type: "kill"
 					value: 1L
 				}
 				{
-					entity: "illagerinvasion:alchemist"
 					id: "1A4677DC49566EA3"
+					entity: "illagerinvasion:alchemist"
 					type: "kill"
 					value: 1L
 				}
 				{
-					entity: "illagerinvasion:firecaller"
 					id: "2CEB7B27F02CDDC3"
+					entity: "illagerinvasion:firecaller"
 					type: "kill"
 					value: 1L
 				}
 				{
-					entity: "illagerinvasion:archivist"
 					id: "64DAC24193ECD886"
+					entity: "illagerinvasion:archivist"
 					type: "kill"
 					value: 1L
 				}
@@ -1651,8 +1532,8 @@
 				}
 			]
 			tasks: [{
-				entity: "illagerinvasion:necromancer"
 				id: "6B924D70709D3A45"
+				entity: "illagerinvasion:necromancer"
 				type: "kill"
 				value: 1L
 			}]
@@ -1681,26 +1562,26 @@
 			]
 			tasks: [
 				{
-					entity: "enderzoology:concussion_creeper"
 					id: "346BFC6AC20EEECB"
+					entity: "enderzoology:concussion_creeper"
 					type: "kill"
 					value: 1L
 				}
 				{
-					entity: "enderzoology:enderminy"
 					id: "5D702A65207D32EA"
+					entity: "enderzoology:enderminy"
 					type: "kill"
 					value: 1L
 				}
 				{
-					entity: "enderzoology:dire_wolf"
 					id: "12C24D4E0EC33535"
+					entity: "enderzoology:dire_wolf"
 					type: "kill"
 					value: 1L
 				}
 				{
-					entity: "enderzoology:wither_cat"
 					id: "11E05C13E8E18039"
+					entity: "enderzoology:wither_cat"
 					type: "kill"
 					value: 1L
 				}
@@ -1709,10 +1590,7 @@
 			y: -3.25d
 		}
 		{
-			dependencies: [
-				"54D237F977987BE5"
-				"386A22348A070879"
-			]
+			dependencies: ["54D237F977987BE5", "386A22348A070879"]
 			dependency_requirement: "one_completed"
 			id: "19CD37DC24F24610"
 			rewards: [
@@ -1734,32 +1612,32 @@
 			]
 			tasks: [
 				{
-					entity: "shiny:shiny_zombie"
 					id: "172668D8A5801F92"
+					entity: "shiny:shiny_zombie"
 					type: "kill"
 					value: 1L
 				}
 				{
-					entity: "shiny:shiny_skeleton"
 					id: "407600702A62019E"
+					entity: "shiny:shiny_skeleton"
 					type: "kill"
 					value: 1L
 				}
 				{
-					entity: "shiny:shiny_creeper"
 					id: "77D23B8D3CD5CAFF"
+					entity: "shiny:shiny_creeper"
 					type: "kill"
 					value: 1L
 				}
 				{
-					entity: "shiny:shiny_spider"
 					id: "46286C3737DF7FFC"
+					entity: "shiny:shiny_spider"
 					type: "kill"
 					value: 1L
 				}
 				{
-					entity: "shiny:shiny_husk"
 					id: "16FDD0A51476BC2A"
+					entity: "shiny:shiny_husk"
 					type: "kill"
 					value: 1L
 				}
@@ -1768,10 +1646,7 @@
 			y: -1.75d
 		}
 		{
-			dependencies: [
-				"54D237F977987BE5"
-				"5172D6353B7F6C02"
-			]
+			dependencies: ["54D237F977987BE5", "5172D6353B7F6C02"]
 			dependency_requirement: "one_completed"
 			id: "5D8AB2F87B644349"
 			rewards: [
@@ -1788,50 +1663,50 @@
 			]
 			tasks: [
 				{
-					entity: "creeperoverhaul:desert_creeper"
 					id: "249197033BD727C5"
+					entity: "creeperoverhaul:desert_creeper"
 					type: "kill"
 					value: 1L
 				}
 				{
-					entity: "creeperoverhaul:jungle_creeper"
 					id: "39A0C314EF36D2A2"
+					entity: "creeperoverhaul:jungle_creeper"
 					type: "kill"
 					value: 1L
 				}
 				{
-					entity: "creeperoverhaul:snowy_creeper"
 					id: "1B33C4B4333C35D1"
+					entity: "creeperoverhaul:snowy_creeper"
 					type: "kill"
 					value: 1L
 				}
 				{
-					entity: "creeperoverhaul:swamp_creeper"
 					id: "7B2504FA817F7F93"
+					entity: "creeperoverhaul:swamp_creeper"
 					type: "kill"
 					value: 1L
 				}
 				{
-					entity: "creeperoverhaul:cave_creeper"
 					id: "47F00405A8D490CE"
+					entity: "creeperoverhaul:cave_creeper"
 					type: "kill"
 					value: 1L
 				}
 				{
-					entity: "creeperoverhaul:mushroom_creeper"
 					id: "23634C1646C3758E"
+					entity: "creeperoverhaul:mushroom_creeper"
 					type: "kill"
 					value: 1L
 				}
 				{
-					entity: "creeperoverhaul:ocean_creeper"
 					id: "1D8A595C4243234D"
+					entity: "creeperoverhaul:ocean_creeper"
 					type: "kill"
 					value: 1L
 				}
 				{
-					entity: "creeperoverhaul:badlands_creeper"
 					id: "7AB16E1452E6C898"
+					entity: "creeperoverhaul:badlands_creeper"
 					type: "kill"
 					value: 1L
 				}
@@ -1840,10 +1715,7 @@
 			y: 1.75d
 		}
 		{
-			dependencies: [
-				"54D237F977987BE5"
-				"5172D6353B7F6C02"
-			]
+			dependencies: ["54D237F977987BE5", "5172D6353B7F6C02"]
 			dependency_requirement: "one_completed"
 			id: "28921B1634A328A9"
 			rewards: [
@@ -1860,26 +1732,26 @@
 			]
 			tasks: [
 				{
-					entity: "variantsandventures:gelid"
 					id: "29503DDBFF09F3F5"
+					entity: "variantsandventures:gelid"
 					type: "kill"
 					value: 1L
 				}
 				{
-					entity: "variantsandventures:murk"
 					id: "50FC6F31D9FCCC9F"
+					entity: "variantsandventures:murk"
 					type: "kill"
 					value: 1L
 				}
 				{
-					entity: "variantsandventures:thicket"
 					id: "764DF12BEE3A97AB"
+					entity: "variantsandventures:thicket"
 					type: "kill"
 					value: 1L
 				}
 				{
-					entity: "variantsandventures:verdant"
 					id: "20A057D7674C5781"
+					entity: "variantsandventures:verdant"
 					type: "kill"
 					value: 1L
 				}
