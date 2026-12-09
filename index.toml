@@ -23409,8 +23409,8 @@ hash = "89340330d49ebf646a46af0da4cd457c98e0dca4337490981421d86bfcd2fd94"
 metafile = true
 
 [[files]]
-file = "mods/consertos-0.16.0.jar"
-hash = "ecc0c9a7916439f2e8098c2b1693129850973865c8205b30ca123568dd23b0ac"
+file = "mods/consertos-0.17.0.jar"
+hash = "7c8b39cc3ee3a9a113955b2e2b983dd550e39659fb11663da35b812ac1622d52"
 
 [[files]]
 file = "mods/cookingforblockheads-neoforge-1.21.1-21.1.24.pw.toml"
@@ -25092,7 +25092,7 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "907cfb168a0f3488746458d10ca37e4bb87b9ace4342ddf691a9465f1138cbc7"
+hash = "d47f701305b0edad24afc9f5a31430be4405a17a0e67a836ac3781903e29b6f2"
 preserve = true
 
 [[files]]
@@ -25117,7 +25117,3 @@ metafile = true
 file = "resourcepacks/Neo Vitae - Bloodborn.pw.toml"
 hash = "9b948bc861e74cb6c0504f4a6aca85b93d5b70ff6cdbc3625c8ef93dc7bf517d"
 metafile = true
-
-[[files]]
-file = "resourcepacks/Traducao-PTBR-Grupo.zip"
-hash = "733a41744bb44089e621c8a492664641fe1731136c1409d694535ea395a7ca8c"

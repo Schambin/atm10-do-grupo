@@ -48,7 +48,7 @@ mouseSensitivity:0.5
 damageTiltStrength:1.0
 highContrast:false
 narratorHotkey:true
-resourcePacks:["modularbees:dynamic_assets","vanilla","mod_resources","file/FreshAnimations_v1.11.2_1.20+.zip","add_xycraft_overrides_stone","add_xycraft_overrides_metal","add_xycraft_overrides_glass","moonlight:merged_pack","neovitae_materials","enderzoology:dynamically_copied_textures","mod/eternal_starlight:resourcepacks/starlight_3d_mace","mod/dyenamicsandfriends:compat_packs/productivemetalworks/","mod/dyenamicsandfriends:compat_packs/connectedglass/","mod/dyenamicsandfriends:compat_packs/luminax/","mod/dyenamicsandfriends:compat_packs/cookingforblockheads/","mod/dyenamicsandfriends:compat_packs/botanypots/","mod/dyenamicsandfriends:compat_packs/chromacarvings/","modern_industrialization/generated","file/FA+Player-v1.1.zip","file/EpicFight-FA-ajuste.zip","file/Traducao-PTBR-Grupo.zip"]
+resourcePacks:["modularbees:dynamic_assets","vanilla","mod_resources","file/FreshAnimations_v1.11.2_1.20+.zip","add_xycraft_overrides_stone","add_xycraft_overrides_metal","add_xycraft_overrides_glass","moonlight:merged_pack","neovitae_materials","enderzoology:dynamically_copied_textures","mod/eternal_starlight:resourcepacks/starlight_3d_mace","mod/dyenamicsandfriends:compat_packs/productivemetalworks/","mod/dyenamicsandfriends:compat_packs/connectedglass/","mod/dyenamicsandfriends:compat_packs/luminax/","mod/dyenamicsandfriends:compat_packs/cookingforblockheads/","mod/dyenamicsandfriends:compat_packs/botanypots/","mod/dyenamicsandfriends:compat_packs/chromacarvings/","modern_industrialization/generated","file/FA+Player-v1.1.zip","file/EpicFight-FA-ajuste.zip"]
 incompatibleResourcePacks:[]
 lastServer:
 lang:pt_br
