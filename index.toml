@@ -24042,8 +24042,8 @@ file = "mods/jei-1.21.1-neoforge-19.70.0.469.pw.toml"
 hash = "4a5ea596148af390e53eaa5225a5569f15cda6ace0c51edf9c6b175cf6030322"
 metafile = true
 
-[[files]]
-file = "mods/jeileve-0.10.0.jar"
+file = "mods/jeileve-0.11.0.jar"
+hash = "cde22d82a725bb443c5bce80407915d2cfe7fafbd1884f4943ccf62c6266864b"
 hash = "ef192d81bc25da6c6068472eb467fafecd46eb6a968273654b73ef14ab5bbd2e"
 
 [[files]]
