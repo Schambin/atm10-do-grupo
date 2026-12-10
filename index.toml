@@ -23409,8 +23409,8 @@ hash = "89340330d49ebf646a46af0da4cd457c98e0dca4337490981421d86bfcd2fd94"
 metafile = true
 
 [[files]]
-file = "mods/consertos-0.17.0.jar"
-hash = "7c8b39cc3ee3a9a113955b2e2b983dd550e39659fb11663da35b812ac1622d52"
+file = "mods/consertos-0.18.0.jar"
+hash = "bdaf24d5450708ba21b3dc41db1be494ec347c1df5754d09618169bca57a089e"
 
 [[files]]
 file = "mods/cookingforblockheads-neoforge-1.21.1-21.1.24.pw.toml"
@@ -24043,8 +24043,8 @@ hash = "4a5ea596148af390e53eaa5225a5569f15cda6ace0c51edf9c6b175cf6030322"
 metafile = true
 
 [[files]]
-file = "mods/jeileve-0.9.0.jar"
-hash = "a81a423233c74f60d3c84228f237e3cbbeb889375407e0468d92a3713e1b4d54"
+file = "mods/jeileve-0.10.0.jar"
+hash = "ef192d81bc25da6c6068472eb467fafecd46eb6a968273654b73ef14ab5bbd2e"
 
 [[files]]
 file = "mods/jumpboat-1.21.0-1.0.5.pw.toml"
