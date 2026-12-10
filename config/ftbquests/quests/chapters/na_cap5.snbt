@@ -2,8 +2,10 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "na_cap5"
-	group: "6FF33BA7F41B8566"
-	icon: { id: "minecraft:enchanted_book" }
+	group: "2084F3F6FB861C5B"
+	icon: {
+		id: "minecraft:enchanted_book"
+	}
 	id: "1EA82CC7BEE47464"
 	images: [
 		{
@@ -12,18 +14,18 @@
 			image: "atm:textures/questpics/helper_arrow.png"
 			rotation: 0.0d
 			width: 1.2d
-			x: -10.2d
-			y: 0.0d
+			x: 16.25d
+			y: -19.55d
 		}
 		{
-			height: 15.29d
+			height: 15.65d
 			id: "7DE1236E052A4048"
 			image: "nossa:textures/questpics/painel_na_cap5_0.png"
 			order: -2
 			rotation: 0.0d
 			width: 20.0d
 			x: 10.0d
-			y: -27.01d
+			y: -10.7d
 		}
 		{
 			height: 1.0d
@@ -33,7 +35,7 @@
 			rotation: 0.0d
 			width: 1.0d
 			x: 2.52d
-			y: -32.66d
+			y: -16.5d
 		}
 		{
 			height: 0.82d
@@ -43,7 +45,7 @@
 			rotation: 0.0d
 			width: 7.35d
 			x: 6.52d
-			y: -32.66d
+			y: -16.5d
 		}
 		{
 			alpha: 55
@@ -53,18 +55,18 @@
 			order: -1
 			rotation: 0.0d
 			width: 2.6d
-			x: 12.65d
-			y: -30.36d
+			x: 12.9d
+			y: -5.7d
 		}
 		{
-			height: 11.76d
+			height: 15.29d
 			id: "1B8D445A29A9D353"
 			image: "nossa:textures/questpics/painel_na_cap5_1.png"
 			order: -2
 			rotation: 0.0d
-			width: 14.66d
-			x: 7.73d
-			y: -14.41d
+			width: 20.0d
+			x: 10.0d
+			y: 3.55d
 		}
 		{
 			height: 1.0d
@@ -74,7 +76,7 @@
 			rotation: 0.0d
 			width: 1.0d
 			x: 2.52d
-			y: -18.56d
+			y: -2.1d
 		}
 		{
 			height: 0.82d
@@ -84,27 +86,28 @@
 			rotation: 0.0d
 			width: 4.05d
 			x: 5.12d
-			y: -18.56d
+			y: -2.1d
 		}
 		{
-			height: 1.6d
+			alpha: 55
+			height: 2.6d
 			id: "2FA79455B4DB06C5"
 			image: "vampirism:textures/item/vampire_fang.png"
-			order: 1
+			order: -1
 			rotation: 0.0d
-			width: 1.6d
-			x: 4.3d
-			y: -13.76d
+			width: 2.6d
+			x: 15.9d
+			y: 8.2d
 		}
 		{
-			height: 9.72d
+			height: 9.88d
 			id: "798C3061F545AD84"
 			image: "nossa:textures/questpics/painel_na_cap5_2.png"
 			order: -2
 			rotation: 0.0d
-			width: 18.94d
-			x: 9.55d
-			y: -4.18d
+			width: 20.0d
+			x: 10.0d
+			y: 15.35d
 		}
 		{
 			height: 1.0d
@@ -114,7 +117,7 @@
 			rotation: 0.0d
 			width: 1.0d
 			x: 2.52d
-			y: -7.46d
+			y: 12.0d
 		}
 		{
 			height: 0.82d
@@ -124,7 +127,7 @@
 			rotation: 0.0d
 			width: 5.92d
 			x: 5.92d
-			y: -7.46d
+			y: 12.0d
 		}
 		{
 			alpha: 55
@@ -134,18 +137,18 @@
 			order: -1
 			rotation: 0.0d
 			width: 2.6d
-			x: 12.15d
-			y: -1.91d
+			x: 12.4d
+			y: 14.3d
 		}
 		{
-			height: 6.19d
+			height: 6.52d
 			id: "28213B47590B2780"
 			image: "nossa:textures/questpics/painel_na_cap5_3.png"
 			order: -2
 			rotation: 0.0d
 			width: 15.76d
-			x: 8.2d
-			y: 3.68d
+			x: 27.7d
+			y: -14.58d
 		}
 		{
 			height: 1.0d
@@ -154,8 +157,8 @@
 			order: 1
 			rotation: 0.0d
 			width: 1.0d
-			x: 2.52d
-			y: 1.9d
+			x: 22.03d
+			y: -16.5d
 		}
 		{
 			height: 0.82d
@@ -164,124 +167,146 @@
 			order: 1
 			rotation: 0.0d
 			width: 2.48d
-			x: 4.45d
-			y: 1.9d
+			x: 23.95d
+			y: -16.5d
 		}
 		{
-			height: 13.53d
+			alpha: 55
+			height: 1.8d
 			id: "60E71AF11E47B41F"
+			image: "pastel:textures/item/citrine_shard.png"
+			order: -1
+			rotation: 0.0d
+			width: 1.8d
+			x: 24.0d
+			y: -14.6d
+		}
+		{
+			height: 12.47d
+			id: "6F6E396893440C6D"
 			image: "nossa:textures/questpics/painel_na_cap5_4.png"
 			order: -2
 			rotation: 0.0d
-			width: 14.44d
-			x: 7.63d
-			y: 13.16d
+			width: 15.76d
+			x: 27.7d
+			y: -5.41d
 		}
 		{
 			height: 1.0d
-			id: "6F6E396893440C6D"
+			id: "1C8D12F88B5D5B63"
 			image: "tombstone:textures/item/ankh.png"
 			order: 1
 			rotation: 0.0d
 			width: 1.0d
-			x: 2.52d
-			y: 8.26d
+			x: 22.03d
+			y: -9.86d
 		}
 		{
 			height: 1.12d
-			id: "1C8D12F88B5D5B63"
+			id: "1273F49DC4BD9BDC"
 			image: "nossa:textures/questpics/rotulo_na_cap5_4.png"
 			order: 1
 			rotation: 0.0d
 			width: 10.35d
-			x: 7.8d
-			y: 8.26d
+			x: 27.3d
+			y: -9.86d
 		}
 		{
 			alpha: 55
 			height: 2.6d
-			id: "1273F49DC4BD9BDC"
+			id: "6E27AFCE0780E054"
 			image: "tombstone:textures/item/ankh.png"
 			order: -1
 			rotation: 0.0d
 			width: 2.6d
-			x: 11.9d
-			y: 17.06d
+			x: 28.15d
+			y: -7.56d
 		}
 		{
-			height: 15.29d
-			id: "6E27AFCE0780E054"
+			height: 8.47d
+			id: "258F0E63E5B02D2C"
 			image: "nossa:textures/questpics/painel_na_cap5_5.png"
 			order: -2
 			rotation: 0.0d
-			width: 12.59d
-			x: 6.85d
-			y: 26.51d
+			width: 15.76d
+			x: 27.7d
+			y: 4.59d
 		}
 		{
 			height: 1.0d
-			id: "258F0E63E5B02D2C"
+			id: "517DE7C3F35F4000"
 			image: "minecraft:textures/item/amethyst_shard.png"
 			order: 1
 			rotation: 0.0d
 			width: 1.0d
-			x: 2.52d
-			y: 20.86d
+			x: 22.03d
+			y: 1.84d
 		}
 		{
 			height: 0.82d
-			id: "517DE7C3F35F4000"
+			id: "3640119C186CA884"
 			image: "nossa:textures/questpics/rotulo_na_cap5_5.png"
 			order: 1
 			rotation: 0.0d
 			width: 8.32d
-			x: 6.94d
-			y: 20.86d
+			x: 26.44d
+			y: 1.84d
 		}
 		{
-			height: 1.6d
-			id: "3640119C186CA884"
-			image: "minecraft:textures/item/amethyst_shard.png"
-			order: 1
-			rotation: 0.0d
-			width: 1.6d
-			x: 4.3d
-			y: 27.16d
-		}
-		{
-			height: 3.07d
+			alpha: 55
+			height: 2.6d
 			id: "70454B4F371EBDD7"
+			image: "minecraft:textures/item/amethyst_shard.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.6d
+			x: 32.65d
+			y: 4.14d
+		}
+		{
+			height: 3.41d
+			id: "1AEA3F48CFFD6760"
+			image: "nossa:textures/questpics/painel_na_cap5_v0.png"
+			order: -1
+			rotation: 0.0d
+			width: 5.18d
+			x: 24.55d
+			y: 4.14d
+		}
+		{
+			height: 3.38d
+			id: "10DE898218B469EF"
 			image: "nossa:textures/questpics/titulo_na_cap5.png"
 			order: 1
 			rotation: 0.0d
-			width: 11.78d
-			x: 4.35d
-			y: -35.74d
+			width: 13.57d
+			x: 17.95d
+			y: -21.94d
 		}
 		{
-			height: 2d
-			id: "1AEA3F48CFFD6760"
+			height: 2.0d
+			id: "507F668C8CCB16B6"
 			image: "minecraft:textures/item/enchanted_book.png"
 			rotation: 0.0d
-			width: 2d
-			x: -12.9d
-			y: 0.0d
+			width: 2.0d
+			x: 0.8d
+			y: -19.55d
 		}
 		{
 			height: 2.5d
-			id: "10DE898218B469EF"
+			id: "1FF15BA39E80D0BC"
 			image: "minecraft:textures/item/echo_shard.png"
 			rotation: 0.0d
 			width: 2.5d
-			x: 21.35d
-			y: 0.0d
+			x: 37.25d
+			y: -19.55d
 		}
 	]
-	order_index: 9
+	order_index: 5
 	quest_links: [ ]
 	quests: [
 		{
-			dependencies: ["2255C16E2E8A65AA"]
+			dependencies: ["6C2C135B9B7B9402"]
 			id: "34F1F5276CB7F95A"
 			rewards: [
 				{
@@ -299,13 +324,15 @@
 			size: 1.5d
 			tasks: [{
 				id: "3AC5C2C8EF7A0970"
-				type: "checkmark"
+				item: { count: 1, id: "minecraft:enchanted_book" }
+				type: "item"
 			}]
-			x: -8.5d
-			y: 0.0d
+			x: 17.95d
+			y: -19.55d
 		}
 		{
 			dependencies: ["34F1F5276CB7F95A"]
+			hide_dependency_lines: true
 			id: "4A1A9C618E8B3336"
 			rewards: [
 				{
@@ -322,12 +349,13 @@
 			shape: "rsquare"
 			size: 1.25d
 			tasks: [{
+				advancement: "goety:goety/craft_totem_roots"
+				criterion: ""
 				id: "3D30CBC2B3BE0577"
-				item: { count: 1, id: "goety:totem_of_roots" }
-				type: "item"
+				type: "advancement"
 			}]
 			x: 2.8d
-			y: -26.36d
+			y: -10.05d
 		}
 		{
 			dependencies: ["4A1A9C618E8B3336"]
@@ -345,12 +373,13 @@
 				}
 			]
 			tasks: [{
+				advancement: "goety:goety/craft_witch_hat"
+				criterion: ""
 				id: "39090C2DC42375C0"
-				item: { count: 1, id: "goety:witch_hat" }
-				type: "item"
+				type: "advancement"
 			}]
 			x: 2.8d
-			y: -24.61d
+			y: -12.1d
 		}
 		{
 			dependencies: ["4A1A9C618E8B3336"]
@@ -375,14 +404,13 @@
 			shape: "rsquare"
 			size: 1.25d
 			tasks: [{
-				id: "2D23EC0368822BFD"
 				advancement: "goety:goety/servant_kill_mob"
 				criterion: ""
-				icon: { id: "minecraft:stone_sword" }
+				id: "2D23EC0368822BFD"
 				type: "advancement"
 			}]
 			x: 7.52d
-			y: -26.36d
+			y: -10.05d
 		}
 		{
 			dependencies: ["4C927B4C3FF6F54D"]
@@ -407,14 +435,13 @@
 			shape: "rsquare"
 			size: 1.25d
 			tasks: [{
-				id: "23BE89A462FFF7A3"
 				advancement: "goety:goety/find_crypt"
 				criterion: ""
-				icon: { id: "goety:crypt_stone_chiseled" }
+				id: "23BE89A462FFF7A3"
 				type: "advancement"
 			}]
 			x: 11.5d
-			y: -26.36d
+			y: -10.05d
 		}
 		{
 			dependencies: ["3300B532EFC5753C"]
@@ -439,14 +466,13 @@
 			shape: "rsquare"
 			size: 1.25d
 			tasks: [{
-				id: "1C268472158530AE"
 				advancement: "goety:goety/kill_a_skull_lord"
 				criterion: ""
-				icon: { id: "minecraft:skeleton_skull" }
+				id: "1C268472158530AE"
 				type: "advancement"
 			}]
 			x: 14.05d
-			y: -26.36d
+			y: -10.05d
 		}
 		{
 			dependencies: ["4C927B4C3FF6F54D"]
@@ -470,14 +496,13 @@
 			]
 			shape: "pentagon"
 			tasks: [{
-				id: "1ADB68A2D761E331"
 				advancement: "goety:goety/summon_redstone_golem"
 				criterion: ""
-				icon: { id: "minecraft:redstone_block" }
+				id: "1ADB68A2D761E331"
 				type: "advancement"
 			}]
-			x: 5.5d
-			y: -24.61d
+			x: 7.52d
+			y: -11.95d
 		}
 		{
 			dependencies: ["1FAE492833BAB2AA"]
@@ -504,22 +529,25 @@
 					type: "random"
 				}
 				{
+					count: 2
 					id: "4ABA958E115E69CE"
-					item: { count: 2, id: "minecraft:totem_of_undying" }
+					item: {
+						count: 1
+						id: "minecraft:totem_of_undying"
+					}
 					type: "item"
 				}
 			]
 			shape: "gear"
 			size: 2.0d
 			tasks: [{
-				id: "3045A367BE4C33F9"
 				advancement: "goety:goety/kill_a_apostle"
 				criterion: ""
-				icon: { id: "goety:unholy_blood" }
+				id: "3045A367BE4C33F9"
 				type: "advancement"
 			}]
 			x: 17.2d
-			y: -26.36d
+			y: -10.05d
 		}
 		{
 			dependencies: ["14116E2EB81C7654"]
@@ -545,17 +573,17 @@
 			shape: "gear"
 			size: 1.15d
 			tasks: [{
-				id: "35E2B38A900E7B0E"
 				advancement: "goety:goety/become_lich"
 				criterion: ""
-				icon: { id: "goety:undeath_potion" }
+				id: "35E2B38A900E7B0E"
 				type: "advancement"
 			}]
 			x: 17.2d
-			y: -24.61d
+			y: -12.45d
 		}
 		{
 			dependencies: ["34F1F5276CB7F95A"]
+			hide_dependency_lines: true
 			id: "75BCE604648AD097"
 			optional: true
 			rewards: [
@@ -573,14 +601,13 @@
 			shape: "diamond"
 			size: 0.9d
 			tasks: [{
-				id: "700F8BE463EF769A"
 				advancement: "vampirism:main/vampire_forest"
 				criterion: ""
-				icon: { id: "minecraft:oak_log" }
+				id: "700F8BE463EF769A"
 				type: "advancement"
 			}]
-			x: 4.3d
-			y: -15.51d
+			x: 2.8d
+			y: -0.55d
 		}
 		{
 			dependencies: ["34F1F5276CB7F95A"]
@@ -606,14 +633,13 @@
 			shape: "rsquare"
 			size: 1.25d
 			tasks: [{
-				id: "2B5B1EE18B16E170"
 				advancement: "vampirism:vampire/become_vampire"
 				criterion: ""
-				icon: { id: "vampirism:vampire_fang" }
+				id: "2B5B1EE18B16E170"
 				type: "advancement"
 			}]
-			x: 9.51d
-			y: -13.76d
+			x: 5.01d
+			y: 7.05d
 		}
 		{
 			dependencies: ["1077BF9985F835F4"]
@@ -636,14 +662,13 @@
 				}
 			]
 			tasks: [{
-				id: "512B02E6C956639F"
 				advancement: "vampirism:vampire/bat"
 				criterion: ""
-				icon: { id: "minecraft:feather" }
+				id: "512B02E6C956639F"
 				type: "advancement"
 			}]
-			x: 8.5d
-			y: -12.01d
+			x: 6.02d
+			y: 5.15d
 		}
 		{
 			dependencies: ["34F1F5276CB7F95A"]
@@ -668,14 +693,13 @@
 			]
 			shape: "pentagon"
 			tasks: [{
-				id: "3C819D919909ECA8"
 				advancement: "vampirism:hunter/become_hunter"
 				criterion: ""
-				icon: { id: "vampirism:garlic" }
+				id: "3C819D919909ECA8"
 				type: "advancement"
 			}]
-			x: 4.3d
-			y: -12.01d
+			x: 10.75d
+			y: 4.65d
 		}
 		{
 			dependencies: ["599731744119FDC7"]
@@ -693,17 +717,19 @@
 				}
 			]
 			tasks: [{
-				id: "1646CA0506FB9ACD"
 				advancement: "vampirism:hunter/stake"
 				criterion: ""
-				icon: { id: "vampirism:stake" }
+				id: "1646CA0506FB9ACD"
 				type: "advancement"
 			}]
-			x: 2.8d
-			y: -10.51d
+			x: 10.75d
+			y: 3.15d
 		}
 		{
-			dependencies: ["1077BF9985F835F4", "599731744119FDC7"]
+			dependencies: [
+				"1077BF9985F835F4"
+				"599731744119FDC7"
+			]
 			dependency_requirement: "one_completed"
 			id: "4A883F52C5CA3C13"
 			rewards: [
@@ -726,17 +752,17 @@
 			shape: "hexagon"
 			size: 1.25d
 			tasks: [{
-				id: "7A0E0CA046FAA03C"
 				advancement: "vampirism:main/regicide"
 				criterion: ""
-				icon: { id: "vampirism:pure_blood_0" }
+				id: "7A0E0CA046FAA03C"
 				type: "advancement"
 			}]
-			x: 12.66d
-			y: -13.76d
+			x: 10.75d
+			y: 7.05d
 		}
 		{
 			dependencies: ["34F1F5276CB7F95A"]
+			hide_dependency_lines: true
 			id: "4ACC4C00825B4137"
 			rewards: [
 				{
@@ -753,14 +779,13 @@
 			shape: "rsquare"
 			size: 1.25d
 			tasks: [{
-				id: "10118DD6FC95BF1E"
 				advancement: "pastel:collect_pigment"
 				criterion: ""
-				icon: { id: "pastel:orange_pigment" }
+				id: "10118DD6FC95BF1E"
 				type: "advancement"
 			}]
-			x: 2.8d
-			y: 3.45d
+			x: 22.3d
+			y: -12.91d
 		}
 		{
 			dependencies: ["4ACC4C00825B4137"]
@@ -785,14 +810,13 @@
 			shape: "rsquare"
 			size: 1.25d
 			tasks: [{
-				id: "601EFA73C6CCD322"
 				advancement: "pastel:build_basic_pedestal_structure"
 				criterion: ""
-				icon: { id: "pastel:chiseled_polished_basalt" }
+				id: "601EFA73C6CCD322"
 				type: "advancement"
 			}]
-			x: 5.35d
-			y: 3.45d
+			x: 24.85d
+			y: -12.91d
 		}
 		{
 			dependencies: ["5F5C0D31FF295240"]
@@ -817,14 +841,13 @@
 			shape: "rsquare"
 			size: 1.25d
 			tasks: [{
-				id: "71DFC83D31C79A74"
 				advancement: "pastel:build_fusion_shrine"
 				criterion: ""
-				icon: { id: "pastel:fusion_shrine_basalt" }
+				id: "71DFC83D31C79A74"
 				type: "advancement"
 			}]
-			x: 7.9d
-			y: 3.45d
+			x: 27.4d
+			y: -12.91d
 		}
 		{
 			dependencies: ["4ACC4C00825B4137"]
@@ -847,14 +870,13 @@
 				}
 			]
 			tasks: [{
-				id: "5DD93E0D15500324"
 				advancement: "pastel:catch_shooting_star"
 				criterion: ""
-				icon: { id: "pastel:glistering_shooting_star" }
+				id: "5DD93E0D15500324"
 				type: "advancement"
 			}]
-			x: 2.8d
-			y: 5.21d
+			x: 22.3d
+			y: -14.95d
 		}
 		{
 			dependencies: ["57219D6805CAF1DF"]
@@ -879,14 +901,13 @@
 			shape: "rsquare"
 			size: 1.25d
 			tasks: [{
-				id: "58D4D82D9F797934"
 				advancement: "pastel:find_preservation_ruins"
 				criterion: ""
-				icon: { id: "pastel:preservation_stone" }
+				id: "58D4D82D9F797934"
 				type: "advancement"
 			}]
-			x: 10.45d
-			y: 3.45d
+			x: 29.95d
+			y: -12.91d
 		}
 		{
 			dependencies: ["14CDF06D65CCA3F3"]
@@ -911,15 +932,16 @@
 			shape: "hexagon"
 			size: 1.25d
 			tasks: [{
-				id: "3C26C42ECA038E6E"
 				dimension: "pastel:deeper_down"
+				id: "3C26C42ECA038E6E"
 				type: "dimension"
 			}]
-			x: 13.6d
-			y: 3.45d
+			x: 33.1d
+			y: -12.91d
 		}
 		{
 			dependencies: ["34F1F5276CB7F95A"]
+			hide_dependency_lines: true
 			id: "70E27A918E340B33"
 			rewards: [
 				{
@@ -936,12 +958,13 @@
 			shape: "rsquare"
 			size: 1.25d
 			tasks: [{
+				advancement: "astralsorcery:root"
+				criterion: ""
 				id: "73EDA46B36CF5AC3"
-				item: { count: 1, id: "astralsorcery:tome" }
-				type: "item"
+				type: "advancement"
 			}]
 			x: 2.8d
-			y: -5.91d
+			y: 18.45d
 		}
 		{
 			dependencies: ["70E27A918E340B33"]
@@ -961,12 +984,13 @@
 			shape: "rsquare"
 			size: 1.25d
 			tasks: [{
+				advancement: "astralsorcery:rock_crystal"
+				criterion: ""
 				id: "5110A49F7C7CE21E"
-				item: { count: 1, id: "astralsorcery:rock_crystal" }
-				type: "item"
+				type: "advancement"
 			}]
 			x: 5.35d
-			y: -5.91d
+			y: 18.45d
 		}
 		{
 			dependencies: ["430F9BD2DF9E79FC"]
@@ -991,14 +1015,13 @@
 			shape: "rsquare"
 			size: 1.25d
 			tasks: [{
-				id: "1FF9E99EFBF55D7B"
 				advancement: "astralsorcery:constellation"
 				criterion: ""
-				icon: { id: "astralsorcery:constellation_paper" }
+				id: "1FF9E99EFBF55D7B"
 				type: "advancement"
 			}]
 			x: 8.05d
-			y: -5.91d
+			y: 18.45d
 		}
 		{
 			dependencies: ["430F9BD2DF9E79FC"]
@@ -1027,7 +1050,7 @@
 				type: "item"
 			}]
 			x: 5.35d
-			y: -4.15d
+			y: 16.55d
 		}
 		{
 			dependencies: ["1E0AE9E2435F2756"]
@@ -1050,12 +1073,13 @@
 				}
 			]
 			tasks: [{
+				advancement: "astralsorcery:celestial_crystal"
+				criterion: ""
 				id: "272E8ED0B2B5FAE1"
-				item: { count: 1, id: "astralsorcery:celestial_crystal" }
-				type: "item"
+				type: "advancement"
 			}]
 			x: 8.05d
-			y: -4.15d
+			y: 16.55d
 		}
 		{
 			dependencies: ["1E0AE9E2435F2756"]
@@ -1080,14 +1104,13 @@
 			shape: "rsquare"
 			size: 1.25d
 			tasks: [{
-				id: "55B15A0644579B66"
 				advancement: "astralsorcery:attune_player"
 				criterion: ""
-				icon: { id: "astralsorcery:shifting_star" }
+				id: "55B15A0644579B66"
 				type: "advancement"
 			}]
 			x: 10.6d
-			y: -5.91d
+			y: 18.45d
 		}
 		{
 			dependencies: ["39D282E89631BF16"]
@@ -1112,14 +1135,13 @@
 			shape: "rsquare"
 			size: 1.25d
 			tasks: [{
-				id: "14634074A09CEEAB"
 				advancement: "astralsorcery:perk_level_10"
 				criterion: ""
-				icon: { id: "astralsorcery:perk_seal" }
+				id: "14634074A09CEEAB"
 				type: "advancement"
 			}]
 			x: 13.15d
-			y: -5.91d
+			y: 18.45d
 		}
 		{
 			dependencies: ["2FAB66643ADA0646"]
@@ -1144,14 +1166,13 @@
 			shape: "hexagon"
 			size: 1.25d
 			tasks: [{
-				id: "7792053323819E7E"
 				advancement: "astralsorcery:perk_level_30"
 				criterion: ""
-				icon: { id: "astralsorcery:perk_seal" }
+				id: "7792053323819E7E"
 				type: "advancement"
 			}]
 			x: 16.3d
-			y: -5.91d
+			y: 18.45d
 		}
 		{
 			dependencies: ["3916441CC35F9525"]
@@ -1180,7 +1201,7 @@
 				type: "item"
 			}]
 			x: 5.35d
-			y: -2.65d
+			y: 15.05d
 		}
 		{
 			dependencies: ["782CC50DAA621D42"]
@@ -1208,7 +1229,7 @@
 				type: "item"
 			}]
 			x: 5.35d
-			y: -1.15d
+			y: 13.55d
 		}
 		{
 			dependencies: ["4C927B4C3FF6F54D"]
@@ -1232,14 +1253,13 @@
 			]
 			shape: "pentagon"
 			tasks: [{
-				id: "52ED8D700FD34998"
 				advancement: "goety:goety/find_dark_manor"
 				criterion: ""
-				icon: { id: "goety:cragrocks" }
+				id: "52ED8D700FD34998"
 				type: "advancement"
 			}]
-			x: 6.51d
-			y: -28.11d
+			x: 5.5d
+			y: -11.95d
 		}
 		{
 			dependencies: ["4C927B4C3FF6F54D"]
@@ -1263,14 +1283,13 @@
 			]
 			shape: "pentagon"
 			tasks: [{
-				id: "596AEE08C2E4DA54"
 				advancement: "goety:goety/find_sorcerous_keep"
 				criterion: ""
-				icon: { id: "goety:cragrocks" }
+				id: "596AEE08C2E4DA54"
 				type: "advancement"
 			}]
-			x: 7.52d
-			y: -24.61d
+			x: 9.55d
+			y: -11.95d
 		}
 		{
 			dependencies: ["4C927B4C3FF6F54D"]
@@ -1294,14 +1313,13 @@
 			]
 			shape: "pentagon"
 			tasks: [{
-				id: "3AFB51406CFEF697"
 				advancement: "goety:goety/find_wind_shrine"
 				criterion: ""
-				icon: { id: "goety:slate_patterned_marble" }
+				id: "3AFB51406CFEF697"
 				type: "advancement"
 			}]
-			x: 8.54d
-			y: -28.11d
+			x: 6.51d
+			y: -8.15d
 		}
 		{
 			dependencies: ["1756514E0AF0F471"]
@@ -1326,14 +1344,13 @@
 			shape: "hexagon"
 			size: 1.15d
 			tasks: [{
-				id: "156A1CB408E8A6F0"
 				advancement: "goety:goety/kill_a_vizier"
 				criterion: ""
-				icon: { id: "goety:soul_ruby" }
+				id: "156A1CB408E8A6F0"
 				type: "advancement"
 			}]
-			x: 6.51d
-			y: -29.61d
+			x: 5.5d
+			y: -13.45d
 		}
 		{
 			dependencies: ["4F29861D39C5EB98"]
@@ -1356,14 +1373,13 @@
 				}
 			]
 			tasks: [{
-				id: "74E7B2B9485E63CA"
 				advancement: "goety:goety/kill_a_minister"
 				criterion: ""
-				icon: { id: "goety:ominous_orb" }
+				id: "74E7B2B9485E63CA"
 				type: "advancement"
 			}]
-			x: 7.52d
-			y: -23.11d
+			x: 9.55d
+			y: -13.45d
 		}
 		{
 			dependencies: ["2B268AD67E0CF1A1"]
@@ -1387,14 +1403,13 @@
 			]
 			shape: "pentagon"
 			tasks: [{
-				id: "35A951EE8032B117"
 				advancement: "goety:goety/kill_a_hurricane"
 				criterion: ""
-				icon: { id: "goety:hurricane_core" }
+				id: "35A951EE8032B117"
 				type: "advancement"
 			}]
-			x: 8.54d
-			y: -29.61d
+			x: 6.51d
+			y: -6.65d
 		}
 		{
 			dependencies: ["552D79DD6D22952E"]
@@ -1417,12 +1432,13 @@
 				}
 			]
 			tasks: [{
+				advancement: "goety:goety/get_stormlander"
+				criterion: ""
 				id: "6557570513CB0FEE"
-				item: { count: 1, id: "goety:stormlander" }
-				type: "item"
+				type: "advancement"
 			}]
-			x: 8.54d
-			y: -31.11d
+			x: 6.51d
+			y: -5.15d
 		}
 		{
 			dependencies: ["46C8559C68C08ECE"]
@@ -1446,14 +1462,13 @@
 			]
 			shape: "pentagon"
 			tasks: [{
-				id: "1D99382253648484"
 				advancement: "goety:goety/summon_grave_golem"
 				criterion: ""
-				icon: { id: "goety:skull_pile" }
+				id: "1D99382253648484"
 				type: "advancement"
 			}]
-			x: 5.5d
-			y: -23.11d
+			x: 7.52d
+			y: -13.45d
 		}
 		{
 			dependencies: ["3EAEC4BE55CB6F01"]
@@ -1478,14 +1493,13 @@
 			shape: "hexagon"
 			size: 1.15d
 			tasks: [{
-				id: "6EEC81D02EAD7E9B"
 				advancement: "goety:goety/summon_redstone_monstrosity"
 				criterion: ""
-				icon: { id: "goety:redstone_monstrosity_head" }
+				id: "6EEC81D02EAD7E9B"
 				type: "advancement"
 			}]
-			x: 5.5d
-			y: -21.61d
+			x: 7.52d
+			y: -14.95d
 		}
 		{
 			dependencies: ["4C927B4C3FF6F54D"]
@@ -1506,14 +1520,13 @@
 			shape: "diamond"
 			size: 0.9d
 			tasks: [{
-				id: "1F5EDD4C77666C93"
 				advancement: "goety:goety/ride_hoglin_servant"
 				criterion: ""
-				icon: { id: "minecraft:porkchop" }
+				id: "1F5EDD4C77666C93"
 				type: "advancement"
 			}]
-			x: 9.55d
-			y: -24.61d
+			x: 8.54d
+			y: -8.15d
 		}
 		{
 			dependencies: ["1FAE492833BAB2AA"]
@@ -1538,12 +1551,13 @@
 			shape: "hexagon"
 			size: 1.15d
 			tasks: [{
+				advancement: "goety:goety/craft_death_scythe"
+				criterion: ""
 				id: "39029019488247A3"
-				item: { count: 1, id: "goety:death_scythe" }
-				type: "item"
+				type: "advancement"
 			}]
 			x: 14.05d
-			y: -24.61d
+			y: -11.95d
 		}
 		{
 			dependencies: ["1077BF9985F835F4"]
@@ -1561,14 +1575,13 @@
 				}
 			]
 			tasks: [{
-				id: "7250B677343B79BE"
 				advancement: "vampirism:vampire/first_blood"
 				criterion: ""
-				icon: { id: "vampirism:blood_bottle" }
+				id: "7250B677343B79BE"
 				type: "advancement"
 			}]
-			x: 9.51d
-			y: -15.51d
+			x: 5.01d
+			y: 8.95d
 		}
 		{
 			dependencies: ["599731744119FDC7"]
@@ -1591,14 +1604,13 @@
 				}
 			]
 			tasks: [{
-				id: "1E86EECAB4E5AD05"
 				advancement: "vampirism:hunter/technology"
 				criterion: ""
-				icon: { id: "vampirism:basic_tech_crossbow" }
+				id: "1E86EECAB4E5AD05"
 				type: "advancement"
 			}]
-			x: 4.3d
-			y: -10.51d
+			x: 8.73d
+			y: 3.15d
 		}
 		{
 			dependencies: ["599731744119FDC7"]
@@ -1621,18 +1633,21 @@
 				}
 			]
 			tasks: [{
-				id: "66064251987C5024"
 				advancement: "vampirism:hunter/cure_vampire_villager"
 				criterion: ""
-				icon: { id: "minecraft:golden_apple" }
+				id: "66064251987C5024"
 				type: "advancement"
 			}]
-			x: 5.8d
-			y: -10.51d
+			x: 12.78d
+			y: 3.15d
 		}
 		{
-			dependencies: ["1077BF9985F835F4", "599731744119FDC7"]
+			dependencies: [
+				"1077BF9985F835F4"
+				"599731744119FDC7"
+			]
 			dependency_requirement: "one_completed"
+			hide_dependency_lines: true
 			id: "7A59AB3980B13743"
 			rewards: [
 				{
@@ -1654,14 +1669,13 @@
 			shape: "hexagon"
 			size: 1.15d
 			tasks: [{
-				id: "14A1A54BEAC98E50"
 				advancement: "vampirism:minion/become_lord"
 				criterion: ""
-				icon: { id: "minecraft:paper" }
+				id: "14A1A54BEAC98E50"
 				type: "advancement"
 			}]
-			x: 10.52d
-			y: -12.01d
+			x: 4.0d
+			y: 5.15d
 		}
 		{
 			dependencies: ["7A59AB3980B13743"]
@@ -1684,14 +1698,13 @@
 				}
 			]
 			tasks: [{
-				id: "253ECB775D757949"
 				advancement: "vampirism:minion/collect_blood"
 				criterion: ""
-				icon: { id: "vampirism:blood_bottle" }
+				id: "253ECB775D757949"
 				type: "advancement"
 			}]
-			x: 10.52d
-			y: -10.51d
+			x: 4.0d
+			y: 3.65d
 		}
 		{
 			dependencies: ["75BCE604648AD097"]
@@ -1717,14 +1730,13 @@
 			shape: "hexagon"
 			size: 1.15d
 			tasks: [{
-				id: "6DF5A37731E2A862"
 				advancement: "vampirism:vampire/kill_mother"
 				criterion: ""
-				icon: { id: "vampirism:mother_core" }
+				id: "6DF5A37731E2A862"
 				type: "advancement"
 			}]
-			x: 4.3d
-			y: -17.01d
+			x: 2.8d
+			y: 0.95d
 		}
 		{
 			dependencies: ["34F1F5276CB7F95A"]
@@ -1750,14 +1762,13 @@
 			shape: "rsquare"
 			size: 1.25d
 			tasks: [{
-				id: "140A9F66CB1EEA19"
 				advancement: "ars_additions:find_ruined_portal"
 				criterion: ""
-				icon: { id: "ars_nouveau:gilded_sourcestone_large_bricks" }
+				id: "140A9F66CB1EEA19"
 				type: "advancement"
 			}]
-			x: 7.75d
-			y: 27.16d
+			x: 22.3d
+			y: 7.09d
 		}
 		{
 			dependencies: ["6D4FFD2C09FF8947"]
@@ -1782,101 +1793,13 @@
 			shape: "rsquare"
 			size: 1.25d
 			tasks: [{
-				id: "439800DA9691F390"
 				advancement: "ars_additions:create_ruined_portal"
 				criterion: ""
-				icon: { id: "ars_additions:exploration_warp_scroll" }
+				id: "439800DA9691F390"
 				type: "advancement"
 			}]
-			x: 10.9d
-			y: 27.16d
-		}
-		{
-			dependencies: ["34F1F5276CB7F95A"]
-			hide_dependency_lines: true
-			id: "4B52C404636B8BA1"
-			rewards: [
-				{
-					id: "538D4B0DCB409540"
-					type: "xp"
-					xp: 150
-				}
-				{
-					id: "5301FF8C43F7F9F7"
-					table_id: 2851183170091760671L
-					type: "random"
-				}
-				{
-					id: "3D3C725A15A8C0D5"
-					table_id: 2851183170091760671L
-					type: "random"
-				}
-			]
-			shape: "pentagon"
-			tasks: [{
-				id: "659F0D449B8507B8"
-				item: { count: 1, id: "ars_nouveau:novice_spell_book" }
-				type: "item"
-			}]
-			x: 4.3d
-			y: 28.91d
-		}
-		{
-			dependencies: ["34F1F5276CB7F95A"]
-			id: "103373140BC57C69"
-			rewards: [
-				{
-					id: "1793E226641C71F3"
-					type: "xp"
-					xp: 150
-				}
-				{
-					id: "2ADB9D1B566D7301"
-					table_id: 2851183170091760671L
-					type: "random"
-				}
-				{
-					id: "4A63C9175B2222E1"
-					table_id: 2851183170091760671L
-					type: "random"
-				}
-			]
-			tasks: [{
-				id: "73CAA5CF286552EA"
-				item: { count: 1, id: "irons_spellbooks:inscription_table" }
-				type: "item"
-			}]
-			x: 2.8d
-			y: 25.41d
-		}
-		{
-			dependencies: ["34F1F5276CB7F95A"]
-			hide_dependency_lines: true
-			id: "166DB94DF27F40EE"
-			rewards: [
-				{
-					id: "55F4112E5F6AC1EF"
-					type: "xp"
-					xp: 150
-				}
-				{
-					id: "5C9C4BB455A9CCFD"
-					table_id: 2851183170091760671L
-					type: "random"
-				}
-				{
-					id: "44AB3C3D11515375"
-					table_id: 2851183170091760671L
-					type: "random"
-				}
-			]
-			tasks: [{
-				id: "75464C9B03378397"
-				item: { count: 1, id: "occultism:golden_sacrificial_bowl" }
-				type: "item"
-			}]
-			x: 4.3d
-			y: 25.41d
+			x: 25.46d
+			y: 7.09d
 		}
 		{
 			dependencies: ["6C8F085475080BAB"]
@@ -1896,14 +1819,13 @@
 			shape: "rsquare"
 			size: 1.25d
 			tasks: [{
-				id: "71858479F470C62F"
 				advancement: "tombstone:adventure/first_pray"
 				criterion: ""
-				icon: { id: "tombstone:advancement_3" }
+				id: "71858479F470C62F"
 				type: "advancement"
 			}]
-			x: 3.81d
-			y: 13.06d
+			x: 23.31d
+			y: -3.26d
 		}
 		{
 			dependencies: ["1D8CC5A060AEC93E"]
@@ -1927,12 +1849,13 @@
 			]
 			shape: "pentagon"
 			tasks: [{
+				advancement: "tombstone:adventure/create_familiar_receptacle"
+				criterion: ""
 				id: "305F459A72AA6EC1"
-				item: { count: 1, id: "tombstone:receptacle_of_familiar" }
-				type: "item"
+				type: "advancement"
 			}]
-			x: 2.8d
-			y: 14.81d
+			x: 22.3d
+			y: -5.31d
 		}
 		{
 			dependencies: ["328EC2FE0A59B5AF"]
@@ -1956,14 +1879,13 @@
 			]
 			shape: "pentagon"
 			tasks: [{
-				id: "50FDCC3AA8C67921"
 				advancement: "tombstone:adventure/capture_soul"
 				criterion: ""
-				icon: { id: "tombstone:receptacle_of_familiar" }
+				id: "50FDCC3AA8C67921"
 				type: "advancement"
 			}]
-			x: 2.8d
-			y: 16.31d
+			x: 22.3d
+			y: -6.81d
 		}
 		{
 			dependencies: ["5AEC059A5D0150B1"]
@@ -1986,14 +1908,13 @@
 				}
 			]
 			tasks: [{
-				id: "1A8104F12FF834FC"
 				advancement: "tombstone:adventure/revive_familiar"
 				criterion: ""
-				icon: { id: "tombstone:advancement_7" }
+				id: "1A8104F12FF834FC"
 				type: "advancement"
 			}]
-			x: 2.8d
-			y: 17.81d
+			x: 22.3d
+			y: -8.31d
 		}
 		{
 			dependencies: ["1D8CC5A060AEC93E"]
@@ -2017,12 +1938,13 @@
 			]
 			shape: "pentagon"
 			tasks: [{
+				advancement: "tombstone:adventure/create_voodoo_poppet"
+				criterion: ""
 				id: "69451B0CD4B7984E"
-				item: { count: 1, id: "tombstone:voodoo_poppet" }
-				type: "item"
+				type: "advancement"
 			}]
-			x: 3.81d
-			y: 11.31d
+			x: 24.32d
+			y: -5.31d
 		}
 		{
 			dependencies: ["493F545378DCC70C"]
@@ -2045,14 +1967,13 @@
 				}
 			]
 			tasks: [{
-				id: "2C8C35E55A8CB1E9"
 				advancement: "tombstone:adventure/prevent_death_voodoo_poppet"
 				criterion: ""
-				icon: { id: "tombstone:voodoo_poppet" }
+				id: "2C8C35E55A8CB1E9"
 				type: "advancement"
 			}]
-			x: 3.81d
-			y: 9.81d
+			x: 24.32d
+			y: -6.81d
 		}
 		{
 			dependencies: ["1D8CC5A060AEC93E"]
@@ -2072,14 +1993,13 @@
 			shape: "rsquare"
 			size: 1.25d
 			tasks: [{
-				id: "69F65E7A1B21CA34"
 				advancement: "tombstone:adventure/talk_grave_guardian"
 				criterion: ""
-				icon: { id: "minecraft:skeleton_skull" }
+				id: "69F65E7A1B21CA34"
 				type: "advancement"
 			}]
-			x: 6.77d
-			y: 13.06d
+			x: 26.27d
+			y: -3.26d
 		}
 		{
 			dependencies: ["16E719243329991E"]
@@ -2104,14 +2024,13 @@
 			shape: "rsquare"
 			size: 1.25d
 			tasks: [{
-				id: "742A5FE2197EE863"
 				advancement: "tombstone:adventure/trade_grave_guardian"
 				criterion: ""
-				icon: { id: "tombstone:essence_of_undeath" }
+				id: "742A5FE2197EE863"
 				type: "advancement"
 			}]
-			x: 9.32d
-			y: 13.06d
+			x: 28.82d
+			y: -3.26d
 		}
 		{
 			dependencies: ["1D8CC5A060AEC93E"]
@@ -2133,17 +2052,18 @@
 					type: "random"
 				}
 			]
-			shape: "pentagon"
 			tasks: [{
+				advancement: "tombstone:adventure/find_lost_tablet"
+				criterion: ""
 				id: "4002F94BDC05B983"
-				item: { count: 1, id: "tombstone:lost_tablet" }
-				type: "item"
+				type: "advancement"
 			}]
-			x: 4.82d
-			y: 14.81d
+			x: 23.31d
+			y: -1.21d
 		}
 		{
 			dependencies: ["1A4AEF196EB4712A"]
+			hide_dependency_lines: true
 			id: "288E15BE2EEA9693"
 			rewards: [
 				{
@@ -2163,17 +2083,19 @@
 				}
 			]
 			tasks: [{
-				id: "3096F05E89FD7866"
 				advancement: "tombstone:adventure/use_lost_tablet"
 				criterion: ""
-				icon: { id: "tombstone:lost_tablet" }
+				id: "3096F05E89FD7866"
 				type: "advancement"
 			}]
-			x: 4.82d
-			y: 16.31d
+			x: 31.97d
+			y: -5.66d
 		}
 		{
-			dependencies: ["288E15BE2EEA9693", "1BAFD7F9C3110FF1"]
+			dependencies: [
+				"288E15BE2EEA9693"
+				"1BAFD7F9C3110FF1"
+			]
 			id: "4F1ED5160E80079E"
 			rewards: [
 				{
@@ -2195,72 +2117,13 @@
 			shape: "hexagon"
 			size: 1.25d
 			tasks: [{
-				id: "6EA1D2D44CC40E59"
 				advancement: "tombstone:adventure/tomb_raider"
 				criterion: ""
-				icon: { id: "minecraft:iron_shovel" }
+				id: "6EA1D2D44CC40E59"
 				type: "advancement"
 			}]
-			x: 12.47d
-			y: 13.06d
-		}
-		{
-			dependencies: ["34F1F5276CB7F95A"]
-			hide_dependency_lines: true
-			id: "40A7BE5FB4766E48"
-			rewards: [
-				{
-					id: "1D2B04EE1BE31DA3"
-					type: "xp"
-					xp: 150
-				}
-				{
-					id: "7CC16ADF90532ED1"
-					table_id: 2851183170091760671L
-					type: "random"
-				}
-				{
-					id: "3507FA7E36AD34C9"
-					table_id: 2851183170091760671L
-					type: "random"
-				}
-			]
-			tasks: [{
-				id: "1BAD09B3B791C0AC"
-				item: { count: 1, id: "forbidden_arcanus:hephaestus_forge_tier_1" }
-				type: "item"
-			}]
-			x: 5.8d
-			y: 25.41d
-		}
-		{
-			dependencies: ["34F1F5276CB7F95A"]
-			hide_dependency_lines: true
-			id: "5C7C2D4E7067263E"
-			rewards: [
-				{
-					id: "260C67D4447BAA2A"
-					type: "xp"
-					xp: 150
-				}
-				{
-					id: "2A60D0227BFDCA7C"
-					table_id: 2851183170091760671L
-					type: "random"
-				}
-				{
-					id: "1ABF14263183F1E4"
-					table_id: 2851183170091760671L
-					type: "random"
-				}
-			]
-			tasks: [{
-				id: "13B90789562CE606"
-				item: { count: 1, id: "naturesaura:nature_altar" }
-				type: "item"
-			}]
-			x: 2.8d
-			y: 23.91d
+			x: 31.97d
+			y: -3.26d
 		}
 		{
 			dependencies: ["34F1F5276CB7F95A"]
@@ -2288,98 +2151,12 @@
 				item: { count: 1, id: "mahoutsukai:mahoujin_projector" }
 				type: "item"
 			}]
-			x: 4.3d
-			y: 23.91d
+			x: 24.55d
+			y: 4.89d
 		}
 		{
-			dependencies: ["34F1F5276CB7F95A"]
+			dependencies: ["64D0E66CB4FBEC82"]
 			hide_dependency_lines: true
-			id: "2EF367FF12436F35"
-			rewards: [
-				{
-					id: "6B99C782EB53ED24"
-					type: "xp"
-					xp: 150
-				}
-				{
-					id: "5FCF12914FA96195"
-					table_id: 2851183170091760671L
-					type: "random"
-				}
-				{
-					id: "4AC83ACB59763F3A"
-					table_id: 2851183170091760671L
-					type: "random"
-				}
-			]
-			tasks: [{
-				id: "28537637BAD37571"
-				item: { count: 1, id: "evilcraft:dark_gem" }
-				type: "item"
-			}]
-			x: 5.8d
-			y: 23.91d
-		}
-		{
-			dependencies: ["34F1F5276CB7F95A"]
-			hide_dependency_lines: true
-			id: "5F5D093679C2B5C4"
-			rewards: [
-				{
-					id: "7842AA0EFBF6D4B5"
-					type: "xp"
-					xp: 150
-				}
-				{
-					id: "5E51DCA968E2D9CF"
-					table_id: 2851183170091760671L
-					type: "random"
-				}
-				{
-					id: "52BCD6F01A5EAE48"
-					table_id: 2851183170091760671L
-					type: "random"
-				}
-			]
-			tasks: [{
-				id: "540363F9824CE7D3"
-				item: { count: 1, id: "theurgy:calcination_oven" }
-				type: "item"
-			}]
-			x: 2.8d
-			y: 22.41d
-		}
-		{
-			dependencies: ["34F1F5276CB7F95A"]
-			hide_dependency_lines: true
-			id: "55C80D69F1BB173C"
-			rewards: [
-				{
-					id: "2620AD70154ECFD4"
-					type: "xp"
-					xp: 150
-				}
-				{
-					id: "1D1494DEC30B8E0D"
-					table_id: 2851183170091760671L
-					type: "random"
-				}
-				{
-					id: "6445A9C8A73CBFA0"
-					table_id: 2851183170091760671L
-					type: "random"
-				}
-			]
-			tasks: [{
-				id: "1F46C904633FB4E9"
-				item: { count: 1, id: "neovitae:blood_orb_weak" }
-				type: "item"
-			}]
-			x: 4.3d
-			y: 22.41d
-		}
-		{
-			dependencies: ["4B52C404636B8BA1"]
 			id: "186F91D9CE95A6A3"
 			rewards: [
 				{
@@ -2403,11 +2180,12 @@
 				item: { count: 1, id: "ars_technica:source_motor" }
 				type: "item"
 			}]
-			x: 2.8d
-			y: 31.91d
+			x: 23.05d
+			y: 4.89d
 		}
 		{
-			dependencies: ["4B52C404636B8BA1"]
+			dependencies: ["64D0E66CB4FBEC82"]
+			hide_dependency_lines: true
 			id: "1E979F3A73F11452"
 			rewards: [
 				{
@@ -2431,11 +2209,12 @@
 				item: { count: 1, id: "ars_elemancy:elemancer_focus" }
 				type: "item"
 			}]
-			x: 4.3d
-			y: 31.91d
+			x: 26.05d
+			y: 4.89d
 		}
 		{
-			dependencies: ["4B52C404636B8BA1"]
+			dependencies: ["64D0E66CB4FBEC82"]
+			hide_dependency_lines: true
 			id: "70981D6057384C14"
 			rewards: [
 				{
@@ -2454,11 +2233,12 @@
 				item: { count: 1, id: "ars_controle:remote" }
 				type: "item"
 			}]
-			x: 2.8d
-			y: 30.41d
+			x: 23.05d
+			y: 3.39d
 		}
 		{
-			dependencies: ["4B52C404636B8BA1"]
+			dependencies: ["64D0E66CB4FBEC82"]
+			hide_dependency_lines: true
 			id: "2389DECF49635F33"
 			rewards: [
 				{
@@ -2477,11 +2257,12 @@
 				item: { count: 1, id: "not_enough_glyphs:spell_binder" }
 				type: "item"
 			}]
-			x: 4.3d
-			y: 30.41d
+			x: 24.55d
+			y: 3.39d
 		}
 		{
-			dependencies: ["4B52C404636B8BA1"]
+			dependencies: ["64D0E66CB4FBEC82"]
+			hide_dependency_lines: true
 			id: "6F963DBB68B156D8"
 			optional: true
 			rewards: [
@@ -2503,8 +2284,8 @@
 				item: { count: 1, id: "starbunclemania:star_hat" }
 				type: "item"
 			}]
-			x: 5.8d
-			y: 30.41d
+			x: 26.05d
+			y: 3.39d
 		}
 	]
 }

@@ -3,7 +3,9 @@
 	default_quest_shape: ""
 	filename: "na_bruxaria"
 	group: "6FF33BA7F41B8566"
-	icon: { id: "hexerei:mixing_cauldron" }
+	icon: {
+		id: "hexerei:mixing_cauldron"
+	}
 	id: "1065671B8F1C5AA5"
 	images: [
 		{
@@ -12,18 +14,18 @@
 			image: "atm:textures/questpics/helper_arrow.png"
 			rotation: 0.0d
 			width: 1.2d
-			x: -5.7d
-			y: 0.0d
+			x: 10.03d
+			y: -17.54d
 		}
 		{
-			height: 10.0d
+			height: 10.35d
 			id: "581F309F83FCEA43"
 			image: "nossa:textures/questpics/painel_na_bruxaria_0.png"
 			order: -2
 			rotation: 0.0d
 			width: 19.11d
 			x: 9.62d
-			y: -11.35d
+			y: -10.94d
 		}
 		{
 			height: 1.0d
@@ -33,7 +35,7 @@
 			rotation: 0.0d
 			width: 1.0d
 			x: 2.52d
-			y: -14.75d
+			y: -14.49d
 		}
 		{
 			height: 1.12d
@@ -43,7 +45,7 @@
 			rotation: 0.0d
 			width: 9.07d
 			x: 7.25d
-			y: -14.75d
+			y: -14.49d
 		}
 		{
 			alpha: 55
@@ -54,115 +56,114 @@
 			rotation: 0.0d
 			width: 2.6d
 			x: 13.4d
-			y: -8.95d
+			y: -12.19d
 		}
 		{
-			height: 11.76d
+			height: 12.28d
 			id: "193275F93A461A4F"
 			image: "nossa:textures/questpics/painel_na_bruxaria_1.png"
 			order: -2
 			rotation: 0.0d
-			width: 16.89d
-			x: 8.68d
-			y: -1.0d
+			width: 17.88d
+			x: 9.1d
+			y: -0.22d
 		}
 		{
 			height: 1.0d
 			id: "6C10F0E686A413DA"
-			image: "hexerei:textures/item/crow_flute.png"
+			image: "enchanted:textures/item/arthana.png"
 			order: 1
 			rotation: 0.0d
 			width: 1.0d
 			x: 2.52d
-			y: -5.15d
+			y: -4.59d
 		}
 		{
-			height: 0.82d
+			height: 1.12d
 			id: "6E99C02936273CE9"
 			image: "nossa:textures/questpics/rotulo_na_bruxaria_1.png"
 			order: 1
 			rotation: 0.0d
-			width: 13.95d
-			x: 9.33d
-			y: -5.15d
+			width: 12.38d
+			x: 8.66d
+			y: -4.59d
 		}
 		{
 			alpha: 55
 			height: 2.6d
 			id: "518C08AA3CC0509B"
-			image: "hexerei:textures/item/crow_flute.png"
+			image: "enchanted:textures/item/arthana.png"
 			order: -1
 			rotation: 0.0d
 			width: 2.6d
-			x: 11.4d
-			y: -2.85d
+			x: 14.9d
+			y: -2.29d
 		}
 		{
-			height: 11.76d
+			height: 10.87d
 			id: "461219C6D9467557"
 			image: "nossa:textures/questpics/painel_na_bruxaria_2.png"
 			order: -2
 			rotation: 0.0d
-			width: 19.04d
-			x: 9.59d
-			y: 10.1d
+			width: 24.06d
+			x: 11.73d
+			y: 10.72d
 		}
 		{
-			height: 1.0d
+			height: 0.82d
 			id: "59617FF747B38BCB"
-			image: "enchanted:textures/item/arthana.png"
-			order: 1
-			rotation: 0.0d
-			width: 1.0d
-			x: 2.52d
-			y: 5.95d
-		}
-		{
-			height: 1.12d
-			id: "3C2171A77600FDB6"
 			image: "nossa:textures/questpics/rotulo_na_bruxaria_2.png"
 			order: 1
 			rotation: 0.0d
-			width: 12.38d
-			x: 8.66d
-			y: 5.95d
+			width: 4.35d
+			x: 3.95d
+			y: 6.95d
 		}
 		{
-			alpha: 55
-			height: 2.6d
-			id: "7C3AA94591D4D22E"
-			image: "enchanted:textures/item/arthana.png"
+			height: 1.65d
+			id: "3C2171A77600FDB6"
+			image: "nossa:textures/questpics/painel_na_bruxaria_v0.png"
 			order: -1
 			rotation: 0.0d
-			width: 2.6d
-			x: 6.9d
-			y: 8.25d
+			width: 1.65d
+			x: 17.8d
+			y: 8.5d
 		}
 		{
-			height: 2.77d
+			height: 1.65d
+			id: "7C3AA94591D4D22E"
+			image: "nossa:textures/questpics/painel_na_bruxaria_v1.png"
+			order: -1
+			rotation: 0.0d
+			width: 1.65d
+			x: 20.65d
+			y: 8.5d
+		}
+		{
+			height: 3.38d
 			id: "6540D7A4E229784B"
 			image: "nossa:textures/questpics/titulo_na_bruxaria.png"
 			order: 1
 			rotation: 0.0d
-			width: 6.67d
-			x: 8.47d
-			y: -17.69d
+			width: 14.47d
+			x: 11.72d
+			y: -19.93d
 		}
 	]
-	order_index: 10
+	order_index: 2
 	quest_links: [ ]
 	quests: [
 		{
-			dependencies: ["34F1F5276CB7F95A"]
-			id: "7E303876C1DA6C0D"
+			dependencies: ["5AC497F76A086A5C"]
+			id: "19BFEE9B28F98011"
 			rewards: [
 				{
-					id: "3A739D5D22B668F0"
+					id: "719B2AA69A5453AE"
 					type: "xp"
 					xp: 50
 				}
 				{
-					id: "69001DEE1DB04C14"
+					id: "4FA08E190F37F6BE"
 					table_id: 2851183170091760671L
 					type: "random"
 				}
@@ -170,16 +171,15 @@
 			shape: "octagon"
 			size: 1.5d
 			tasks: [{
-				id: "486C2EF4CF3D159E"
-				entity: "minecraft:witch"
-				type: "kill"
-				value: 1L
+				id: "1C61DEC5FEF107A9"
+				item: { count: 1, id: "hexerei:mixing_cauldron" }
+				type: "item"
 			}]
-			x: -4.0d
-			y: 0.0d
+			x: 11.73d
+			y: -17.54d
 		}
 		{
-			dependencies: ["7E303876C1DA6C0D"]
+			dependencies: ["5AC497F76A086A5C"]
 			id: "7325A9F8574A9ABF"
 			rewards: [
 				{
@@ -201,7 +201,7 @@
 				type: "item"
 			}]
 			x: 2.8d
-			y: -11.45d
+			y: -9.54d
 		}
 		{
 			dependencies: ["2585AEAECFF3FCCD"]
@@ -231,7 +231,7 @@
 				type: "item"
 			}]
 			x: 8.05d
-			y: -11.45d
+			y: -9.54d
 		}
 		{
 			dependencies: ["559CAABA38BB286C"]
@@ -261,35 +261,11 @@
 				type: "item"
 			}]
 			x: 10.74d
-			y: -11.45d
-		}
-		{
-			dependencies: ["7E303876C1DA6C0D"]
-			id: "19BFEE9B28F98011"
-			rewards: [
-				{
-					id: "719B2AA69A5453AE"
-					type: "xp"
-					xp: 50
-				}
-				{
-					id: "4FA08E190F37F6BE"
-					table_id: 2851183170091760671L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 1.25d
-			tasks: [{
-				id: "1C61DEC5FEF107A9"
-				item: { count: 1, id: "hexerei:mixing_cauldron" }
-				type: "item"
-			}]
-			x: 5.84d
-			y: -0.35d
+			y: -9.54d
 		}
 		{
 			dependencies: ["19BFEE9B28F98011"]
+			hide_dependency_lines: true
 			id: "6D69DAC838C16E18"
 			rewards: [
 				{
@@ -314,11 +290,11 @@
 				item: { count: 1, id: "hexerei:mahogany_broom" }
 				type: "item"
 			}]
-			x: 2.8d
-			y: -2.1d
+			x: 3.55d
+			y: 8.5d
 		}
 		{
-			dependencies: ["7E303876C1DA6C0D"]
+			dependencies: ["5AC497F76A086A5C"]
 			id: "4C200D502F132AD5"
 			rewards: [
 				{
@@ -339,8 +315,8 @@
 				item: { count: 1, id: "enchanted:altar" }
 				type: "item"
 			}]
-			x: 4.3d
-			y: 10.75d
+			x: 3.82d
+			y: 0.5d
 		}
 		{
 			dependencies: ["4C200D502F132AD5"]
@@ -369,8 +345,8 @@
 				item: { count: 1, id: "enchanted:kettle" }
 				type: "item"
 			}]
-			x: 9.51d
-			y: 10.75d
+			x: 8.54d
+			y: 0.5d
 		}
 		{
 			dependencies: ["10174FBFBFDA24C7"]
@@ -397,11 +373,12 @@
 				item: { count: 1, id: "enchanted:enchanted_broomstick" }
 				type: "item"
 			}]
-			x: 8.5d
-			y: 12.5d
+			x: 9.55d
+			y: -1.39d
 		}
 		{
 			dependencies: ["19BFEE9B28F98011"]
+			hide_dependency_lines: true
 			id: "213A725EB0A91D27"
 			rewards: [
 				{
@@ -420,18 +397,18 @@
 					type: "random"
 				}
 			]
-			shape: "rsquare"
-			size: 1.25d
+			shape: "pentagon"
 			tasks: [{
 				id: "67D4A203E10A1857"
 				item: { count: 1, id: "hexerei:book_of_shadows" }
 				type: "item"
 			}]
-			x: 10.83d
-			y: -0.35d
+			x: 6.4d
+			y: 8.5d
 		}
 		{
 			dependencies: ["19BFEE9B28F98011"]
+			hide_dependency_lines: true
 			id: "7C3645B0899D34E5"
 			rewards: [
 				{
@@ -455,8 +432,8 @@
 				item: { count: 1, id: "hexerei:crystal_ball" }
 				type: "item"
 			}]
-			x: 4.83d
-			y: -2.1d
+			x: 17.8d
+			y: 8.5d
 		}
 		{
 			dependencies: ["4C200D502F132AD5"]
@@ -478,8 +455,8 @@
 				item: { count: 1, id: "enchanted:arthana" }
 				type: "item"
 			}]
-			x: 2.8d
-			y: 12.5d
+			x: 4.83d
+			y: -1.54d
 		}
 		{
 			dependencies: ["7325A9F8574A9ABF"]
@@ -511,7 +488,7 @@
 				}
 			]
 			x: 5.35d
-			y: -11.45d
+			y: -9.54d
 		}
 		{
 			dependencies: ["2585AEAECFF3FCCD"]
@@ -534,7 +511,7 @@
 				type: "item"
 			}]
 			x: 5.35d
-			y: -9.7d
+			y: -11.44d
 		}
 		{
 			dependencies: ["559CAABA38BB286C"]
@@ -563,7 +540,7 @@
 				type: "item"
 			}]
 			x: 8.05d
-			y: -9.7d
+			y: -11.44d
 		}
 		{
 			dependencies: ["559CAABA38BB286C"]
@@ -591,7 +568,7 @@
 				type: "item"
 			}]
 			x: 8.05d
-			y: -13.2d
+			y: -7.64d
 		}
 		{
 			dependencies: ["41E57FD3644AD2EC"]
@@ -619,10 +596,13 @@
 				type: "item"
 			}]
 			x: 8.05d
-			y: -8.2d
+			y: -12.94d
 		}
 		{
 			dependencies: ["2585AEAECFF3FCCD"]
+			icon: {
+				id: "malum:weeping_well_center"
+			}
 			id: "37F13A71EF68C7F4"
 			rewards: [
 				{
@@ -647,7 +627,7 @@
 				type: "structure"
 			}]
 			x: 5.35d
-			y: -13.2d
+			y: -7.64d
 		}
 		{
 			dependencies: ["12B0C78E3205D11E"]
@@ -677,7 +657,7 @@
 				type: "item"
 			}]
 			x: 13.3d
-			y: -11.45d
+			y: -9.54d
 		}
 		{
 			dependencies: ["12B0C78E3205D11E"]
@@ -705,7 +685,7 @@
 				type: "item"
 			}]
 			x: 10.74d
-			y: -9.7d
+			y: -11.44d
 		}
 		{
 			dependencies: ["2284E1C381609400"]
@@ -735,10 +715,11 @@
 				type: "item"
 			}]
 			x: 16.44d
-			y: -11.45d
+			y: -9.54d
 		}
 		{
 			dependencies: ["19BFEE9B28F98011"]
+			hide_dependency_lines: true
 			id: "2302B6BE358E2E38"
 			rewards: [
 				{
@@ -758,8 +739,8 @@
 				item: { count: 1, id: "hexerei:herb_drying_rack" }
 				type: "item"
 			}]
-			x: 2.8d
-			y: 1.4d
+			x: 9.25d
+			y: 8.5d
 		}
 		{
 			dependencies: ["2302B6BE358E2E38"]
@@ -781,12 +762,15 @@
 				item: { count: 1, id: "hexerei:mandrake_root" }
 				type: "item"
 			}]
-			x: 2.8d
-			y: 2.9d
+			x: 9.25d
+			y: 10.0d
 		}
 		{
 			dependencies: ["19BFEE9B28F98011"]
-			icon: { id: "hexerei:crow_spawn_egg" }
+			hide_dependency_lines: true
+			icon: {
+				id: "hexerei:crow_spawn_egg"
+			}
 			id: "3F4EDC3DEBC78BA7"
 			rewards: [
 				{
@@ -809,8 +793,8 @@
 				to_observe: "hexerei:crow"
 				type: "observation"
 			}]
-			x: 6.85d
-			y: -2.1d
+			x: 12.1d
+			y: 8.5d
 		}
 		{
 			dependencies: ["3F4EDC3DEBC78BA7"]
@@ -837,12 +821,15 @@
 				item: { count: 1, id: "hexerei:crow_flute" }
 				type: "item"
 			}]
-			x: 6.85d
-			y: -3.6d
+			x: 12.1d
+			y: 10.0d
 		}
 		{
 			dependencies: ["19BFEE9B28F98011"]
-			icon: { id: "hexerei:owl_spawn_egg" }
+			hide_dependency_lines: true
+			icon: {
+				id: "hexerei:owl_spawn_egg"
+			}
 			id: "2FB9DE5452921128"
 			rewards: [
 				{
@@ -865,8 +852,8 @@
 				to_observe: "hexerei:owl"
 				type: "observation"
 			}]
-			x: 4.83d
-			y: 1.4d
+			x: 14.95d
+			y: 8.5d
 		}
 		{
 			dependencies: ["2FB9DE5452921128"]
@@ -893,11 +880,15 @@
 				item: { count: 1, id: "hexerei:courier_letter" }
 				type: "item"
 			}]
-			x: 4.83d
-			y: 2.9d
+			x: 14.95d
+			y: 10.0d
 		}
 		{
 			dependencies: ["19BFEE9B28F98011"]
+			hide_dependency_lines: true
+			icon: {
+				id: "hexerei:mushroom_witch_hat"
+			}
 			id: "43C818CCE890E8C1"
 			rewards: [
 				{
@@ -916,17 +907,21 @@
 					type: "random"
 				}
 			]
-			shape: "pentagon"
+			shape: "rsquare"
+			size: 1.25d
 			tasks: [{
 				id: "5DCF36ADADAD582E"
 				structure: "hexerei:witch_hut"
 				type: "structure"
 			}]
-			x: 7.87d
-			y: 1.4d
+			x: 2.8d
+			y: 14.24d
 		}
 		{
 			dependencies: ["43C818CCE890E8C1"]
+			icon: {
+				id: "minecraft:chicken_spawn_egg"
+			}
 			id: "445C44AAEDEDEBC2"
 			rewards: [
 				{
@@ -945,16 +940,21 @@
 					type: "random"
 				}
 			]
+			shape: "rsquare"
+			size: 1.25d
 			tasks: [{
 				id: "59064E1491664AAE"
 				structure: "hexerei:baba_yaga_hut"
 				type: "structure"
 			}]
-			x: 6.85d
-			y: 2.9d
+			x: 5.96d
+			y: 14.24d
 		}
 		{
 			dependencies: ["43C818CCE890E8C1"]
+			icon: {
+				id: "minecraft:fermented_spider_eye"
+			}
 			id: "62295CC4C7A3FBF5"
 			rewards: [
 				{
@@ -985,11 +985,12 @@
 					type: "structure"
 				}
 			]
-			x: 8.88d
-			y: 2.9d
+			x: 2.8d
+			y: 12.2d
 		}
 		{
 			dependencies: ["19BFEE9B28F98011"]
+			hide_dependency_lines: true
 			id: "7727888B80386820"
 			rewards: [
 				{
@@ -1008,8 +1009,8 @@
 				item: { count: 1, id: "hexerei:selenite_shard" }
 				type: "item"
 			}]
-			x: 8.88d
-			y: -2.1d
+			x: 20.65d
+			y: 8.5d
 		}
 		{
 			dependencies: ["6D69DAC838C16E18"]
@@ -1036,8 +1037,8 @@
 				item: { count: 1, id: "hexerei:moon_dust_brush" }
 				type: "item"
 			}]
-			x: 2.8d
-			y: -3.6d
+			x: 3.55d
+			y: 10.0d
 		}
 		{
 			dependencies: ["213A725EB0A91D27"]
@@ -1060,7 +1061,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.25d
+			size: 1.15d
 			tasks: [
 				{
 					id: "1063CA2B5ECBA3B7"
@@ -1078,8 +1079,8 @@
 					type: "item"
 				}
 			]
-			x: 13.98d
-			y: -0.35d
+			x: 6.4d
+			y: 10.0d
 		}
 		{
 			dependencies: ["4C200D502F132AD5"]
@@ -1102,8 +1103,8 @@
 				item: { count: 1, id: "enchanted:witch_oven" }
 				type: "item"
 			}]
-			x: 4.3d
-			y: 9.0d
+			x: 2.8d
+			y: -1.54d
 		}
 		{
 			dependencies: ["479D027F96304AFE"]
@@ -1130,11 +1131,14 @@
 				item: { count: 1, id: "enchanted:distillery" }
 				type: "item"
 			}]
-			x: 4.3d
-			y: 7.5d
+			x: 2.8d
+			y: -3.04d
 		}
 		{
 			dependencies: ["4C200D502F132AD5"]
+			icon: {
+				id: "enchanted:mandrake_root"
+			}
 			id: "1600EB76C455FBF2"
 			rewards: [
 				{
@@ -1154,13 +1158,13 @@
 				}
 			]
 			tasks: [{
-				id: "7B4E262A6507F59A"
 				entity: "enchanted:mandrake"
+				id: "7B4E262A6507F59A"
 				type: "kill"
 				value: 1L
 			}]
-			x: 5.8d
-			y: 12.5d
+			x: 3.82d
+			y: 2.55d
 		}
 		{
 			dependencies: ["10174FBFBFDA24C7"]
@@ -1182,11 +1186,12 @@
 				item: { count: 1, id: "enchanted:mutandis" }
 				type: "item"
 			}]
-			x: 9.51d
-			y: 9.0d
+			x: 8.54d
+			y: 2.4d
 		}
 		{
 			dependencies: ["4C200D502F132AD5"]
+			hide_dependency_lines: true
 			id: "3FB5625A80C0E407"
 			rewards: [
 				{
@@ -1205,11 +1210,14 @@
 				item: { count: 1, id: "enchanted:ritual_chalk" }
 				type: "item"
 			}]
-			x: 4.3d
-			y: 12.5d
+			x: 12.25d
+			y: -1.39d
 		}
 		{
-			dependencies: ["3FB5625A80C0E407", "10174FBFBFDA24C7"]
+			dependencies: [
+				"3FB5625A80C0E407"
+				"10174FBFBFDA24C7"
+			]
 			id: "1BCE9A8E9F67C3A0"
 			rewards: [
 				{
@@ -1235,8 +1243,8 @@
 				item: { count: 1, id: "enchanted:golden_chalk" }
 				type: "item"
 			}]
-			x: 13.23d
-			y: 10.75d
+			x: 12.25d
+			y: 0.5d
 		}
 		{
 			dependencies: ["1BCE9A8E9F67C3A0"]
@@ -1264,8 +1272,8 @@
 				item: { count: 1, id: "enchanted:otherwhere_chalk" }
 				type: "item"
 			}]
-			x: 13.23d
-			y: 12.5d
+			x: 12.25d
+			y: 2.4d
 		}
 		{
 			dependencies: ["69D333F219A1E065"]
@@ -1292,8 +1300,8 @@
 				item: { count: 1, id: "enchanted:bound_waystone" }
 				type: "item"
 			}]
-			x: 13.23d
-			y: 14.0d
+			x: 12.25d
+			y: 3.9d
 		}
 		{
 			dependencies: ["10174FBFBFDA24C7"]
@@ -1321,8 +1329,8 @@
 				item: { count: 1, id: "enchanted:poppet" }
 				type: "item"
 			}]
-			x: 10.53d
-			y: 12.5d
+			x: 7.53d
+			y: -1.39d
 		}
 		{
 			dependencies: ["48F5FA6E2B74BF4C"]
@@ -1356,11 +1364,14 @@
 					type: "item"
 				}
 			]
-			x: 10.53d
-			y: 14.0d
+			x: 7.53d
+			y: -2.9d
 		}
 		{
 			dependencies: ["1BCE9A8E9F67C3A0"]
+			icon: {
+				id: "minecraft:cat_spawn_egg"
+			}
 			id: "103856F761A7D026"
 			rewards: [
 				{
@@ -1389,11 +1400,16 @@
 				to_observe: "enchanted:familiar_cat"
 				type: "observation"
 			}]
-			x: 16.38d
-			y: 10.75d
+			x: 15.4d
+			y: 0.5d
 		}
 		{
-			dependencies: ["353129332059449C", "71C6543A11241934", "103856F761A7D026"]
+			dependencies: [
+				"353129332059449C"
+				"71C6543A11241934"
+				"103856F761A7D026"
+			]
+			hide_dependency_lines: true
 			id: "1F0EDB59856A46C1"
 			rewards: [
 				{
@@ -1418,7 +1434,10 @@
 				}
 				{
 					id: "10888D2BCEECF702"
-					item: { count: 1, id: "minecraft:totem_of_undying" }
+					item: {
+						count: 1
+						id: "minecraft:totem_of_undying"
+					}
 					type: "item"
 				}
 			]
@@ -1426,10 +1445,11 @@
 			size: 2.0d
 			tasks: [{
 				id: "7E6040561D07044D"
-				type: "checkmark"
+				item: { count: 1, id: "minecraft:cauldron" }
+				type: "item"
 			}]
-			x: 20.94d
-			y: 0.0d
+			x: 11.73d
+			y: 17.54d
 		}
 	]
 }

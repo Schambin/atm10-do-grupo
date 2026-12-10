@@ -14,6 +14,11 @@
 // Uma dimensão por vez (a que tem mais gente), uma área por vez dentro dela; o progresso
 // de cada área fica salvo e continua de onde parou quando ela volta a ser a vez dela.
 // Trava de disco: tudo pausa se o C: ficar com menos de 10 GB livres (volta com 11).
+// Trava de memória (09/12/2026): gerando direto, a memória do jogo vai enchendo e a saída do mundo
+// chegou a levar minutos. Pausa quando a memória que sobra ocupada depois de cada limpeza passa de 80%
+// do limite do jogo e volta quando cai abaixo de 72% (medida do ThreadWatch 0.9.1+). A cada minuto sai
+// uma linha [pregen] memoria no log. Trava de chunks: pausa também quando há chunks demais carregados
+// (ver "chunks carregados" abaixo); essa não depende do ThreadWatch.
 // Comandos: /pregen (lista as áreas), /pregen aviso (status na barra de ação, só pra quem
 // digitou), /pregen aqui [raio], /pregen remover <nº>; op: /pregen on|off, /pregen raio <blocos>.
 // No chat: aviso quando o script carrega (/reload), quando começa a funcionar, a cada 10%
@@ -44,6 +49,10 @@
   var RAIO_BASE_OVERWORLD = 2000, RAIO_BASE_OUTRAS = 1000
   var DISCO = 'C:', DISCO_MIN_GB = 10, DISCO_VOLTA_GB = 11, DISCO_PASSOS = 60 // mede a cada 5 min
   // dimensões que não valem a pena (bolso, órbita, salas, testes, mineração que reseta)
+  var MEM_PAUSA = 0.80, MEM_VOLTA = 0.72 // fração do limite de memória do jogo (-Xmx)
+  var CH_PAUSA = 3500, CH_VOLTA = 500 // chunks carregados acima do normal: pausa com +3500, volta com +500
+  var CH_ESTAVEL = 6               // 6 passos (30 s) parada e com a contagem quieta = novo "normal"
+  var MEM_LOG = 12                 // linha [pregen] memoria no log a cada 12 passos (1 min)
   var IGNORAR = /orbit|spatial|compact|pocket|reality_marble|neovitae:dungeon|test_level|allthemodium:mining/
 
   var CHAVE = 'pregen_adaptativo'
@@ -63,6 +72,8 @@
   var combateAte = 0      // passo até quando conta como combate
   var discoLoja = null, discoGB = -1, discoFalhou = false, discoCheio = false
   var alvoAtual = null
+  var chAgora = -1, chAnt = -1, chBase = -1, chCheio = false, chParado = 0, gerando = false
+  var memPiso = -1, memMax = 0, memCheia = false, memFalhou = false, memRt = null
 
   function api() {
     try { return Java.loadClass('org.popcraft.chunky.ChunkyProvider').get() } catch (e) { return null }
@@ -193,6 +204,58 @@
       discoFalhou = true
       console.warn('[pregen] não deu pra medir o espaço livre (trava de disco desligada): ' + e)
       return -1
+    }
+  }
+  // ---------- chunks carregados ----------
+  // Gerando direto, o Chunky carrega chunks mais rápido do que o jogo descarrega (medido em 09/12/2026:
+  // de ~1.850 para ~10.000 em 2 min, e a memória vai junto). O "normal" é a contagem com a geração parada
+  // há 30 s; passou do normal + CH_PAUSA, pausa até voltar a normal + CH_VOLTA.
+  function chunksCarregados(server) {
+    return Number(tentar([
+      function () { var t = 0, it = server.getAllLevels().iterator(); while (it.hasNext()) t += it.next().getChunkSource().getLoadedChunksCount(); return t },
+      function () { return server.overworld().getChunkSource().getLoadedChunksCount() }
+    ], -1))
+  }
+  function checarChunks(server) {
+    chAgora = chunksCarregados(server)
+    if (chAgora < 0) return
+    if (gerando) chParado = 0
+    else if (++chParado >= CH_ESTAVEL && Math.abs(chAgora - chAnt) < 100) chBase = chAgora
+    if (chBase < 0) chBase = chAgora
+    chAnt = chAgora
+    if (!chCheio && chAgora > chBase + CH_PAUSA) {
+      chCheio = true
+      console.info('[pregen] chunks: ' + chAgora + ' carregados (normal ' + chBase + '), pausando ate descarregar')
+    } else if (chCheio && chAgora < chBase + CH_VOLTA) {
+      chCheio = false
+      console.info('[pregen] chunks: ' + chAgora + ' carregados (normal ' + chBase + '), continuando')
+    }
+  }
+
+  // ---------- memória ----------
+  // O KubeJS bloqueia java.lang.Runtime; quem mede é o ThreadWatch (dev.threadwatch.Memoria): memória
+  // usada logo depois de cada limpeza, que é o que o jogo não consegue soltar. Sem ThreadWatch 0.9.1+
+  // (ou com sessao=false nele) a trava fica desligada e o resto do script segue igual.
+  function checarMemoria(server) {
+    if (memFalhou) return
+    try {
+      if (!memRt) memRt = Java.loadClass('dev.threadwatch.Memoria')
+      memMax = Number(memRt.limiteMB())
+      memPiso = Number(memRt.aposLimpezaMB())
+      if (!(memPiso > 0) || !(memMax > 0)) return
+      if (!memCheia && memPiso > memMax * MEM_PAUSA) {
+        memCheia = true
+        console.info('[pregen] memoria: ' + Math.round(memPiso) + ' de ' + Math.round(memMax) + ' MB depois da limpeza, pausando ate baixar de ' + Math.round(memMax * MEM_VOLTA))
+      } else if (memCheia && memPiso < memMax * MEM_VOLTA) {
+        memCheia = false
+        console.info('[pregen] memoria: ' + Math.round(memPiso) + ' de ' + Math.round(memMax) + ' MB depois da limpeza, continuando')
+      }
+      if (passo % MEM_LOG == 0) {
+        console.info('[pregen] memoria: ' + Math.round(memPiso) + ' de ' + Math.round(memMax) + ' MB depois da limpeza; chunks carregados ' + chAgora + ' (normal ' + chBase + '); ' + (memCheia ? 'pausada pela memoria' : chCheio ? 'pausada pelos chunks' : 'modo ' + modo))
+      }
+    } catch (e) {
+      memFalhou = true
+      console.warn('[pregen] não deu pra medir a memória do jogo (trava de memória desligada): ' + e)
     }
   }
   function checarDisco(server) {
@@ -351,6 +414,8 @@
     if (!ch) return
     passo++
     if (passo == 1 || passo % DISCO_PASSOS == 0) checarDisco(server)
+    checarChunks(server)
+    checarMemoria(server)
 
     // 1. jogadores: posição, histórico, combate, pouso
     var jogadores = jogadoresDe(server)
@@ -475,6 +540,8 @@
     if (!est.ligado) { modo = 'off'; querRodar = false }
     else if (!areaAlvo) { modo = 'pronto'; querRodar = false }
     else if (discoCheio) { modo = 'pausa'; motivo = 'disco ' + discoGB.toFixed(0) + ' GB'; querRodar = false }
+    else if (memCheia) { modo = 'pausa'; motivo = 'memória ' + (memPiso / 1024).toFixed(1) + ' GB'; querRodar = false }
+    else if (chCheio) { modo = 'pausa'; motivo = chAgora + ' chunks carregados'; querRodar = false }
     else if (combate) { modo = 'pausa'; motivo = 'combate'; querRodar = false }
     else if (explorando) { modo = 'pausa'; motivo = 'explorando'; querRodar = false }
     else if (msptEspera > 0) { modo = 'pausa'; motivo = mspt > MSPT_ATIVO ? 'tick ' + Math.round(mspt) + ' ms' : 'tick lento há pouco'; querRodar = false }
@@ -486,6 +553,7 @@
       if (dp != alvo || !querRodar) desligar(ch, dp, est.dims[dp])
     }
     if (alvo && querRodar && areaAlvo) ligar(ch, alvo, est.dims[alvo], areaAlvo)
+    gerando = !!(alvo && querRodar && areaAlvo)
     alvoAtual = alvo
     salvar(server)
 

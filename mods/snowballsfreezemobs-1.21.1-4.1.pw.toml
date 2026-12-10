@@ -1,0 +1,13 @@
+name = "Snowballs Freeze Mobs"
+filename = "snowballsfreezemobs-1.21.1-4.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "aed4b0d91df641c42c89b223482daac48d09acb4"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9032734
+project-id = 344436

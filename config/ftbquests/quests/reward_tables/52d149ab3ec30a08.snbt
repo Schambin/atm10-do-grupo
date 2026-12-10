@@ -1,16 +1,75 @@
 {
-	icon: { id: "ad_astra:ostrum_ingot" }
+	icon: {
+		id: "ad_astra:ostrum_ingot"
+	}
 	id: "52D149AB3EC30A08"
 	loot_size: 1
-	order_index: 918
+	order_index: 76
 	rewards: [
-		{ count: 6, id: "1D0252295E4683DF", item: { count: 1, id: "ad_astra:ostrum_ingot" }, random_bonus: 3, weight: 6.0f }
-		{ count: 4, id: "5C291F899A50B885", item: { count: 1, id: "ad_astra:calorite_ingot" }, random_bonus: 2, weight: 4.0f }
-		{ count: 12, id: "7207C169A696C40E", item: { count: 1, id: "ad_astra:desh_ingot" }, random_bonus: 6, weight: 6.0f }
-		{ count: 2, id: "323D041D11E0AD13", item: { count: 1, id: "minecraft:netherite_ingot" }, random_bonus: 1, weight: 4.0f }
-		{ id: "11AB960829D5C72E", item: { count: 1, id: "minecraft:nether_star" }, weight: 2.0f }
-		{ id: "7887F2E328F9C468", item: { count: 1, id: "minecraft:totem_of_undying" }, weight: 3.0f }
-		{ id: "35FC8FBFCFC5485B", item: { count: 1, id: "minecraft:enchanted_golden_apple" }, weight: 2.0f }
-		{ id: "32CD0345D111FF82", item: { count: 1, id: "minecraft:beacon" }, weight: 1.0f }
+		{
+			count: 6
+			id: "1D0252295E4683DF"
+			item: {
+				count: 1
+				id: "ad_astra:ostrum_ingot"
+			}
+			random_bonus: 3
+			weight: 6.0f
+		}
+		{
+			count: 4
+			id: "5C291F899A50B885"
+			item: {
+				count: 1
+				id: "ad_astra:calorite_ingot"
+			}
+			random_bonus: 2
+			weight: 4.0f
+		}
+		{
+			count: 12
+			id: "7207C169A696C40E"
+			item: {
+				count: 1
+				id: "ad_astra:desh_ingot"
+			}
+			random_bonus: 6
+			weight: 6.0f
+		}
+		{
+			count: 2
+			id: "323D041D11E0AD13"
+			item: {
+				count: 1
+				id: "minecraft:netherite_ingot"
+			}
+			random_bonus: 1
+			weight: 4.0f
+		}
+		{
+			id: "11AB960829D5C72E"
+			item: {
+				count: 1
+				id: "minecraft:nether_star"
+			}
+			weight: 2.0f
+		}
+		{
+			id: "7887F2E328F9C468"
+			item: {
+				count: 1
+				id: "minecraft:totem_of_undying"
+			}
+			weight: 3.0f
+		}
+		{
+			id: "35FC8FBFCFC5485B"
+			item: {
+				count: 1
+				id: "minecraft:enchanted_golden_apple"
+			}
+			weight: 2.0f
+		}
+		{ id: "32CD0345D111FF82", item: { count: 1, id: "minecraft:beacon" } }
 	]
 }

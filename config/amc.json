@@ -1,7 +1,7 @@
 {
   "general": {
     "// giveBookOnStartup": "Whether all players should get an Animal Dictionary when joining the world for the first time.",
-    "giveBookOnStartup": true,
+    "giveBookOnStartup": false,
     "// lavaVisionOpacity": "Lava Opacity for the Lava Vision Potion.",
     "lavaVisionOpacity": 0.65,
     "// shadersCompat": "Whether to disable certain aspects of the Lava Vision Potion. Enable if issues with shaders persist.",

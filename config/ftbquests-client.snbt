@@ -21,11 +21,11 @@
 		
 		# Default: "toast"
 		# Valid values: "toast", "chat", "action_bar", "none"
-		completion_style: "toast"
+		completion_style: "chat"
 		
 		# Default: "toast"
 		# Valid values: "toast", "chat", "action_bar", "none"
-		reward_style: "toast"
+		reward_style: "chat"
 	}
 	pinned: {
 		# Default: "chapter"

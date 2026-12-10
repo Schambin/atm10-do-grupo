@@ -1,0 +1,13 @@
+name = "Little Joys"
+filename = "littlejoys-neoforge-1.21.1-21.1.19.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "67d1b3e2895d12ae06cd96f33bdbd042ab41491e"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10031403
+project-id = 1235950

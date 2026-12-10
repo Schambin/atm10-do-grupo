@@ -102,7 +102,7 @@ RecipeViewerEvents.removeEntries('item', allthemods => {
         "enderio:creative_power",
         "ae2:creative_storage_cell",
         "mysticalagriculture:creative_soulium_dagger",
-        "modularrouters:creative_module",
+        // modularrouters:creative_module (mod desativado)
         "modern_industrialization:replicator",
         "modern_industrialization:creative_tank",
         "modern_industrialization:creative_storage_unit",

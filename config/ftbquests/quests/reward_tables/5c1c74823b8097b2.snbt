@@ -1,18 +1,217 @@
 {
-	icon: { id: "minecraft:totem_of_undying" }
+	icon: {
+		id: "minecraft:totem_of_undying"
+	}
 	id: "5C1C74823B8097B2"
 	loot_size: 1
-	order_index: 908
+	order_index: 66
 	rewards: [
-		{ id: "43897742F9B1675C", item: { count: 1, id: "minecraft:totem_of_undying" }, weight: 2.0f }
-		{ id: "1EE42CB13805E73A", item: { count: 1, id: "artifacts:feral_claws" }, weight: 3.0f }
-		{ id: "67FD9D63ECACAD3C", item: { count: 1, id: "artifacts:power_glove" }, weight: 3.0f }
-		{ id: "2D969A293A1A949F", item: { count: 1, id: "artifacts:vampiric_glove" }, weight: 2.0f }
-		{ id: "166085064D766B47", item: { count: 1, id: "artifacts:cross_necklace" }, weight: 2.0f }
-		{ count: 2, id: "2D9787C8E654FD39", item: { count: 1, id: "minecraft:golden_apple" }, random_bonus: 1, weight: 5.0f }
-		{ id: "5C25A35BA41CF2CD", item: { count: 1, id: "supplementaries:quiver" }, weight: 3.0f }
-		{ count: 2, id: "75470BB4395A83C9", item: { count: 1, id: "minecraft:diamond" }, random_bonus: 1, weight: 6.0f }
-		{ id: "188978ABB53BD98B", item: { count: 1, id: "apotheosis:sigil_of_socketing" }, weight: 3.0f }
-		{ count: 8, id: "465906E4DFDEB59C", item: { count: 1, id: "minecraft:experience_bottle" }, random_bonus: 4, weight: 5.0f }
+		{
+			id: "43897742F9B1675C"
+			item: {
+				count: 1
+				id: "minecraft:totem_of_undying"
+			}
+			weight: 2.0f
+		}
+		{
+			id: "1EE42CB13805E73A"
+			item: {
+				components: {
+					"relics:data": {
+						abilities: {
+							abilities: {
+								feral: {
+									lock: {
+										breaks: 5
+									}
+									points: 0
+									stats: {
+										attack_speed_per_charge: {
+											initialQuality: 6
+										}
+										invulnerability_reduction: {
+											initialQuality: 3
+										}
+										max_charges: {
+											initialQuality: 1
+										}
+										window: {
+											initialQuality: 7
+										}
+									}
+								}
+							}
+							synergies: { }
+						}
+						leveling: { }
+						statistic: { }
+					}
+				}
+				count: 1
+				id: "artifacts:feral_claws"
+			}
+			weight: 3.0f
+		}
+		{
+			id: "67FD9D63ECACAD3C"
+			item: {
+				components: {
+					"relics:data": {
+						abilities: {
+							abilities: {
+								power: {
+									lock: {
+										breaks: 5
+									}
+									points: 0
+									stats: {
+										armor_ignore: {
+											initialQuality: 10
+										}
+										hits_required: { }
+										power_damage_bonus: {
+											initialQuality: 9
+										}
+									}
+								}
+							}
+							synergies: { }
+						}
+						leveling: { }
+						statistic: { }
+					}
+				}
+				count: 1
+				id: "artifacts:power_glove"
+			}
+			weight: 3.0f
+		}
+		{
+			id: "2D969A293A1A949F"
+			item: {
+				components: {
+					"relics:data": {
+						abilities: {
+							abilities: {
+								vampire: {
+									lock: {
+										breaks: 5
+									}
+									points: 0
+									stats: {
+										kill_heal: { }
+										lifesteal: { }
+										max_streak_bonuses: {
+											initialQuality: 9
+										}
+										overheal_absorption_cap: {
+											initialQuality: 9
+										}
+										streak_heal_bonus: {
+											initialQuality: 6
+										}
+										streak_window: {
+											initialQuality: 9
+										}
+									}
+								}
+							}
+							synergies: { }
+						}
+						leveling: { }
+						statistic: { }
+					}
+				}
+				count: 1
+				id: "artifacts:vampiric_glove"
+			}
+			weight: 2.0f
+		}
+		{
+			id: "166085064D766B47"
+			item: {
+				components: {
+					"relics:data": {
+						abilities: {
+							abilities: {
+								protection: {
+									lock: {
+										breaks: 5
+									}
+									points: 0
+									stats: {
+										fire_duration: {
+											initialQuality: 1
+										}
+										invulnerability: {
+											initialQuality: 1
+										}
+										survival_chance: {
+											initialQuality: 5
+										}
+										undead_damage: {
+											initialQuality: 3
+										}
+									}
+								}
+							}
+							synergies: { }
+						}
+						leveling: { }
+						statistic: { }
+					}
+				}
+				count: 1
+				id: "artifacts:cross_necklace"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 2
+			id: "2D9787C8E654FD39"
+			item: {
+				count: 1
+				id: "minecraft:golden_apple"
+			}
+			random_bonus: 1
+			weight: 5.0f
+		}
+		{
+			id: "5C25A35BA41CF2CD"
+			item: {
+				count: 1
+				id: "supplementaries:quiver"
+			}
+			weight: 3.0f
+		}
+		{
+			count: 2
+			id: "75470BB4395A83C9"
+			item: {
+				count: 1
+				id: "minecraft:diamond"
+			}
+			random_bonus: 1
+			weight: 6.0f
+		}
+		{
+			id: "188978ABB53BD98B"
+			item: {
+				count: 1
+				id: "apotheosis:sigil_of_socketing"
+			}
+			weight: 3.0f
+		}
+		{
+			count: 8
+			id: "465906E4DFDEB59C"
+			item: {
+				count: 1
+				id: "minecraft:experience_bottle"
+			}
+			random_bonus: 4
+			weight: 5.0f
+		}
 	]
 }

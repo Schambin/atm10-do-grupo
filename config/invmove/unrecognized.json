@@ -32,7 +32,17 @@
     "earth.terrarium.pastel.inventories.BlackHoleChestScreen": true,
     "ovh.corail.tombstone.gui.ScreenReadableScroll": true,
     "me.guivnf.mods.hats.client.gui.HatsScreen": true,
-    "cn.leolezury.eternalstarlight.common.client.gui.screen.GatekeeperDialogueScreen": true
+    "cn.leolezury.eternalstarlight.common.client.gui.screen.GatekeeperDialogueScreen": true,
+    "it.hurts.sskirillss.relics.client.screen.description.relic.RelicDescriptionScreen": true,
+    "it.hurts.sskirillss.relics.client.screen.description.ability.AbilityDescriptionScreen": true,
+    "me.guivnf.mods.hats.client.gui.trade.TradePartnerSelectScreen": true,
+    "net.blay09.mods.waystones.client.gui.screen.WaystoneSelectionScreen": true,
+    "vazkii.patchouli.client.book.gui.GuiBookWriter": true,
+    "vazkii.patchouli.client.book.gui.GuiBookEntry": true,
+    "com.github.alexthe666.alexsmobs.client.gui.GUIAnimalDictionary": true,
+    "hellfirepvp.astralsorcery.client.screen.tome.TomePagesScreen": true,
+    "hellfirepvp.astralsorcery.client.screen.tome.TomeResearchScreen": true,
+    "hellfirepvp.astralsorcery.client.screen.container.ScreenContainerTomePapers": true
   },
   "hideBackground": {
     "dev.ftb.mods.ftblibrary.ui.ScreenWrapper": true,
@@ -49,6 +59,14 @@
     "com.darkere.crashutils.Screens.CUScreen": true,
     "net.blay09.mods.hardcorerevival.client.KnockoutScreen": true,
     "earth.terrarium.pastel.inventories.BlackHoleChestScreen": true,
-    "me.guivnf.mods.hats.client.gui.HatsScreen": true
+    "me.guivnf.mods.hats.client.gui.HatsScreen": true,
+    "it.hurts.sskirillss.relics.client.screen.description.relic.RelicDescriptionScreen": true,
+    "it.hurts.sskirillss.relics.client.screen.description.ability.AbilityDescriptionScreen": true,
+    "me.guivnf.mods.hats.client.gui.trade.TradePartnerSelectScreen": true,
+    "net.blay09.mods.waystones.client.gui.screen.WaystoneSelectionScreen": true,
+    "com.github.alexthe666.alexsmobs.client.gui.GUIAnimalDictionary": true,
+    "hellfirepvp.astralsorcery.client.screen.tome.TomePagesScreen": true,
+    "hellfirepvp.astralsorcery.client.screen.tome.TomeResearchScreen": true,
+    "hellfirepvp.astralsorcery.client.screen.container.ScreenContainerTomePapers": true
   }
 }

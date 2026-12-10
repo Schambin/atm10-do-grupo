@@ -540,20 +540,12 @@
 			]
 			shape: "hexagon"
 			size: 1.0d
-			tasks: [
-				{
-					count: 10L
-					id: "2BF525CB7074AF2A"
-					item: { count: 1, id: "minecraft:ender_eye" }
-					type: "item"
-				}
-				{
-					advancement: "minecraft:story/follow_ender_eye"
-					criterion: ""
-					id: "2014E320BFF51D62"
-					type: "advancement"
-				}
-			]
+			tasks: [{
+				advancement: "endrem:main/root"
+				criterion: ""
+				id: "2014E320BFF51D62"
+				type: "advancement"
+			}]
 			x: 13.5d
 			y: 3.0d
 		}
@@ -1076,6 +1068,461 @@
 			]
 			x: -4.0d
 			y: 1.5d
+		}
+		{
+			dependencies: ["282CE3A088AE5CFB"]
+			id: "791BB02AF24B9E81"
+			rewards: [
+				{
+					id: "1BABF7BBAE9E08A5"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "7E0CA3844A2D63E3"
+					table_id: 8808844538809129561L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "minecraft:adventure/sleep_in_bed"
+				criterion: ""
+				id: "43177670F8D487AA"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["051E0C85E7B71CE0"]
+			id: "1AD4BD775B2BAB25"
+			rewards: [
+				{
+					id: "1D199D6E3EE626BE"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "1047C751BBA155F4"
+					table_id: 8808844538809129561L
+					type: "random"
+				}
+				{
+					id: "6EB9DA34C8FD6CCD"
+					table_id: 8808844538809129561L
+					type: "random"
+				}
+				{
+					id: "1A0853AC4ACEA370"
+					item: {
+						count: 1
+						id: "waystones:warp_stone"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "3DA2604C7893726A"
+				item: { count: 1, id: "waystones:waystone" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["791BB02AF24B9E81"]
+			id: "1DECAA183B851372"
+			rewards: [
+				{
+					id: "25B74F1B9F2D71C1"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "1DEE0C4B1E4A4FF5"
+					table_id: 8808844538809129561L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "minecraft:husbandry/tame_an_animal"
+				criterion: ""
+				id: "3AE7AD6A80D8E4EB"
+				type: "advancement"
+			}]
+			x: -2.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["698A959C9E449592"]
+			id: "2CD8137BC8D64F69"
+			rewards: [
+				{
+					id: "6ED7B5BF9C1D2242"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "4C05E36FB71C3DA6"
+					table_id: 8808844538809129561L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "minecraft:story/obtain_armor"
+				criterion: ""
+				id: "5732F6B6E50B9796"
+				type: "advancement"
+			}]
+			x: 8.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["76406EFFF8CBA6B4"]
+			icon: {
+				id: "minecraft:white_banner"
+			}
+			id: "16CF3D90E2AC26AE"
+			rewards: [
+				{
+					id: "4089DBB27555DBDA"
+					type: "xp"
+					xp: 600
+				}
+				{
+					id: "47DFDDE7F1555FE1"
+					table_id: 8808844538809129561L
+					type: "random"
+				}
+				{
+					id: "29F9BF1CF6FFB86D"
+					table_id: 1548319940180758659L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			tasks: [{
+				advancement: "minecraft:adventure/hero_of_the_village"
+				criterion: ""
+				id: "7911801A8E352E8A"
+				type: "advancement"
+			}]
+			x: 10.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["791BB02AF24B9E81"]
+			id: "6C8F085475080BAB"
+			rewards: [
+				{
+					id: "4C564974C5DBB462"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "361E462300B5DC0F"
+					table_id: 8808844538809129561L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "tombstone:adventure/first_grave"
+				criterion: ""
+				id: "30FAFFF225D02478"
+				type: "advancement"
+			}]
+			x: 2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["2CD8137BC8D64F69"]
+			id: "4A2C58C4E9D1B0E7"
+			rewards: [
+				{
+					id: "14145911E6D3D2E9"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "5C1FB729686849CF"
+					table_id: 8808844538809129561L
+					type: "random"
+				}
+				{
+					id: "1E6663A727BAEF5F"
+					table_id: 8808844538809129561L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "708ACF8934D85596"
+					item: { count: 1, id: "bhc:red_heart_canister" }
+					type: "item"
+				}
+				{
+					id: "485A59D6D2FE5CAA"
+					item: { count: 1, id: "bhc:heart_amulet" }
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["7741905EA8380B25"]
+			id: "6D1BC2155302EB5B"
+			rewards: [
+				{
+					id: "140EE66C322C24C1"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "26B795E234058598"
+					table_id: 8808844538809129561L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "tooltrims:adventure/shiny_tools"
+				criterion: ""
+				id: "405296A4080290B5"
+				type: "advancement"
+			}]
+			x: -3.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["0F3D51FFD2FE8DCB"]
+			id: "488D83653D3B5A48"
+			rewards: [
+				{
+					id: "1095882A76CF44A0"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "267FE3C28F2EF6A7"
+					table_id: 5272430465174098856L
+					type: "random"
+				}
+				{
+					id: "69662AE99B317B1D"
+					table_id: 5272430465174098856L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "minecraft:nether/find_fortress"
+				criterion: ""
+				id: "342DB81A92931709"
+				type: "advancement"
+			}]
+			x: 12.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["488D83653D3B5A48"]
+			id: "4DE15665F430B0C0"
+			rewards: [
+				{
+					id: "5A53E65B916389C8"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "1C61D30A2A82BCA8"
+					table_id: 5272430465174098856L
+					type: "random"
+				}
+				{
+					id: "3538A634961C66A5"
+					table_id: 5272430465174098856L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "minecraft:nether/obtain_blaze_rod"
+				criterion: ""
+				id: "1F99C7303A5C58F7"
+				type: "advancement"
+			}]
+			x: 12.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["4DE15665F430B0C0"]
+			id: "470F73FD60EEAD6C"
+			rewards: [
+				{
+					id: "7F541B4D4ACA82AC"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "337BBC09926988D3"
+					table_id: 5272430465174098856L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "minecraft:nether/brew_potion"
+				criterion: ""
+				id: "57307B9D60D845CA"
+				type: "advancement"
+			}]
+			x: 10.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["0F3D51FFD2FE8DCB"]
+			id: "68A18437EC160827"
+			rewards: [
+				{
+					id: "281693D4A9AB3849"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "72C64FD93CB000CC"
+					table_id: 5272430465174098856L
+					type: "random"
+				}
+				{
+					id: "4C98D4A8231A15B9"
+					table_id: 5272430465174098856L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "minecraft:nether/find_bastion"
+				criterion: ""
+				id: "401D0032547FB739"
+				type: "advancement"
+			}]
+			x: 16.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["68A18437EC160827"]
+			id: "1276ADBF35BC792F"
+			rewards: [
+				{
+					id: "78D5B700FE733425"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "5E627129CDE81A76"
+					table_id: 5272430465174098856L
+					type: "random"
+				}
+				{
+					id: "3249EECA11DFAFB3"
+					table_id: 5272430465174098856L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "minecraft:nether/loot_bastion"
+				criterion: ""
+				id: "56837693016AB036"
+				type: "advancement"
+			}]
+			x: 16.5d
+			y: 7.5d
+		}
+		{
+			dependencies: ["0F026D5A17CCCF51"]
+			id: "1919AB1FDAC13CDE"
+			rewards: [
+				{
+					id: "4AF7526C398B2145"
+					type: "xp"
+					xp: 600
+				}
+				{
+					id: "1E13F06221E715DC"
+					table_id: 5272430465174098856L
+					type: "random"
+				}
+				{
+					id: "135798D484179B97"
+					table_id: 3014573596933688360L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			tasks: [{
+				advancement: "minecraft:nether/netherite_armor"
+				criterion: ""
+				id: "1D5B7CC94DD5C4F5"
+				type: "advancement"
+			}]
+			x: 9.5d
+			y: 9.0d
+		}
+		{
+			dependencies: ["6EE5BE5693E8ACE4"]
+			id: "14D19DE44B78A60F"
+			rewards: [
+				{
+					id: "65958E8BF65E9F54"
+					type: "xp"
+					xp: 1000
+				}
+				{
+					id: "7E23079295D7D296"
+					table_id: 3298269829509841765L
+					type: "random"
+				}
+				{
+					id: "47559627F484B76E"
+					table_id: 3298269829509841765L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			tasks: [{
+				advancement: "minecraft:end/elytra"
+				criterion: ""
+				id: "4B18C4AD250CB259"
+				type: "advancement"
+			}]
+			x: 15.25d
+			y: 0.83d
+		}
+		{
+			dependencies: ["61C49BC2B384FB80"]
+			icon: {
+				id: "minecraft:end_portal_frame"
+			}
+			id: "346C99F9D0E7DDAE"
+			rewards: [
+				{
+					id: "4B0332055508150E"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "526FE3A1F6A0C04B"
+					table_id: 6120121209560763373L
+					type: "random"
+				}
+				{
+					id: "2EB9F601680F3A94"
+					table_id: 6120121209560763373L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "40E9385AE7BDF28D"
+				structure: "betterstrongholds:stronghold"
+				type: "structure"
+			}]
+			x: 15.0d
+			y: 3.0d
 		}
 	]
 }

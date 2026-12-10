@@ -18,9 +18,9 @@
 [bones]
 	#Bones where a zombie lost a part: torn flesh and a broken bone stick out where an arm, a leg or the
 	#head came off, on the zombie, on its body and on the piece that flew off. Off: none at all
-	showBones = true
+	showBones = false
 	#Bones also on a zombie's body that comes apart while it is butchered (needs showBones)
-	butcherBones = true
+	butcherBones = false
 
 [blood]
 	#Blood particles where mobs are hit (and while a body is butchered)

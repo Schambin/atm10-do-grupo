@@ -148,7 +148,6 @@
 			}
 			weight: 5.0f
 		}
-		{ id: "3C5931B7D819BF0C", item: { count: 1, id: "modularrouters:modular_router" } }
 		{
 			count: 4
 			id: "03DEEEBEA44F12E9"

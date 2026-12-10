@@ -106,7 +106,7 @@ hash = "61fef8ec6fb8e50c9e5b5ef18a858c14b75eb4612e12fa09f2ecde5ab75959c8"
 
 [[files]]
 file = "config/Mekanism/client.toml"
-hash = "c80cd45738e85b91b6ac5a40eea865e2c67c2e3cd015641d0757c7eda5ec29f5"
+hash = "925746cc42b7cc6f4443257d61bb2f92b1786f80fef4c082a0350cedf0a98df2"
 
 [[files]]
 file = "config/Mekanism/common.toml"
@@ -754,7 +754,7 @@ hash = "c98f572839ace55b0792042fa4b984311e7d876abdaccfc8a4694f5bebad766c"
 
 [[files]]
 file = "config/amc.json"
-hash = "82a6f62735029515da3c6af6881cf1ca44b346c2836ec3921ede9cde76aace4a"
+hash = "dc5737c8299e4aaec6c3fd76310e9a40b809a297ab1212eef54e6b658760db26"
 
 [[files]]
 file = "config/amendments-client.toml"
@@ -1522,7 +1522,7 @@ hash = "02595745a06b9761e39383e8e4d3e224ba7803aaf3b40c6d134585b080197e9c"
 
 [[files]]
 file = "config/astralsorcery.toml"
-hash = "881e03877322a393d6728ce44e1a14a6c3088aedef0d6b16e9b2236546e7e205"
+hash = "8dcc7cca87f4c1db2b5ab41ce700b377750823c4ce60bbc1a6f10a6647e86a18"
 
 [[files]]
 file = "config/astralsorcery/amulet_enchantments.json"
@@ -1550,7 +1550,7 @@ hash = "dee286337f4d870b63bb0a4c8d9add6385b363f1edd04209e6a74ff9fd7d9d6e"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles-mixin.properties"
-hash = "1fd5d30a8a1ccec108de80e7a28d76d6899a6395bb42187349dcb5f23e9456d5"
+hash = "0ed68e8337e9dc73ae085932c74ca930f21a43ada2d48470db599d3786afae6e"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles.json"
@@ -2757,6 +2757,14 @@ file = "config/bcc-common.toml"
 hash = "53362df3c2d9aa584ba9a96297e3ba7fc1426796b18b311e758195191966c306"
 
 [[files]]
+file = "config/beltborne_lanterns.json"
+hash = "0ca6d7ae7a4dcbe8ff3250850d3d21bbd5c109b8021a97c68b9bfa795e59a5be"
+
+[[files]]
+file = "config/beltborne_lanterns_lamps.json"
+hash = "4f9c649fd7dcd4f258d8c1dbcc3c866c54e9f3254df52c778cef8ae682db25b6"
+
+[[files]]
 file = "config/better-advanced-tooltips-client.toml"
 hash = "5b0da765c45397402cffe340f632544a8e740a767937f353a3a8206b6cdde0fa"
 
@@ -2894,7 +2902,7 @@ hash = "b9abd11468b8f1a0a56024f78e27cc6d79c2cce4cce8754b1ba4f0f44289a741"
 
 [[files]]
 file = "config/biomesoplenty/generation.toml"
-hash = "8dfde605eaf6d12b658b18ac3a8ea7f784bf2980cd127ff831fdd9a1f269ae69"
+hash = "428c8be557854161e82b21b5654d2865b9b0c53bba969f20398568f94d4ae030"
 
 [[files]]
 file = "config/biomeswevegone/misc.json"
@@ -2910,7 +2918,7 @@ hash = "0b05a8814f09fead55b1901b7efab7d3ab87227ea3fc6b5e65a6197261832710"
 
 [[files]]
 file = "config/biomeswevegone/world_generation.json"
-hash = "6fb6ff3e2cb4d1c47431b2e9fb48090fd985e0b43777949ec0c346cda85e532d"
+hash = "4e644f8324221022aed71d39b3d56a6cd189d5bd3f67c4aa72b889fb208421da"
 
 [[files]]
 file = "config/borderlesswindow-client.toml"
@@ -3186,7 +3194,7 @@ hash = "67a11cc2d8aca6ffd1e7acff1fa4b71e73d222d52ef6633901831186db30f52b"
 
 [[files]]
 file = "config/crash_assistant/modlist.json"
-hash = "dc55e78d308c09df36cb900a5dc7191f2657c3139260a00941c6ec05b2400606"
+hash = "28dadf52b1da09c9eb1a5cd80463b38af341fa0b08293ecd52ecdcddf160b18c"
 
 [[files]]
 file = "config/crashutilities-server.toml"
@@ -4085,6 +4093,14 @@ file = "config/elevatorid-server.toml"
 hash = "8a44f65bb1d0d1b7a7b6e012b8f329756db98dd4e2f882f3d7620cbd188c5c13"
 
 [[files]]
+file = "config/elytra_physics-client.toml"
+hash = "ca81ebcb18bc817eef730201c47d837e17520fae4964d1f3dcb32ef9c62ef163"
+
+[[files]]
+file = "config/elytra_physics_mixin-flags.txt"
+hash = "6d06b9b5e27b6709bc98a507315c44313cab6a645beb1378b97e85473bebd566"
+
+[[files]]
 file = "config/emotecraft.json"
 hash = "8cfb42df2afa3b8aed623ab5ad0310181693831f55f092ebcef87b299ccc03e6"
 
@@ -4254,7 +4270,7 @@ hash = "13dbc96f13757679e9723a28f1e6a287468514249fd876fc2de4745e2d9cb5bb"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "0b1cb1e137b5fc298aefe415239f4ff17ba1f4ef8697f8b5eb0111bdf7a131be"
+hash = "cebd995cdc425444d3be565ebaa99181df98b9ecb24a6eaffab18ac5e612d971"
 
 [[files]]
 file = "config/fancymenu/assets/akliz_color.png"
@@ -4465,6 +4481,14 @@ file = "config/ferritecore-mixin.toml"
 hash = "1356f9d52b2dcb2afa5a593e53c286d9c1c3778a6f8b1cf761953b185b7dce78"
 
 [[files]]
+file = "config/fieldguide-client.json"
+hash = "713f1151e2b8e9f8a8495b2386e22d6dc2babcb179a3ac14f9c2f4aa30afa35c"
+
+[[files]]
+file = "config/fieldguide-server.json"
+hash = "337cbb8c0bb6952c31c4ee0eea10168d8fd2650af8c8146252de59b62deb54b9"
+
+[[files]]
 file = "config/fireproofboats-client.toml"
 hash = "80f422fa3e0e924f53aac2b722f7586079636f5f5520955d617bc8dbe1820298"
 
@@ -4493,6 +4517,10 @@ file = "config/fml.toml"
 hash = "f698b4426b04b967092397aa1b76030467b5c99a9b3999fdaad27e6bf6eb09f4"
 
 [[files]]
+file = "config/footprintparticle.json"
+hash = "c5e6a1dc4d83b31e5ab8226ee831e4b64c0c70ad395b8335035ae64b4c548437"
+
+[[files]]
 file = "config/forbidden_arcanus-common.toml"
 hash = "7d3dbac2eff234d2b3dfa7a969287f3d7fdfc6450d9287299f09f6961480cb1f"
 
@@ -4514,7 +4542,7 @@ hash = "c9517fc0bbf4c4052db7689755ea94bef982dff968d59ab23f3b0c7212106b2d"
 
 [[files]]
 file = "config/ftbchunks-client.snbt"
-hash = "619d4f7c66e6c0484113880c386d3631bff3851704afeabaeb20e2ead4a80a3f"
+hash = "d84e342537246946a380975b1525ee9e2a9c69a32769fff4717fd99cf20af8fe"
 
 [[files]]
 file = "config/ftbchunks-world.snbt"
@@ -4530,7 +4558,7 @@ hash = "1f7a8ae3ddcd4f6f95d370944def97d8e6bd5dd1960ebb4ed6929d5880a6c27d"
 
 [[files]]
 file = "config/ftbquests-client.snbt"
-hash = "6ca2d43455326fcfa48feb0c42d817d24276b5145685ccbe55aaa028daa9fb59"
+hash = "f904f2973a205e641310bc858adc0eb9ae94f26dc200502c67d8e5404336e1d0"
 
 [[files]]
 file = "config/ftbquests/quests/chapter_groups.snbt"
@@ -4538,7 +4566,7 @@ hash = "eb9d1324c5736932c3560c0c7e1367b1fab88739666539f1750d621094322e74"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/achapter_2r_6the_atm_star.snbt"
-hash = "710bf99b738fcccfdb375523b95b97285f9f81326a488628a229351fa0bc67fa"
+hash = "9124a07d9163ef69964d26bd539c0348077eff5481f0cc76a947d0c207599964"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/aether.snbt"
@@ -4546,7 +4574,7 @@ hash = "736437147e63be6936a3c43942b243de5ce6e134ea3df3f2d26d24a517bda849"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/allthemodium.snbt"
-hash = "1975874ea3f31dea15dea719f4803da2f02dfb2093286c47e414f56262212ce0"
+hash = "07ac72376c11bfdb4b441518509f95ab8db517615fc109c4e3d494b4175b915d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/apotheosis_2.snbt"
@@ -4606,7 +4634,7 @@ hash = "d7bff53354e538f5f683da53a15ebf776f564e09da41682a9357badd58d7138c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/chapter_2_the_star.snbt"
-hash = "b8709f0f40f88e74c5c9a82a2c37ed2f1830ab458fdc9556fd945d715a2969e6"
+hash = "709136c5b9b75e88d715ce8c0ab293934cbf4cd0927b98e9efbe11505fdd0a5a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/create.snbt"
@@ -4690,7 +4718,7 @@ hash = "a2414fb6e73a433d7490923dd18baedf6eaff7829c949daa9b12f1874b8e2591"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mainquestline_part_1.snbt"
-hash = "6db03454109b0137161280bda65cdbe869bc1ca7f204e913f2098a88620a70a7"
+hash = "c6a7e9085957a4df03af741408720de413fb0d631fce0a5637c241cd2c3872a3"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mekanism.snbt"
@@ -4717,68 +4745,64 @@ file = "config/ftbquests/quests/chapters/mi_steam.snbt"
 hash = "73213c597b1bc755128495e6162dd75b6e9391683cc3950ff588529cc11a2113"
 
 [[files]]
-file = "config/ftbquests/quests/chapters/modular_router.snbt"
-hash = "c7722b0836b44cf4c5a74795cc8ba029d6bdaf5af83e59eaee2b38270a5a9ff7"
-
-[[files]]
 file = "config/ftbquests/quests/chapters/na_bestiario.snbt"
-hash = "99842905379cf4d4ae194cd67d832310f7430dc42bb718870b4e1bea2acaca78"
+hash = "722e5e2a90b854ede77b599b27d443a8c415cc771e46241a7df40e99d638f2a6"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/na_bruxaria.snbt"
-hash = "5d8974d01a4199c1904f0ed3b9eb24aa2ceff03473335dd4a2f344a3811ebe23"
-
-[[files]]
-file = "config/ftbquests/quests/chapters/na_cap1.snbt"
-hash = "97a20dd2571130b98c18a444051323bf6aa77b3738c027afd0b986ee155fbbf5"
+hash = "6647eff4ccabadf667a0a856c05f76f0eb0b5b605d7c5cc2de39c3c2fb7fec29"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/na_cap2.snbt"
-hash = "de6eae898cd8d070855de3c860e6ea44b1a47914c51e9dfc8490bd3b21dd0f2a"
+hash = "b38709fa35a5954e29b7334f85781e021b6c3b9229b9e77e54a2f24aadb505b2"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/na_cap3.snbt"
-hash = "9ce513dea2d9d5e9ca3a6552907cf53e86fefaa370e2ed733e5da23c7a45acc1"
+hash = "4dbee1c1797b8aa6cf723eca6f68e70ae05056668189249c5d33b4610f1b5ba2"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/na_cap4.snbt"
-hash = "d1cedb82471d8fb751587342a2ad0a7855f810198ea861d6d40ec25b2d133161"
+hash = "aeba66827e7da7a63d4aa73aca22fdc3725980818035a426a2fe51ce832dd0bf"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/na_cap5.snbt"
-hash = "58b7d50f5002f3599686e821137449ac1da5c6b7fc2ea9c0e974ebf06455b51e"
+hash = "fd0281c43c14ec98cb9a86a0268bd130693d6ab38dd111c768cea571480adc5e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/na_cap6.snbt"
-hash = "205b8a08c83398da5e74daef10ac81e98ff06bbb1ee786b1b6e8252854d8d3fb"
+hash = "7df39ad999cccae480056ba29c43a53f7f4434758add5ae9ba071a91c0025122"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/na_cap7.snbt"
-hash = "d8753d98a75d3673a55d57788c78181d36f4d18f04af9f68144fb888b75fc688"
+hash = "5270f401d82f9da9e572b0580e537b5031e24c7ce77f6767023e45dec0452bd7"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/na_cap8.snbt"
-hash = "967625cefac0bcfb9dff1764b23f14fd04d12c15059126a6e806d8fc25612006"
+hash = "febdbf9a8c1a5cc663ef51ef4a34c8a2b6f0700b4627697ab0a5f15ffd6504c4"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/na_cap9.snbt"
-hash = "374538d2d1150734b6df7c4f2e29941a9321738f443d668a779e7340ed2002ca"
+hash = "d43ce07c2df612f6d66a53386dc430052762c17131bc7fc50113ef535bccc7fa"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/na_cozinha.snbt"
-hash = "c88000fb751fed11b077eed8ed69f3bfacd17b838ed364d5f298613ff9e24e9d"
+hash = "f428fd4be52ee30ac4ee92d4a890de90dc5fee143a35a49ff6d12c925444d99c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/na_galeria.snbt"
-hash = "34f383c449f41456eba23a40f6054b9383144d1a8622ae50dfdfcb1f48609d50"
+hash = "a277cebeee52212c8a6c5677d315d4be4e606458fbfd316395234f906bb065ff"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/na_oficina.snbt"
-hash = "8c650f34bb0a2b35837401df59e3d4840f26013239e60acb10c6e49f0a7a3455"
+hash = "1d993960fdc3e451292df7df6d1003228b9606ab21f4a3db46df5026c77cc8b3"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/na_pescaria.snbt"
-hash = "8e5f9785f0e5cbe8ca2eb05423d7b602f8c879e147086b9fa19ce879ed4496a8"
+hash = "8541474695be9b0d3c9473028a6a27fca07bbfefae4aece30caabd48821b2adf"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/na_vidaboa.snbt"
+hash = "e750770b4b876025e9805dcd2ba7ea7d1d92faea676a51582141660897a0609f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/natures_aura.snbt"
@@ -4814,7 +4838,7 @@ hash = "68f29edfe94206e960c489b75e5ce0c0faddf05f918d1203b7f598a83c035278"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/pylons.snbt"
-hash = "27249038ef4f65cdb513c05f142d16f3519977b098cd868212e056818f2d7477"
+hash = "57de588af5cc6abee46e2e357a0481dc58c016ccaa4fe26197fe6864df5b9f61"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/relics.snbt"
@@ -4866,7 +4890,7 @@ hash = "6bd501bab5da4a5e1e6fe453bccbc596312bd614fca062c742b9f9dc0ebf0ae2"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "21a37a6b14cf957a0d262017c32c6e4dfb311c83de2e9839a6f86c2ee15da160"
+hash = "a6a4e4e93d22949578ac9f480ac6f0b814be0145f8c2b8f66d5cc3a85e377844"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapter.snbt_merged"
@@ -6870,7 +6894,7 @@ hash = "0966302d481432352108bb2083b9f546c62014927e18939722d3b97751d00752"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br.snbt"
-hash = "bdd81e16534adb7931e4211232ea006b2908a1a379579f2df30f4f978b877d21"
+hash = "b7e05e0d691ab8d6d24d21e793d27bbbb825a4ed3d7f34dbdee77c8eddd3bc77"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br/chapter.snbt_merged"
@@ -8250,19 +8274,19 @@ hash = "53e9b22e387f60635d99ecbc0ac9fa5a5bb792d65594de85197ade35a3822369"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/127c24dfef51f27a.snbt"
-hash = "be0d79b606040cebab36fecd306f8f3b777d5f27822aed79ace33831cf22295e"
+hash = "aa696f6955265c8ddeccc1389c63f7d9fd280856b801bc4ced68c19efa7b7f64"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/143a7446f5e6d34c.snbt"
-hash = "06bb08d783b06e0f2b7f32cc4d4571dffba25326d3449574e874d3c62b34687d"
+hash = "59d3f1aa2ddc9b182ca3614a33be008b630425c70a9176a3b39fda7471b11463"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/157cbcc84120d083.snbt"
-hash = "cbbca9039d1a6be06f601eaec6c487009b41290724575da47e5368d4b2794e51"
+hash = "b9e43be09b8566d76962b6434135ca5d08938ad9e7ff05ea0c47ce7c0eb57564"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/180ebfd302d3c809.snbt"
-hash = "17b4c953d3066b77383cc6288f29cd229e28307970fdee2d8f95f6c5c98c1469"
+hash = "e49972e1046f2a9a4435c088fae2bd874dfafd3d64c51f4268b2176a1c8b3151"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/1ae4a39086ca5564.snbt"
@@ -8270,7 +8294,7 @@ hash = "e04521b96a7f9b614c10ee005c4b31c7863ef41db1a66b7785d8b0b0bdfac319"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/1e800fe6ec5531d5.snbt"
-hash = "d18c8b799634519f4e247bfb64647cf57bfadac45b8a679cf595d7cd09db1d86"
+hash = "321c689b409e66cdfd15cbe3ed0cc440975ad0c6fea382ea9454f1234946678b"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/1ec6956fa2bb2b00.snbt"
@@ -8278,11 +8302,11 @@ hash = "b2787c769648d207280261bc24af19cd4d6160b9b4176acec1884fc092ea4b79"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/27916ffcaae43c1f.snbt"
-hash = "857dd617176ef97293509b1a57c11e41dc978fdb4fc78cfb4aabbbba06dd1a64"
+hash = "fa623ebe2f73d8bc9a9a91000b95d1184fd2e33be4626cf969d432c8cae4f2a3"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/29d5eab6ea810c28.snbt"
-hash = "f4d3efcd3b0cfad92632dae486b6ebfcbdac2d3bea2001395743f121a888305d"
+hash = "d84dc8e2d4cf87bca6f4f01a4f639c4294c4af207bbd689cd4b22a2fc45e90a6"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/2b3ce3172f836885.snbt"
@@ -8290,7 +8314,7 @@ hash = "72c62d760b964beee4ea1c1855a018be114110f8e88d852ff5ec3cd5f37bf53a"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/2dc5ceef59528365.snbt"
-hash = "0b21128a14925344f7a678f94f7e5c5aa17f3a81c7ae962b7aba43aa0218d4d8"
+hash = "41a25f7f6a18d80141c2820ae171a2252af499bf3200ee5ab5e2097ba57c5df6"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/3602f483568b92ba.snbt"
@@ -8306,7 +8330,7 @@ hash = "b1ca3ebe9e8fcd39eb9b4295ba29b8b72c154a009a62103c37b3b8ca818ec06e"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/3bd1fb78395c8772.snbt"
-hash = "32bff89cb42a83dcdb84a81bebd62eb7ae9d75c626cdbbcc26eda64208f97f64"
+hash = "1d0b5adb1769e0df2835fa926125563b31c160e1f0fe942ad6d3746cc07b6672"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/3efa2a65d70fadcc.snbt"
@@ -8314,15 +8338,15 @@ hash = "71418d5925240e5037afab901a3e0645e9abea3c35c46c2f7a6bff2969fd6ac0"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/492b6f92d3a653a8.snbt"
-hash = "4940153094a4cca28c646aa4ae9f1133325c487390ea96efbd8646f5fe50af4f"
+hash = "7532f812bdbef5db5b8e5b0774a9b87fbcf1c8cead195cee24e56f9c4003ad68"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/52d149ab3ec30a08.snbt"
-hash = "cc842feea9acf2b83a80167917c226b3e6ab92c260408432df0fe8babe272d9c"
+hash = "7ee95e714450b00c02357e49f9dbf52b8de818354417aaec7174c0bf9cf380e5"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/54ef09d076340bed.snbt"
-hash = "5128c132247938facb61d1029e58e759f30d14474efb320a58e7cc97d612cf62"
+hash = "2e2f57fe863037261b9728fbd538d373a33604ecf576691dd391f83a7237adb8"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/5832c9bcfdb476af.snbt"
@@ -8334,11 +8358,11 @@ hash = "19981f7ee364c61b355c505bd85eb1df096f3764d191a3c56ae2a128c9342d01"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/5a57ea0c2214abba.snbt"
-hash = "018801b8c4c0368b6f8c15a2fc3fcbccb001ec3455850244b8240f1eb6227517"
+hash = "c9c244930f644b1737333ef7290e19c8dd4fdbad64d81a813704b788d1382b32"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/5c1c74823b8097b2.snbt"
-hash = "88abe5cec10913e80c66d732b1235479a9ea3557031c6d22462599a886e255fe"
+hash = "a27ab4bd3c1224054c2001ed15ff18e8e4f1091b7f92a7225cef7938b3e8b90a"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/5f919ccd30d9e7f6.snbt"
@@ -8346,7 +8370,7 @@ hash = "9a75b2d941c4f69a1c7b0a7361e8127538bbc70586b1892c14973c09d963faa0"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/603b6266fb5cb1ae.snbt"
-hash = "19b28ca549d65399b889ca230167aadb1800982206c882f1e1a295bf7c478ae7"
+hash = "69963aabe1eedd2e59abbe1b1aee2ab14575c141e95fa239abd63a4a35232b01"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/636c0f2a58ad8fc1.snbt"
@@ -8362,11 +8386,11 @@ hash = "79e85f958a9c400a66cb87b0be6c841b6cf20f8c8466a91a88867382aa5422cf"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/686e3d6a1157e915.snbt"
-hash = "19cdb67c05c603c14aa9e0e786949328721d506b8974358a4cf37b84aa610e4d"
+hash = "bb29ebc702331c683d7002ed34b386af41fb8688547f683da9f470680a1ae63e"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/7279892548859689.snbt"
-hash = "3d35318d373aa1c540a5191485abaa65ebf07e81c606a8ce117cc48595afdf59"
+hash = "64d1798121a089d64b454467409f541fa965266be9b13d82cfa13bf5a7610530"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/74447919fd89521e.snbt"
@@ -8386,7 +8410,7 @@ hash = "74002b18e9c4ceb5063580df5c9ce73301225729d4dbaa41b5db652b4b004676"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/7a3f4d6fd15b9a59.snbt"
-hash = "4771a6f0001350d4fedf8e2fa52f3368f2fd8a7aae6fd857417fb3b196bf6998"
+hash = "c80f2634bf7af874e55cf96bd19d279654638623b18550f246e828aa9da7728d"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/Tier1_Seed Bag.snbt"
@@ -8410,7 +8434,7 @@ hash = "d45b7a14e5560ff50523a7e7e5bc624a9bb7ed8df3fd9e9c7794a12f94a63d17"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/common.snbt"
-hash = "93e5d8f0ce13b86f5054f71147cd6e014c2ffd14059dc8e3b6ed2b80f190ad5d"
+hash = "51352e902b3e98718804bc768dd9643ba1ae236afb4477ea2f769a26c2ebb277"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/de_basic.snbt"
@@ -8538,7 +8562,7 @@ hash = "108f051825a7a5a7a5421bd99f34dd8b32c165c63fcec5cd62a15edef2b06556"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/uncommon.snbt"
-hash = "81e3b1ba9554be61acae77733610d819096171c4e57099467055449bb01e1f3f"
+hash = "28074fc987ef289573edaac14f336f464892014e5441baf914ae919776e7624d"
 
 [[files]]
 file = "config/ftbteams-server.snbt"
@@ -8715,6 +8739,10 @@ hash = "91ce05553b0caa5ea133fc48e9c2a282d47d326bb277ab1ebe9a5529d16a6547"
 [[files]]
 file = "config/heyberryshutup-common.toml"
 hash = "0af1ac8053f5e5a3b10dd49324144e877031aeb6201d55374d9e23e370fc0c7f"
+
+[[files]]
+file = "config/highlighter.toml"
+hash = "8fe25a06991fb387c08663b895898691e0bdbadf4139f6d81748a20372ff32c8"
 
 [[files]]
 file = "config/hordes-client.toml"
@@ -9078,7 +9106,7 @@ hash = "b4306cfc19619ad78fad885566aabd12e642956c1bd8a11b533b5f37cd451621"
 
 [[files]]
 file = "config/invmove/unrecognized.json"
-hash = "58af3cea95d5d2b4f05a3d4d87691e0ea9a60163ae3e2912736538d5ad9d6c40"
+hash = "9006b0053c424a3ff6b7e3301e1115d6fec44da4ce449f5c720f505789e00b85"
 
 [[files]]
 file = "config/invmove/vanilla.json"
@@ -9094,7 +9122,7 @@ hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
 
 [[files]]
 file = "config/iris.properties"
-hash = "ee28c900ebcb7838287ffebb846caf04a0f48658b8f2d203a240d960bb5be595"
+hash = "37b909d6617c46d7c920154e9206842eb3c3c3773963b9781af80a52935bbcea"
 preserve = true
 
 [[files]]
@@ -9255,7 +9283,7 @@ hash = "2e5119684366f75bc8a6df871381c6094a812cadd0d5ed0547405b5f1353f9e1"
 
 [[files]]
 file = "config/jei/client/ingredient-list-mod-sort-order.ini"
-hash = "a024897989c6053f77c2683d2a9194284cc593e71b57ed1376504af6291c9c2c"
+hash = "04728d705e08046cd5b25b8a8202bf7bddb9a791748bd26dfa01cfb3da4f2cf3"
 
 [[files]]
 file = "config/jei/client/ingredient-list-type-sort-order.ini"
@@ -9263,7 +9291,7 @@ hash = "1d2c3ed5a293884acaae1c21478d7c14cf26de50a3a96f4db1be7b83af2e02bc"
 
 [[files]]
 file = "config/jei/client/jei-client.ini"
-hash = "b30ba54cfa7f088123695c0d6c8938d2fe6e541a1f1ac04ad1367bb789fdf068"
+hash = "e880c747b6de02b71c516baadf48cf2ee54aec0dc62b3839223b2eb30f11cd37"
 
 [[files]]
 file = "config/jei/client/jei-client.ini.antes-tooltip"
@@ -9388,6 +9416,10 @@ hash = "ce8ab190281862b0554c92043c2bf8af106fbe4116bcd6dab433f6506781dbc0"
 [[files]]
 file = "config/little_big_redstone-client.toml"
 hash = "b98660b6f7e40616a0034b4dd9bc2a951344a32c280b567ff87b010da562cfe3"
+
+[[files]]
+file = "config/littlejoys-common.toml"
+hash = "154f04bcbf9c19db2b68ebd6c23121f6f375ffe3a341454b145b2f8bf93e8266"
 
 [[files]]
 file = "config/livingthings/ancient_blaze.json"
@@ -9963,7 +9995,7 @@ hash = "eb884c5f76913c93dcdc0fe5d0ec96850d637d900d5242aedd6c6f5f3cc55971"
 
 [[files]]
 file = "config/packetfixer.properties"
-hash = "529f9636fb6aa67e7e94e315d71dbe1f3940701bbc414aa2bc96ce395c147cd3"
+hash = "d0fcd1d4888b01f7dab1af3801e19697538de9e3d4d72ca30f657f33ad6964c2"
 
 [[files]]
 file = "config/packmenu.cfg"
@@ -10190,6 +10222,18 @@ file = "config/railcraft-server.toml"
 hash = "757b220a03852a1a09286ab8ea628c4a18cb6292d1fbf09f1c498977f0b8f0eb"
 
 [[files]]
+file = "config/rainbows-startup.toml"
+hash = "d37c81195454637703dbefe6307a5bec64e0b81a1e95ca07b5344ef0016f5d9d"
+
+[[files]]
+file = "config/rainbows/aether.json"
+hash = "cca420488585234eb144d7ff8ab9c380872f7009902645a66f48326ead1e1606"
+
+[[files]]
+file = "config/rainbows/overworld.json"
+hash = "98ecfacc072f1f9435a5c954927654b9f02c8bc21ced95379b19e0a44b07b914"
+
+[[files]]
 file = "config/rangedpumps-server.toml"
 hash = "d94ecd585affbe13e4fd393b572618e924d88817000891a3d47d806b8270be3b"
 
@@ -10311,7 +10355,7 @@ hash = "06156f0195c53858ed12d6683a2e8afa30c52f364aa63f97dbebbf71a4dc2e9e"
 
 [[files]]
 file = "config/rsls.properties"
-hash = "22ce6b24c6fb97d2de32b21e94191dd232f674ac17b53d1235cb7fa3a2d350b9"
+hash = "8f7de16dc60fa01fa492626f7e422c40678e8b8f796a8e529618caa94afac85e"
 
 [[files]]
 file = "config/sable-client.toml"
@@ -10338,6 +10382,14 @@ file = "config/sawmill-common.toml"
 hash = "f15e6915236f38a7ada3460f1b426db161ed449e350922f0c160296a19275f5a"
 
 [[files]]
+file = "config/seamless_sleep-server.toml"
+hash = "d1f653364856716e0a16d0d2cad71eb211c4b5cbf765e4e260f021f1ae2797ee"
+
+[[files]]
+file = "config/seamless_sleep.toml"
+hash = "9eb1bc978773313e9b81c3b8a790a342333affd7eba82c6344be14ab1f839c6f"
+
+[[files]]
 file = "config/seasonhud-client.toml"
 hash = "d050532a85282a4b7a0e248abe96976ba4b69d1448d894c2adaa8341895faa9e"
 
@@ -10355,15 +10407,19 @@ hash = "aef91897ca60187e81db5761222f2e211d5ba6ab73e9ede184655589f7272b2a"
 
 [[files]]
 file = "config/sereneseasons/fertility.toml"
-hash = "b5553c2b075d14fd18fbc39d01afa038910418626fdefc10c0e5cdb134091744"
+hash = "f63f94b985285add146c73a8747d278cec3d386807855b25de0e1db9962c153f"
 
 [[files]]
 file = "config/sereneseasons/seasons.toml"
-hash = "31bba5d69d46250ec7ec2dfc803109b051ea7eb38d360da8ea30ad0640ab07d9"
+hash = "14c497c9bbb259189266e74147ff921daa48a393228c5c275b76e4eb05b1c446"
 
 [[files]]
 file = "config/serilum/collective.json"
 hash = "f41ad25ed0e7d6959ca361b5b837140f8ab178c39b65e6d32cd9359c1d663c5f"
+
+[[files]]
+file = "config/serilum/collective/linger_messages.json"
+hash = "8ff5730d9cca75b14a000cefab527c916d3467b4528a93da414bc1160684158b"
 
 [[files]]
 file = "config/serilum/healingcampfire.json"
@@ -10372,6 +10428,14 @@ hash = "6b107cc438e028b91507b808f6f07397eead7349c53bf3cc13ae53bbe985811d"
 [[files]]
 file = "config/serilum/respawndelay.json"
 hash = "d81463015450b4b1270a906f47503546cec607d178c6d5a573005eb933b396cd"
+
+[[files]]
+file = "config/serilum/sleepsooner.json"
+hash = "e72226cce403dee60e82245ece7d96b228cc7f270b596c3b7969fad87816b92e"
+
+[[files]]
+file = "config/serilum/snowballsfreezemobs.json"
+hash = "785e8a121d0ca169c9725dfa5e964e4abfc60676b13e747fef8856b3bbc676a8"
 
 [[files]]
 file = "config/shiny-server.toml"
@@ -10383,7 +10447,7 @@ hash = "f425d766957c85beb2a952855341b93ba2992dfb39a7cab079d685a720fcf961"
 
 [[files]]
 file = "config/shs_remains-client.toml"
-hash = "8f82aa98b2f9eef4b6512650a5d95b38e050e317a4e37582cf64d95ce190d64e"
+hash = "6154b16da47f1b7f7d05ab0cdbb7be918526a631c1bfb10dfd0b296f3c239fc9"
 
 [[files]]
 file = "config/shs_remains-common.toml"
@@ -10450,6 +10514,14 @@ file = "config/sit-server.toml"
 hash = "a55a06cbc90fbdc7e292ad2a5b25328c37e66dc57d5b486e80730dc5b54eab34"
 
 [[files]]
+file = "config/sleep_tight-client.toml"
+hash = "1d1e61e92fa0ecbb52d6fe648864a1602c0c4f2e0cdda5b3d3ec991f0c0aff6c"
+
+[[files]]
+file = "config/sleep_tight-common.toml"
+hash = "412ebe26f5dc5a725507cfb5fd7e9435b726e1268a032666b5943a002e21b0e4"
+
+[[files]]
 file = "config/smart_bounds-client.toml"
 hash = "addac15809119439a6bbd90c415da6bb196383002fc7b6741cf95b7176e42001"
 
@@ -10494,6 +10566,10 @@ hash = "b627c4456e6fa0bc4b5f85e2f1cd949faedae3cb9afdaf2a5f52e6f3b6ae1f01"
 file = "config/sodium-options.json"
 hash = "0846d3b35c942b3b533489788ca1157b029bf3ffc99b57314986be005e0e0459"
 preserve = true
+
+[[files]]
+file = "config/softimprints/softimprints-client.toml"
+hash = "4ffd9d6d8beb93af14f60f49fc1601014c4b997c4404c820eedb0cd3885c6212"
 
 [[files]]
 file = "config/solcarrot-client.toml"
@@ -10541,7 +10617,7 @@ hash = "e26b00784bb6239988759ed1a64551b9f301dc33c5a855d91e976ee4bf40ac8a"
 
 [[files]]
 file = "config/sound_physics_remastered/sound_rates.properties"
-hash = "880836ec13f98585789e30d0c4b52b0b1adbc2a48e7f05e6ecfbc36f95958e82"
+hash = "eeba3da2b7ce10c4745d99c2466ec509f16c25b0cc52b72c0e99aa9393737ce1"
 
 [[files]]
 file = "config/sound_physics_remastered/soundphysics.properties"
@@ -10594,6 +10670,10 @@ hash = "acd785f5f730b20468cae959c5d5afb2827036cc21f2b1a6ca4d96f41ad29ab1"
 [[files]]
 file = "config/species-server.toml"
 hash = "3f9b6781ad7dd06d40b0eab153c6bbd32739ac676247baa90b7b6cb488f20192"
+
+[[files]]
+file = "config/spyglass-improvements/settings.json"
+hash = "0a19036936420b0045fab196758eacb65f31e8560d41b858a6afebe63208f4a0"
 
 [[files]]
 file = "config/starbunclemania-common.toml"
@@ -10657,7 +10737,7 @@ hash = "5e26a7887e2271558c8b65e456b2c7cc040469cc1c21ff78ad727623c0a87296"
 
 [[files]]
 file = "config/terrablender.toml"
-hash = "94e3dfb24b7b1b4261bc54d775261bc4cef769984f437722707e9a64e1b2c173"
+hash = "cff6a9a0d415b19b9852844c0ad5bb2b1cfdb9fce12e729e7228a6521fc95927"
 
 [[files]]
 file = "config/the_bumblezone/bee_aggression.toml"
@@ -10696,6 +10776,10 @@ file = "config/threadwatch.properties"
 hash = "d46606c254656adce06f278193e764ec10cad12a286612d23542034c6b4f35c8"
 
 [[files]]
+file = "config/tia-client.toml"
+hash = "0ca0046fd58e22689a2a94509bd273f019f401f253e872a50d7af6903b6dfb4e"
+
+[[files]]
 file = "config/tiab-server.toml"
 hash = "030d096c196f30a2d1a52f33bf957ebfcefaf07c77b3f065096fd4b1f1632fe9"
 
@@ -10705,7 +10789,7 @@ hash = "6a6d3f77f88598206f8edeb23e48afafbcee758f69eb4f430fbeded6e76d0cfb"
 
 [[files]]
 file = "config/tide/tide_server.json"
-hash = "83e0d650511b8a3780c26bf5bc158d0e7378fbb79c4acb247cfefa07ff5dbd89"
+hash = "21637d8c2986c8e786ef18c1cf974f1406127cdf0860122174b2d12dccdee1bf"
 
 [[files]]
 file = "config/titanium/titanium-tags.toml"
@@ -10998,6 +11082,10 @@ hash = "d4618e607b629668b7f10e8641667c2104799627546173a142f45317f773b7d3"
 [[files]]
 file = "config/visualworkbench-server.toml"
 hash = "31e78df15ea394de05862d3b24c5031ea3eddf102cd117834f62acd3491314e6"
+
+[[files]]
+file = "config/wakes-client.toml"
+hash = "0c83f8b8431a7cc079f56da7e661d4e64094a55c7d43fd2336ee9b832ba62d68"
 
 [[files]]
 file = "config/watut-client.toml"
@@ -18921,19 +19009,51 @@ hash = "a38916fa2761f4836bca01d2d9488efe392ac2d71f7ab03b3dd050e4ef722628"
 
 [[files]]
 file = "kubejs/assets/nossa/textures/questpics/painel_na_bestiario_faixa.png"
-hash = "e1e0ac887aefebd958eae1e4a0b6c29b4f20ea3523aef77fc01e015ae6d6ea16"
+hash = "2b4662100134f7ba083c546e319b152fdc423c8b4dbc426c03f16669c46fe714"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/painel_na_bestiario_v0.png"
+hash = "09210a377c0c7f9cfa6c33856fe413b33264763a938bb52684d56390355169ef"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/painel_na_bestiario_v1.png"
+hash = "4a24a3bc9c017006c5a624db8ee895745b77e8101a21cef7c2cd99459875d8c8"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/painel_na_bestiario_v2.png"
+hash = "30364ff33cf23cb72803f65ac484bae1cd08984b0a0ce39cc457ea7d0386611a"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/painel_na_bestiario_v3.png"
+hash = "7d57aacaaae120f9a8c053b4849a4581c058fdfd47fc29eef37579b50b7611b7"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/painel_na_bestiario_v4.png"
+hash = "4e79c93f692267a31e4a189c1f45f67a68f1b26a72e6e85e0b220a06579abf6f"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/painel_na_bestiario_v5.png"
+hash = "30364ff33cf23cb72803f65ac484bae1cd08984b0a0ce39cc457ea7d0386611a"
 
 [[files]]
 file = "kubejs/assets/nossa/textures/questpics/painel_na_bruxaria_0.png"
-hash = "5c3de9e2163d80d40904c6928bf822fd14c63b0cc8dc9ea5cec16e5f844b653b"
+hash = "c82c02ebff3cab01d39eb8d469b50e4b4ddef9281eeee9c11e849bdb696fab91"
 
 [[files]]
 file = "kubejs/assets/nossa/textures/questpics/painel_na_bruxaria_1.png"
-hash = "2229d17808e56cf470b82420c1140de35aefe8de023428f5a2753e8a84086353"
+hash = "9f0f065a7307f572ac3a273f869a6811b5cac6687aa878e36ede907d28eab4c6"
 
 [[files]]
 file = "kubejs/assets/nossa/textures/questpics/painel_na_bruxaria_2.png"
-hash = "1eb5e3e7174e23f6acf2c648eae2501c0030ed044fb0158277de521a3e756ac1"
+hash = "b2d497d045a1a60130284d6f37fad350dcaae3600c2f4a20229f7466a41e70ed"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/painel_na_bruxaria_v0.png"
+hash = "5666f865d94e09bba38857195395d757e81f55d847ee14172a7b2dae700e794e"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/painel_na_bruxaria_v1.png"
+hash = "5666f865d94e09bba38857195395d757e81f55d847ee14172a7b2dae700e794e"
 
 [[files]]
 file = "kubejs/assets/nossa/textures/questpics/painel_na_cap1_faixa.png"
@@ -18941,71 +19061,151 @@ hash = "565cc769077b3bed75f3bdeffc5e06abe45b3cd0d202831d93a71e49af836800"
 
 [[files]]
 file = "kubejs/assets/nossa/textures/questpics/painel_na_cap2_faixa.png"
-hash = "183de2ea227f578dfa370361af189670d4616aae1943416d2a3ca25ed70eff8c"
+hash = "155f01946083bfe1cdc9682ce9f48fb6a92df5f6d2c74e823d86cfa883531dee"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/painel_na_cap2_v0.png"
+hash = "10288e50664396c2d594b1e348e0983032ca062b45ead0be907e354003ab3949"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/painel_na_cap2_v1.png"
+hash = "171c29bf296d9e6c269a3519357d45df19244588192e418329b74df1a044db7e"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/painel_na_cap2_v2.png"
+hash = "7f369c260c1388b5ecd22c549d38f3ef3957078610b085faa171ce150e2c773f"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/painel_na_cap2_v3.png"
+hash = "10288e50664396c2d594b1e348e0983032ca062b45ead0be907e354003ab3949"
 
 [[files]]
 file = "kubejs/assets/nossa/textures/questpics/painel_na_cap3_faixa.png"
-hash = "50b763e559a5099a40c9e5c0669af1c80d7be81240219fd61f37210745ade10f"
+hash = "0a2644cfe9ce438f921c17f34d0994705091d050d2906e958548e9655342d91c"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/painel_na_cap3_v0.png"
+hash = "c750b57ecfb506523c968d8b15c231794776b6b3c29e9b0372b17bd4e64f7c48"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/painel_na_cap3_v1.png"
+hash = "cf46d2337141f591885608c8c5902978ffb790fa570720c6029c913eef7abf29"
 
 [[files]]
 file = "kubejs/assets/nossa/textures/questpics/painel_na_cap4_faixa.png"
-hash = "5338be1ce9c32b282925ca9ab54733ec6632272b8fae571cad8b3610b3852773"
+hash = "d77e98c31f1ae55cc8290b6d1d19552aef60bae9614d9961abb47b9a00c4bd05"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/painel_na_cap4_v0.png"
+hash = "1a948fc5a136bd259fc02bdd9b4ca2077f2b2ffb2ea68c0674c378917450f6b1"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/painel_na_cap4_v1.png"
+hash = "e60dd90de2218d53583941d8e6a349d30e9ea2fe817a4ab93d823f3404fe003e"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/painel_na_cap4_v2.png"
+hash = "26992df9556d5906426bfcaff1396e6a08553152fb10d47c1006c12c852ab64e"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/painel_na_cap4_v3.png"
+hash = "275cd311ed0f2d49d6022f350de182e3c215c8d95cbd61cfbcd1095b9d07c436"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/painel_na_cap4_v4.png"
+hash = "275cd311ed0f2d49d6022f350de182e3c215c8d95cbd61cfbcd1095b9d07c436"
 
 [[files]]
 file = "kubejs/assets/nossa/textures/questpics/painel_na_cap5_0.png"
-hash = "ed30d3fe74e9f940798a145c945b1f804305f121e9bb7bafe6b66fe8489d63fc"
+hash = "f2c06f53c29baa2404483e145458dc51b52daa5479d737bcbf1d4454618c8823"
 
 [[files]]
 file = "kubejs/assets/nossa/textures/questpics/painel_na_cap5_1.png"
-hash = "89f8c6251a242431bd9992857f33a686eb0f8dc2ce6cf16cc65cc5da34aefca0"
+hash = "dc1dfdb22c40bdaf4838a16379a710624b3bac1827d08d145ba2f851a0a64e7d"
 
 [[files]]
 file = "kubejs/assets/nossa/textures/questpics/painel_na_cap5_2.png"
-hash = "c59961e5ebf502fccb40d9a0250aea990957a8deaa44bb2b6056860ff575339e"
+hash = "78b779ae9896d14fa6c92afff0f0a94d4ced2bc0228d452f4192ad16112edecc"
 
 [[files]]
 file = "kubejs/assets/nossa/textures/questpics/painel_na_cap5_3.png"
-hash = "9d824958878c65f28e5368468630faaf832bf57b56e9048ff4925a660a6e3919"
+hash = "81e2170dcbbb011ba44708a981b6a86f185ecad8b75d5b0882d1251ea5887154"
 
 [[files]]
 file = "kubejs/assets/nossa/textures/questpics/painel_na_cap5_4.png"
-hash = "40ad43d3c045d342fd61069c6e415e0524531c61591929c8c0518a4de270c2f2"
+hash = "87aeef6c2e459c053f9666954ba1b481a9f0d8593e9ea99c62fb2c8e91585459"
 
 [[files]]
 file = "kubejs/assets/nossa/textures/questpics/painel_na_cap5_5.png"
-hash = "4f69850c141295e36121778bd8190471cbd170d5e200017682684a2f1cf749ce"
+hash = "5462d2ff8a0331eb21887594bf22eeb662264d13d3925a995e5875a3358edbce"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/painel_na_cap5_v0.png"
+hash = "aad8179b1fcf67e19ef5b25448d5d5cfbd6c459a7ac5ec54f35b0ee2de538957"
 
 [[files]]
 file = "kubejs/assets/nossa/textures/questpics/painel_na_cap6_faixa.png"
-hash = "24cfc4454a1574be38d9fdb49649d8b4df2a2f2f14f737dd0de6cad1aacab7c4"
+hash = "98aee3a823cedad00c49a0de318fa40270d5e7480c560a849ea6cedf20dde65a"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/painel_na_cap6_v0.png"
+hash = "089f2c91dad9dad5ba9e689ed621c4dac2fd7615a8931a49cdef402ac4cd1f5c"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/painel_na_cap6_v1.png"
+hash = "82e68fe71cc05e98c1f63ec5f49bd4c12034551db9da9580a1da481ee2720cd9"
 
 [[files]]
 file = "kubejs/assets/nossa/textures/questpics/painel_na_cap7_faixa.png"
-hash = "df7fea511fcbbd6397d81451db848e6330b6c53baeb02f61473f5f17bdc892f0"
+hash = "d71a69b26b0cf35ff3eb93a5ce928aea55bfc04a32955eb9a8d57abb58fda481"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/painel_na_cap7_v0.png"
+hash = "62261f98c280edce055b5a802173b6847b079626c880ae4b775c9396d45c0204"
 
 [[files]]
 file = "kubejs/assets/nossa/textures/questpics/painel_na_cap8_faixa.png"
-hash = "cec2b1b458d6fc583f1817f08c07eab973185a58730568529d1d86729c673477"
+hash = "4eeb3593d468e8eb0900139a98e0def9d6b26ca43898e7ef9d1331aa8b933714"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/painel_na_cap8_v0.png"
+hash = "15190ee4f4a0cc5ba5a48adbf5f4b8d4905420887b46b9a656d51928de8e71db"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/painel_na_cap8_v1.png"
+hash = "65e53d42e9b21dc2ba9e4af7a10e1c0c380a7c8a23909ef2eb9b6e54fa7aed00"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/painel_na_cap8_v2.png"
+hash = "e4d090f712d7489035ce0e4cc443dce764312ca670924345e4563459dafb745b"
 
 [[files]]
 file = "kubejs/assets/nossa/textures/questpics/painel_na_cap9_faixa.png"
-hash = "b1cab2d77f2ce339714a5d2cb09c235b53f8fb6b254546d1086ef4355f80be48"
+hash = "24af547834c1d889cbe9cbb9f155e0798f2e1f9c98d2e87b9c360a034ecc1994"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/painel_na_cap9_v0.png"
+hash = "3bacf621e3fc0d7b78c68a578d1475f740f8da25020b0ab4955e03b571490438"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/painel_na_cap9_v1.png"
+hash = "3bacf621e3fc0d7b78c68a578d1475f740f8da25020b0ab4955e03b571490438"
 
 [[files]]
 file = "kubejs/assets/nossa/textures/questpics/painel_na_cozinha_0.png"
-hash = "698c5e4e9b0bfd6de4ec9d89fe50519b1014229285ae0e58568d25df8aa4f950"
+hash = "0efdb1e1333ee6a6c70f072dada941e17055e2f313368761a2ec9335a0f381e8"
 
 [[files]]
 file = "kubejs/assets/nossa/textures/questpics/painel_na_cozinha_1.png"
-hash = "b03e2b7dc5f4c4efcb90d0f46c9af4bb203833937f0490fb766fa73b64f596a4"
+hash = "e022f70812a91ba047c893a182e25edcf01d675c35777e6777cb737262f997ba"
 
 [[files]]
 file = "kubejs/assets/nossa/textures/questpics/painel_na_cozinha_2.png"
-hash = "bc27859c899d17424660a106085d0090bba9ad5c3885dd4bd45b5c9a51c9f304"
+hash = "851bdcaedd9aa5f678eef5cffea274b02ab35c6ae781f51f44971d833b249b28"
 
 [[files]]
 file = "kubejs/assets/nossa/textures/questpics/painel_na_cozinha_3.png"
-hash = "533a09988cd6e9747679a262c4ab8de6a0c19768a7bb0a7ad1e41404b770cb69"
+hash = "7477695e176d1413519fd6820122bf327004608fa5234d17ea9aae794b9378bf"
 
 [[files]]
 file = "kubejs/assets/nossa/textures/questpics/painel_na_cozinha_4.png"
@@ -19016,16 +19216,32 @@ file = "kubejs/assets/nossa/textures/questpics/painel_na_cozinha_5.png"
 hash = "9257deca42c46f2c8453297143a6feebca40329f0ae49712f0b503b855f6c1fe"
 
 [[files]]
+file = "kubejs/assets/nossa/textures/questpics/painel_na_cozinha_v0.png"
+hash = "c18dd82c77fb3d28f03a2ceb69f7e4df2464b825243f6da35b7a135fcab98b93"
+
+[[files]]
 file = "kubejs/assets/nossa/textures/questpics/painel_na_galeria_faixa.png"
-hash = "45a54d8db840ff2aba442b451ff1a895320f327d1ce1ff28296720870949927e"
+hash = "4cd31307695d2f696771a1f14ff3faa130929306a6b79e7cb878bf7420ff206f"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/painel_na_galeria_v0.png"
+hash = "35cf229826bf0f36434314c8c6c4b75d8819e8310203858f39977cfdf1436c3a"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/painel_na_galeria_v1.png"
+hash = "044b77398066e339cc2866f5c4c8c754872058dc73ae927b1c93751f8e979cfc"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/painel_na_galeria_v2.png"
+hash = "a10178fbbcfbdf036708b47aab2a8ae50954dbb0a9e39b412f8995b2ec8bb806"
 
 [[files]]
 file = "kubejs/assets/nossa/textures/questpics/painel_na_oficina_0.png"
-hash = "bc65e43ba0833b2e0e730ae366eb2a699818da60b72eaa05a16e5c7c69bdd34e"
+hash = "071fa8fc57d1584e76184b7d693cc45e9db2a42750b1cef3cca79b780106fc17"
 
 [[files]]
 file = "kubejs/assets/nossa/textures/questpics/painel_na_oficina_1.png"
-hash = "565a307cac44e491fa947165a05485990066e8fde3570f5c5d12e471fda74f16"
+hash = "ef11af0aa3c01167508be3e527281b29239dd678de32e7c9536591192c0cdae3"
 
 [[files]]
 file = "kubejs/assets/nossa/textures/questpics/painel_na_oficina_2.png"
@@ -19040,8 +19256,36 @@ file = "kubejs/assets/nossa/textures/questpics/painel_na_oficina_4.png"
 hash = "94e0e5ec5b6e268f4b5f8b24379e6327254bbcebf990e5e1b462c11ba16494c8"
 
 [[files]]
+file = "kubejs/assets/nossa/textures/questpics/painel_na_oficina_v0.png"
+hash = "ec20948c98aa00b4b9da4d9af350a834b67b41f7fc12a1ff44239bc0999c8939"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/painel_na_oficina_v1.png"
+hash = "bf3559f9de4da884d9a6e81405efb06a19c3f6e157c3c6c6ddfcac5240142e0b"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/painel_na_oficina_v2.png"
+hash = "bf3559f9de4da884d9a6e81405efb06a19c3f6e157c3c6c6ddfcac5240142e0b"
+
+[[files]]
 file = "kubejs/assets/nossa/textures/questpics/painel_na_pescaria_faixa.png"
-hash = "fb5b1e2d9d9f05c8d9f0b66b5ccab54a95037b752a52632765023738248f08f8"
+hash = "a613c6e4a137fe948118f1b5154dfe83dbc1a716d6568036e54afbf729323351"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/painel_na_pescaria_v0.png"
+hash = "de376f9b4aa11f5f91656a131ca218760f182bb87ce9100b5a2871eff8603a26"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/painel_na_pescaria_v1.png"
+hash = "de376f9b4aa11f5f91656a131ca218760f182bb87ce9100b5a2871eff8603a26"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/painel_na_vidaboa_faixa.png"
+hash = "ca666114aaa02d0f4b052e48bfecaee17480228d9d4d2088dd5c7e809f894aa1"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/painel_na_vidaboa_v0.png"
+hash = "f444339a32f9e18781ab91015dc573e1a56e74eb565308596e81d18d6b504cd3"
 
 [[files]]
 file = "kubejs/assets/nossa/textures/questpics/rotulo_na_bruxaria_0.png"
@@ -19049,11 +19293,11 @@ hash = "9ef855c88cf40d0c77561683214351cc6b0c286290ce789b016bfd9d034cb7ef"
 
 [[files]]
 file = "kubejs/assets/nossa/textures/questpics/rotulo_na_bruxaria_1.png"
-hash = "16b4383c12a3db22e57b4490386b9f5611b5af061fcd450cbf89fef6de942f33"
+hash = "e7b567d5b7cde963914a6e17b89c2c8d207803faec3d17ff0937eebef996812e"
 
 [[files]]
 file = "kubejs/assets/nossa/textures/questpics/rotulo_na_bruxaria_2.png"
-hash = "e7b567d5b7cde963914a6e17b89c2c8d207803faec3d17ff0937eebef996812e"
+hash = "c636306e7294e449ef935aab986310d416290c09b787f0bdba050bd47cb2ca0b"
 
 [[files]]
 file = "kubejs/assets/nossa/textures/questpics/rotulo_na_cap5_0.png"
@@ -19109,7 +19353,7 @@ hash = "7d57b40344c2b401922fb7e15471f79c37c56dda8defdc85e6dd7921e5ddfe63"
 
 [[files]]
 file = "kubejs/assets/nossa/textures/questpics/rotulo_na_oficina_1.png"
-hash = "0658beceb69d283ba78ac66d7a53df00a3999454836c47256abe7bd7c571dee0"
+hash = "3ae2c98c2480e8d679d5a859f8f18de18b4ba2d9c34f2f3d751d364fb042e612"
 
 [[files]]
 file = "kubejs/assets/nossa/textures/questpics/rotulo_na_oficina_2.png"
@@ -19125,11 +19369,11 @@ hash = "3ae2c98c2480e8d679d5a859f8f18de18b4ba2d9c34f2f3d751d364fb042e612"
 
 [[files]]
 file = "kubejs/assets/nossa/textures/questpics/titulo_na_bestiario.png"
-hash = "105478e76cfcc2a1a8ab0904937c5034b2cb3a55668d85221c635a80b387cc84"
+hash = "826d38080b1d6f33fe4fc013e07b528366bf72a97c75d3c18980771dee983161"
 
 [[files]]
 file = "kubejs/assets/nossa/textures/questpics/titulo_na_bruxaria.png"
-hash = "b91c5ee4331fa86a31479ae40538edc15298a17f1e2248c7e106e74ec7811d2e"
+hash = "39ce22b2fb04a9afe48013d0469f27d09cbf151efee341f4ffc5113849896411"
 
 [[files]]
 file = "kubejs/assets/nossa/textures/questpics/titulo_na_cap1.png"
@@ -19137,51 +19381,55 @@ hash = "a5b95703f71c25c443df8ddd0f49a845b6fcbd3c595130e11c109592c02ac3ea"
 
 [[files]]
 file = "kubejs/assets/nossa/textures/questpics/titulo_na_cap2.png"
-hash = "83460dae984f15fb92932d03089a2bc6f543fc22d876513c3261d0b1b8a0357f"
+hash = "4b081f43e0de6a95ceb777ab22d59882e4592c19dcb4b50751af843dfd7d2c98"
 
 [[files]]
 file = "kubejs/assets/nossa/textures/questpics/titulo_na_cap3.png"
-hash = "6b919d152cc3d1ff4853528848228d032d1c18b33f086f654f82b278a445f9b3"
+hash = "aeba5f4f942ae8e3251c4475a7f0e9e8c34d5342e770da393fc8c0b77c16777d"
 
 [[files]]
 file = "kubejs/assets/nossa/textures/questpics/titulo_na_cap4.png"
-hash = "5e0b026535f0fe4d8048d3e79afc241dcacb788cff26162632f42554c6792ae6"
+hash = "c683ec79a14551aefeea1d619ed476529a226c8081d1d0cfc8c29046d3843614"
 
 [[files]]
 file = "kubejs/assets/nossa/textures/questpics/titulo_na_cap5.png"
-hash = "764d364a3437cc7ecc7dd3819f838024dc6ba203cbc35e657015432508294345"
+hash = "39420f28a0af8960a12e5e5e556cd4060f7e804a71a0e122a846c9f31247154c"
 
 [[files]]
 file = "kubejs/assets/nossa/textures/questpics/titulo_na_cap6.png"
-hash = "ca3fd6ae9bbee78290c785238a0a3724200aa68a6b34061977dd8761f37e0b6e"
+hash = "87d35b9bd9f5960e23efb553fcaad7f0b2ede4a0c9d70666b83f4902a2866144"
 
 [[files]]
 file = "kubejs/assets/nossa/textures/questpics/titulo_na_cap7.png"
-hash = "65134266240c630a9504e13fc6dab0741e1d1418209304260695f737bcb5eb2f"
+hash = "baf292ea798fd7c030b314f794b712aa1e9869a242e29a2fabafd63b9724afe3"
 
 [[files]]
 file = "kubejs/assets/nossa/textures/questpics/titulo_na_cap8.png"
-hash = "c20b8abbf775b6a5cc6756fc3c7d7d3ae0dc09a4fbae1d3cecc20a0569607c77"
+hash = "329cd95eba1ac3003566706fde9fc49c2304480e65a2bf8b2a6a7495eee70285"
 
 [[files]]
 file = "kubejs/assets/nossa/textures/questpics/titulo_na_cap9.png"
-hash = "787651eb946a62164a5906e30e030ad936b99e98edf789788de4a7b81418989d"
+hash = "d36956839faf7e9583f62d6952b394d9d6f58847740bcaac1a25989243fae5eb"
 
 [[files]]
 file = "kubejs/assets/nossa/textures/questpics/titulo_na_cozinha.png"
-hash = "64f05f2acb57c15d1e10765fec227c8a3f8514cb93509b846179d4e328f82160"
+hash = "b0f98e365e74e08a8f7cc392bf08d4360303e0b142ba832688bfdfdb2252d4bf"
 
 [[files]]
 file = "kubejs/assets/nossa/textures/questpics/titulo_na_galeria.png"
-hash = "2b5d1b5c06911be4d9517d63f52bdf3a8ad63b22acbd46a64bd4191b2300ae4a"
+hash = "94b8da230dd7d7e2b5d75f0267c4962b030be71bba10362a038b516a6478a6ec"
 
 [[files]]
 file = "kubejs/assets/nossa/textures/questpics/titulo_na_oficina.png"
-hash = "09ef2af298f0174f29f0c41527f61194d7c2d91c460292ea077097afbe0fbadb"
+hash = "c51c0d799c1ad33f7dff77a6ea5cba0cd1e33b3b1b8b556bf22ea46c92ec59b1"
 
 [[files]]
 file = "kubejs/assets/nossa/textures/questpics/titulo_na_pescaria.png"
-hash = "7b850c093cbc594f7dc4c0f6deed855aa6608628afcb707fc620446585f94620"
+hash = "7636a5326698a50e9e76e59fcd02732ed766466be1d9fff61e89eae4ac2dcd5a"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/titulo_na_vidaboa.png"
+hash = "089d91ed083cb3eac0b44d3918814b1230f15575c857450cb85ca953ab5b00cb"
 
 [[files]]
 file = "kubejs/assets/not_enough_glyphs/lang/pt_br.json"
@@ -19809,7 +20057,7 @@ hash = "a84d3abc2c9ee0c72c09145f9ea3e8cd709d87afa9e12872dc11d68bd3e1c716"
 
 [[files]]
 file = "kubejs/client_scripts/RecipeViewer.js"
-hash = "9b4be7ec3d45886672891f474721b5e7d84036672c7f32e641e54cc7ac5542e9"
+hash = "510efb7959a92b605734a5741d0a7755330aaf37662648ab3b5954e40af10c8d"
 
 [[files]]
 file = "kubejs/client_scripts/att_rpc.js"
@@ -21420,6 +21668,14 @@ file = "kubejs/server_scripts/fix_vida_zerada.js"
 hash = "b23b64639703de3d03a11d9f7803ee1ae4e85fbf78a609f7cc21d74882138879"
 
 [[files]]
+file = "kubejs/server_scripts/medir_tempo_fim.js"
+hash = "19c0ba77c125e86636fcc3cd8529f83cebfc8b88f39bcddc4480c1018af6f7aa"
+
+[[files]]
+file = "kubejs/server_scripts/medir_tempo_inicio.js"
+hash = "6af91ab5b8d915d3ff0f86d6de6fbfcdf4b9afe658231e42cb786f87447334d0"
+
+[[files]]
 file = "kubejs/server_scripts/modpack/atm_alloy_tools.js"
 hash = "7410a92499757fd00ed5b275cc54c98dc07334c792372e6dc303b6a7c60fae63"
 
@@ -22037,7 +22293,7 @@ hash = "edc91c05fa9aea960d413b91fa27aeb7bdb6ec069ac43da6dc3015a0c70557be"
 
 [[files]]
 file = "kubejs/server_scripts/pregen_adaptativo.js"
-hash = "b27a5139342af696319ae559441b3327d2ed15a1589977f55ff773c0b9d4a2e4"
+hash = "50cd043b831b1e671116b5b839ec0ec5a78bce9b7fef24a7c88e57b63e67b5dc"
 
 [[files]]
 file = "kubejs/server_scripts/remains_sem_corpo.js"
@@ -22046,6 +22302,10 @@ hash = "52e85fbf73ddf913b6323bcbc0ed42f704b27f8c255b644132a7369e017dcc26"
 [[files]]
 file = "kubejs/server_scripts/sem_serra_hexerei.js"
 hash = "013bb964ea0643afd9a9b27d699ac8b1814520e620896a0f67d8691df8f00064"
+
+[[files]]
+file = "kubejs/server_scripts/sono_50.js"
+hash = "c468dced45886a20af411f989c75c0606e29ff6eea3795172af2bb831d4c6f9a"
 
 [[files]]
 file = "kubejs/startup_scripts/Applied Energistics/Universal_Press.js"
@@ -22231,6 +22491,11 @@ metafile = true
 [[files]]
 file = "mods/Auroras-1.21-1.6.2.pw.toml"
 hash = "22523481b7a5b3be8e086462d6598a209d5ccdd3fea0c6a2c6384e9aa92b40ec"
+metafile = true
+
+[[files]]
+file = "mods/BEB-NeoForge-1.21-6.0.0.pw.toml"
+hash = "f53b0758dac7bacdf3e939ebc66f10636e6688b4529db65aea3ab230b9368476"
 metafile = true
 
 [[files]]
@@ -22569,8 +22834,18 @@ hash = "f493681afe9d27595b382cfbbc756ea0ab06daa106e5bd8f50b10e6e8cc1076c"
 metafile = true
 
 [[files]]
+file = "mods/Highlighter-1.21-neoforge-1.1.11.pw.toml"
+hash = "a53db3cbfcc59ff30269743315bdaa929271bb7cd31674285a364e8162e44a7f"
+metafile = true
+
+[[files]]
 file = "mods/HostileNeuralNetworks-1.21.1-6.5.1.pw.toml"
 hash = "d8d964dfe772806533fde01d62bcc029e2232fe325d9097865a7397e5f598cf4"
+metafile = true
+
+[[files]]
+file = "mods/Iceberg-1.21.1-neoforge-1.3.2.pw.toml"
+hash = "dbc34ada7af1fe08105d440312f544dc1fc0ef2032ef8bc0adda9f0e9c4fb067"
 metafile = true
 
 [[files]]
@@ -22816,6 +23091,11 @@ metafile = true
 [[files]]
 file = "mods/Powah-6.2.10.pw.toml"
 hash = "a6f8726db6be3d6efc3a3561166db9d30d48dc2feef5e5d7e0ecbff86b3a2f82"
+metafile = true
+
+[[files]]
+file = "mods/Rainbows-1.21-1.5.pw.toml"
+hash = "3d13d6594fa3396e2d06bace18d8aed0f59f3e2490d29e72d199b87db5d96b7d"
 metafile = true
 
 [[files]]
@@ -23234,6 +23514,11 @@ hash = "84fd12a30b0fecc1df5c03b6ec1bcbd6263211e65e17f24075a54773af6bfaff"
 metafile = true
 
 [[files]]
+file = "mods/beltborne_lanterns-1.2.7-neoforge+1.21.1.pw.toml"
+hash = "e2e7959692ada774be405afe09b284e7c142dc698c454d9e72079fe1d9e1eb22"
+metafile = true
+
+[[files]]
 file = "mods/better-advanced-tooltips-2101.1.0-build.5.pw.toml"
 hash = "9009bd5cdcdbc6bc47a7fbb203844d9a551accdd796877bdba5233ac14bbd513"
 metafile = true
@@ -23301,6 +23586,11 @@ metafile = true
 [[files]]
 file = "mods/caelus-neoforge-7.0.1+1.21.1.pw.toml"
 hash = "86cf2ae835b8f3d981af2e88a4d19fdc3dc4f5aa3904c6ba30e25d77d3e9fcbb"
+metafile = true
+
+[[files]]
+file = "mods/cakechomps-neoforge-10.0.1+1.21.1.pw.toml"
+hash = "68f90500084e58e0623c6ea7f4a6a9313034ea2025ef59e16bdfaec4c68bb639"
 metafile = true
 
 [[files]]
@@ -23376,11 +23666,6 @@ metafile = true
 [[files]]
 file = "mods/colorwheel_patcher-neoforge-1.0.5+mc1.21.1.pw.toml"
 hash = "a1d1bb2f867ad26d0b1aaa89cc13b21274d2dd672586863885f526c9c194c68c"
-metafile = true
-
-[[files]]
-file = "mods/comforts-neoforge-9.0.5+1.21.1.pw.toml"
-hash = "b66c76dd9148686b0bccc5166839892b2442197504510bd9cca1306755a18ad1"
 metafile = true
 
 [[files]]
@@ -23588,6 +23873,11 @@ hash = "bc3e79ec7c82f0e4b752ba7f41709e1e87e25169cf96b7c38dafefeaf876a80f"
 metafile = true
 
 [[files]]
+file = "mods/elytra_physics-neoforge-2.6.2_mc1.21.1.pw.toml"
+hash = "475a02a060683c10d4a7ac9e5cbc0b2f68787d4846954e7473f1cc7fc6d9aec7"
+metafile = true
+
+[[files]]
 file = "mods/elytraslot-neoforge-9.0.2+1.21.1.pw.toml"
 hash = "32078c39569bbb4b33d2d86a09cfc18a9f5b63a11d0ba2b186fd07341e422c92"
 metafile = true
@@ -23635,6 +23925,11 @@ metafile = true
 [[files]]
 file = "mods/entity_model_features-3.3.15-1.21-neoforge.pw.toml"
 hash = "f4a956b615a38e9ee0e94396456fd40b0c4d7e4538ff9e7c9a833d10804561d1"
+metafile = true
+
+[[files]]
+file = "mods/entity_pin_cushions-neoforge-1.21-1.0.pw.toml"
+hash = "ea6e76c5502e057671ad83062074ceed0271cf273c9924f5d6ed893419ff8cfe"
 metafile = true
 
 [[files]]
@@ -23708,6 +24003,11 @@ hash = "dff824171060c79b327a4880c2f0546c727a041a489ef3af643ec2dcd9cd0c48"
 metafile = true
 
 [[files]]
+file = "mods/fieldguide-1.27.2+1.21.1-neoforge.pw.toml"
+hash = "1310a75d2e85c2540af63d50883bbe045406619cad4faa102923e4beeccd8273"
+metafile = true
+
+[[files]]
 file = "mods/fireproofboats-1.21.1-1.0.4.pw.toml"
 hash = "4fd9a5e23d8c34d8327d4a035dc793a3522a77508a6af28e5e8793d86a14fb64"
 metafile = true
@@ -23720,6 +24020,11 @@ metafile = true
 [[files]]
 file = "mods/flickerfix-1.21.1-6.1.0.pw.toml"
 hash = "dcce746c053e48a2575d3b5e8da600529c64a9dcca8f798f88ff79182c1b29de"
+metafile = true
+
+[[files]]
+file = "mods/footprintparticle-0.7.1+1.21.1-neoforge.pw.toml"
+hash = "7e2177edc3de4a05c9e2c1f3cc234b2aa6f1948bdf633d4da93957a71493f5ee"
 metafile = true
 
 [[files]]
@@ -23828,6 +24133,11 @@ hash = "760b68f2927bf6e2043afa4e3a19956f5405e4dfad2940bb6140c904974cdcad"
 metafile = true
 
 [[files]]
+file = "mods/fwa+1.21.1-neoforge-1.3.10.pw.toml"
+hash = "5c55fcea10813a270865d569bc83b9c59b53e11ede7ec57686c00220385d2727"
+metafile = true
+
+[[files]]
 file = "mods/fzzy_config-0.7.7+fix1+1.21+neoforge.pw.toml"
 hash = "0431771ba664f762587b1d876b0cd0ef4ca0751aed1a5604dfb5f4190f29d409"
 metafile = true
@@ -23861,6 +24171,10 @@ metafile = true
 file = "mods/graveyard-NEOFORGE-4.0.1+mc1.21.1.pw.toml"
 hash = "74a7076d2c8ededdc31d41dbfd1b88780df713218ef112a61d293df4533c1533"
 metafile = true
+
+[[files]]
+file = "mods/guia-0.4.8.jar"
+hash = "528f23de3f4fa9cc569e5a4d3c966d5fbdcd33296af2627bb1d3b8d8af31f24d"
 
 [[files]]
 file = "mods/guideme-21.1.22.pw.toml"
@@ -24042,9 +24356,9 @@ file = "mods/jei-1.21.1-neoforge-19.70.0.469.pw.toml"
 hash = "4a5ea596148af390e53eaa5225a5569f15cda6ace0c51edf9c6b175cf6030322"
 metafile = true
 
+[[files]]
 file = "mods/jeileve-0.11.0.jar"
 hash = "cde22d82a725bb443c5bce80407915d2cfe7fafbd1884f4943ccf62c6266864b"
-hash = "ef192d81bc25da6c6068472eb467fafecd46eb6a968273654b73ef14ab5bbd2e"
 
 [[files]]
 file = "mods/jumpboat-1.21.0-1.0.5.pw.toml"
@@ -24064,11 +24378,6 @@ metafile = true
 [[files]]
 file = "mods/justenoughbreeding-neoforge-1.21.1-3.3.1.pw.toml"
 hash = "e6432c819a2577e9bd4d89ce4020a2ec85c14426cacd516ecd3da03236479982"
-metafile = true
-
-[[files]]
-file = "mods/justzoom_neoforge_3.1.0_MC_1.21.1.pw.toml"
-hash = "c410f9944521f0ce90341eaa958c00ee6d396d68729b91248f6cf39d868eedfe"
 metafile = true
 
 [[files]]
@@ -24124,6 +24433,11 @@ metafile = true
 [[files]]
 file = "mods/lithostitched-1.8.1-neoforge-21.1.pw.toml"
 hash = "93f98a3019a5ce1bda97af2c3e937aaa2adbe4e4dce46e74b130d32cbfdc80a2"
+metafile = true
+
+[[files]]
+file = "mods/littlejoys-neoforge-1.21.1-21.1.19.pw.toml"
+hash = "dd5dafe6177758378c0c7bcc6d9bb62aea0e49236334685744cbd5217c2d12ec"
 metafile = true
 
 [[files]]
@@ -24292,11 +24606,6 @@ hash = "547f54d0587d4f4201073b2bc498831a6e22b67630699e01d9e1f0afbe36b7d8"
 metafile = true
 
 [[files]]
-file = "mods/modular-routers-13.2.7+mc1.21.1.pw.toml"
-hash = "ad352efffdd37b46fc9f0f696098c20bce9afb472eb698bb525e29e6fe2b085b"
-metafile = true
-
-[[files]]
 file = "mods/monsters_in_the_closet-1.0.3+1.21-forge.pw.toml"
 hash = "0ad20b28ffaa217cbcb0699d665a88163856c93d341644a44bfd4c21adbeb916"
 metafile = true
@@ -24374,6 +24683,11 @@ metafile = true
 [[files]]
 file = "mods/novillagerdm-1.21.1-6.0.0.pw.toml"
 hash = "1e2775ddbb374398b9bc96af25d64f29db816e96d869ab2be92e9c33540dd583"
+metafile = true
+
+[[files]]
+file = "mods/nullpresence-1.0.3-neoforge1.21.1.pw.toml"
+hash = "2f5d21a60d7faae6076542fc98fac9415b3c2aaea89d9de447ebd18c338795be"
 metafile = true
 
 [[files]]
@@ -24647,6 +24961,11 @@ hash = "9a1f3cd37825b367361bf3710d2ea4b3075b057d7e5c14b566a0bb4cf8c0e3c1"
 metafile = true
 
 [[files]]
+file = "mods/seamlesssleep-neoforge-1.21-2.5.3.pw.toml"
+hash = "ab02e5fb642d57b1371910948cf8927055f9d0d2b6a70c1f3e4c6cd0907db8cd"
+metafile = true
+
+[[files]]
 file = "mods/seasonhud-neoforge-1.21.1-2.0.12.pw.toml"
 hash = "aad07e7de0a4badde68b6296262fec6579aa9a6b6110c50e41ff3226aee4c7d0"
 metafile = true
@@ -24656,8 +24975,12 @@ file = "mods/semanuncio-0.1.0.jar"
 hash = "efc450b5ea80cd1fb2d19012f4c1cf88124f149ffc55b00d8e56f5338065bece"
 
 [[files]]
-file = "mods/semtravachunk-0.5.0.jar"
-hash = "996f4848d1200f43b5becb0aec820e7770e57c899086c727f9995dd3b19518ce"
+file = "mods/semfantasma-1.0.0.jar"
+hash = "809b232e28d5e118cb8fd171646d597ddcff28c97e0444ee867fca6a8eaf4d71"
+
+[[files]]
+file = "mods/semtravachunk-0.5.3.jar"
+hash = "39519d1443d5729d1e41ae474bb02cff9983112be1b557984f0efe42023db2e5"
 
 [[files]]
 file = "mods/sgearmetalworks-1.21.1-1.5.0.pw.toml"
@@ -24720,6 +25043,16 @@ hash = "bea5c334329167c70e633a3dad78b368bca304f1da00adea9d2ceea765945992"
 metafile = true
 
 [[files]]
+file = "mods/sleep_tight-1.21-1.6.4-neoforge.pw.toml"
+hash = "ac06b99f578761b985a4596e961f71ca43c1952ba5531a740edf6d1c745ad9a4"
+metafile = true
+
+[[files]]
+file = "mods/sleepsooner-1.21.1-5.2.pw.toml"
+hash = "1af15277130d9b969c7b4a8d021212f788abbcc72104f98f7c1f66c7dc4bc5c9"
+metafile = true
+
+[[files]]
 file = "mods/smart_bounds-1.1.0.pw.toml"
 hash = "b0b7a0b049448f0b117d4a4b920347cf8f493089ccbb0e6c608ebd9fa4960365"
 metafile = true
@@ -24739,6 +25072,11 @@ hash = "795add4311193a40605f4664f0f165630715d8498d199850c792fe5d09ce53c1"
 metafile = true
 
 [[files]]
+file = "mods/snowballsfreezemobs-1.21.1-4.1.pw.toml"
+hash = "8e75fc1210f1c77512ded9195c25057ee4efd0395081e73cc024e00eaf470259"
+metafile = true
+
+[[files]]
 file = "mods/sodium-extra-neoforge-0.9.5+mc1.21.1.pw.toml"
 hash = "bfff2b5c76c93c09a4f24ec353dff03a9f26d491f522c77431d53f71a1b75670"
 metafile = true
@@ -24746,6 +25084,11 @@ metafile = true
 [[files]]
 file = "mods/sodium-neoforge-0.8.13+mc1.21.1.pw.toml"
 hash = "617ec6e9893d59905035a510fe336addd46a97b6fd28fad88b70713ebf8e69e3"
+metafile = true
+
+[[files]]
+file = "mods/softimprints-neoforge-1.21.1-2.8.0.pw.toml"
+hash = "3653376b1dd0ef63c2b391763a7309361c34092cc5f96f62fbaf5e16938dcd2f"
 metafile = true
 
 [[files]]
@@ -24811,6 +25154,11 @@ metafile = true
 [[files]]
 file = "mods/species-4.1_1.21.1.pw.toml"
 hash = "09c0fa564f5c36ff70ed3981dfb11f6a3ec97a9d5337a253d1f07e64455985bb"
+metafile = true
+
+[[files]]
+file = "mods/spyglass_improvements-1.5.7+mc1.21+neoforge.pw.toml"
+hash = "1c8e47bd37ddadc49a12ba32c07e1e9cbd80f2edcbd2f54507316026e87a2c92"
 metafile = true
 
 [[files]]
@@ -24908,8 +25256,13 @@ hash = "f909ef0be750564936dc5e9f5990db8c69daee0f7b220c869592531ccdad8e44"
 metafile = true
 
 [[files]]
-file = "mods/threadwatch-0.9.0.jar"
-hash = "de97e1340f3850fbbe5c8fa86ec91011c81957b943fcdf9873be2f8b5a72568c"
+file = "mods/threadwatch-0.9.1.jar"
+hash = "c420ef44a4a39db5f6aeb77fd11b179a6d8e6c112a4c434d17725730ad5f940c"
+
+[[files]]
+file = "mods/tia-neoforge-1.21-1.2.1.pw.toml"
+hash = "a953c434068042a4013a5ffc8763e7cb6883f3c4472b19f4ba446e6a5e79dc6a"
+metafile = true
 
 [[files]]
 file = "mods/tiab-neoforge-6.5.4.pw.toml"
@@ -25036,6 +25389,11 @@ hash = "dd412237485ba494c965bb1ee0dec262d30e351db7e07d50ce9e5a98a55607aa"
 metafile = true
 
 [[files]]
+file = "mods/wakes-1.21.1-NeoForge-1.4.1.pw.toml"
+hash = "b73faa408a975d34fc050005b5d019c7b2331e651267832a952bd79bc571954f"
+metafile = true
+
+[[files]]
 file = "mods/watut-neoforge-1.21.0-1.2.7.pw.toml"
 hash = "61387d427f7c5bfd71df275f731384b70ae12f6b1e520ee9e232ae8c175d42bd"
 metafile = true
@@ -25092,7 +25450,7 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "d47f701305b0edad24afc9f5a31430be4405a17a0e67a836ac3781903e29b6f2"
+hash = "0d8a9d89c07eb144c1bdcf7b5fdaeb330aed77b51362e071a386ca84598930cd"
 preserve = true
 
 [[files]]

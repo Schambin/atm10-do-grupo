@@ -4,7 +4,7 @@
 	filename: "achapter_2r_6the_atm_star"
 	group: "2084F3F6FB861C5B"
 	icon: {
-		id: "modularrouters:creative_module"
+		id: "mekanism:creative_energy_cube"
 	}
 	id: "792AD692F1468B1F"
 	images: [
@@ -81,7 +81,7 @@
 			y: 3.5d
 		}
 	]
-	order_index: 3
+	order_index: 12
 	quest_links: [ ]
 	quests: [
 		{

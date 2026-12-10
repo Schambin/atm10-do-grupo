@@ -1,0 +1,337 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "na_vidaboa"
+	group: "2084F3F6FB861C5B"
+	icon: {
+		id: "minecraft:red_bed"
+	}
+	id: "4053F07A62D1E468"
+	images: [
+		{
+			height: 0.82d
+			id: "132F3E6EC0D9830C"
+			image: "atm:textures/questpics/helper_arrow.png"
+			rotation: 0.0d
+			width: 1.2d
+			x: -5.75d
+			y: 0.75d
+		}
+		{
+			height: 2.59d
+			id: "7C203DBED82403BC"
+			image: "nossa:textures/questpics/painel_na_vidaboa_faixa.png"
+			order: -2
+			rotation: 0.0d
+			width: 14.0d
+			x: 0.6d
+			y: 0.75d
+		}
+		{
+			height: 1.65d
+			id: "73D7266323A7FD8C"
+			image: "nossa:textures/questpics/painel_na_vidaboa_v0.png"
+			order: -1
+			rotation: 0.0d
+			width: 8.71d
+			x: -4.05d
+			y: 2.8d
+		}
+		{
+			height: 2.77d
+			id: "3443D8F6AFC434FE"
+			image: "nossa:textures/questpics/titulo_na_vidaboa.png"
+			order: 1
+			rotation: 0.0d
+			width: 19.27d
+			x: -0.25d
+			y: -4.88d
+		}
+		{
+			height: 2.0d
+			id: "7984DC76F55705CE"
+			image: "minecraft:textures/item/red_bed.png"
+			rotation: 0.0d
+			width: 2.0d
+			x: -9.05d
+			y: 0.75d
+		}
+		{
+			height: 2.5d
+			id: "6E8BE3BFE1F60355"
+			image: "minecraft:textures/item/iron_sword.png"
+			rotation: 0.0d
+			width: 2.5d
+			x: 9.4d
+			y: 0.75d
+		}
+	]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["791BB02AF24B9E81"]
+			id: "5B55B82DFAD179C4"
+			rewards: [
+				{
+					id: "47B48FDBC77E49A5"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "5495AEB14C3D86DC"
+					table_id: 8808844538809129561L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				id: "255CE504DB80E9D1"
+				item: { count: 1, id: "minecraft:campfire" }
+				type: "item"
+			}]
+			x: -4.05d
+			y: 0.75d
+		}
+		{
+			dependencies: ["5B55B82DFAD179C4"]
+			hide_dependency_lines: true
+			id: "3E37B206E81030C5"
+			rewards: [
+				{
+					id: "35D39BA862AC974F"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "2F2CFB22F84BBC11"
+					table_id: 8808844538809129561L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "1021112914DFCCC4"
+				item: { count: 1, id: "transmog:transmogrification_table" }
+				type: "item"
+			}]
+			x: -2.55d
+			y: 2.8d
+		}
+		{
+			dependencies: ["5B55B82DFAD179C4"]
+			hide_dependency_lines: true
+			id: "50366201D225AB1C"
+			rewards: [
+				{
+					id: "7EDE70D0901CAD4D"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "5EE9B416654E7387"
+					table_id: 8808844538809129561L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "395789C1FF492708"
+				item: { count: 1, id: "sereneseasons:calendar" }
+				type: "item"
+			}]
+			x: -4.05d
+			y: 2.8d
+		}
+		{
+			dependencies: ["5B55B82DFAD179C4"]
+			id: "66AEF368206CD7A5"
+			rewards: [
+				{
+					id: "7911A6CCE19B84EF"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "13395BE835F8205A"
+					table_id: 8808844538809129561L
+					type: "random"
+				}
+				{
+					id: "70349907CB18ACA0"
+					table_id: 8808844538809129561L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [{
+				id: "3E12A4ED54380DB5"
+				item: { count: 1, id: "epicfight:skillbook" }
+				type: "item"
+			}]
+			x: 0.9d
+			y: 0.75d
+		}
+		{
+			dependencies: ["5B55B82DFAD179C4"]
+			hide_dependency_lines: true
+			id: "1D4DE88E0C3AF67B"
+			rewards: [
+				{
+					id: "7C36F5CE2A3CFA33"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "2889CFA7A5A894F8"
+					table_id: 8808844538809129561L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "1E9A9CD37B32C7C9"
+				item: { count: 1, id: "crittersandcompanions:silk_lead" }
+				type: "item"
+			}]
+			x: -7.05d
+			y: 2.8d
+		}
+		{
+			dependencies: ["5B55B82DFAD179C4"]
+			hide_dependency_lines: true
+			id: "334602D8D9A82C80"
+			rewards: [
+				{
+					id: "2AC3DC31D07ED622"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "7DF0BA08D40384D3"
+					table_id: 8808844538809129561L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "66A5E9C6ECE8C0E3"
+				item: { count: 1, id: "immersive_melodies:lute" }
+				type: "item"
+			}]
+			x: -5.55d
+			y: 2.8d
+		}
+		{
+			dependencies: ["5B55B82DFAD179C4"]
+			id: "1ED650948E938E26"
+			rewards: [
+				{
+					id: "4ABD037E06A00D82"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "48C1ED925F21B392"
+					table_id: 8808844538809129561L
+					type: "random"
+				}
+			]
+			shape: "pentagon"
+			tasks: [{
+				id: "51A6EE4979C1BDA9"
+				item: { count: 1, id: "sleep_tight:hammock_red" }
+				type: "item"
+			}]
+			x: -4.05d
+			y: -1.3d
+		}
+		{
+			dependencies: ["1ED650948E938E26"]
+			id: "17E15E1769B8E1C1"
+			optional: true
+			rewards: [
+				{
+					id: "53BB034C5DE2CA72"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "33A6F9FB2E74FB8A"
+					table_id: 8808844538809129561L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			size: 0.9d
+			tasks: [{
+				id: "6A003DAA88DA545C"
+				item: { count: 1, id: "sleep_tight:night_bag" }
+				type: "item"
+			}]
+			x: -4.05d
+			y: -2.8d
+		}
+		{
+			dependencies: ["5B55B82DFAD179C4"]
+			hide_dependency_lines: true
+			id: "21515CE58A9357BF"
+			rewards: [
+				{
+					id: "33A26F732F67F290"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "1C8EF6A69C9E3BD2"
+					table_id: 8808844538809129561L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "44315E40C9ED3F93"
+				item: { count: 1, id: "wildernature:bounty_board" }
+				type: "item"
+			}]
+			x: -1.05d
+			y: 2.8d
+		}
+		{
+			dependencies: ["66AEF368206CD7A5"]
+			id: "793E021E70481B45"
+			optional: true
+			rewards: [
+				{
+					id: "76AED7B76D03354D"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "59FE5317B94F91AE"
+					table_id: 8808844538809129561L
+					type: "random"
+				}
+				{
+					id: "7BC3BDF4C4A331D2"
+					table_id: 1548319940180758659L
+					type: "random"
+				}
+				{
+					id: "1F068193CE95E993"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				id: "2E55EB0D7D18C347"
+				item: { count: 1, id: "dummmmmmy:target_dummy" }
+				type: "item"
+			}]
+			x: 4.05d
+			y: 0.75d
+		}
+	]
+}

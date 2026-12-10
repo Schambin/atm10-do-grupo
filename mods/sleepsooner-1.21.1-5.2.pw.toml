@@ -1,0 +1,13 @@
+name = "Sleep Sooner"
+filename = "sleepsooner-1.21.1-5.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "7b33c7b71102fd9f63f9a2e32fd3060f70ab62ce"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9223450
+project-id = 302544

@@ -2,8 +2,10 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "na_cap8"
-	group: "6FF33BA7F41B8566"
-	icon: { id: "endrem:witch_eye" }
+	group: "2084F3F6FB861C5B"
+	icon: {
+		id: "endrem:witch_eye"
+	}
 	id: "1A4AC06A4C7EA8BC"
 	images: [
 		{
@@ -12,7 +14,7 @@
 			image: "atm:textures/questpics/helper_arrow.png"
 			rotation: 0.0d
 			width: 1.2d
-			x: -9.59d
+			x: -7.77d
 			y: -0.75d
 		}
 		{
@@ -21,40 +23,70 @@
 			image: "nossa:textures/questpics/painel_na_cap8_faixa.png"
 			order: -2
 			rotation: 0.0d
-			width: 23.04d
+			width: 18.75d
 			x: 0.6d
 			y: -0.75d
 		}
 		{
-			height: 3.07d
+			height: 5.18d
 			id: "1B1918D229CD0FDE"
+			image: "nossa:textures/questpics/painel_na_cap8_v0.png"
+			order: -1
+			rotation: 0.0d
+			width: 5.18d
+			x: -6.07d
+			y: 2.8d
+		}
+		{
+			height: 1.65d
+			id: "21521D38DE59B6C0"
+			image: "nossa:textures/questpics/painel_na_cap8_v1.png"
+			order: -1
+			rotation: 0.0d
+			width: 8.71d
+			x: 1.12d
+			y: 1.15d
+		}
+		{
+			height: 1.65d
+			id: "12ED747054581A4E"
+			image: "nossa:textures/questpics/painel_na_cap8_v2.png"
+			order: -1
+			rotation: 0.0d
+			width: 1.65d
+			x: -7.09d
+			y: -4.3d
+		}
+		{
+			height: 2.77d
+			id: "565700EC8691A631"
 			image: "nossa:textures/questpics/titulo_na_cap8.png"
 			order: 1
 			rotation: 0.0d
-			width: 11.62d
-			x: -0.01d
-			y: -6.24d
+			width: 13.88d
+			x: 0.5d
+			y: -6.38d
 		}
 		{
-			height: 2d
-			id: "21521D38DE59B6C0"
+			height: 2.0d
+			id: "4F8C5DFEA48C1EF1"
 			image: "minecraft:textures/item/ender_eye.png"
 			rotation: 0.0d
-			width: 2d
-			x: -12.41d
+			width: 2.0d
+			x: -10.47d
 			y: -0.75d
 		}
 		{
-			height: 5d
-			id: "12ED747054581A4E"
+			height: 5.0d
+			id: "4507A807A9F1C50C"
 			image: "atm:textures/questpics/enderdragon.png"
 			rotation: 0.0d
-			width: 5d
-			x: 14.49d
+			width: 5.0d
+			x: 12.67d
 			y: -0.75d
 		}
 	]
-	order_index: 13
+	order_index: 8
 	quest_links: [ ]
 	quests: [
 		{
@@ -75,57 +107,52 @@
 			shape: "octagon"
 			size: 1.5d
 			tasks: [{
-				id: "353329A6314BC6A8"
 				advancement: "endrem:main/root"
 				criterion: ""
-				icon: { id: "endrem:ancient_portal_frame" }
+				id: "353329A6314BC6A8"
 				type: "advancement"
 			}]
-			x: -7.89d
+			x: -6.07d
 			y: -0.75d
 		}
 		{
-			dependencies: ["74F966915BF192E7"]
-			id: "14D19DE44B78A60F"
+			dependencies: [
+				"7F5F08ECABBBCC7C"
+				"728BE1816DA23DC0"
+			]
+			id: "7E6D04DD8E12596B"
 			rewards: [
 				{
-					id: "65958E8BF65E9F54"
+					id: "39C61452D07E7E29"
 					type: "xp"
-					xp: 1000
+					xp: 600
 				}
 				{
-					id: "7E23079295D7D296"
-					table_id: 3298269829509841765L
+					id: "2F3F928D2DCE3138"
+					table_id: 6120121209560763373L
 					type: "random"
 				}
 				{
-					id: "47559627F484B76E"
+					id: "2A3A8DEDA45C38CE"
 					table_id: 3298269829509841765L
 					type: "random"
-				}
-				{
-					id: "1A8912B7BAAFE926"
-					table_id: 3298269829509841765L
-					type: "random"
-				}
-				{
-					id: "6AF30B33B7CDE1F3"
-					item: { count: 1, id: "minecraft:shulker_box" }
-					type: "item"
 				}
 			]
-			shape: "gear"
-			size: 2.0d
+			shape: "hexagon"
+			size: 1.15d
 			tasks: [{
-				id: "4B18C4AD250CB259"
-				item: { count: 1, id: "minecraft:elytra" }
+				id: "4F33425C1D9E86A1"
+				item: { count: 1, id: "bhc:green_heart_canister" }
 				type: "item"
 			}]
-			x: 7.89d
-			y: -0.75d
+			x: 0.11d
+			y: -2.65d
 		}
 		{
-			dependencies: ["7E6D04DD8E12596B", "74F966915BF192E7"]
+			dependencies: [
+				"7E6D04DD8E12596B"
+				"728BE1816DA23DC0"
+			]
 			id: "31651A43375E0CA5"
 			rewards: [
 				{
@@ -151,12 +178,11 @@
 				item: { count: 1, id: "bhc:blue_heart_canister" }
 				type: "item"
 			}]
-			x: 4.74d
-			y: 1.0d
+			x: 0.11d
+			y: -4.15d
 		}
 		{
-			dependencies: ["29A04C06405D854F", "1473BCED592C0854", "333158F254924660"]
-			dependency_requirement: "one_completed"
+			dependencies: ["40B94DFD238155E2"]
 			id: "14ABE717EC229250"
 			rewards: [
 				{
@@ -178,17 +204,20 @@
 			shape: "gear"
 			size: 1.15d
 			tasks: [{
-				id: "2C7F42CB58346496"
 				advancement: "alexsmobs:alexsmobs/void_worm_kill"
 				criterion: ""
-				icon: { id: "alexsmobs:void_worm_beak" }
+				id: "2C7F42CB58346496"
 				type: "advancement"
 			}]
-			x: 2.04d
-			y: 1.0d
+			x: 2.14d
+			y: -4.15d
 		}
 		{
-			dependencies: ["603C514B27D9F09C", "333158F254924660"]
+			dependencies: [
+				"603C514B27D9F09C"
+				"2EDE91023F7924FB"
+			]
+			hide_dependency_lines: true
 			id: "50259A022E9DF441"
 			rewards: [
 				{
@@ -208,17 +237,20 @@
 				}
 			]
 			tasks: [{
-				id: "691A16907296D25B"
 				advancement: "alexsmobs:alexsmobs/tame_cosmaw"
 				criterion: ""
-				icon: { id: "alexsmobs:tab_icon" }
+				id: "691A16907296D25B"
 				type: "advancement"
 			}]
-			x: -0.96d
-			y: 1.0d
+			x: -1.88d
+			y: 1.15d
 		}
 		{
-			dependencies: ["29A04C06405D854F", "1473BCED592C0854", "333158F254924660"]
+			dependencies: [
+				"29A04C06405D854F"
+				"1473BCED592C0854"
+				"2EDE91023F7924FB"
+			]
 			dependency_requirement: "one_completed"
 			id: "40B94DFD238155E2"
 			rewards: [
@@ -241,18 +273,23 @@
 			shape: "hexagon"
 			size: 1.15d
 			tasks: [{
-				id: "3D2E2847542B9698"
 				advancement: "alexsmobs:alexsmobs/void_worm_summon"
 				criterion: ""
-				icon: { id: "alexsmobs:tab_icon" }
+				id: "3D2E2847542B9698"
 				type: "advancement"
 			}]
-			x: 0.54d
-			y: 1.0d
+			x: 2.14d
+			y: -2.65d
 		}
 		{
-			dependencies: ["7E675047FA77F76D", "333158F254924660"]
-			icon: { id: "livingthings:baby_ender_dragon_spawn_egg" }
+			dependencies: [
+				"7E675047FA77F76D"
+				"2EDE91023F7924FB"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "livingthings:baby_ender_dragon_spawn_egg"
+			}
 			id: "5D1860147DE28D4A"
 			rewards: [
 				{
@@ -279,11 +316,15 @@
 				to_observe: "livingthings:baby_ender_dragon"
 				type: "observation"
 			}]
-			x: -1.48d
-			y: -2.5d
+			x: -0.38d
+			y: 1.15d
 		}
 		{
-			dependencies: ["6F24D6D7ECB807C0", "333158F254924660"]
+			dependencies: [
+				"6F24D6D7ECB807C0"
+				"2EDE91023F7924FB"
+			]
+			hide_dependency_lines: true
 			id: "7CCECBDF59482283"
 			rewards: [
 				{
@@ -305,17 +346,20 @@
 			shape: "hexagon"
 			size: 1.15d
 			tasks: [{
-				id: "429DE5DB4638D2D0"
 				advancement: "tide:fish_in_void"
 				criterion: ""
-				icon: { id: "tide:void_hook" }
+				id: "429DE5DB4638D2D0"
 				type: "advancement"
 			}]
-			x: 0.54d
-			y: -2.5d
+			x: 2.62d
+			y: 1.15d
 		}
 		{
-			dependencies: ["6F24D6D7ECB807C0", "333158F254924660"]
+			dependencies: [
+				"6F24D6D7ECB807C0"
+				"2EDE91023F7924FB"
+			]
+			hide_dependency_lines: true
 			id: "3E3A046212A34FFA"
 			rewards: [
 				{
@@ -337,17 +381,17 @@
 			shape: "hexagon"
 			size: 1.15d
 			tasks: [{
-				id: "473DCBC3C58DA7E0"
 				advancement: "tide:all_fishing_rods"
 				criterion: ""
-				icon: { id: "tide:crystal_fishing_rod" }
+				id: "473DCBC3C58DA7E0"
 				type: "advancement"
 			}]
-			x: 2.57d
-			y: -2.5d
+			x: 4.12d
+			y: 1.15d
 		}
 		{
 			dependencies: ["1549F570C9508E84"]
+			hide_dependency_lines: true
 			id: "116358441947AAAC"
 			rewards: [
 				{
@@ -367,15 +411,17 @@
 				}
 			]
 			tasks: [{
+				advancement: "endrem:main/old_eye"
+				criterion: ""
 				id: "75C1449F3B0B284C"
-				item: { count: 1, id: "endrem:old_eye" }
-				type: "item"
+				type: "advancement"
 			}]
-			x: -10.41d
-			y: 1.0d
+			x: -7.57d
+			y: 1.3d
 		}
 		{
 			dependencies: ["1549F570C9508E84"]
+			hide_dependency_lines: true
 			id: "2532E999C8B847C7"
 			rewards: [
 				{
@@ -395,15 +441,17 @@
 				}
 			]
 			tasks: [{
+				advancement: "endrem:main/rogue_eye"
+				criterion: ""
 				id: "4529E1C1B81A6A8E"
-				item: { count: 1, id: "endrem:rogue_eye" }
-				type: "item"
+				type: "advancement"
 			}]
-			x: -8.91d
-			y: 1.0d
+			x: -6.07d
+			y: 1.3d
 		}
 		{
 			dependencies: ["1549F570C9508E84"]
+			hide_dependency_lines: true
 			id: "412621910B9A9738"
 			rewards: [
 				{
@@ -423,12 +471,13 @@
 				}
 			]
 			tasks: [{
+				advancement: "endrem:main/lost_eye"
+				criterion: ""
 				id: "1D9B7532177DC824"
-				item: { count: 1, id: "endrem:lost_eye" }
-				type: "item"
+				type: "advancement"
 			}]
-			x: -7.41d
-			y: 1.0d
+			x: -4.57d
+			y: 1.3d
 		}
 		{
 			dependencies: ["1549F570C9508E84"]
@@ -452,15 +501,17 @@
 			]
 			shape: "pentagon"
 			tasks: [{
+				advancement: "endrem:main/black_eye"
+				criterion: ""
 				id: "5F0D0E6CCFC961E7"
-				item: { count: 1, id: "endrem:black_eye" }
-				type: "item"
+				type: "advancement"
 			}]
-			x: -9.92d
-			y: -2.5d
+			x: -7.09d
+			y: -2.8d
 		}
 		{
 			dependencies: ["1549F570C9508E84"]
+			hide_dependency_lines: true
 			id: "25BA5C5BE7665929"
 			rewards: [
 				{
@@ -480,12 +531,13 @@
 				}
 			]
 			tasks: [{
+				advancement: "endrem:main/cold_eye"
+				criterion: ""
 				id: "5430A1EF9C36DB42"
-				item: { count: 1, id: "endrem:cold_eye" }
-				type: "item"
+				type: "advancement"
 			}]
-			x: -10.41d
-			y: 2.5d
+			x: -7.57d
+			y: 2.8d
 		}
 		{
 			dependencies: ["1549F570C9508E84"]
@@ -509,15 +561,17 @@
 			]
 			shape: "pentagon"
 			tasks: [{
+				advancement: "endrem:main/corrupted_eye"
+				criterion: ""
 				id: "20BDD0C9392D7250"
-				item: { count: 1, id: "endrem:corrupted_eye" }
-				type: "item"
+				type: "advancement"
 			}]
-			x: -5.38d
-			y: 1.0d
+			x: -5.06d
+			y: -2.8d
 		}
 		{
 			dependencies: ["1549F570C9508E84"]
+			hide_dependency_lines: true
 			id: "12369B2A5722BD10"
 			rewards: [
 				{
@@ -537,15 +591,17 @@
 				}
 			]
 			tasks: [{
+				advancement: "endrem:main/witch_eye"
+				criterion: ""
 				id: "2A7AB042DDC9BB15"
-				item: { count: 1, id: "endrem:witch_eye" }
-				type: "item"
+				type: "advancement"
 			}]
-			x: -8.91d
-			y: 2.5d
+			x: -6.07d
+			y: 2.8d
 		}
 		{
 			dependencies: ["1549F570C9508E84"]
+			hide_dependency_lines: true
 			id: "5D7C5FC0A37140AF"
 			rewards: [
 				{
@@ -565,15 +621,17 @@
 				}
 			]
 			tasks: [{
+				advancement: "endrem:main/undead_eye"
+				criterion: ""
 				id: "15F82691F3F0AD45"
-				item: { count: 1, id: "endrem:undead_eye" }
-				type: "item"
+				type: "advancement"
 			}]
-			x: -7.41d
-			y: 2.5d
+			x: -4.57d
+			y: 2.8d
 		}
 		{
 			dependencies: ["1549F570C9508E84"]
+			hide_dependency_lines: true
 			id: "3A4EE9466323EDC3"
 			rewards: [
 				{
@@ -593,15 +651,17 @@
 				}
 			]
 			tasks: [{
+				advancement: "endrem:main/evil_eye"
+				criterion: ""
 				id: "1244B94B4935270E"
-				item: { count: 1, id: "endrem:evil_eye" }
-				type: "item"
+				type: "advancement"
 			}]
-			x: -10.41d
-			y: 4.0d
+			x: -7.57d
+			y: 4.3d
 		}
 		{
 			dependencies: ["1549F570C9508E84"]
+			hide_dependency_lines: true
 			id: "109DECD0E3DAF505"
 			rewards: [
 				{
@@ -621,15 +681,17 @@
 				}
 			]
 			tasks: [{
+				advancement: "endrem:main/cryptic_eye"
+				criterion: ""
 				id: "42E090ED186845DF"
-				item: { count: 1, id: "endrem:cryptic_eye" }
-				type: "item"
+				type: "advancement"
 			}]
-			x: -8.91d
-			y: 4.0d
+			x: -6.07d
+			y: 4.3d
 		}
 		{
 			dependencies: ["1549F570C9508E84"]
+			hide_dependency_lines: true
 			id: "5AA20E157A3A5ADD"
 			rewards: [
 				{
@@ -649,16 +711,21 @@
 				}
 			]
 			tasks: [{
+				advancement: "endrem:main/exotic_eye"
+				criterion: ""
 				id: "3DDA088C0C1327BF"
-				item: { count: 1, id: "endrem:exotic_eye" }
-				type: "item"
+				type: "advancement"
 			}]
-			x: -7.41d
-			y: 4.0d
+			x: -4.57d
+			y: 4.3d
 		}
 		{
-			dependencies: ["7832ECB3B5B930A0", "5AA20E157A3A5ADD"]
+			dependencies: [
+				"7832ECB3B5B930A0"
+				"5AA20E157A3A5ADD"
+			]
 			dependency_requirement: "one_completed"
+			hide_dependency_lines: true
 			id: "2808C7F1ABF6C8AF"
 			rewards: [
 				{
@@ -680,12 +747,13 @@
 			shape: "hexagon"
 			size: 1.15d
 			tasks: [{
+				advancement: "endrem:main/guardian_eye"
+				criterion: ""
 				id: "1A683BF1C18E12FA"
-				item: { count: 1, id: "endrem:guardian_eye" }
-				type: "item"
+				type: "advancement"
 			}]
-			x: -9.92d
-			y: -4.0d
+			x: -7.09d
+			y: -4.3d
 		}
 		{
 			dependencies: ["7E75CE6863335603"]
@@ -708,12 +776,13 @@
 				}
 			]
 			tasks: [{
+				advancement: "endrem:main/magical_eye"
+				criterion: ""
 				id: "1F82B08CB68AE683"
-				item: { count: 1, id: "endrem:magical_eye" }
-				type: "item"
+				type: "advancement"
 			}]
-			x: -5.38d
-			y: 2.5d
+			x: -5.06d
+			y: -4.3d
 		}
 		{
 			dependencies: ["1549F570C9508E84"]
@@ -735,17 +804,20 @@
 					type: "random"
 				}
 			]
-			shape: "pentagon"
+			shape: "rsquare"
+			size: 1.25d
 			tasks: [{
+				advancement: "endrem:main/nether_eye"
+				criterion: ""
 				id: "14CCA68DB0B58DD2"
-				item: { count: 1, id: "endrem:nether_eye" }
-				type: "item"
+				type: "advancement"
 			}]
-			x: -6.88d
-			y: -2.5d
+			x: 1.12d
+			y: -0.75d
 		}
 		{
 			dependencies: ["22232B5E3A906B77"]
+			hide_dependency_lines: true
 			id: "6C8755EF6EB74716"
 			rewards: [
 				{
@@ -765,12 +837,13 @@
 				}
 			]
 			tasks: [{
+				advancement: "endrem:main/cursed_eye"
+				criterion: ""
 				id: "3F3C6D85A9D272EE"
-				item: { count: 1, id: "endrem:cursed_eye" }
-				type: "item"
+				type: "advancement"
 			}]
-			x: -7.89d
-			y: -4.0d
+			x: 1.12d
+			y: 1.15d
 		}
 		{
 			dependencies: ["22232B5E3A906B77"]
@@ -791,117 +864,29 @@
 					table_id: 3298269829509841765L
 					type: "random"
 				}
-			]
-			shape: "hexagon"
-			size: 1.15d
-			tasks: [{
-				id: "1C284662BF28B581"
-				item: { count: 1, id: "endrem:wither_eye" }
-				type: "item"
-			}]
-			x: -5.87d
-			y: -4.0d
-		}
-		{
-			dependencies: ["1549F570C9508E84"]
-			id: "346C99F9D0E7DDAE"
-			rewards: [
 				{
-					id: "4B0332055508150E"
-					type: "xp"
-					xp: 150
-				}
-				{
-					id: "526FE3A1F6A0C04B"
-					table_id: 6120121209560763373L
-					type: "random"
-				}
-				{
-					id: "2EB9F601680F3A94"
-					table_id: 6120121209560763373L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 1.25d
-			tasks: [{
-				id: "40E9385AE7BDF28D"
-				structure: "betterstrongholds:stronghold"
-				type: "structure"
-			}]
-			x: -3.43d
-			y: -0.75d
-		}
-		{
-			dependencies: ["346C99F9D0E7DDAE"]
-			id: "333158F254924660"
-			rewards: [
-				{
-					id: "5B42CA63A39EA475"
-					type: "xp"
-					xp: 1000
-				}
-				{
-					id: "2A041A2A584F7B9C"
+					id: "1E1E9BB5DF507035"
 					table_id: 3298269829509841765L
 					type: "random"
 				}
 				{
-					id: "537FB2D7C2FB35A9"
-					table_id: 3298269829509841765L
-					type: "random"
-				}
-			]
-			shape: "gear"
-			size: 1.25d
-			tasks: [{
-				id: "5E1EC74761F77641"
-				dimension: "minecraft:the_end"
-				type: "dimension"
-			}]
-			x: 0.54d
-			y: -0.75d
-		}
-		{
-			dependencies: ["333158F254924660"]
-			id: "74F966915BF192E7"
-			rewards: [
-				{
-					id: "6FD0D907AD15C28B"
-					type: "xp"
-					xp: 1000
-				}
-				{
-					id: "4704AEA83B1B2710"
-					table_id: 3298269829509841765L
-					type: "random"
-				}
-				{
-					id: "2E49ED5079FF3598"
-					table_id: 3298269829509841765L
-					type: "random"
-				}
-				{
-					id: "3F998E78980C6643"
-					table_id: 3298269829509841765L
-					type: "random"
-				}
-				{
-					id: "61D952DC0034455B"
-					item: { count: 1, id: "minecraft:shulker_box" }
+					id: "337D95BB5B590F04"
+					item: {
+						count: 1
+						id: "minecraft:shulker_box"
+					}
 					type: "item"
 				}
 			]
 			shape: "gear"
 			size: 2.0d
 			tasks: [{
-				id: "74A495A73B303808"
-				advancement: "minecraft:end/kill_dragon"
+				advancement: "endrem:main/wither_eye"
 				criterion: ""
-				icon: { id: "minecraft:dragon_head" }
+				id: "1C284662BF28B581"
 				type: "advancement"
 			}]
-			x: 4.74d
+			x: 6.07d
 			y: -0.75d
 		}
 	]

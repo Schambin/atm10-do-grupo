@@ -2,8 +2,10 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "na_cap2"
-	group: "6FF33BA7F41B8566"
-	icon: { id: "naturescompass:naturescompass" }
+	group: "2084F3F6FB861C5B"
+	icon: {
+		id: "naturescompass:naturescompass"
+	}
 	id: "2184FD7D24293E78"
 	images: [
 		{
@@ -12,8 +14,8 @@
 			image: "atm:textures/questpics/helper_arrow.png"
 			rotation: 0.0d
 			width: 1.2d
-			x: -13.89d
-			y: 0.0d
+			x: -13.1d
+			y: -3.9d
 		}
 		{
 			height: 2.59d
@@ -21,37 +23,77 @@
 			image: "nossa:textures/questpics/painel_na_cap2_faixa.png"
 			order: -2
 			rotation: 0.0d
-			width: 33.15d
+			width: 31.29d
 			x: 0.6d
-			y: 0.0d
+			y: -3.9d
 		}
 		{
-			height: 3.67d
+			height: 3.41d
 			id: "5D263286059AA03E"
+			image: "nossa:textures/questpics/painel_na_cap2_v0.png"
+			order: -1
+			rotation: 0.0d
+			width: 5.18d
+			x: -11.4d
+			y: 0.4d
+		}
+		{
+			height: 6.94d
+			id: "11773020310C004D"
+			image: "nossa:textures/questpics/painel_na_cap2_v1.png"
+			order: -1
+			rotation: 0.0d
+			width: 6.94d
+			x: -11.4d
+			y: 5.2d
+		}
+		{
+			height: 1.65d
+			id: "364F9DEEB6E01CC5"
+			image: "nossa:textures/questpics/painel_na_cap2_v2.png"
+			order: -1
+			rotation: 0.0d
+			width: 6.94d
+			x: -4.2d
+			y: -2.0d
+		}
+		{
+			height: 3.41d
+			id: "1F04D0357343B8B1"
+			image: "nossa:textures/questpics/painel_na_cap2_v3.png"
+			order: -1
+			rotation: 0.0d
+			width: 5.18d
+			x: 2.25d
+			y: -1.25d
+		}
+		{
+			height: 2.77d
+			id: "5340C0EAC80DC29A"
 			image: "nossa:textures/questpics/titulo_na_cap2.png"
 			order: 1
 			rotation: 0.0d
-			width: 10.88d
-			x: -0.89d
-			y: -7.29d
+			width: 14.17d
+			x: 0.12d
+			y: -9.54d
 		}
 		{
-			height: 2d
-			id: "11773020310C004D"
+			height: 2.0d
+			id: "4D62CB425514FF0E"
 			image: "minecraft:textures/item/leather_boots.png"
 			rotation: 0.0d
-			width: 2d
-			x: -18.46d
-			y: 0.0d
+			width: 2.0d
+			x: -15.8d
+			y: -3.9d
 		}
 		{
 			height: 2.5d
-			id: "364F9DEEB6E01CC5"
+			id: "1BED03397F2AADBA"
 			image: "minecraft:textures/item/filled_map.png"
 			rotation: 0.0d
 			width: 2.5d
-			x: 17.54d
-			y: 0.0d
+			x: 16.75d
+			y: -3.9d
 		}
 	]
 	order_index: 2
@@ -75,17 +117,23 @@
 			shape: "octagon"
 			size: 1.5d
 			tasks: [{
-				id: "119FCBBAB879B5CE"
 				advancement: "biomesoplenty:biomesoplenty/root"
 				criterion: ""
-				icon: { id: "biomesoplenty:fir_sapling" }
+				id: "119FCBBAB879B5CE"
 				type: "advancement"
 			}]
-			x: -12.19d
-			y: 0.0d
+			x: -11.4d
+			y: -3.9d
 		}
 		{
-			dependencies: ["5E331763D48C0B10", "22241B4DDCFE06F0"]
+			dependencies: [
+				"01119871B1D5C576"
+				"22241B4DDCFE06F0"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:barrel"
+			}
 			id: "7C95249F88436A3B"
 			optional: true
 			rewards: [
@@ -107,41 +155,15 @@
 				structure: "#nova_structures:taverns"
 				type: "structure"
 			}]
-			x: -16.46d
-			y: 1.75d
+			x: -13.65d
+			y: 2.95d
 		}
 		{
-			dependencies: ["6C55A287DE8B65A9", "22241B4DDCFE06F0"]
-			id: "52B2A81386FA5783"
-			rewards: [
-				{
-					id: "1150795938EE2592"
-					type: "xp"
-					xp: 150
-				}
-				{
-					id: "2D99698856C9FFCC"
-					table_id: 2197774102638703061L
-					type: "random"
-				}
-				{
-					id: "118E7D37D81B17A6"
-					table_id: 2197774102638703061L
-					type: "random"
-				}
+			dependencies: [
+				"5B55B82DFAD179C4"
+				"22241B4DDCFE06F0"
 			]
-			tasks: [{
-				id: "7702A9B8888FDF44"
-				advancement: "auroral:root"
-				criterion: ""
-				icon: { id: "auroral:aurora_shard" }
-				type: "advancement"
-			}]
-			x: -16.46d
-			y: 4.75d
-		}
-		{
-			dependencies: ["5B55B82DFAD179C4", "22241B4DDCFE06F0"]
+			hide_dependency_lines: true
 			id: "2862076AF043BDEB"
 			rewards: [
 				{
@@ -165,11 +187,14 @@
 				item: { count: 1, id: "immersive_aircraft:airship" }
 				type: "item"
 			}]
-			x: -14.96d
-			y: 4.75d
+			x: -9.15d
+			y: 5.95d
 		}
 		{
-			dependencies: ["5B55B82DFAD179C4", "22241B4DDCFE06F0"]
+			dependencies: [
+				"5B55B82DFAD179C4"
+				"22241B4DDCFE06F0"
+			]
 			id: "2929F447E05461D6"
 			rewards: [
 				{
@@ -194,11 +219,15 @@
 				item: { count: 1, id: "automobility:automobile" }
 				type: "item"
 			}]
-			x: -9.94d
-			y: 1.75d
+			x: -12.41d
+			y: -5.95d
 		}
 		{
-			dependencies: ["5B55B82DFAD179C4", "22241B4DDCFE06F0"]
+			dependencies: [
+				"5B55B82DFAD179C4"
+				"22241B4DDCFE06F0"
+			]
+			hide_dependency_lines: true
 			id: "3824EFF109F5969C"
 			rewards: [
 				{
@@ -222,11 +251,14 @@
 				item: { count: 1, id: "crittersandcompanions:grappling_hook" }
 				type: "item"
 			}]
-			x: -13.46d
-			y: 4.75d
+			x: -10.65d
+			y: 5.95d
 		}
 		{
-			dependencies: ["5B55B82DFAD179C4", "22241B4DDCFE06F0"]
+			dependencies: [
+				"5B55B82DFAD179C4"
+				"22241B4DDCFE06F0"
+			]
 			id: "2E5BA487AA3BFE5B"
 			rewards: [
 				{
@@ -251,8 +283,8 @@
 				item: { count: 1, id: "toms_storage:storage_terminal" }
 				type: "item"
 			}]
-			x: -7.91d
-			y: 1.75d
+			x: -10.39d
+			y: -5.95d
 		}
 		{
 			dependencies: ["2E5BA487AA3BFE5B"]
@@ -279,11 +311,15 @@
 				item: { count: 1, id: "toms_storage:crafting_terminal" }
 				type: "item"
 			}]
-			x: -7.91d
-			y: 3.25d
+			x: -10.39d
+			y: -7.45d
 		}
 		{
-			dependencies: ["5B55B82DFAD179C4", "22241B4DDCFE06F0"]
+			dependencies: [
+				"5B55B82DFAD179C4"
+				"22241B4DDCFE06F0"
+			]
+			hide_dependency_lines: true
 			id: "728275D128DC329D"
 			rewards: [
 				{
@@ -307,11 +343,15 @@
 				item: { count: 1, id: "irons_jewelry:jewelcrafting_station" }
 				type: "item"
 			}]
-			x: -11.96d
-			y: 4.75d
+			x: -12.15d
+			y: 7.45d
 		}
 		{
-			dependencies: ["5B55B82DFAD179C4", "22241B4DDCFE06F0"]
+			dependencies: [
+				"5B55B82DFAD179C4"
+				"22241B4DDCFE06F0"
+			]
+			hide_dependency_lines: true
 			id: "1F56FD4874458623"
 			rewards: [
 				{
@@ -335,8 +375,8 @@
 				item: { count: 1, id: "immersive_aircraft:gyrodyne" }
 				type: "item"
 			}]
-			x: -16.2d
-			y: -1.75d
+			x: -13.65d
+			y: 7.45d
 		}
 		{
 			dependencies: ["2929F447E05461D6"]
@@ -361,11 +401,15 @@
 				item: { count: 1, id: "automobility:launch_gel" }
 				type: "item"
 			}]
-			x: -9.94d
-			y: 3.25d
+			x: -12.41d
+			y: -7.45d
 		}
 		{
-			dependencies: ["21515CE58A9357BF", "22241B4DDCFE06F0"]
+			dependencies: [
+				"21515CE58A9357BF"
+				"22241B4DDCFE06F0"
+			]
+			hide_dependency_lines: true
 			id: "51C2540585CE9997"
 			rewards: [
 				{
@@ -389,11 +433,14 @@
 				item: { count: 1, id: "wildernature:blunderbuss" }
 				type: "item"
 			}]
-			x: -14.7d
-			y: -1.75d
+			x: -9.15d
+			y: 7.45d
 		}
 		{
-			dependencies: ["5B55B82DFAD179C4", "6134F8DAD4162B43"]
+			dependencies: [
+				"5B55B82DFAD179C4"
+				"6134F8DAD4162B43"
+			]
 			id: "17C8E60B30DE3A0A"
 			rewards: [
 				{
@@ -414,14 +461,13 @@
 			]
 			shape: "pentagon"
 			tasks: [{
-				id: "2604031173A286DF"
 				advancement: "supplementaries:adventure/cannon"
 				criterion: ""
-				icon: { id: "supplementaries:cannon" }
+				id: "2604031173A286DF"
 				type: "advancement"
 			}]
-			x: -1.16d
-			y: 1.75d
+			x: -4.2d
+			y: -5.8d
 		}
 		{
 			dependencies: ["17C8E60B30DE3A0A"]
@@ -442,17 +488,20 @@
 			shape: "diamond"
 			size: 0.9d
 			tasks: [{
-				id: "5EEB6CC4ED2ACB92"
 				advancement: "supplementaries:husbandry/angry_birds"
 				criterion: ""
-				icon: { id: "supplementaries:slingshot" }
+				id: "5EEB6CC4ED2ACB92"
 				type: "advancement"
 			}]
-			x: -1.16d
-			y: 3.25d
+			x: -4.2d
+			y: -7.3d
 		}
 		{
-			dependencies: ["5B55B82DFAD179C4", "22241B4DDCFE06F0"]
+			dependencies: [
+				"5B55B82DFAD179C4"
+				"22241B4DDCFE06F0"
+			]
+			hide_dependency_lines: true
 			id: "1CBE0B85EF8E5F99"
 			optional: true
 			rewards: [
@@ -470,17 +519,20 @@
 			shape: "diamond"
 			size: 0.9d
 			tasks: [{
-				id: "4BCCD16071AF2DF3"
 				advancement: "supplementaries:adventure/globe"
 				criterion: ""
-				icon: { id: "supplementaries:globe" }
+				id: "4BCCD16071AF2DF3"
 				type: "advancement"
 			}]
-			x: -14.96d
-			y: 1.75d
+			x: -10.65d
+			y: 4.45d
 		}
 		{
-			dependencies: ["5B55B82DFAD179C4", "22241B4DDCFE06F0"]
+			dependencies: [
+				"5B55B82DFAD179C4"
+				"22241B4DDCFE06F0"
+			]
+			hide_dependency_lines: true
 			id: "226477484AED729A"
 			rewards: [
 				{
@@ -495,18 +547,21 @@
 				}
 			]
 			tasks: [{
-				id: "459D6C3AA6586EE4"
 				advancement: "supplementaries:adventure/road_sign"
 				criterion: ""
-				icon: { id: "supplementaries:way_sign_oak" }
+				id: "459D6C3AA6586EE4"
 				type: "advancement"
 			}]
-			x: -13.46d
-			y: 1.75d
+			x: -9.15d
+			y: 4.45d
 		}
 		{
-			dependencies: ["5B55B82DFAD179C4", "22241B4DDCFE06F0"]
+			dependencies: [
+				"5B55B82DFAD179C4"
+				"22241B4DDCFE06F0"
+			]
 			dependency_requirement: "one_completed"
+			hide_dependency_lines: true
 			id: "72904DF16319CCC1"
 			rewards: [
 				{
@@ -547,11 +602,15 @@
 					type: "item"
 				}
 			]
-			x: -11.96d
-			y: 1.75d
+			x: -12.15d
+			y: 4.45d
 		}
 		{
-			dependencies: ["5B55B82DFAD179C4", "22241B4DDCFE06F0"]
+			dependencies: [
+				"5B55B82DFAD179C4"
+				"22241B4DDCFE06F0"
+			]
+			hide_dependency_lines: true
 			id: "468C2B354F27833B"
 			rewards: [
 				{
@@ -571,12 +630,13 @@
 				}
 			]
 			tasks: [{
+				advancement: "silentgear:blueprint_paper"
+				criterion: ""
 				id: "74C733744A4391E6"
-				item: { count: 1, id: "silentgear:blueprint_paper" }
-				type: "item"
+				type: "advancement"
 			}]
-			x: -13.2d
-			y: -1.75d
+			x: -10.65d
+			y: 7.45d
 		}
 		{
 			dependencies: ["22241B4DDCFE06F0"]
@@ -594,24 +654,27 @@
 				}
 				{
 					id: "33F23FAE6F265F6D"
-					item: { count: 1, id: "explorerscompass:explorerscompass" }
+					item: {
+						count: 1
+						id: "explorerscompass:explorerscompass"
+					}
 					type: "item"
 				}
 			]
 			shape: "rsquare"
 			size: 1.25d
 			tasks: [{
-				id: "15F1225C55EFC994"
 				advancement: "lootr:1chest"
 				criterion: ""
-				icon: { id: "lootr:lootr_chest" }
+				id: "15F1225C55EFC994"
 				type: "advancement"
 			}]
-			x: -3.19d
-			y: 0.0d
+			x: -4.2d
+			y: -3.9d
 		}
 		{
 			dependencies: ["6134F8DAD4162B43"]
+			hide_dependency_lines: true
 			id: "3FE3B63D98B928FD"
 			rewards: [
 				{
@@ -631,17 +694,17 @@
 				}
 			]
 			tasks: [{
-				id: "4B812CFAD948289E"
 				advancement: "betterdeserttemples:temple_entry"
 				criterion: ""
-				icon: { id: "minecraft:golden_sword" }
+				id: "4B812CFAD948289E"
 				type: "advancement"
 			}]
-			x: -5.21d
-			y: 1.75d
+			x: -1.95d
+			y: -2.0d
 		}
 		{
 			dependencies: ["6134F8DAD4162B43"]
+			hide_dependency_lines: true
 			id: "3EC1351AEB4955F0"
 			optional: true
 			rewards: [
@@ -659,17 +722,17 @@
 			shape: "diamond"
 			size: 0.9d
 			tasks: [{
-				id: "6DCF6D164B457B07"
 				advancement: "irons_spellbooks:irons_spellbooks/steal_from_wizard"
 				criterion: ""
-				icon: { id: "minecraft:chest" }
+				id: "6DCF6D164B457B07"
 				type: "advancement"
 			}]
-			x: -4.2d
-			y: -1.75d
+			x: -6.45d
+			y: -2.0d
 		}
 		{
 			dependencies: ["6134F8DAD4162B43"]
+			hide_dependency_lines: true
 			id: "2D6B100385CAA096"
 			rewards: [
 				{
@@ -689,14 +752,13 @@
 				}
 			]
 			tasks: [{
-				id: "2BC6CDD1100A9ACC"
 				advancement: "artifacts:amateur_archaeologist"
 				criterion: ""
-				icon: { id: "artifacts:flame_pendant" }
+				id: "2BC6CDD1100A9ACC"
 				type: "advancement"
 			}]
-			x: -3.19d
-			y: 1.75d
+			x: -3.45d
+			y: -2.0d
 		}
 		{
 			dependencies: ["6134F8DAD4162B43"]
@@ -716,17 +778,17 @@
 			shape: "rsquare"
 			size: 1.25d
 			tasks: [{
-				id: "2EA82EA285D77F08"
 				advancement: "dungeons_arise:wda_root"
 				criterion: ""
-				icon: { id: "minecraft:golden_sword" }
+				id: "2EA82EA285D77F08"
 				type: "advancement"
 			}]
-			x: 3.04d
-			y: 0.0d
+			x: 2.25d
+			y: -3.9d
 		}
 		{
 			dependencies: ["630CF5CE3FB231E3"]
+			hide_dependency_lines: true
 			id: "5A3B449D1DDCE773"
 			rewards: [
 				{
@@ -741,17 +803,17 @@
 				}
 			]
 			tasks: [{
-				id: "41DA2821B23787FC"
 				advancement: "dungeons_arise:find_greenwood_pub"
 				criterion: ""
-				icon: { id: "minecraft:barrel" }
+				id: "41DA2821B23787FC"
 				type: "advancement"
 			}]
-			x: 1.54d
-			y: 1.75d
+			x: 0.75d
+			y: -2.0d
 		}
 		{
 			dependencies: ["630CF5CE3FB231E3"]
+			hide_dependency_lines: true
 			id: "39CE4CE9E58BC5E4"
 			rewards: [
 				{
@@ -766,17 +828,17 @@
 				}
 			]
 			tasks: [{
-				id: "51961E35BC142291"
 				advancement: "dungeons_arise:find_lighthouse"
 				criterion: ""
-				icon: { id: "minecraft:redstone_lamp" }
+				id: "51961E35BC142291"
 				type: "advancement"
 			}]
-			x: 3.04d
-			y: 1.75d
+			x: 2.25d
+			y: -2.0d
 		}
 		{
 			dependencies: ["630CF5CE3FB231E3"]
+			hide_dependency_lines: true
 			id: "6744DD79D5428DE0"
 			rewards: [
 				{
@@ -791,17 +853,17 @@
 				}
 			]
 			tasks: [{
-				id: "6AFF7DA56AB9C397"
 				advancement: "dungeons_arise:find_mushroom_village"
 				criterion: ""
-				icon: { id: "minecraft:crimson_fence" }
+				id: "6AFF7DA56AB9C397"
 				type: "advancement"
 			}]
-			x: 4.54d
-			y: 1.75d
+			x: 3.75d
+			y: -2.0d
 		}
 		{
 			dependencies: ["630CF5CE3FB231E3"]
+			hide_dependency_lines: true
 			id: "2EED79CE437D743D"
 			rewards: [
 				{
@@ -816,17 +878,17 @@
 				}
 			]
 			tasks: [{
-				id: "3020ABF1EF6D51B4"
 				advancement: "dungeons_arise:find_illager_campsite"
 				criterion: ""
-				icon: { id: "minecraft:crossbow" }
+				id: "3020ABF1EF6D51B4"
 				type: "advancement"
 			}]
-			x: 1.54d
-			y: 3.25d
+			x: 0.75d
+			y: -0.5d
 		}
 		{
 			dependencies: ["630CF5CE3FB231E3"]
+			hide_dependency_lines: true
 			id: "6322701393356A7E"
 			rewards: [
 				{
@@ -846,17 +908,17 @@
 				}
 			]
 			tasks: [{
-				id: "7863ACA702FB38E5"
 				advancement: "dungeons_arise:find_bandit_village"
 				criterion: ""
-				icon: { id: "minecraft:dead_bush" }
+				id: "7863ACA702FB38E5"
 				type: "advancement"
 			}]
-			x: 3.04d
-			y: 3.25d
+			x: 2.25d
+			y: -0.5d
 		}
 		{
 			dependencies: ["630CF5CE3FB231E3"]
+			hide_dependency_lines: true
 			id: "6D5FF891A88E004A"
 			rewards: [
 				{
@@ -876,17 +938,17 @@
 				}
 			]
 			tasks: [{
-				id: "624DBE54886A71C1"
 				advancement: "dungeons_arise:find_small_blimp"
 				criterion: ""
-				icon: { id: "minecraft:comparator" }
+				id: "624DBE54886A71C1"
 				type: "advancement"
 			}]
-			x: 4.54d
-			y: 3.25d
+			x: 3.75d
+			y: -0.5d
 		}
 		{
 			dependencies: ["6134F8DAD4162B43"]
+			hide_dependency_lines: true
 			id: "4E6AC8D4605FA7B3"
 			rewards: [
 				{
@@ -901,14 +963,13 @@
 				}
 			]
 			tasks: [{
-				id: "6746DACE09ADB691"
 				advancement: "repurposed_structures:root"
 				criterion: ""
-				icon: { id: "minecraft:filled_map" }
+				id: "6746DACE09ADB691"
 				type: "advancement"
 			}]
-			x: -2.17d
-			y: -1.75d
+			x: -4.95d
+			y: -2.0d
 		}
 		{
 			dependencies: ["630CF5CE3FB231E3"]
@@ -928,14 +989,13 @@
 			shape: "rsquare"
 			size: 1.25d
 			tasks: [{
-				id: "3D7875DBC6C4757D"
 				advancement: "lootr:10loot"
 				criterion: ""
-				icon: { id: "minecraft:gold_block" }
+				id: "3D7875DBC6C4757D"
 				type: "advancement"
 			}]
-			x: 6.49d
-			y: 0.0d
+			x: 5.7d
+			y: -3.9d
 		}
 		{
 			dependencies: ["3A513C2C5FB0566C"]
@@ -960,18 +1020,19 @@
 			shape: "rsquare"
 			size: 1.25d
 			tasks: [{
-				id: "76F98DAF14616826"
 				advancement: "lootr:50loot"
 				criterion: ""
-				icon: { id: "minecraft:diamond_block" }
+				id: "76F98DAF14616826"
 				type: "advancement"
 			}]
-			x: 9.04d
-			y: 0.0d
+			x: 8.25d
+			y: -3.9d
 		}
 		{
 			dependencies: ["69F7C2BAE12B31C3"]
-			icon: { id: "naturescompass:naturescompass" }
+			icon: {
+				id: "naturescompass:naturescompass"
+			}
 			id: "36BB4F3B5F1E95D2"
 			rewards: [
 				{
@@ -996,7 +1057,10 @@
 				}
 				{
 					id: "5661911CF7A19886"
-					item: { count: 1, id: "sophisticatedbackpacks:gold_backpack" }
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:gold_backpack"
+					}
 					type: "item"
 				}
 			]
@@ -1004,38 +1068,38 @@
 			size: 2.0d
 			tasks: [
 				{
-					id: "52B8D6D5F405BC24"
 					biome: "#c:is_desert"
+					id: "52B8D6D5F405BC24"
 					type: "biome"
 				}
 				{
-					id: "662DB3788DAF57D5"
 					biome: "#c:is_snowy"
+					id: "662DB3788DAF57D5"
 					type: "biome"
 				}
 				{
-					id: "7BE162CB504D5665"
 					biome: "#minecraft:is_jungle"
+					id: "7BE162CB504D5665"
 					type: "biome"
 				}
 				{
-					id: "2F1682DAAB7AE90F"
 					biome: "#c:is_swamp"
+					id: "2F1682DAAB7AE90F"
 					type: "biome"
 				}
 				{
-					id: "141F7BB867A110C1"
 					biome: "#minecraft:is_badlands"
+					id: "141F7BB867A110C1"
 					type: "biome"
 				}
 				{
-					id: "55899962CEEE2658"
 					biome: "#c:is_mushroom"
+					id: "55899962CEEE2658"
 					type: "biome"
 				}
 			]
-			x: 12.19d
-			y: 0.0d
+			x: 11.4d
+			y: -3.9d
 		}
 		{
 			dependencies: ["22241B4DDCFE06F0"]
@@ -1054,17 +1118,17 @@
 			]
 			shape: "pentagon"
 			tasks: [{
-				id: "3C26FF3D652EDD92"
 				advancement: "regions_unexplored:parent"
 				criterion: ""
-				icon: { id: "regions_unexplored:eucalyptus_sapling" }
+				id: "3C26FF3D652EDD92"
 				type: "advancement"
 			}]
-			x: -9.68d
-			y: -1.75d
+			x: -11.4d
+			y: -1.85d
 		}
 		{
 			dependencies: ["15294DDDEF51C269"]
+			hide_dependency_lines: true
 			id: "58C0EC5A8B6BC243"
 			rewards: [
 				{
@@ -1079,17 +1143,17 @@
 				}
 			]
 			tasks: [{
-				id: "78D716D72E0387F2"
 				advancement: "regions_unexplored:from_the_tree_tops"
 				criterion: ""
-				icon: { id: "regions_unexplored:kapok_vines" }
+				id: "78D716D72E0387F2"
 				type: "advancement"
 			}]
-			x: -11.18d
-			y: -3.25d
+			x: -12.9d
+			y: -0.35d
 		}
 		{
 			dependencies: ["15294DDDEF51C269"]
+			hide_dependency_lines: true
 			id: "17E0DC171838D231"
 			rewards: [
 				{
@@ -1104,17 +1168,17 @@
 				}
 			]
 			tasks: [{
-				id: "7C667C1064A1E9EF"
 				advancement: "regions_unexplored:light_as_a_frog"
 				criterion: ""
-				icon: { id: "regions_unexplored:flowering_lily_pad" }
+				id: "7C667C1064A1E9EF"
 				type: "advancement"
 			}]
-			x: -9.68d
-			y: -3.25d
+			x: -11.4d
+			y: -0.35d
 		}
 		{
 			dependencies: ["15294DDDEF51C269"]
+			hide_dependency_lines: true
 			id: "1DBEF17B3CCFFF6F"
 			rewards: [
 				{
@@ -1129,15 +1193,17 @@
 				}
 			]
 			tasks: [{
+				advancement: "regions_unexplored:this_tree_bleeds_red"
+				criterion: ""
 				id: "274E6ED75EA74669"
-				item: { count: 1, id: "regions_unexplored:socotra_log" }
-				type: "item"
+				type: "advancement"
 			}]
-			x: -8.18d
-			y: -3.25d
+			x: -9.9d
+			y: -0.35d
 		}
 		{
 			dependencies: ["15294DDDEF51C269"]
+			hide_dependency_lines: true
 			id: "6923037CFDFB5AFE"
 			rewards: [
 				{
@@ -1152,17 +1218,17 @@
 				}
 			]
 			tasks: [{
-				id: "1443648B43E8EAD5"
 				advancement: "regions_unexplored:blind_as_a_bat"
 				criterion: ""
-				icon: { id: "regions_unexplored:duskmelon_slice" }
+				id: "1443648B43E8EAD5"
 				type: "advancement"
 			}]
-			x: -11.18d
-			y: -4.75d
+			x: -12.9d
+			y: 1.15d
 		}
 		{
 			dependencies: ["15294DDDEF51C269"]
+			hide_dependency_lines: true
 			id: "6F7051E6C2FC8D95"
 			optional: true
 			rewards: [
@@ -1180,17 +1246,17 @@
 			shape: "diamond"
 			size: 0.9d
 			tasks: [{
-				id: "12634A73CFF71B24"
 				advancement: "regions_unexplored:downer"
 				criterion: ""
-				icon: { id: "regions_unexplored:dorcel" }
+				id: "12634A73CFF71B24"
 				type: "advancement"
 			}]
-			x: -9.68d
-			y: -4.75d
+			x: -11.4d
+			y: 1.15d
 		}
 		{
 			dependencies: ["15294DDDEF51C269"]
+			hide_dependency_lines: true
 			id: "355D2F8F05F607C0"
 			rewards: [
 				{
@@ -1210,17 +1276,17 @@
 				}
 			]
 			tasks: [{
-				id: "43BCFE29B257C361"
 				advancement: "regions_unexplored:mycologist"
 				criterion: ""
-				icon: { id: "regions_unexplored:blue_bioshroom" }
+				id: "43BCFE29B257C361"
 				type: "advancement"
 			}]
-			x: -8.18d
-			y: -4.75d
+			x: -9.9d
+			y: 1.15d
 		}
 		{
 			dependencies: ["22241B4DDCFE06F0"]
+			hide_dependency_lines: true
 			id: "28D0CC8896406FFB"
 			rewards: [
 				{
@@ -1235,17 +1301,17 @@
 				}
 			]
 			tasks: [{
-				id: "3F5E45BB90AF571D"
 				advancement: "promenade:husbandry/harvest_maple_syrup"
 				criterion: ""
-				icon: { id: "promenade:maple_syrup_bottle" }
+				id: "3F5E45BB90AF571D"
 				type: "advancement"
 			}]
-			x: -16.46d
-			y: 3.25d
+			x: -9.15d
+			y: 2.95d
 		}
 		{
 			dependencies: ["22241B4DDCFE06F0"]
+			hide_dependency_lines: true
 			id: "7C022A2E2DE9CD29"
 			rewards: [
 				{
@@ -1260,17 +1326,17 @@
 				}
 			]
 			tasks: [{
-				id: "758311401B09DB59"
 				advancement: "ecologics:husbandry/place_spile"
 				criterion: ""
-				icon: { id: "ecologics:spile" }
+				id: "758311401B09DB59"
 				type: "advancement"
 			}]
-			x: -14.96d
-			y: 3.25d
+			x: -12.15d
+			y: 2.95d
 		}
 		{
 			dependencies: ["22241B4DDCFE06F0"]
+			hide_dependency_lines: true
 			id: "1EAB06E02A8F23E4"
 			rewards: [
 				{
@@ -1285,17 +1351,17 @@
 				}
 			]
 			tasks: [{
-				id: "1F4262B0974C1D29"
 				advancement: "ecologics:husbandry/sandcastle"
 				criterion: ""
-				icon: { id: "ecologics:sandcastle" }
+				id: "1F4262B0974C1D29"
 				type: "advancement"
 			}]
-			x: -13.46d
-			y: 3.25d
+			x: -10.65d
+			y: 2.95d
 		}
 		{
 			dependencies: ["22241B4DDCFE06F0"]
+			hide_dependency_lines: true
 			id: "4DDECC065156DD6D"
 			rewards: [
 				{
@@ -1315,17 +1381,17 @@
 				}
 			]
 			tasks: [{
-				id: "1D17DF4B3D0E3BBF"
 				advancement: "promenade:adventure/kill_sunken_outside_water"
 				criterion: ""
-				icon: { id: "minecraft:fire_coral" }
+				id: "1D17DF4B3D0E3BBF"
 				type: "advancement"
 			}]
-			x: -16.2d
-			y: -3.25d
+			x: -13.65d
+			y: 5.95d
 		}
 		{
 			dependencies: ["22241B4DDCFE06F0"]
+			hide_dependency_lines: true
 			id: "677E49BCE23EB7DB"
 			rewards: [
 				{
@@ -1345,17 +1411,17 @@
 				}
 			]
 			tasks: [{
-				id: "1DDECAAC0D4DA6CD"
 				advancement: "spawn:adventure/find_cold_island"
 				criterion: ""
-				icon: { id: "spawn:reefstone" }
+				id: "1DDECAAC0D4DA6CD"
 				type: "advancement"
 			}]
-			x: -14.7d
-			y: -3.25d
+			x: -12.15d
+			y: 5.95d
 		}
 		{
 			dependencies: ["22241B4DDCFE06F0"]
+			hide_dependency_lines: true
 			id: "4966B5C039ED6BD1"
 			optional: true
 			rewards: [
@@ -1373,14 +1439,13 @@
 			shape: "diamond"
 			size: 0.9d
 			tasks: [{
-				id: "6350AE2DDCCECCC4"
 				advancement: "spawn:adventure/play_jukebox_in_seagrass_meadows"
 				criterion: ""
-				icon: { id: "minecraft:jukebox" }
+				id: "6350AE2DDCCECCC4"
 				type: "advancement"
 			}]
-			x: -11.96d
-			y: 3.25d
+			x: -13.65d
+			y: 4.45d
 		}
 	]
 }
