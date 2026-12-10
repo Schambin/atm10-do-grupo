@@ -4366,7 +4366,7 @@ hash = "f398b9b5dba89d2bd7aed54e87cb9f24339a6dca232b34c78c121c408e5aba3f"
 
 [[files]]
 file = "config/fancymenu/customization/drippy_loading_overlay_layout.txt"
-hash = "7f5f22d9658afd2fb48b3800032954122fe16af18825077a84fa50f05a9bd7ce"
+hash = "d833df3cce114889ec1ecdc7abcf0a63cae99c2ccdbbcb9cff53537fe3fb9456"
 
 [[files]]
 file = "config/fancymenu/customization/title_screen_layout.txt"
