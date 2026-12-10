@@ -23409,8 +23409,8 @@ hash = "89340330d49ebf646a46af0da4cd457c98e0dca4337490981421d86bfcd2fd94"
 metafile = true
 
 [[files]]
-file = "mods/consertos-0.18.0.jar"
-hash = "bdaf24d5450708ba21b3dc41db1be494ec347c1df5754d09618169bca57a089e"
+file = "mods/consertos-0.20.0.jar"
+hash = "91f83de42f31084545140ce378511390c50cf92ffeaea47878317c1826da5b89"
 
 [[files]]
 file = "mods/cookingforblockheads-neoforge-1.21.1-21.1.24.pw.toml"
