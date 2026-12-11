@@ -1,6 +1,4 @@
 ServerEvents.recipes(allthemods =>{
-  allthemods.remove({output: 'allthetweaks:greg_star'})
-  allthemods.remove({output: 'allthetweaks:greg_star_block'})
-  for(let i=1; i < 10; i++){
-	  allthemods.remove({output: `allthecompressed:greg_star_block_${i}x`})}
+  // lote (otimização 11/12): um remove só
+  allthemods.remove({or: [{output: 'allthetweaks:greg_star'}, {output: 'allthetweaks:greg_star_block'}].concat([1,2,3,4,5,6,7,8,9].map(i => ({output: `allthecompressed:greg_star_block_${i}x`})))})
 })

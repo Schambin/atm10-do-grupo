@@ -3,29 +3,11 @@
 
 ServerEvents.recipes(allthemods => {
 
-    allthemods.remove({id: 'mekmm:scrap'})
-    allthemods.remove({id: 'mekmm:compressing/scrap_box'})
-    allthemods.remove({id: 'mekmm:empty_crystal'})
-    allthemods.remove({id: 'mekmm:nucleosynthesizing/uu_matter'})
-    allthemods.remove({id: 'mekmm:ambient_gas_collector'})
+    // lote (otimização 11/12): um remove só (eram 20 varreduras)
+    allthemods.remove({or: [{id: 'mekmm:scrap'}, {id: 'mekmm:compressing/scrap_box'}, {id: 'mekmm:empty_crystal'}, {id: 'mekmm:nucleosynthesizing/uu_matter'}, {id: 'mekmm:ambient_gas_collector'}, {id: 'mekmm:reaction/empty_crystal'}, {id: 'mekmm:oxidizing/uu_matter'}, {id: 'mekmm:compressing/author_doll'}, {id: /mekmm:.*replicat.*/}, {id: /mekmm:.*recycl.*/}, {id: /mekmm:.*planting.*/}, {id: 'mekmm:cnc_lathe'}, {id: /mekmm:.*lathing.*/}, {id: /mekmm:.*rolling_mill.*/}, {type: 'mekmm:recycling'}, {id: /mekmm:compat\/appflux.*/}, {id: /mekmm:compat\/advanced_ae.*/}, {id: /mekmm:compat\/ae2.*/}, {id: /mekmm:compat\/extendedae.*/}, {id: /mekmm:compat\/megacells.*/}]})
 
-    allthemods.remove({id: 'mekmm:reaction/empty_crystal'})
-    allthemods.remove({id: 'mekmm:oxidizing/uu_matter'})
-    allthemods.remove({id: 'mekmm:compressing/author_doll'})
 
-    allthemods.remove({id: /mekmm:.*replicat.*/})
-    allthemods.remove({id: /mekmm:.*recycl.*/})
-    allthemods.remove({id: /mekmm:.*planting.*/})
-    allthemods.remove({id: 'mekmm:cnc_lathe'})
-    allthemods.remove({id: /mekmm:.*lathing.*/})
-    allthemods.remove({id: /mekmm:.*rolling_mill.*/})
-    allthemods.remove({type: 'mekmm:recycling'})
 
-    allthemods.remove({id: /mekmm:compat\/appflux.*/})
-    allthemods.remove({id: /mekmm:compat\/advanced_ae.*/})
-    allthemods.remove({id: /mekmm:compat\/ae2.*/})
-    allthemods.remove({id: /mekmm:compat\/extendedae.*/})
-    allthemods.remove({id: /mekmm:compat\/megacells.*/})
 
     // add CNC stamper recipes for gears, plates and rods for ores listed in @alltheores
     const gear_metals = [

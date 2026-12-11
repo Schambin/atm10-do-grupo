@@ -93,7 +93,7 @@ function mysticalTags(material, tag, tags){
     else{recipeSeed = (`mysticalagriculture:${material.resource}_seeds`)}
   }
 
-  allthemods.remove({output: recipeSeed})
+  /* removido em lote logo antes do primeiro laço (otimização 11/12) */
   
   if(tags === 'block'){ 
     if (material.essence == 'insanium') {
@@ -149,6 +149,8 @@ function mysticalTags(material, tag, tags){
   })}
 }
 
+// lote (otimização 11/12): UM remove com 'or' em vez de um por semente
+allthemods.remove({or: [].concat(ingots, gems, dusts, useBlocks).map(m => ({output: 'mysticalagriculture:' + (m.seed !== undefined ? m.seed : m.resource) + '_seeds'})).concat(different.map(m => ({output: 'mysticalagriculture:' + m.seed + '_seeds'})))})
 for (let i=0; i < ingots.length; i++){
   mysticalTags(ingots[i], 'c:ingots/')}
 
