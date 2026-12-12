@@ -4686,7 +4686,7 @@ hash = "a2556012eacd6fd317985c69d30f8800bc376f8a2c43599785109ee5d4eab0b5"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/hostile_neural_networks.snbt"
-hash = "66bf201a562bad9c4299b5b262e51a95157a2f43f86abf0396684c6ef5d4eea2"
+hash = "f7635cbf868f8678231cf112c0aed67cd0e99173102c8e0102bc8a072412a79f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ice__fire.snbt"
@@ -4858,7 +4858,7 @@ hash = "ed43c06e66fd6e8d280b2aea63f39970b4459d5385d1b9b04f68ba028d233c7e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/tips_and_tricks.snbt"
-hash = "d8bba541c1981d8b01f386271a92db3eca951bfcccc83bd02fb2de7bda84fe0e"
+hash = "f7303708f5347397e95115508f14e0bc46add269b0bb0ad1fb1ec185faf850a7"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/twilight_forest.snbt"
@@ -19012,6 +19012,14 @@ file = "kubejs/assets/nochatreports/lang/pt_br.json"
 hash = "a38916fa2761f4836bca01d2d9488efe392ac2d71f7ab03b3dd050e4ef722628"
 
 [[files]]
+file = "kubejs/assets/nossa/textures/questpics/item_filled_map.png"
+hash = "22e0f1856b995aa6a3f71525bba330ec31e739506d5565f52c05a0c60f93db42"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/item_leather_boots.png"
+hash = "d54ca10f90b72004436fd9a6aa8d136a692f89f505056ae47d8395137b46637c"
+
+[[files]]
 file = "kubejs/assets/nossa/textures/questpics/painel_na_bestiario_faixa.png"
 hash = "2b4662100134f7ba083c546e319b152fdc423c8b4dbc426c03f16669c46fe714"
 
@@ -23698,8 +23706,8 @@ hash = "89340330d49ebf646a46af0da4cd457c98e0dca4337490981421d86bfcd2fd94"
 metafile = true
 
 [[files]]
-file = "mods/consertos-0.23.0.jar"
-hash = "083b26fe2ae157897603aefaf139dfba3d01f25808bdfa51a4e1d9a02e7c38f0"
+file = "mods/consertos-0.24.0.jar"
+hash = "22d19547bb64c95253aa3990a0432d51b0875a6021cc6c4e57b0a323f6530785"
 
 [[files]]
 file = "mods/cookingforblockheads-neoforge-1.21.1-21.1.24.pw.toml"
