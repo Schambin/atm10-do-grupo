@@ -22416,6 +22416,10 @@ file = "kubejs/startup_scripts/update_checker.js"
 hash = "11587fec0524af7aeea3d11d03e06360506f329ca311682468650588cc0a8f6c"
 
 [[files]]
+file = "libs/resolver-patch.jar"
+hash = "fa370a482b3c617d9a8e366e83a92a6c6926fa064748d3aacc69e1a251929a33"
+
+[[files]]
 file = "local/kubejs/dev.json"
 hash = "fce6a4c82d78a65c3fc078dafad6f254067f0348a83a2bc34b5fa80fa815f99e"
 
