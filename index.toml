@@ -21180,6 +21180,10 @@ file = "kubejs/data/mysticalagriculture/recipe/seed/hop_graphite.json"
 hash = "1dea70457ebd4d0db3eedf1ce7ceea25091bb8ecd31f4be37cf993013c251234"
 
 [[files]]
+file = "kubejs/data/null_presence/function/features/from_the_fog_tick.mcfunction"
+hash = "5995a48499f19c31559596f6a538c9b4d1accd47933d0b8a5e40ba39aad8bde0"
+
+[[files]]
 file = "kubejs/data/occultism/neoforge/biome_modifier/add_grove_underground.json"
 hash = "3367bf330abe76375c6367e37b144e1990154206688af56bdd8ca17005f5c9f7"
 
