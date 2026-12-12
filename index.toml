@@ -4214,7 +4214,7 @@ hash = "1ad154f5cab48963e3852053077c1663ff79cbf63d2b0846a70da70dcb5f0c28"
 
 [[files]]
 file = "config/euphoria_patcher/settings.toml"
-hash = "d8d4819b6b125cd4776ea8f7534f4b722faaa600e5928f4837eb2bcfe5abefff"
+hash = "9ebf632949da28d6fc98c2a9775fb90bd811cd02886523c99d52bcd38a2ff755"
 
 [[files]]
 file = "config/evilcraft-common.toml"

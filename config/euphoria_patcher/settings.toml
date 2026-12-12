@@ -5,7 +5,7 @@
 [display]
 	# Option for the sodium message popup logging.
 	# Default = true
-	doPopUpLogging = true
+	doPopUpLogging = false
 
 	# Option that enables or disables the in-game shader messages, for example an update message made by the shader itself. Only works on Iris or Oculus
 	# Default = true
