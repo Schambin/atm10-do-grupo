@@ -23710,8 +23710,8 @@ hash = "89340330d49ebf646a46af0da4cd457c98e0dca4337490981421d86bfcd2fd94"
 metafile = true
 
 [[files]]
-file = "mods/consertos-0.26.0.jar"
-hash = "39087a07643936e3bc450d845fbe5d203aca669d74c5fea1bd89dcb4edb83d9e"
+file = "mods/consertos-0.27.0.jar"
+hash = "5d8058ac0024f172095b400df54da3663fd6a953dfc957c05c40028ba46764cf"
 
 [[files]]
 file = "mods/cookingforblockheads-neoforge-1.21.1-21.1.24.pw.toml"
@@ -24189,8 +24189,8 @@ hash = "74a7076d2c8ededdc31d41dbfd1b88780df713218ef112a61d293df4533c1533"
 metafile = true
 
 [[files]]
-file = "mods/guia-0.4.8.jar"
-hash = "528f23de3f4fa9cc569e5a4d3c966d5fbdcd33296af2627bb1d3b8d8af31f24d"
+file = "mods/guia-0.4.9.jar"
+hash = "84bc5b411cc59a97d6cdd5b9ef62e2401baf3622542cc4516bb521e616e78378"
 
 [[files]]
 file = "mods/guideme-21.1.22.pw.toml"
@@ -25466,7 +25466,7 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "0d8a9d89c07eb144c1bdcf7b5fdaeb330aed77b51362e071a386ca84598930cd"
+hash = "f8e2c37542d25a0f1af045ea46f2723f4b7a2e7a5cbafa905b51e24ae771c9c2"
 preserve = true
 
 [[files]]
