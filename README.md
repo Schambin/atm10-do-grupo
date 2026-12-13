@@ -57,6 +57,9 @@ confere este repositório e baixa só o que mudou. Se nada mudou, ela some em 1�
   pack (mod ThreadWatch) manda para o canal do Discord do grupo o log da sessão (inclui o chat), FPS, memória, travadas e
   o resumo do PC. Crash e travamento vão com mais detalhes. Se o jogo morreu de vez, o PC foi desligado logo
   depois ou faltou internet, vai na próxima vez que abrir. Só abrir o menu e fechar não manda nada.
+- **Estatísticas do mundo:** o relatório de quem hospedou leva também as estatísticas e as quests de todos os
+  jogadores do mundo (o que cada um usou, craftou, minerou e matou, e o tempo jogado), pra gente ver com quais
+  mods o grupo mexeu e decidir o que entra na próxima jogatina.
 - **Outro problema:** com o jogo fechado, dois cliques no `enviar-logs.bat`, na pasta `minecraft` da
   instância. Ele cria um zip na Área de Trabalho e também manda para o Discord.
 - **Multiplayer:** quando o jogo fecha, se o servidor de quem hospedou atrasou muito (os outros

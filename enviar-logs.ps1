@@ -15,6 +15,8 @@
 #
 # Todo relatório traz um resumo de multiplayer (se teve): quem hospedou, quem entrou e por qual
 # IP (Radmin e rede local aparecem, IP público fica escondido), atraso do servidor, quedas.
+# O de quem hospedou leva também as estatísticas e as quests de cada jogador do mundo, pra medir
+# com quais mods o grupo mexeu (pack\metricas_mods.py).
 #
 # Vai pro Discord: o .zip com os logs, os links dos logs no mclo.gs e o resumo do PC
 # (processador, RAM, placa de vídeo). Token da conta e nome de usuário do Windows são
@@ -106,6 +108,44 @@ function Novos([string]$pasta, [string]$filtro) {
     $p = Join-Path $inst $pasta
     if (-not (Test-Path $p)) { return @() }
     @(Get-ChildItem $p -Filter $filtro -File -ErrorAction SilentlyContinue | Where-Object { $_.LastWriteTime -gt $desde } | Sort-Object LastWriteTime)
+}
+
+function Semente([string]$levelDat) {
+    # a semente identifica o mundo: assim relatórios repetidos do mesmo mundo não são somados duas vezes
+    try {
+        $fs = [IO.File]::Open($levelDat, 'Open', 'Read', 'ReadWrite')
+        try {
+            $ms = New-Object IO.MemoryStream
+            (New-Object IO.Compression.GZipStream($fs, [IO.Compression.CompressionMode]::Decompress)).CopyTo($ms)
+        } finally { $fs.Dispose() }
+        $b = $ms.ToArray()
+        $chave = "$([char]4)$([char]0)$([char]4)seed"
+        $i = [Text.Encoding]::GetEncoding(28591).GetString($b).IndexOf($chave, [StringComparison]::Ordinal)
+        if ($i -ge 0) {
+            [byte[]]$v = $b[($i + $chave.Length)..($i + $chave.Length + 7)]
+            [array]::Reverse($v)
+            return [string][BitConverter]::ToInt64($v, 0)
+        }
+    } catch {}
+    return 'sem-semente'
+}
+
+function Copiar-Estatisticas {
+    # só quem hospeda tem: o mundo guarda as estatísticas e as quests de todos os jogadores.
+    # Vai o último mundo salvo, em estatisticas\<semente>\<pasta do mundo>\ (lido pelo metricas_mods.py)
+    $dat = Get-ChildItem -LiteralPath (Join-Path $inst 'saves') -Directory -ErrorAction SilentlyContinue |
+        ForEach-Object { Get-Item -LiteralPath (Join-Path $_.FullName 'level.dat') -ErrorAction SilentlyContinue } |
+        Sort-Object LastWriteTime | Select-Object -Last 1
+    if (-not $dat) { return }
+    # nome curto: o relatório baixado não pode passar dos 260 caracteres de caminho do Windows
+    $nome = $dat.Directory.Name
+    if ($nome.Length -gt 16) { $nome = $nome.Substring(0, 16).TrimEnd(' ', '.') }
+    $sub = "estatisticas\$(Semente $dat.FullName)\$nome"
+    foreach ($pasta in 'stats', 'ftbquests') {
+        Get-ChildItem -LiteralPath (Join-Path $dat.Directory.FullName $pasta) -File -ErrorAction SilentlyContinue |
+            Where-Object { $_.Extension -in '.json', '.snbt' } |
+            ForEach-Object { Copiar $_ "$sub\$pasta" }
+    }
 }
 
 function Primeiro([string]$arq, [string]$padrao) {
@@ -312,6 +352,10 @@ if (-not $leve) {
     Recentes 'crash-reports' '*.txt' 7 | ForEach-Object { Copiar $_ 'crash-reports' }
     Recentes '.' 'hs_err_pid*.log' 7 | ForEach-Object { Copiar $_ 'crash-java' }
     Recentes 'logs\crash_assistant' '*' 7 | ForEach-Object { Copiar $_ 'crash_assistant' }
+}
+
+if ($mp.papel -eq 'hospedando') {
+    try { Copiar-Estatisticas } catch { Write-Host "  estatísticas do mundo não foram: $($_.Exception.Message)" }
 }
 
 # lista de mods (pra ver se o pack de quem mandou está igual ao nosso)
