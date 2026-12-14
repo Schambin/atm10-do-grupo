@@ -941,13 +941,13 @@
     "curseForgeHash": 396013338,
     "modrinthHash": "b4900c9a46123e2c7d6bfd653abbced92aab560b"
   },
-  "consertos-0.21.0.jar": {
-    "jarName": "consertos-0.21.0.jar",
+  "consertos-0.30.0.jar": {
+    "jarName": "consertos-0.30.0.jar",
     "modId": "consertos",
     "name": "Consertos",
-    "version": "0.21.0",
-    "curseForgeHash": 1551642362,
-    "modrinthHash": "2bf2279930be3a893dd11fc0d253f3ae33aaf05c"
+    "version": "0.30.0",
+    "curseForgeHash": 2696037308,
+    "modrinthHash": "2786757b8b4d4f69848cdbac5935543dad6ce655"
   },
   "Controlling-neoforge-1.21.1-19.0.5.jar": {
     "jarName": "Controlling-neoforge-1.21.1-19.0.5.jar",
@@ -2093,13 +2093,13 @@
     "curseForgeHash": 3577234745,
     "modrinthHash": "244d8b57aa7d34e247f3dd09cacf647a9ba1cfab"
   },
-  "guia-0.4.8.jar": {
-    "jarName": "guia-0.4.8.jar",
+  "guia-0.4.10.jar": {
+    "jarName": "guia-0.4.10.jar",
     "modId": "guia",
     "name": "Guia do Grupo",
-    "version": "0.4.8",
-    "curseForgeHash": 4119516824,
-    "modrinthHash": "72b90e99d4139f1fe46d5e30512e81669726fb2a"
+    "version": "0.4.10",
+    "curseForgeHash": 4207494554,
+    "modrinthHash": "f802e672eab17b8b1b3efd11201bf096953019fb"
   },
   "guideme-21.1.22.jar": {
     "jarName": "guideme-21.1.22.jar",
@@ -2548,6 +2548,14 @@
     "version": "4.0.5",
     "curseForgeHash": 3263157041,
     "modrinthHash": "439ea1baa5e3065e36e0e57422f22403918bb59f"
+  },
+  "justenoughthreads-0.14.10-1.21.1.jar": {
+    "jarName": "justenoughthreads-0.14.10-1.21.1.jar",
+    "modId": "justenoughthreads",
+    "name": "Just Enough Threads",
+    "version": "0.14.10",
+    "curseForgeHash": 1318388482,
+    "modrinthHash": "b4fed3bed4ccf4c06329ea044fef70a141fedf36"
   },
   "Kerria-1.4.0+1.21.1-neoforge.jar": {
     "jarName": "Kerria-1.4.0+1.21.1-neoforge.jar",
@@ -3807,14 +3815,6 @@
     "curseForgeHash": 492654774,
     "modrinthHash": "cf46f7e8c1511f170abcdbee739944f0540549bf"
   },
-  "sawmill-1.21-1.9.0-neoforge.jar": {
-    "jarName": "sawmill-1.21-1.9.0-neoforge.jar",
-    "modId": "sawmill",
-    "name": "Universal Sawmill",
-    "version": "1.21-1.9.0",
-    "curseForgeHash": 3670734291,
-    "modrinthHash": "fb13c5e2b0303bb162348dcce6754e8ad9d58d1d"
-  },
   "seamlesssleep-neoforge-1.21-2.5.3.jar": {
     "jarName": "seamlesssleep-neoforge-1.21-2.5.3.jar",
     "modId": "seamlesssleep",
@@ -4380,13 +4380,13 @@
     "curseForgeHash": 3095448222,
     "modrinthHash": "c1aff07b124b56aa8f45e746e76d48697b7147ee"
   },
-  "threadwatch-0.9.1.jar": {
-    "jarName": "threadwatch-0.9.1.jar",
+  "threadwatch-0.9.2.jar": {
+    "jarName": "threadwatch-0.9.2.jar",
     "modId": "threadwatch",
     "name": "Thread Watch",
-    "version": "0.9.1",
-    "curseForgeHash": 193633429,
-    "modrinthHash": "603c33ce181a84e208919020aa0afb989d988a6e"
+    "version": "0.9.2",
+    "curseForgeHash": 2405637360,
+    "modrinthHash": "863ae4af8bf3508ef290246e9d6ee76c82ba7b53"
   },
   "tia-neoforge-1.21-1.2.1.jar": {
     "jarName": "tia-neoforge-1.21-1.2.1.jar",

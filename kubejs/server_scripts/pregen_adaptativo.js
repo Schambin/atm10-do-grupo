@@ -4,6 +4,10 @@
 //  - DEVAGAR : alguém andando dentro da área já gerada -> 20 s gerando a cada 60 s
 //  - PAUSA   : alguém explorando fora da área gerada, alguém em combate (30 s),
 //              servidor pesado (tick lento) ou disco com pouco espaço -> Chunky parado
+// Mundo solo ou aberto em LAN (13/12/2026): o servidor roda dentro do jogo de alguém e gerar junto
+// derruba o FPS (medido: -30 a -60%). Ali a geração só roda com todo mundo sem mexer (nem andar nem
+// olhar em volta) há AUSENTE_MIN minutos; mexeu, manda pausar em até 5 s (o Chunky ainda termina o que
+// já começou: uns 20 s na bancada). Servidor separado segue como acima.
 // Áreas (cada dimensão tem uma fila):
 //  - spawn  : círculo grande em volta do spawn do overworld (10 mil, cresce até 12 mil)
 //  - inicial: nas outras dimensões, 1000 em volta de onde alguém chegou (cresce até 8 mil)
@@ -31,6 +35,7 @@
   var PASSO_TICKS = 100            // decide a cada 5 s
   var JANELA = 24                  // 24 amostras de 5 s = 2 min de histórico
   var PARADO_BLOCOS = 32           // andou menos que isso em 2 min = parado
+  var AUSENTE_MIN = 3              // mundo solo/LAN: minutos sem ninguém mexer antes de gerar
   var COMBATE_TICKS = 600          // bateu ou apanhou nos últimos 30 s = combate
   var MARGEM_BORDA = 128           // "fora da área gerada" com essa folga
   var MSPT_ATIVO = 45              // ms por tick tolerado com alguém jogando
@@ -70,6 +75,10 @@
   var anunciado = false   // já avisou no chat que está funcionando
   var ultimoErro = ''     // pra não repetir o mesmo erro a cada 5 s
   var combateAte = 0      // passo até quando conta como combate
+  var junto = false       // true = o servidor roda dentro do jogo de alguém (mundo solo ou LAN)
+  var olhar = {}          // jogador -> {d, x, y, z, h, v} no passo anterior (só em memória)
+  var mexeuNoPasso = 0    // último passo em que alguém andou ou olhou em volta
+  var liberada = false    // mundo solo/LAN: ninguém mexe há tempo suficiente
   var discoLoja = null, discoGB = -1, discoFalhou = false, discoCheio = false
   var alvoAtual = null
   var chAgora = -1, chAnt = -1, chBase = -1, chCheio = false, chParado = 0, gerando = false
@@ -96,6 +105,16 @@
   }
   function nomeJogador(p, i) {
     return String(tentar([function () { return p.username }, function () { return p.getName().getString() }], 'p' + i))
+  }
+  // guarda onde o jogador está e pra onde olha; qualquer mudança desde o passo anterior conta como mexer
+  function mexeu(p, id, d) {
+    var a = { d: d, x: Number(p.getX()), y: Number(p.getY()), z: Number(p.getZ()),
+      h: Number(tentar([function () { return p.getYRot() }, function () { return p.yRot }], 0)),
+      v: Number(tentar([function () { return p.getXRot() }, function () { return p.xRot }], 0)) }
+    var b = olhar[id]
+    olhar[id] = a
+    return !b || b.d != d || Math.abs(a.x - b.x) > 0.5 || Math.abs(a.y - b.y) > 0.5 || Math.abs(a.z - b.z) > 0.5 ||
+      Math.abs(a.h - b.h) > 0.5 || Math.abs(a.v - b.v) > 0.5
   }
   // dimensão de um jogador como texto ("minecraft:overworld"), aguentando as duas formas do KubeJS
   function dimId(p) {
@@ -413,6 +432,10 @@
     var ch = api()
     if (!ch) return
     passo++
+    if (passo == 1) {
+      junto = !!tentar([function () { return !server.isDedicatedServer() }, function () { return Platform.isClientEnvironment() }], false)
+      console.info('[pregen] ' + (junto ? 'mundo solo/LAN: gera só com todo mundo sem mexer há ' + AUSENTE_MIN + ' min' : 'servidor separado'))
+    }
     if (passo == 1 || passo % DISCO_PASSOS == 0) checarDisco(server)
     checarChunks(server)
     checarMemoria(server)
@@ -428,6 +451,7 @@
       var d = dimId(p)
       var x = p.getX(), z = p.getZ()
       vivos[id] = true
+      if (mexeu(p, id, d)) mexeuNoPasso = passo
       var h = hist[id] || []
       if (h.length && h[h.length - 1].d != d) h = []  // trocou de dimensão
       h.push({ d: d, x: x, z: z })
@@ -470,6 +494,12 @@
     }
     for (var k in hist) if (!vivos[k]) delete hist[k]
     for (var k2 in pouso) if (!vivos[k2]) delete pouso[k2]
+    for (var k3 in olhar) if (!vivos[k3]) delete olhar[k3]
+    var jogando = junto && jogadores.length > 0 && passo - mexeuNoPasso < AUSENTE_MIN * 1200 / PASSO_TICKS
+    if (junto && !jogando != liberada) {
+      liberada = !jogando
+      console.info('[pregen] ' + (liberada ? 'ninguém mexe há ' + AUSENTE_MIN + ' min, liberada' : 'voltaram a mexer, pausando'))
+    }
     var combate = passo < combateAte
 
     // 2. o que está rodando agora (progresso; descobre se terminou sozinho)
@@ -540,6 +570,7 @@
     if (!est.ligado) { modo = 'off'; querRodar = false }
     else if (!areaAlvo) { modo = 'pronto'; querRodar = false }
     else if (discoCheio) { modo = 'pausa'; motivo = 'disco ' + discoGB.toFixed(0) + ' GB'; querRodar = false }
+    else if (jogando) { modo = 'pausa'; motivo = 'jogando'; querRodar = false }
     else if (memCheia) { modo = 'pausa'; motivo = 'memória ' + (memPiso / 1024).toFixed(1) + ' GB'; querRodar = false }
     else if (chCheio) { modo = 'pausa'; motivo = chAgora + ' chunks carregados'; querRodar = false }
     else if (combate) { modo = 'pausa'; motivo = 'combate'; querRodar = false }
@@ -567,6 +598,7 @@
     if (!anunciado) {
       anunciado = true
       chat(server, '§afuncionando§r: ' + linhaStatus(alvo) + '. §7/pregen§r lista as áreas, §7/pregen aviso§r mostra na barra.')
+      if (junto) chat(server, 'no mundo solo/LAN ela só gera com todo mundo parado (sem andar nem olhar em volta) há ' + AUSENTE_MIN + ' min, pra não derrubar o FPS.')
     }
     var am = areaAtual(alvo)
     if (am && !am.feito) {
@@ -607,6 +639,7 @@
             ' · centro ' + a.cx + ', ' + a.cz))
         }
       }
+      if (junto) src.sendSystemMessage(txt('§7Mundo solo/LAN: só gera com todo mundo parado há ' + AUSENTE_MIN + ' min.'))
       src.sendSystemMessage(txt('§7/pregen aqui [raio] marca uma base · /pregen remover <nº> tira uma área'))
       return 1
     }

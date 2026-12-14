@@ -1550,7 +1550,7 @@ hash = "dee286337f4d870b63bb0a4c8d9add6385b363f1edd04209e6a74ff9fd7d9d6e"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles-mixin.properties"
-hash = "0ed68e8337e9dc73ae085932c74ca930f21a43ada2d48470db599d3786afae6e"
+hash = "29fdcec1053a00e51eef935c58bdab717ca307d723d240bce596ea9736ea555f"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles.json"
@@ -2918,7 +2918,7 @@ hash = "0b05a8814f09fead55b1901b7efab7d3ab87227ea3fc6b5e65a6197261832710"
 
 [[files]]
 file = "config/biomeswevegone/world_generation.json"
-hash = "4e644f8324221022aed71d39b3d56a6cd189d5bd3f67c4aa72b889fb208421da"
+hash = "6fb6ff3e2cb4d1c47431b2e9fb48090fd985e0b43777949ec0c346cda85e532d"
 
 [[files]]
 file = "config/borderlesswindow-client.toml"
@@ -3194,7 +3194,7 @@ hash = "67a11cc2d8aca6ffd1e7acff1fa4b71e73d222d52ef6633901831186db30f52b"
 
 [[files]]
 file = "config/crash_assistant/modlist.json"
-hash = "28dadf52b1da09c9eb1a5cd80463b38af341fa0b08293ecd52ecdcddf160b18c"
+hash = "3a8fca32584d09e542575ed6281a26c9622ca24ad23b4e2e9014f79ff873feca"
 
 [[files]]
 file = "config/crashutilities-server.toml"
@@ -4270,7 +4270,7 @@ hash = "13dbc96f13757679e9723a28f1e6a287468514249fd876fc2de4745e2d9cb5bb"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "cebd995cdc425444d3be565ebaa99181df98b9ecb24a6eaffab18ac5e612d971"
+hash = "d77d2d47dd75da096f6d54121f5421dd4c0b1fff424f291123a4a6f8becead96"
 
 [[files]]
 file = "config/fancymenu/assets/akliz_color.png"
@@ -4542,7 +4542,7 @@ hash = "c9517fc0bbf4c4052db7689755ea94bef982dff968d59ab23f3b0c7212106b2d"
 
 [[files]]
 file = "config/ftbchunks-client.snbt"
-hash = "d84e342537246946a380975b1525ee9e2a9c69a32769fff4717fd99cf20af8fe"
+hash = "21efd3b7f31f20761cc4552eac6443d5a8123f0b0c875a49b6cad3532861640c"
 
 [[files]]
 file = "config/ftbchunks-world.snbt"
@@ -9122,7 +9122,7 @@ hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
 
 [[files]]
 file = "config/iris.properties"
-hash = "37b909d6617c46d7c920154e9206842eb3c3c3773963b9781af80a52935bbcea"
+hash = "e2d2124f22f2f9671a5177adc12c6b504b7a038674ecf82cb8d1d0623e14a018"
 preserve = true
 
 [[files]]
@@ -9999,7 +9999,7 @@ hash = "eb884c5f76913c93dcdc0fe5d0ec96850d637d900d5242aedd6c6f5f3cc55971"
 
 [[files]]
 file = "config/packetfixer.properties"
-hash = "d0fcd1d4888b01f7dab1af3801e19697538de9e3d4d72ca30f657f33ad6964c2"
+hash = "e7adf99779d6463452433ab8733ea40d9ad952defdd1c1aafe002bb6f101d96f"
 
 [[files]]
 file = "config/packmenu.cfg"
@@ -10359,7 +10359,7 @@ hash = "06156f0195c53858ed12d6683a2e8afa30c52f364aa63f97dbebbf71a4dc2e9e"
 
 [[files]]
 file = "config/rsls.properties"
-hash = "8f7de16dc60fa01fa492626f7e422c40678e8b8f796a8e529618caa94afac85e"
+hash = "222786b9659fb7d963a008281b903792f737c89052914b18cc12b56d0ac3bba3"
 
 [[files]]
 file = "config/sable-client.toml"
@@ -22309,7 +22309,7 @@ hash = "edc91c05fa9aea960d413b91fa27aeb7bdb6ec069ac43da6dc3015a0c70557be"
 
 [[files]]
 file = "kubejs/server_scripts/pregen_adaptativo.js"
-hash = "50cd043b831b1e671116b5b839ec0ec5a78bce9b7fef24a7c88e57b63e67b5dc"
+hash = "dcda26fb11e31ac2b06771b24e893905e782656a51375fe6e4488457bb741468"
 
 [[files]]
 file = "kubejs/server_scripts/remains_sem_corpo.js"
@@ -23714,8 +23714,8 @@ hash = "89340330d49ebf646a46af0da4cd457c98e0dca4337490981421d86bfcd2fd94"
 metafile = true
 
 [[files]]
-file = "mods/consertos-0.27.0.jar"
-hash = "5d8058ac0024f172095b400df54da3663fd6a953dfc957c05c40028ba46764cf"
+file = "mods/consertos-0.30.0.jar"
+hash = "6fdebabab3ddcd56730954bc2e6d6d2a74f1d79b996c4bf010db0449b7c0d77b"
 
 [[files]]
 file = "mods/cookingforblockheads-neoforge-1.21.1-21.1.24.pw.toml"
@@ -24193,8 +24193,8 @@ hash = "74a7076d2c8ededdc31d41dbfd1b88780df713218ef112a61d293df4533c1533"
 metafile = true
 
 [[files]]
-file = "mods/guia-0.4.9.jar"
-hash = "84bc5b411cc59a97d6cdd5b9ef62e2401baf3622542cc4516bb521e616e78378"
+file = "mods/guia-0.4.10.jar"
+hash = "20563874a94df52841b3af7acce17108b478c40d85ff0cd98aa318baca4a66e7"
 
 [[files]]
 file = "mods/guideme-21.1.22.pw.toml"
@@ -25276,8 +25276,8 @@ hash = "f909ef0be750564936dc5e9f5990db8c69daee0f7b220c869592531ccdad8e44"
 metafile = true
 
 [[files]]
-file = "mods/threadwatch-0.9.1.jar"
-hash = "c420ef44a4a39db5f6aeb77fd11b179a6d8e6c112a4c434d17725730ad5f940c"
+file = "mods/threadwatch-0.9.2.jar"
+hash = "d5e961007dacd82b0171661449f1e8f44aa5ca5368b90b97923edf8c9142ba2d"
 
 [[files]]
 file = "mods/tia-neoforge-1.21-1.2.1.pw.toml"
@@ -25470,7 +25470,7 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "f8e2c37542d25a0f1af045ea46f2723f4b7a2e7a5cbafa905b51e24ae771c9c2"
+hash = "aa76a9cd1687fc037f571000311ddce7007e604e9fe6b1bdebd911373a5ad10e"
 preserve = true
 
 [[files]]
