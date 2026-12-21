@@ -1,0 +1,15 @@
+{
+ "structures": [
+  {
+   "structure": "trek:monster_room/upper/default",
+   "weight": 1
+  }
+ ],
+ "placement": {
+  "type": "minecraft:random_spread",
+  "spacing": 1,
+  "separation": 0,
+  "salt": 98700015,
+  "frequency": 0.0
+ }
+}

@@ -1,0 +1,915 @@
+{
+	autofocus_id: "47E68974E457BCBE"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "tr_f5_doze_olhos"
+	group: "2084F3F6FB861C5B"
+	icon: { id: "minecraft:ender_eye" }
+	id: "69440127870DF2D5"
+	images: [
+		{
+			height: 0.117d
+			id: "5B09181FD4AA09A5"
+			image: "nossa:textures/questpics/ctx_1015.png"
+			order: -1
+			rotation: -26.01d
+			width: 11.846d
+			x: -6.174d
+			y: 3.012d
+		}
+		{
+			height: 0.117d
+			id: "72A10E43A32023E6"
+			image: "nossa:textures/questpics/ctx_891.png"
+			order: -1
+			rotation: 59.94d
+			width: 10.399d
+			x: 3.13d
+			y: 5.409d
+		}
+		{
+			height: 0.117d
+			id: "6B80BD8B7050C499"
+			image: "nossa:textures/questpics/ctx_409.png"
+			order: -1
+			rotation: 0.0d
+			width: 4.773d
+			x: 8.749d
+			y: 10.04d
+		}
+		{
+			height: 0.117d
+			id: "5CDF7D56E459C616"
+			image: "nossa:textures/questpics/ctx_152.png"
+			order: -1
+			rotation: 97.59d
+			width: 1.77d
+			x: 5.592d
+			y: 11.678d
+		}
+		{
+			height: 0.117d
+			id: "682B8E24971FB11E"
+			image: "nossa:textures/questpics/ctx_298.png"
+			order: -1
+			rotation: -157.68d
+			width: 3.481d
+			x: -8.74d
+			y: -3.59d
+		}
+		{
+			height: 0.117d
+			id: "6392C04C03B0D966"
+			image: "nossa:textures/questpics/ctx_223.png"
+			order: -1
+			rotation: -99.1d
+			width: 2.6d
+			x: -1.367d
+			y: -8.572d
+		}
+		{
+			height: 0.117d
+			id: "716988D38E7E6958"
+			image: "nossa:textures/questpics/ctx_188.png"
+			order: -1
+			rotation: -56.68d
+			width: 2.193d
+			x: 5.046d
+			y: -7.69d
+		}
+		{
+			height: 0.117d
+			id: "7281DB8F2E1C5990"
+			image: "nossa:textures/questpics/ctx_264.png"
+			order: -1
+			rotation: -16.85d
+			width: 3.077d
+			x: 9.309d
+			y: -2.819d
+		}
+		{
+			height: 0.117d
+			id: "6874A876BCC0E779"
+			image: "nossa:textures/questpics/ctx_212.png"
+			order: -1
+			rotation: 19.61d
+			width: 2.479d
+			x: 9.36d
+			y: 3.327d
+		}
+		{
+			height: 0.117d
+			id: "53CBDED612491B12"
+			image: "nossa:textures/questpics/ctx_145.png"
+			order: -1
+			rotation: 105.76d
+			width: 1.695d
+			x: -2.485d
+			y: 8.788d
+		}
+		{
+			height: 1.12d
+			id: "7499B983169B561E"
+			image: "nossa:textures/questpics/rotulo_tr_f5_doze_olhos_r0.png"
+			order: 1
+			rotation: 0.0d
+			width: 5.25d
+			x: -10.69d
+			y: -5.99d
+		}
+		{
+			height: 0.82d
+			id: "14696BC22E2EDC85"
+			image: "nossa:textures/questpics/rotulo_tr_f5_doze_olhos_r1.png"
+			order: 1
+			rotation: 0.0d
+			width: 4.27d
+			x: -1.64d
+			y: -11.88d
+		}
+		{
+			height: 1.12d
+			id: "17249286996C6927"
+			image: "nossa:textures/questpics/rotulo_tr_f5_doze_olhos_r2.png"
+			order: 1
+			rotation: 0.0d
+			width: 3.15d
+			x: 5.9d
+			y: -10.59d
+		}
+		{
+			height: 0.82d
+			id: "61410C1819D9BDC2"
+			image: "nossa:textures/questpics/rotulo_tr_f5_doze_olhos_r3.png"
+			order: 1
+			rotation: 0.0d
+			width: 8.1d
+			x: 11.16d
+			y: -4.98d
+		}
+		{
+			height: 0.82d
+			id: "478A6ADF9051B8E5"
+			image: "nossa:textures/questpics/rotulo_tr_f5_doze_olhos_r4.png"
+			order: 1
+			rotation: 0.0d
+			width: 3.9d
+			x: 10.94d
+			y: 5.49d
+		}
+		{
+			height: 0.82d
+			id: "5547F925E01397BC"
+			image: "nossa:textures/questpics/rotulo_tr_f5_doze_olhos_r5.png"
+			order: 1
+			rotation: 0.0d
+			width: 2.7d
+			x: -2.85d
+			y: 11.68d
+		}
+		{
+			height: 1.5d
+			id: "4EAFEC3D918D42EA"
+			image: "nossa:textures/questpics/cubo_chiseled_sandstone.png"
+			order: -1
+			rotation: 0.0d
+			width: 1.5d
+			x: -12.69d
+			y: -4.39d
+		}
+		{
+			height: 1.5d
+			id: "3EC573C141E3A46B"
+			image: "nossa:textures/questpics/cubo_deepslate.png"
+			order: -1
+			rotation: 0.0d
+			width: 1.5d
+			x: -3.64d
+			y: -10.28d
+		}
+		{
+			height: 1.5d
+			id: "5BD8949F923B519C"
+			image: "nossa:textures/questpics/cubo_spawner.png"
+			order: -1
+			rotation: 0.0d
+			width: 1.5d
+			x: 7.9d
+			y: -8.99d
+		}
+		{
+			height: 1.5d
+			id: "18F1576BD7AC7613"
+			image: "nossa:textures/questpics/cubo_enchanting_table.png"
+			order: -1
+			rotation: 0.0d
+			width: 1.5d
+			x: 13.16d
+			y: -3.38d
+		}
+		{
+			height: 1.5d
+			id: "61280DB89FF6B702"
+			image: "nossa:textures/questpics/cubo_nether_bricks.png"
+			order: -1
+			rotation: 0.0d
+			width: 1.5d
+			x: 12.94d
+			y: 3.89d
+		}
+		{
+			height: 1.5d
+			id: "15A8614B154FB729"
+			image: "nossa:textures/questpics/cubo_prismarine_bricks.png"
+			order: -1
+			rotation: 0.0d
+			width: 1.5d
+			x: -4.85d
+			y: 10.08d
+		}
+		{
+			height: 2.77d
+			id: "4BEC84F63AD209C1"
+			image: "nossa:textures/questpics/titulo_tr_f5_doze_olhos.png"
+			order: 1
+			rotation: 0.0d
+			width: 10.72d
+			x: 0.65d
+			y: -14.12d
+		}
+		{
+			height: 2.5d
+			id: "28E4371EAAA4FAC7"
+			image: "nossa:textures/questpics/cubo_mossy_stone_bricks.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.5d
+			x: -5.97d
+			y: -14.12d
+		}
+		{
+			height: 2.5d
+			id: "316DAEFEEB5E1C6F"
+			image: "nossa:textures/questpics/cubo_end_portal_frame.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.5d
+			x: -8.49d
+			y: -14.12d
+		}
+		{
+			height: 2.5d
+			id: "2F9622CEB5F359D5"
+			image: "nossa:textures/questpics/cubo_cracked_stone_bricks.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.5d
+			x: 7.27d
+			y: -14.12d
+		}
+		{
+			height: 2.5d
+			id: "767BB0035967D945"
+			image: "nossa:textures/questpics/cubo_end_portal_frame.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.5d
+			x: 9.79d
+			y: -14.12d
+		}
+		{
+			height: 1.9d
+			id: "78AE4C0FB2CCFE8D"
+			image: "nossa:textures/questpics/aro_porta.png"
+			order: -2
+			rotation: 0.0d
+			width: 1.9d
+			x: 11.41d
+			y: 10.04d
+		}
+		{
+			height: 1.9d
+			id: "1BC1EEADF33C02AA"
+			image: "nossa:textures/questpics/aro_porta.png"
+			order: -2
+			rotation: 0.0d
+			width: 1.9d
+			x: 5.41d
+			y: 13.04d
+		}
+		{
+			height: 1.9d
+			id: "3C3CCAF09E32F376"
+			image: "nossa:textures/questpics/aro_porta.png"
+			order: -2
+			rotation: 0.0d
+			width: 1.9d
+			x: -10.69d
+			y: -4.39d
+		}
+		{
+			height: 1.9d
+			id: "3A02681D68DF6FAC"
+			image: "nossa:textures/questpics/aro_porta.png"
+			order: -2
+			rotation: 0.0d
+			width: 1.9d
+			x: -1.64d
+			y: -10.28d
+		}
+		{
+			height: 1.9d
+			id: "42A9C65364DDBDF0"
+			image: "nossa:textures/questpics/aro_porta.png"
+			order: -2
+			rotation: 0.0d
+			width: 1.9d
+			x: 5.9d
+			y: -8.99d
+		}
+		{
+			height: 1.9d
+			id: "48028DF68DDDF8E7"
+			image: "nossa:textures/questpics/aro_porta.png"
+			order: -2
+			rotation: 0.0d
+			width: 1.9d
+			x: 11.16d
+			y: -3.38d
+		}
+		{
+			height: 1.9d
+			id: "60D8D73F6D38651C"
+			image: "nossa:textures/questpics/aro_porta.png"
+			order: -2
+			rotation: 0.0d
+			width: 1.9d
+			x: 10.94d
+			y: 3.89d
+		}
+		{
+			height: 1.9d
+			id: "67CEE56F114B7EA6"
+			image: "nossa:textures/questpics/aro_porta.png"
+			order: -2
+			rotation: 0.0d
+			width: 1.9d
+			x: -2.85d
+			y: 10.08d
+		}
+		{
+			height: 11.0d
+			id: "101FB2ABE9550D56"
+			image: "nossa:textures/questpics/halo_tr_f5_doze_olhos_centro.png"
+			order: -6
+			rotation: 0.0d
+			width: 11.0d
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			height: 6.6d
+			id: "7C9DFE87017E17CC"
+			image: "nossa:textures/questpics/portal_doze_olhos.png"
+			order: -5
+			rotation: 0.0d
+			width: 6.6d
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			height: 4.4d
+			id: "5AE4CB3F0EB28CA6"
+			image: "nossa:textures/questpics/halo_tr_f5_doze_olhos.png"
+			order: -5
+			rotation: 0.0d
+			width: 4.4d
+			x: -11.54d
+			y: 5.63d
+		}
+		{
+			height: 4.4d
+			id: "51E08FC25A71BA19"
+			image: "nossa:textures/questpics/halo_tr_f5_doze_olhos.png"
+			order: -5
+			rotation: 0.0d
+			width: 4.4d
+			x: 5.81d
+			y: 10.04d
+		}
+	]
+	order_index: 4
+	progression_mode: "flexible"
+	quest_links: [
+		{
+			id: "1FB4F0BC9C7BA422"
+			linked_quest: "41A1FD934E1210F0"
+			shape: "circle"
+			size: 1.25d
+			x: 11.41d
+			y: 10.04d
+		}
+		{
+			id: "4DC178FD1977D564"
+			linked_quest: "70B6C9409AE69284"
+			shape: "circle"
+			size: 1.25d
+			x: 5.41d
+			y: 13.04d
+		}
+		{
+			id: "4EE942B8623E844D"
+			linked_quest: "22241B4DDCFE06F0"
+			shape: "circle"
+			size: 1.25d
+			x: -10.69d
+			y: -4.39d
+		}
+		{
+			id: "4F49C0183B2EFBC4"
+			linked_quest: "1804214E45ABF28A"
+			shape: "circle"
+			size: 1.25d
+			x: -1.64d
+			y: -10.28d
+		}
+		{
+			id: "15C59A1BE33D1429"
+			linked_quest: "54D237F977987BE5"
+			shape: "circle"
+			size: 1.25d
+			x: 5.9d
+			y: -8.99d
+		}
+		{
+			id: "753530811A8287CB"
+			linked_quest: "34F1F5276CB7F95A"
+			shape: "circle"
+			size: 1.25d
+			x: 11.16d
+			y: -3.38d
+		}
+		{
+			id: "72DE2CDEB0E133DA"
+			linked_quest: "57FBB84443757EA1"
+			shape: "circle"
+			size: 1.25d
+			x: 10.94d
+			y: 3.89d
+		}
+		{
+			id: "36FB436C32E2EA33"
+			linked_quest: "45F881F154E994F3"
+			shape: "circle"
+			size: 1.25d
+			x: -2.85d
+			y: 10.08d
+		}
+	]
+	quests: [
+		{
+			dependencies: [
+				"116358441947AAAC"
+				"25BA5C5BE7665929"
+				"3A4EE9466323EDC3"
+				"7832ECB3B5B930A0"
+				"2532E999C8B847C7"
+				"12369B2A5722BD10"
+				"109DECD0E3DAF505"
+				"7E75CE6863335603"
+				"412621910B9A9738"
+				"5D7C5FC0A37140AF"
+				"5AA20E157A3A5ADD"
+				"22232B5E3A906B77"
+				"2808C7F1ABF6C8AF"
+				"25C75B911A779FB3"
+				"6C8755EF6EB74716"
+				"696DA1252CDEF1A8"
+			]
+			icon: { id: "minecraft:ender_eye" }
+			id: "47E68974E457BCBE"
+			min_required_dependencies: 12
+			rewards: [
+				{
+					auto: "enabled"
+					id: "2B436429D76853DA"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "octagon"
+			size: 4.0d
+			tasks: [
+				{
+					advancement: "endrem:main/root"
+					criterion: ""
+					id: "18BB95C721E89170"
+					type: "advancement"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "61C49BC2B384FB80"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "6FD3BDD9E51B6E3B"
+					type: "xp"
+					xp: 50
+				}
+				{
+					auto: "enabled"
+					count: 2
+					id: "163896AC3C2EF1F1"
+					item: { count: 1, id: "minecraft:ender_pearl" }
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 1.9d
+			tasks: [
+				{
+					advancement: "endrem:main/root"
+					criterion: ""
+					id: "2014E320BFF51D62"
+					type: "advancement"
+				}
+			]
+			x: -11.54d
+			y: 5.63d
+		}
+		{
+			icon: { id: "minecraft:end_portal_frame" }
+			id: "346C99F9D0E7DDAE"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "128213A8F3622E3B"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "octagon"
+			size: 1.9d
+			tasks: [
+				{ id: "40E9385AE7BDF28D", structure: "betterstrongholds:stronghold", type: "structure" }
+			]
+			x: 5.81d
+			y: 10.04d
+		}
+		{
+			id: "116358441947AAAC"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "209E664929688B53"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "75C1449F3B0B284C"
+					advancement: "endrem:main/old_eye"
+					criterion: ""
+					type: "advancement"
+				}
+			]
+			x: -7.56d
+			y: 0.7d
+		}
+		{
+			id: "25BA5C5BE7665929"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "1569D493E81D6E60"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "5430A1EF9C36DB42"
+					advancement: "endrem:main/cold_eye"
+					criterion: ""
+					type: "advancement"
+				}
+			]
+			x: -8.38d
+			y: -1.23d
+		}
+		{
+			id: "2532E999C8B847C7"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "132130D8D7C40370"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "4529E1C1B81A6A8E"
+					advancement: "endrem:main/rogue_eye"
+					criterion: ""
+					type: "advancement"
+				}
+			]
+			x: -6.89d
+			y: -2.83d
+		}
+		{
+			id: "7E75CE6863335603"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "54126FEDF4BA443E"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "20BDD0C9392D7250"
+					advancement: "endrem:main/corrupted_eye"
+					criterion: ""
+					type: "advancement"
+				}
+			]
+			x: -6.46d
+			y: -4.86d
+		}
+		{
+			id: "3A4EE9466323EDC3"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "316133E32EB7AF93"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "1244B94B4935270E"
+					advancement: "endrem:main/evil_eye"
+					criterion: ""
+					type: "advancement"
+				}
+			]
+			x: -4.25d
+			y: -5.54d
+		}
+		{
+			id: "412621910B9A9738"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "3F9095C702EF60D5"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "1D9B7532177DC824"
+					advancement: "endrem:main/lost_eye"
+					criterion: ""
+					type: "advancement"
+				}
+			]
+			x: -1.11d
+			y: -6.97d
+		}
+		{
+			id: "12369B2A5722BD10"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "72950ED8429210E3"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "2A7AB042DDC9BB15"
+					advancement: "endrem:main/witch_eye"
+					criterion: ""
+					type: "advancement"
+				}
+			]
+			x: 1.32d
+			y: -6.59d
+		}
+		{
+			id: "5D7C5FC0A37140AF"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "197F08DD1B35E809"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "15F82691F3F0AD45"
+					advancement: "endrem:main/undead_eye"
+					criterion: ""
+					type: "advancement"
+				}
+			]
+			x: 4.25d
+			y: -6.48d
+		}
+		{
+			id: "25C75B911A779FB3"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "159F881E48300EBE"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "1F82B08CB68AE683"
+					advancement: "endrem:main/magical_eye"
+					criterion: ""
+					type: "advancement"
+				}
+			]
+			x: 5.82d
+			y: -4.3d
+		}
+		{
+			id: "109DECD0E3DAF505"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "2AAA7760A84BC81B"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "42E090ED186845DF"
+					advancement: "endrem:main/cryptic_eye"
+					criterion: ""
+					type: "advancement"
+				}
+			]
+			x: 7.56d
+			y: -2.29d
+		}
+		{
+			id: "22232B5E3A906B77"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "6D200E2BB4F970B6"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "14CCA68DB0B58DD2"
+					advancement: "endrem:main/nether_eye"
+					criterion: ""
+					type: "advancement"
+				}
+			]
+			x: 7.6d
+			y: 0.23d
+		}
+		{
+			id: "6C8755EF6EB74716"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "4523FD38F16C2DE6"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "3F3C6D85A9D272EE"
+					advancement: "endrem:main/cursed_eye"
+					criterion: ""
+					type: "advancement"
+				}
+			]
+			x: 7.88d
+			y: 2.8d
+		}
+		{
+			id: "696DA1252CDEF1A8"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "3FB73708E644DDDA"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "1C284662BF28B581"
+					advancement: "endrem:main/wither_eye"
+					criterion: ""
+					type: "advancement"
+				}
+			]
+			x: 5.65d
+			y: 4.48d
+		}
+		{
+			id: "7832ECB3B5B930A0"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "358D6FD80357B5D0"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "5F0D0E6CCFC961E7"
+					advancement: "endrem:main/black_eye"
+					criterion: ""
+					type: "advancement"
+				}
+			]
+			x: 1.11d
+			y: 6.97d
+		}
+		{
+			id: "5AA20E157A3A5ADD"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "5DAD66F1C129D7E2"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "3DDA088C0C1327BF"
+					advancement: "endrem:main/exotic_eye"
+					criterion: ""
+					type: "advancement"
+				}
+			]
+			x: -2.15d
+			y: 7.6d
+		}
+		{
+			id: "2808C7F1ABF6C8AF"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "30EC36DC605A455B"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "1A683BF1C18E12FA"
+					advancement: "endrem:main/guardian_eye"
+					criterion: ""
+					type: "advancement"
+				}
+			]
+			x: -4.7d
+			y: 5.7d
+		}
+	]
+}

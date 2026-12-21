@@ -1,0 +1,6 @@
+{
+ "type": "neoforge:add_features",
+ "biomes": "minecraft:dripstone_caves",
+ "features": "trekmr:lower/default_dripstone",
+ "step": "underground_structures"
+}

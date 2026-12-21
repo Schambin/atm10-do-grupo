@@ -1,0 +1,11 @@
+{
+	"//": "These settings are easier to change in-game! Mod List -> Random Shulker Colours -> Config",
+	"Enable Random Shulker Colours": {
+		"//": "Whether Random Shulker Colours is enabled. When disabled, none of its features run and its other settings are hidden. Takes effect after a restart.",
+		"value": true
+	},
+	"possibleShulkerColours": {
+		"//": "The possible shulker colours which the mod chooses from, divided by a comma.",
+		"value": "normal,black,blue,brown,cyan,gray,green,light_blue,light_gray,lime,magenta,orange,pink,purple,red,white,yellow"
+	}
+}

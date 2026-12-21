@@ -1,0 +1,13 @@
+name = "Completionist's Index"
+filename = "CompletionistsIndex-v21.1.0-1.21.1-NeoForge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "0977cc9f95a07f00641856ec02a4a387d00cf07c"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 5736854
+project-id = 852667

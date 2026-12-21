@@ -1,0 +1,13 @@
+name = "ChickensShed"
+filename = "chickensshed-2.0.0+1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "9bc9b630570db73a20a56e85b16ff7007d95ab8e"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9198833
+project-id = 282684

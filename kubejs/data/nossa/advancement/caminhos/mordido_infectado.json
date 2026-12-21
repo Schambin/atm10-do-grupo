@@ -1,0 +1,17 @@
+{
+  "criteria": {
+    "efeito": {
+      "trigger": "minecraft:effects_changed",
+      "conditions": {
+        "effects": {
+          "hordes:infected": {}
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "efeito"
+    ]
+  ]
+}

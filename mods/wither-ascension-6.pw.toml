@@ -1,0 +1,13 @@
+name = "wither-ascension-6"
+filename = "wither-ascension-6.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/PG1zrN9b/versions/nEFpNuFR/wither-ascension-6.jar"
+hash-format = "sha512"
+hash = "0bf100711ab5377f73a1199745e5a81cf0ef1d7beedb878577cdf0d6e15d4eeb46e7b02c779979cc80e85696de3992e3e78c987dfeb9b392da6fc66242b5b085"
+
+[update]
+[update.modrinth]
+mod-id = "PG1zrN9b"
+version = "nEFpNuFR"

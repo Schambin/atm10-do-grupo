@@ -1,0 +1,1412 @@
+{
+	autofocus_id: "23F4B24F82FD8008"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "nt_stevescarts"
+	group: "2B51AC12041E3F89"
+	icon: { id: "stevescarts:modularcart" }
+	id: "70758B606DBBA03F"
+	images: [
+		{
+			height: 1.98d
+			id: "6EC609E326490D42"
+			image: "nossa:textures/questpics/piso_nt_stevescarts_trilha0.png"
+			order: -3
+			rotation: 0.0d
+			width: 5.39d
+			x: 1.8d
+			y: 0.0d
+		}
+		{
+			height: 1.98d
+			id: "336C246EE5176991"
+			image: "nossa:textures/questpics/piso_nt_stevescarts_trilha1.png"
+			order: -3
+			rotation: 0.0d
+			width: 5.39d
+			x: 5.4d
+			y: 0.0d
+		}
+		{
+			height: 1.98d
+			id: "4E0CFB0E057FDF05"
+			image: "nossa:textures/questpics/piso_nt_stevescarts_trilha2.png"
+			order: -3
+			rotation: 0.0d
+			width: 9.59d
+			x: 10.8d
+			y: 0.0d
+		}
+		{
+			height: 1.98d
+			id: "15262BA64BCBA559"
+			image: "nossa:textures/questpics/piso_nt_stevescarts_trilha3.png"
+			order: -3
+			rotation: 90.0d
+			width: 9.12d
+			x: 14.4d
+			y: 3.4d
+		}
+		{
+			height: 1.98d
+			id: "2793CF6877F8AA82"
+			image: "nossa:textures/questpics/piso_nt_stevescarts_trilha4.png"
+			order: -3
+			rotation: 180.0d
+			width: 5.39d
+			x: 12.6d
+			y: 6.8d
+		}
+		{
+			height: 1.98d
+			id: "5238B05F0789FA84"
+			image: "nossa:textures/questpics/piso_nt_stevescarts_trilha5.png"
+			order: -3
+			rotation: 180.0d
+			width: 5.39d
+			x: 9.0d
+			y: 6.8d
+		}
+		{
+			height: 1.98d
+			id: "11EDAA239B56C851"
+			image: "nossa:textures/questpics/piso_nt_stevescarts_trilha6.png"
+			order: -3
+			rotation: 180.0d
+			width: 5.39d
+			x: 5.4d
+			y: 6.8d
+		}
+		{
+			height: 1.98d
+			id: "1F54D053C7D6F17D"
+			image: "nossa:textures/questpics/piso_nt_stevescarts_trilha7.png"
+			order: -3
+			rotation: 180.0d
+			width: 5.39d
+			x: 1.8d
+			y: 6.8d
+		}
+		{
+			height: 1.98d
+			id: "2C47ABB5977CFD7B"
+			image: "nossa:textures/questpics/piso_nt_stevescarts_trilha8.png"
+			order: -3
+			rotation: 180.0d
+			width: 5.39d
+			x: -1.8d
+			y: 6.8d
+		}
+		{
+			height: 1.98d
+			id: "4DA98C7D5FD68FE2"
+			image: "nossa:textures/questpics/piso_nt_stevescarts_trilha9.png"
+			order: -3
+			rotation: 90.0d
+			width: 9.12d
+			x: -3.6d
+			y: 10.2d
+		}
+		{
+			height: 1.98d
+			id: "5F2377C354788CB8"
+			image: "nossa:textures/questpics/piso_nt_stevescarts_trilha10.png"
+			order: -3
+			rotation: 0.0d
+			width: 5.39d
+			x: -1.8d
+			y: 13.6d
+		}
+		{
+			height: 1.98d
+			id: "3ECF72CC53D78C4E"
+			image: "nossa:textures/questpics/piso_nt_stevescarts_trilha11.png"
+			order: -3
+			rotation: 0.0d
+			width: 5.39d
+			x: 1.8d
+			y: 13.6d
+		}
+		{
+			height: 1.98d
+			id: "6467CB2E5C9F3C7B"
+			image: "nossa:textures/questpics/piso_nt_stevescarts_trilha12.png"
+			order: -3
+			rotation: 0.0d
+			width: 5.39d
+			x: 5.4d
+			y: 13.6d
+		}
+		{
+			height: 1.98d
+			id: "1E95EA07218F05A7"
+			image: "nossa:textures/questpics/piso_nt_stevescarts_trilha13.png"
+			order: -3
+			rotation: 0.0d
+			width: 5.39d
+			x: 9.0d
+			y: 13.6d
+		}
+		{
+			height: 1.98d
+			id: "37D7BB167EFF5260"
+			image: "nossa:textures/questpics/piso_nt_stevescarts_trilha14.png"
+			order: -3
+			rotation: 0.0d
+			width: 5.39d
+			x: 12.6d
+			y: 13.6d
+		}
+		{
+			height: 1.98d
+			id: "5CF2D5F0216995BC"
+			image: "nossa:textures/questpics/piso_nt_stevescarts_trilha15.png"
+			order: -3
+			rotation: 0.0d
+			width: 5.39d
+			x: 16.2d
+			y: 13.6d
+		}
+		{
+			height: 1.98d
+			id: "343B7E0923E81216"
+			image: "nossa:textures/questpics/piso_nt_stevescarts_trilha16.png"
+			order: -3
+			rotation: 90.0d
+			width: 9.12d
+			x: 18.0d
+			y: 17.0d
+		}
+		{
+			height: 1.98d
+			id: "27F4D946F9CAB2CE"
+			image: "nossa:textures/questpics/piso_nt_stevescarts_trilha17.png"
+			order: -3
+			rotation: 180.0d
+			width: 9.59d
+			x: 14.4d
+			y: 20.4d
+		}
+		{
+			height: 1.98d
+			id: "4912AFF364A8E690"
+			image: "nossa:textures/questpics/piso_nt_stevescarts_trilha18.png"
+			order: -3
+			rotation: 180.0d
+			width: 5.39d
+			x: 9.0d
+			y: 20.4d
+		}
+		{
+			height: 1.98d
+			id: "70E72FCBCAC798CC"
+			image: "nossa:textures/questpics/piso_nt_stevescarts_trilha19.png"
+			order: -3
+			rotation: 180.0d
+			width: 7.49d
+			x: 4.5d
+			y: 20.4d
+		}
+		{
+			height: 0.82d
+			id: "600B99E0B83E9327"
+			image: "nossa:textures/questpics/piso_nt_stevescarts_trilha_r0_0.png"
+			order: -3
+			rotation: -90.0d
+			width: 8.42d
+			x: 3.6d
+			y: -3.4d
+		}
+		{
+			height: 0.82d
+			id: "191E0FAD0943D584"
+			image: "nossa:textures/questpics/piso_nt_stevescarts_trilha_r1_0.png"
+			order: -3
+			rotation: 0.0d
+			width: 17.29d
+			x: 7.2d
+			y: -3.4d
+		}
+		{
+			height: 0.82d
+			id: "532484664E558078"
+			image: "nossa:textures/questpics/piso_nt_stevescarts_trilha_r2_0.png"
+			order: -3
+			rotation: -90.0d
+			width: 4.46d
+			x: 7.2d
+			y: -5.1d
+		}
+		{
+			height: 0.82d
+			id: "5E36D1BFB3C53B54"
+			image: "nossa:textures/questpics/piso_nt_stevescarts_trilha_r3_0.png"
+			order: -3
+			rotation: 90.0d
+			width: 4.46d
+			x: 0.0d
+			y: 15.3d
+		}
+		{
+			height: 0.82d
+			id: "51927407EEF9B91C"
+			image: "nossa:textures/questpics/piso_nt_stevescarts_trilha_r4_0.png"
+			order: -3
+			rotation: 90.0d
+			width: 4.46d
+			x: 3.6d
+			y: 15.3d
+		}
+		{
+			height: 0.82d
+			id: "3A5CB06E336FD4DA"
+			image: "nossa:textures/questpics/piso_nt_stevescarts_trilha_r5_0.png"
+			order: -3
+			rotation: 90.0d
+			width: 4.46d
+			x: 10.8d
+			y: 15.3d
+		}
+		{
+			height: 0.82d
+			id: "7B815A1DBAE6C14B"
+			image: "nossa:textures/questpics/piso_nt_stevescarts_trilha_r6_0.png"
+			order: -3
+			rotation: -90.0d
+			width: 4.46d
+			x: 14.4d
+			y: 11.9d
+		}
+		{
+			height: 0.82d
+			id: "72DBD03855A35F25"
+			image: "nossa:textures/questpics/piso_nt_stevescarts_trilha_r7_0.png"
+			order: -3
+			rotation: -90.0d
+			width: 4.46d
+			x: 18.0d
+			y: 11.9d
+		}
+		{
+			height: 0.82d
+			id: "19C42AC5E15B16AE"
+			image: "nossa:textures/questpics/piso_nt_stevescarts_trilha_r8_0.png"
+			order: -3
+			rotation: 90.0d
+			width: 4.92d
+			x: 7.2d
+			y: 22.3d
+		}
+		{
+			height: 0.82d
+			id: "404044C147982620"
+			image: "nossa:textures/questpics/piso_nt_stevescarts_trilha_r9_0.png"
+			order: -3
+			rotation: 0.0d
+			width: 4.69d
+			x: 5.4d
+			y: 24.2d
+		}
+		{
+			height: 0.117d
+			id: "7177476E7428B457"
+			image: "nossa:textures/questpics/ctx_355.png"
+			order: -1
+			rotation: 43.36d
+			width: 4.141d
+			x: 1.66d
+			y: -1.832d
+		}
+		{
+			height: 0.117d
+			id: "1889E826BF086B00"
+			image: "nossa:textures/questpics/ctx_200.png"
+			order: -1
+			rotation: 90.0d
+			width: 2.331d
+			x: 3.6d
+			y: -1.893d
+		}
+		{
+			height: 0.117d
+			id: "4B6D37803BD2A2A7"
+			image: "nossa:textures/questpics/ctx_355.png"
+			order: -1
+			rotation: -43.36d
+			width: 4.141d
+			x: 5.54d
+			y: -1.832d
+		}
+		{
+			height: 0.117d
+			id: "5D2ED087E51F3B6B"
+			image: "nossa:textures/questpics/ctx_258.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.014d
+			x: 9.0d
+			y: -3.4d
+		}
+		{
+			height: 0.117d
+			id: "59035355F2291026"
+			image: "nossa:textures/questpics/ctx_258.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.014d
+			x: 12.6d
+			y: -3.4d
+		}
+		{
+			height: 0.117d
+			id: "3C111F8CF121C608"
+			image: "nossa:textures/questpics/ctx_243.png"
+			order: -1
+			rotation: -90.0d
+			width: 2.831d
+			x: 3.6d
+			y: -5.121d
+		}
+		{
+			height: 0.117d
+			id: "5548C138E51CDE29"
+			image: "nossa:textures/questpics/ctx_238.png"
+			order: -1
+			rotation: -90.0d
+			width: 2.781d
+			x: 7.2d
+			y: -5.1d
+		}
+		{
+			height: 0.117d
+			id: "6A7EB79D0F919DE1"
+			image: "nossa:textures/questpics/ctx_258.png"
+			order: -1
+			rotation: 180.0d
+			width: 3.014d
+			x: 1.8d
+			y: 6.8d
+		}
+		{
+			height: 0.117d
+			id: "2522D916C9E29877"
+			image: "nossa:textures/questpics/ctx_263.png"
+			order: -1
+			rotation: 180.0d
+			width: 3.064d
+			x: 8.979d
+			y: 6.8d
+		}
+		{
+			height: 0.117d
+			id: "2BD8E91A471DB811"
+			image: "nossa:textures/questpics/ctx_208.png"
+			order: -1
+			rotation: -117.9d
+			width: 2.427d
+			x: 6.175d
+			y: 18.463d
+		}
+		{
+			height: 7.18d
+			id: "477E8F2A0567680E"
+			image: "nossa:textures/questpics/painel_nt_stevescarts_g0.png"
+			order: -4
+			rotation: 0.0d
+			width: 19.37d
+			x: 7.2d
+			y: -5.48d
+		}
+		{
+			height: 1.12d
+			id: "39B7178328838F70"
+			image: "nossa:textures/questpics/rotulo_nt_stevescarts_g0.png"
+			order: 1
+			rotation: 0.0d
+			width: 1.95d
+			x: 0.09d
+			y: -8.05d
+		}
+		{
+			height: 3.21d
+			id: "4FD1FCB57226CD7B"
+			image: "nossa:textures/questpics/painel_nt_stevescarts_g1.png"
+			order: -4
+			rotation: 0.0d
+			width: 15.17d
+			x: 5.4d
+			y: 6.42d
+		}
+		{
+			height: 0.82d
+			id: "71B1CC1322CC94F5"
+			image: "nossa:textures/questpics/rotulo_nt_stevescarts_g1.png"
+			order: 1
+			rotation: 0.0d
+			width: 2.4d
+			x: 0.28d
+			y: 5.55d
+		}
+		{
+			height: 7.18d
+			id: "7079A467FDD8540B"
+			image: "nossa:textures/questpics/painel_nt_stevescarts_g2.png"
+			order: -4
+			rotation: 0.0d
+			width: 10.97d
+			x: 0.0d
+			y: 14.93d
+		}
+		{
+			height: 0.82d
+			id: "239DDB236CB80A93"
+			image: "nossa:textures/questpics/rotulo_nt_stevescarts_g2.png"
+			order: 1
+			rotation: 0.0d
+			width: 4.35d
+			x: -2.49d
+			y: 12.35d
+		}
+		{
+			height: 11.14d
+			id: "564E408BAB16E3A1"
+			image: "nossa:textures/questpics/painel_nt_stevescarts_g3.png"
+			order: -4
+			rotation: 0.0d
+			width: 15.17d
+			x: 12.6d
+			y: 13.22d
+		}
+		{
+			height: 0.82d
+			id: "252644B6DD775510"
+			image: "nossa:textures/questpics/rotulo_nt_stevescarts_g3.png"
+			order: 1
+			rotation: 0.0d
+			width: 3.67d
+			x: 8.02d
+			y: 8.95d
+		}
+		{
+			height: 7.99d
+			id: "7EB9F3964A10923F"
+			image: "nossa:textures/questpics/painel_nt_stevescarts_g4.png"
+			order: -4
+			rotation: 0.0d
+			width: 13.07d
+			x: 6.3d
+			y: 22.67d
+		}
+		{
+			height: 0.82d
+			id: "1522FC5D7873CAFB"
+			image: "nossa:textures/questpics/rotulo_nt_stevescarts_g4.png"
+			order: 1
+			rotation: 0.0d
+			width: 3.52d
+			x: 2.56d
+			y: 25.6d
+		}
+		{
+			height: 1.4d
+			id: "75C4205ECBF7E565"
+			image: "nossa:textures/questpics/cubo_rail.png"
+			order: -1
+			rotation: 0.0d
+			width: 1.4d
+			x: -7.0d
+			y: -2.0d
+		}
+		{
+			height: 1.4d
+			id: "1865B7DD2DDB981B"
+			image: "nossa:textures/questpics/cubo_iron_block.png"
+			order: -1
+			rotation: 0.0d
+			width: 1.4d
+			x: 21.6d
+			y: -2.0d
+		}
+		{
+			height: 1.4d
+			id: "182A52F0FF642472"
+			image: "nossa:textures/questpics/cubo_copper_block.png"
+			order: -1
+			rotation: 0.0d
+			width: 1.4d
+			x: -7.0d
+			y: 14.0d
+		}
+		{
+			height: 1.4d
+			id: "1033DE1D2CF5491B"
+			image: "nossa:textures/questpics/cubo_gold_block.png"
+			order: -1
+			rotation: 0.0d
+			width: 1.4d
+			x: 21.6d
+			y: 20.0d
+		}
+		{
+			height: 2.77d
+			id: "1AFF37F1978D83FD"
+			image: "nossa:textures/questpics/titulo_nt_stevescarts.png"
+			order: 1
+			rotation: 0.0d
+			width: 10.28d
+			x: 7.3d
+			y: -10.44d
+		}
+		{
+			height: 2.5d
+			id: "66E83BAC4365DBAE"
+			image: "nossa:textures/questpics/cubo_iron_block.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.5d
+			x: 0.87d
+			y: -10.44d
+		}
+		{
+			height: 2.5d
+			id: "375FDC76517F1798"
+			image: "nossa:textures/questpics/cubo_spruce_planks.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.5d
+			x: -1.66d
+			y: -10.44d
+		}
+		{
+			height: 2.5d
+			id: "13C1E5B8DFAE1FE6"
+			image: "nossa:textures/questpics/cubo_obsidian.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.5d
+			x: 13.73d
+			y: -10.44d
+		}
+		{
+			height: 2.5d
+			id: "6F7D2CDC72DDEC64"
+			image: "nossa:textures/questpics/cubo_glowstone.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.5d
+			x: 16.26d
+			y: -10.44d
+		}
+		{
+			height: 1.9d
+			id: "61FD153C99120632"
+			image: "nossa:textures/questpics/aro_porta.png"
+			order: -2
+			rotation: 0.0d
+			width: 1.9d
+			x: -3.6d
+			y: 13.6d
+		}
+		{
+			height: 1.9d
+			id: "2D5E24F4E91BA6A2"
+			image: "nossa:textures/questpics/aro_porta.png"
+			order: -2
+			rotation: 0.0d
+			width: 1.9d
+			x: 7.2d
+			y: 13.6d
+		}
+		{
+			height: 1.9d
+			id: "6145518E0EA79DF5"
+			image: "nossa:textures/questpics/aro_porta.png"
+			order: -2
+			rotation: 0.0d
+			width: 1.9d
+			x: 3.6d
+			y: 24.2d
+		}
+		{
+			height: 1.9d
+			id: "1EB6360798E1B1EA"
+			image: "nossa:textures/questpics/aro_porta.png"
+			order: -2
+			rotation: 0.0d
+			width: 1.9d
+			x: 5.4d
+			y: 17.0d
+		}
+		{
+			height: 3.8d
+			id: "4ACFB3AE4B19C43E"
+			image: "nossa:textures/questpics/halo_nt_stevescarts.png"
+			order: -5
+			rotation: 0.0d
+			width: 3.8d
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			height: 4.4d
+			id: "11256E18BA2D9707"
+			image: "nossa:textures/questpics/halo_nt_stevescarts.png"
+			order: -5
+			rotation: 0.0d
+			width: 4.4d
+			x: 3.6d
+			y: 0.0d
+		}
+		{
+			height: 6.0d
+			id: "14516F8957768049"
+			image: "nossa:textures/questpics/halo_nt_stevescarts.png"
+			order: -5
+			rotation: 0.0d
+			width: 6.0d
+			x: 7.2d
+			y: 20.4d
+		}
+		{
+			height: 5.4d
+			id: "4FBB1EF8C134D05E"
+			image: "nossa:textures/questpics/halo_nt_stevescarts.png"
+			order: -5
+			rotation: 0.0d
+			width: 5.4d
+			x: 1.8d
+			y: 20.4d
+		}
+	]
+	order_index: 63
+	progression_mode: "flexible"
+	quest_links: [
+		{
+			id: "21430336D0FDD521"
+			linked_quest: "76406EFFF8CBA6B4"
+			shape: "circle"
+			size: 1.25d
+			x: -3.6d
+			y: 13.6d
+		}
+		{
+			id: "30194EFCDA08497B"
+			linked_quest: "309B0B2898893B4E"
+			shape: "circle"
+			size: 1.25d
+			x: 7.2d
+			y: 13.6d
+		}
+		{
+			id: "69EB08BAA77EACDD"
+			linked_quest: "4DE15665F430B0C0"
+			shape: "circle"
+			size: 1.25d
+			x: 3.6d
+			y: 24.2d
+		}
+		{
+			id: "50555D20322DE544"
+			linked_quest: "55BF254B1831359B"
+			shape: "circle"
+			size: 1.25d
+			x: 5.4d
+			y: 17.0d
+		}
+	]
+	quests: [
+		{
+			icon: { id: "stevescarts:blockcartassembler" }
+			id: "23F4B24F82FD8008"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "177DF86F9D270C9E"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "5174E1697C32132D"
+					item: { count: 1, id: "stevescarts:blockcartassembler" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["23F4B24F82FD8008"]
+			icon: { id: "stevescarts:modularcart" }
+			id: "2205E68F7DA95501"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "2F6973CD2CB5E7DB"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "octagon"
+			size: 1.9d
+			tasks: [
+				{
+					id: "54BED77CAD628C68"
+					item: { count: 1, id: "stevescarts:modularcart" }
+					type: "item"
+				}
+			]
+			x: 3.6d
+			y: 0.0d
+		}
+		{
+			icon: { id: "stevescarts:blockjunction" }
+			id: "7D8535E9235607ED"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "7A3F9AF3838835D7"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "32995165E2CE4241"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(stevescarts:blockjunction)item(stevescarts:blockdetector)item(stevescarts:blockadvdetector)item(stevescarts:blockactivator))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: 7.2d
+			y: 0.0d
+		}
+		{
+			icon: { id: "stevescarts:module_side_tanks" }
+			id: "1783D9F73175A91D"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "1209A51A82B88183"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "61CDB8FE59349CE6"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(stevescarts:module_side_tanks)item(stevescarts:module_front_sctank)item(stevescarts:module_top_sctank)item(stevescarts:module_internal_sctank)item(stevescarts:module_advanced_sctank))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: 10.8d
+			y: 6.8d
+		}
+		{
+			icon: { id: "stevescarts:blockliquidmanager" }
+			id: "1196FAC849920028"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					id: "1ADA0795BBBFBBFF"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "diamond"
+			size: 0.9d
+			tasks: [
+				{
+					id: "2A52A36C9BC08259"
+					item: { count: 1, id: "stevescarts:blockliquidmanager" }
+					type: "item"
+				}
+			]
+			x: 7.2d
+			y: 6.8d
+		}
+		{
+			icon: { id: "stevescarts:module_side_chests" }
+			id: "695D026BE5A67EE2"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "33B6959435CC5F6F"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "1ACAF9A71702D3DD"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(stevescarts:module_side_chests)item(stevescarts:module_front_chest)item(stevescarts:module_top_chest)item(stevescarts:module_internal_storage))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: 3.6d
+			y: 6.8d
+		}
+		{
+			icon: { id: "stevescarts:blockcargomanager" }
+			id: "68AD74B57805B731"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "35C0C6C6E85459E4"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "3A1A0BE0C16D333D"
+					item: { count: 1, id: "stevescarts:blockcargomanager" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 6.8d
+		}
+		{
+			dependencies: ["76406EFFF8CBA6B4"]
+			icon: { id: "stevescarts:component_refined_hardener" }
+			id: "41C753F57ED0691F"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "36CD6AAE151F0B5D"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "60CC004051B34B39"
+					item: { count: 1, id: "stevescarts:component_refined_hardener" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 13.6d
+		}
+		{
+			dependencies: ["41C753F57ED0691F"]
+			icon: { id: "stevescarts:component_hardened_mesh" }
+			id: "497A4B198979317C"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "45327E2B085E6ADE"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "7A92B1F9DA27FB3A"
+					item: { count: 1, id: "stevescarts:component_hardened_mesh" }
+					type: "item"
+				}
+			]
+			x: 3.6d
+			y: 13.6d
+		}
+		{
+			dependencies: ["309B0B2898893B4E"]
+			icon: { id: "stevescarts:component_reinforced_metal" }
+			id: "129A0BF4E23CFA59"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "1A846B0F49E85665"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "7A1834E54AA2290C"
+					item: { count: 1, id: "stevescarts:component_reinforced_metal" }
+					type: "item"
+				}
+			]
+			x: 10.8d
+			y: 13.6d
+		}
+		{
+			dependencies: ["129A0BF4E23CFA59"]
+			icon: { id: "stevescarts:component_blank_upgrade" }
+			id: "41CAD18231A68030"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "27F1B0CE2AEEB164"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "7CFD9C5B2D6F315F"
+					item: { count: 1, id: "stevescarts:component_blank_upgrade" }
+					type: "item"
+				}
+			]
+			x: 14.4d
+			y: 13.6d
+		}
+		{
+			dependencies: ["16A14D0127F680BB"]
+			icon: { id: "stevescarts:module_ore_extractor" }
+			id: "24750077AD859E54"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					id: "17C6D523F784315D"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "diamond"
+			size: 0.9d
+			tasks: [
+				{
+					id: "53A0A2B14EEA5E3F"
+					item: { count: 1, id: "stevescarts:module_ore_extractor" }
+					type: "item"
+				}
+			]
+			x: 10.8d
+			y: 20.4d
+		}
+		{
+			dependencies: ["309B0B2898893B4E", "5168A58AE8A1F216"]
+			icon: { id: "stevescarts:component_galgadorian_metal" }
+			id: "16A14D0127F680BB"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "10EAB83797A7D66B"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "octagon"
+			size: 2.5d
+			tasks: [
+				{
+					id: "72AB6BCEBA097D91"
+					item: { count: 1, id: "stevescarts:component_galgadorian_metal" }
+					type: "item"
+				}
+			]
+			x: 7.2d
+			y: 20.4d
+		}
+		{
+			dependencies: ["16A14D0127F680BB"]
+			icon: { id: "stevescarts:component_enhanced_galgadorian_metal" }
+			id: "60289BD289B5B83A"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "7DEE66CCDD030C7C"
+					type: "xp"
+					xp: 250
+				}
+				{
+					auto: "enabled"
+					count: 16
+					id: "74590A9EC2AF42F7"
+					item: { count: 1, id: "minecraft:rail" }
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "6DF17DAE16CE4B14"
+					item: { count: 1, id: "stevescarts:component_enhanced_galgadorian_metal" }
+					type: "item"
+				}
+			]
+			x: 1.8d
+			y: 20.4d
+		}
+		{
+			icon: { id: "stevescarts:module_standard_hull" }
+			id: "235CE7660857BF86"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "38262642460D24AA"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "1367EB7159308B2D"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(stevescarts:module_wooden_hull)item(stevescarts:module_standard_hull))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -3.4d
+		}
+		{
+			icon: { id: "stevescarts:module_coal_engine" }
+			id: "63EC692ED6DAEFDC"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "3DEB27CFA3B1D6C6"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "297EC18BDEAC7D70"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(stevescarts:module_coal_engine)item(stevescarts:module_solar_engine))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: 3.6d
+			y: -3.4d
+		}
+		{
+			icon: { id: "stevescarts:module_basic_drill" }
+			id: "5375865F8D97F37C"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "612ED9C13CAAF971"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "132E3274762F93AB"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(stevescarts:module_basic_drill)item(stevescarts:module_iron_drill))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: 7.2d
+			y: -3.4d
+		}
+		{
+			icon: { id: "stevescarts:module_railer" }
+			id: "37D4E98A9F1006AA"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "10456D5CAE5F7FA1"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "6C5E8F5A85E942C4"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(stevescarts:module_railer)item(stevescarts:module_bridge_builder)item(stevescarts:module_torch_placer))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: 10.8d
+			y: -3.4d
+		}
+		{
+			icon: { id: "stevescarts:module_basic_farmer" }
+			id: "683E1A60DD400EA1"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "727185EFF9A4D9B8"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "68F21B5937A8EB88"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(stevescarts:module_basic_farmer)item(stevescarts:module_basic_wood_cutter))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: 14.4d
+			y: -3.4d
+		}
+		{
+			icon: { id: "stevescarts:module_thermal_engine" }
+			id: "63AA78165B9E657D"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					id: "602E266A6E34B8FB"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "diamond"
+			size: 0.9d
+			tasks: [
+				{
+					id: "43F6E5D4FAF07A6C"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(stevescarts:module_thermal_engine)item(stevescarts:module_advanced_thermal_engine)item(stevescarts:module_compact_solar_engine))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: 3.6d
+			y: -6.8d
+		}
+		{
+			icon: { id: "stevescarts:module_seat" }
+			id: "57BD3E6E60B4A974"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "3607B237E012E8E7"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "6B318EFE8CBBA0D0"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(stevescarts:module_seat)item(stevescarts:module_cage)item(stevescarts:module_crafter)item(stevescarts:module_smelter)item(stevescarts:module_milker)item(stevescarts:module_shooter)item(stevescarts:module_fertilizer)item(stevescarts:module_hydrator)item(stevescarts:module_chunk_loader))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: 7.2d
+			y: -6.8d
+		}
+		{
+			dependencies: ["41C753F57ED0691F"]
+			icon: { id: "stevescarts:module_divine_shield" }
+			id: "1A1F9681F65BF5D0"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					id: "7C3AEAF38A71A8DA"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "diamond"
+			size: 0.9d
+			tasks: [
+				{
+					id: "5E3DBB879C068D1F"
+					item: { count: 1, id: "stevescarts:module_divine_shield" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 17.0d
+		}
+		{
+			dependencies: ["497A4B198979317C"]
+			icon: { id: "stevescarts:module_hardened_drill" }
+			id: "4BE6262EF29232AF"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					id: "1D4F99E932175201"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "diamond"
+			size: 0.9d
+			tasks: [
+				{
+					id: "6B9822D644AA8FEE"
+					item: { count: 1, id: "stevescarts:module_hardened_drill" }
+					type: "item"
+				}
+			]
+			x: 3.6d
+			y: 17.0d
+		}
+		{
+			dependencies: ["129A0BF4E23CFA59"]
+			icon: { id: "stevescarts:module_reinforced_hull" }
+			id: "5643DAD42BD51577"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "570E169ABCF9BAD7"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "7B7C073CE72F893C"
+					item: { count: 1, id: "stevescarts:module_reinforced_hull" }
+					type: "item"
+				}
+			]
+			x: 10.8d
+			y: 17.0d
+		}
+		{
+			dependencies: ["41CAD18231A68030"]
+			icon: { id: "stevescarts:upgrade_batteries" }
+			id: "13F105BD8EE48231"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					id: "2EF067E138DA5300"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "diamond"
+			size: 0.9d
+			tasks: [
+				{
+					id: "6F5B9813A5ADE92A"
+					item: { count: 1, id: "stevescarts:upgrade_batteries" }
+					type: "item"
+				}
+			]
+			x: 14.4d
+			y: 10.2d
+		}
+		{
+			dependencies: ["41CAD18231A68030"]
+			icon: { id: "stevescarts:upgrade_cart_deployer" }
+			id: "727C60C3C2944219"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					id: "26C71A1A08D009D6"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "diamond"
+			size: 0.9d
+			tasks: [
+				{
+					id: "6AF362794A832820"
+					item: { count: 1, id: "stevescarts:upgrade_cart_deployer" }
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: 10.2d
+		}
+		{
+			dependencies: ["4DE15665F430B0C0"]
+			icon: { id: "stevescarts:component_eye_of_galgador" }
+			id: "5168A58AE8A1F216"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "6F79E0360DB6E3C7"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "1A9B2506C9922C85"
+					item: { count: 1, id: "stevescarts:component_eye_of_galgador" }
+					type: "item"
+				}
+			]
+			x: 7.2d
+			y: 24.2d
+		}
+	]
+}

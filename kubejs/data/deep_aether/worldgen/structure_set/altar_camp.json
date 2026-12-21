@@ -1,0 +1,14 @@
+{
+ "structures": [
+  {
+   "structure": "deep_aether:altar_camp",
+   "weight": 1
+  }
+ ],
+ "placement": {
+  "type": "minecraft:random_spread",
+  "salt": 9738476839,
+  "spacing": 32,
+  "separation": 12
+ }
+}

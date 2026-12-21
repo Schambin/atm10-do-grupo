@@ -1,0 +1,93 @@
+{
+  "criteria": {
+    "enchanted_broomstick": {
+      "trigger": "minecraft:started_riding",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "vehicle": {
+                "type": "enchanted:broomstick"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "hexerei_broom": {
+      "trigger": "minecraft:started_riding",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "vehicle": {
+                "type": "hexerei:broom"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "hexerei_willow_broom": {
+      "trigger": "minecraft:started_riding",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "vehicle": {
+                "type": "hexerei:willow_broom"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "hexerei_mahogany_broom": {
+      "trigger": "minecraft:started_riding",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "vehicle": {
+                "type": "hexerei:mahogany_broom"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "hexerei_witch_hazel_broom": {
+      "trigger": "minecraft:started_riding",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "vehicle": {
+                "type": "hexerei:witch_hazel_broom"
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "enchanted_broomstick",
+      "hexerei_broom",
+      "hexerei_willow_broom",
+      "hexerei_mahogany_broom",
+      "hexerei_witch_hazel_broom"
+    ]
+  ]
+}

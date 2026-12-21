@@ -1,0 +1,13 @@
+name = "cats-dont-care-1.0.3+1.21.1+neoforge"
+filename = "cats-dont-care-1.0.3+1.21.1+neoforge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/OihWKxvL/versions/8Ls01xPA/cats-dont-care-1.0.3%2B1.21.1%2Bneoforge.jar"
+hash-format = "sha512"
+hash = "fda2c2c0aa60c7ecd47a86b2deaba5c8bb072a43e8b9407c88000c8a3ab7e596501b4094e650951d8f426c87f085ff29537686f9fe03e0629536d527f5c76d63"
+
+[update]
+[update.modrinth]
+mod-id = "OihWKxvL"
+version = "8Ls01xPA"

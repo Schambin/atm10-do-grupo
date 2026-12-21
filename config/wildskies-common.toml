@@ -1,0 +1,38 @@
+[sky]
+	#One in this many nights the Wanderer's Comet arrives (it stays three nights).
+	# Default: 20
+	# Range: 2 ~ 1000
+	cometOneIn = 20
+	#Client: how loud other sounds stay while stargazing (0 silent .. 1 unchanged).
+	# Default: 0.35
+	# Range: 0.0 ~ 1.0
+	muffle = 0.35
+
+[weather]
+	#Blocks round a Cloudbuster where it never rains or snows (full height).
+	# Default: 48
+	# Range: 4 ~ 256
+	cloudbusterRadius = 48
+	#A Storm Crystal fed to a Cloudbuster clears rain and thunder everywhere for a while.
+	allowGlobalClear = true
+	#Real minutes a fed Storm Crystal keeps the whole Overworld clear.
+	# Default: 10
+	# Range: 1 ~ 600
+	globalClearMinutes = 10
+	#Minecraft days a Cloudbuster needs before it takes another Storm Crystal.
+	# Default: 3
+	# Range: 0 ~ 100
+	rechargeDays = 3
+	#Blocks round a Storm Jar where it rains, even on a clear day.
+	# Default: 6
+	# Range: 1 ~ 32
+	stormJarRadius = 6
+	#Copper in a Storm Jar's rain ages about one step a Minecraft day.
+	stormJarRustsCopper = true
+
+[gear]
+	#Planet charms work while their planet is up.
+	charmsEnabled = true
+	#Holding the star view on the North Star brings you back to your North Star Lodestone
+	#(once a night, open sky at both ends).
+	lodestoneRecall = true

@@ -1,0 +1,1832 @@
+{
+	autofocus_id: "49EDFAFB5EABFC6E"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "nt_goety"
+	group: "02FE661031A105D8"
+	icon: {
+		id: "goety:dark_altar"
+	}
+	id: "669D0BA6738081CE"
+	images: [
+		{
+			height: 1.05d
+			id: "6D6D1394744B0736"
+			image: "nossa:textures/questpics/piso_nt_goety_trilha_r0_0.png"
+			order: -3
+			rotation: 15.38d
+			width: 5.47d
+			x: 2.0d
+			y: -7.45d
+		}
+		{
+			height: 1.05d
+			id: "1D41E408FF6E6616"
+			image: "nossa:textures/questpics/piso_nt_goety_trilha_r0_1.png"
+			order: -3
+			rotation: 45.0d
+			width: 5.42d
+			x: 5.45d
+			y: -5.45d
+		}
+		{
+			height: 1.05d
+			id: "4A73D20DF2330110"
+			image: "nossa:textures/questpics/piso_nt_goety_trilha_r0_2.png"
+			order: -3
+			rotation: 74.62d
+			width: 5.47d
+			x: 7.45d
+			y: -2.0d
+		}
+		{
+			height: 1.05d
+			id: "1A4C4AB9EE842D13"
+			image: "nossa:textures/questpics/piso_nt_goety_trilha_r0_3.png"
+			order: -3
+			rotation: 105.38d
+			width: 5.47d
+			x: 7.45d
+			y: 2.0d
+		}
+		{
+			height: 1.05d
+			id: "5B7E35BF5ED61EA3"
+			image: "nossa:textures/questpics/piso_nt_goety_trilha_r0_4.png"
+			order: -3
+			rotation: 135.0d
+			width: 5.42d
+			x: 5.45d
+			y: 5.45d
+		}
+		{
+			height: 1.05d
+			id: "26C86FF297BA8D22"
+			image: "nossa:textures/questpics/piso_nt_goety_trilha_r0_5.png"
+			order: -3
+			rotation: 164.62d
+			width: 5.47d
+			x: 2.0d
+			y: 7.45d
+		}
+		{
+			height: 1.05d
+			id: "6B05747E7D7CB3FE"
+			image: "nossa:textures/questpics/piso_nt_goety_trilha_r0_6.png"
+			order: -3
+			rotation: -164.62d
+			width: 5.47d
+			x: -2.0d
+			y: 7.45d
+		}
+		{
+			height: 1.05d
+			id: "26173381A45C480A"
+			image: "nossa:textures/questpics/piso_nt_goety_trilha_r0_7.png"
+			order: -3
+			rotation: -135.0d
+			width: 5.42d
+			x: -5.45d
+			y: 5.45d
+		}
+		{
+			height: 1.05d
+			id: "57244B9D89BD68A9"
+			image: "nossa:textures/questpics/piso_nt_goety_trilha_r0_8.png"
+			order: -3
+			rotation: -105.38d
+			width: 5.47d
+			x: -7.45d
+			y: 2.0d
+		}
+		{
+			height: 1.05d
+			id: "1FA54BC493D920DF"
+			image: "nossa:textures/questpics/piso_nt_goety_trilha_r0_9.png"
+			order: -3
+			rotation: -74.62d
+			width: 5.47d
+			x: -7.45d
+			y: -2.0d
+		}
+		{
+			height: 1.05d
+			id: "1294C1EA5317FB7A"
+			image: "nossa:textures/questpics/piso_nt_goety_trilha_r0_10.png"
+			order: -3
+			rotation: -45.0d
+			width: 5.42d
+			x: -5.45d
+			y: -5.45d
+		}
+		{
+			height: 1.05d
+			id: "4B55F088E9616751"
+			image: "nossa:textures/questpics/piso_nt_goety_trilha_r0_11.png"
+			order: -3
+			rotation: -15.38d
+			width: 5.47d
+			x: -2.0d
+			y: -7.45d
+		}
+		{
+			height: 0.7d
+			id: "1C3B83A6A39A9872"
+			image: "nossa:textures/questpics/piso_nt_goety_trilha_r1_0.png"
+			order: -3
+			rotation: 164.05d
+			width: 4.67d
+			x: -8.65d
+			y: 4.5d
+		}
+		{
+			height: 0.7d
+			id: "6A1D999BEB4564E0"
+			image: "nossa:textures/questpics/piso_nt_goety_trilha_r1_1.png"
+			order: -3
+			rotation: 107.35d
+			width: 4.33d
+			x: -10.9d
+			y: 6.6d
+		}
+		{
+			height: 0.7d
+			id: "39A936E3CD771BDF"
+			image: "nossa:textures/questpics/piso_nt_goety_trilha_r2_0.png"
+			order: -3
+			rotation: 149.53d
+			width: 5.02d
+			x: -19.1d
+			y: -9.8d
+		}
+		{
+			height: 0.7d
+			id: "648307E3645EB967"
+			image: "nossa:textures/questpics/piso_nt_goety_trilha_r2_1.png"
+			order: -3
+			rotation: 173.29d
+			width: 4.41d
+			x: -22.5d
+			y: -8.6d
+		}
+		{
+			height: 0.7d
+			id: "106671C0CE15D909"
+			image: "nossa:textures/questpics/piso_nt_goety_trilha_r3_0.png"
+			order: -3
+			rotation: 57.09d
+			width: 5.15d
+			x: -7.5d
+			y: 11.1d
+		}
+		{
+			height: 0.7d
+			id: "3D72D0A0F40EF78C"
+			image: "nossa:textures/questpics/piso_nt_goety_trilha_r4_0.png"
+			order: -3
+			rotation: 18.43d
+			width: 4.85d
+			x: -10.8d
+			y: 17.6d
+		}
+		{
+			height: 0.7d
+			id: "1F18B7FC74D65E89"
+			image: "nossa:textures/questpics/piso_nt_goety_trilha_r4_1.png"
+			order: -3
+			rotation: 13.24d
+			width: 4.5d
+			x: -7.3d
+			y: 18.6d
+		}
+		{
+			height: 0.7d
+			id: "62C939EB305A865E"
+			image: "nossa:textures/questpics/piso_nt_goety_trilha_r4_2.png"
+			order: -3
+			rotation: -5.44d
+			width: 5.34d
+			x: -3.5d
+			y: 18.8d
+		}
+		{
+			height: 0.7d
+			id: "6A9E3F463EE0A0A0"
+			image: "nossa:textures/questpics/piso_nt_goety_trilha_r4_3.png"
+			order: -3
+			rotation: 15.52d
+			width: 4.78d
+			x: 0.4d
+			y: 19.1d
+		}
+		{
+			height: 0.7d
+			id: "1B13F203631E7C23"
+			image: "nossa:textures/questpics/piso_nt_goety_trilha_r4_4.png"
+			order: -3
+			rotation: -17.53d
+			width: 5.07d
+			x: 4.1d
+			y: 19.0d
+		}
+		{
+			height: 0.7d
+			id: "6F8A44517E23C572"
+			image: "nossa:textures/questpics/piso_nt_goety_trilha_r4_5.png"
+			order: -3
+			rotation: -23.43d
+			width: 8.05d
+			x: 9.0d
+			y: 17.1d
+		}
+		{
+			height: 0.7d
+			id: "4E8C4BE7F7923320"
+			image: "nossa:textures/questpics/piso_nt_goety_trilha_r5_0.png"
+			order: -3
+			rotation: -133.26d
+			width: 5.87d
+			x: 9.0d
+			y: -10.3d
+		}
+		{
+			height: 0.7d
+			id: "196FCAE552E62B12"
+			image: "nossa:textures/questpics/piso_nt_goety_trilha_r5_1.png"
+			order: -3
+			rotation: -13.24d
+			width: 4.5d
+			x: 9.1d
+			y: -12.4d
+		}
+		{
+			height: 0.7d
+			id: "45C3733F064E2D3A"
+			image: "nossa:textures/questpics/piso_nt_goety_trilha_r5_2.png"
+			order: -3
+			rotation: 16.39d
+			width: 4.56d
+			x: 12.5d
+			y: -12.3d
+		}
+		{
+			height: 0.7d
+			id: "1E721DCB4FC1CBAC"
+			image: "nossa:textures/questpics/piso_nt_goety_trilha_r6_0.png"
+			order: -3
+			rotation: 76.61d
+			width: 5.46d
+			x: 13.1d
+			y: -0.5d
+		}
+		{
+			height: 0.7d
+			id: "1D83FCC343042B83"
+			image: "nossa:textures/questpics/piso_nt_goety_trilha_r6_1.png"
+			order: -3
+			rotation: 82.87d
+			width: 4.18d
+			x: 13.8d
+			y: 3.2d
+		}
+		{
+			height: 0.117d
+			id: "1BA4855DBEEA7667"
+			image: "nossa:textures/questpics/ctx_262.png"
+			order: -1
+			rotation: 164.05d
+			width: 3.061d
+			x: -8.65d
+			y: 4.5d
+		}
+		{
+			height: 0.117d
+			id: "3BD2CFC35321E7D2"
+			image: "nossa:textures/questpics/ctx_464.png"
+			order: -1
+			rotation: 107.47d
+			width: 5.419d
+			x: -7.75d
+			y: 6.7d
+		}
+		{
+			height: 0.117d
+			id: "2F358351F2781907"
+			image: "nossa:textures/questpics/ctx_341.png"
+			order: -1
+			rotation: -138.58d
+			width: 3.979d
+			x: -15.74d
+			y: -1.535d
+		}
+		{
+			height: 0.117d
+			id: "68D1A8DB623F4FB4"
+			image: "nossa:textures/questpics/ctx_268.png"
+			order: -1
+			rotation: 180.0d
+			width: 3.122d
+			x: -15.954d
+			y: 0.0d
+		}
+		{
+			height: 0.117d
+			id: "514E19073BDA975B"
+			image: "nossa:textures/questpics/ctx_345.png"
+			order: -1
+			rotation: 138.58d
+			width: 4.029d
+			x: -15.756d
+			y: 1.55d
+		}
+		{
+			height: 0.117d
+			id: "11601EAD5E740485"
+			image: "nossa:textures/questpics/ctx_523.png"
+			order: -1
+			rotation: -114.15d
+			width: 6.105d
+			x: -15.322d
+			y: -2.949d
+		}
+		{
+			height: 0.117d
+			id: "2D1DBFD3AF9C3FE5"
+			image: "nossa:textures/questpics/ctx_564.png"
+			order: -1
+			rotation: 120.38d
+			width: 6.583d
+			x: -15.738d
+			y: 2.965d
+		}
+		{
+			height: 0.117d
+			id: "7DF378F36CBDD9A8"
+			image: "nossa:textures/questpics/ctx_212.png"
+			order: -1
+			rotation: -90.0d
+			width: 2.472d
+			x: -21.0d
+			y: 6.125d
+		}
+		{
+			height: 0.117d
+			id: "1909147F1D35274A"
+			image: "nossa:textures/questpics/ctx_248.png"
+			order: -1
+			rotation: 90.0d
+			width: 2.889d
+			x: -14.0d
+			y: 11.454d
+		}
+		{
+			height: 0.117d
+			id: "482F426C28806C49"
+			image: "nossa:textures/questpics/ctx_263.png"
+			order: -1
+			rotation: -154.8d
+			width: 3.073d
+			x: -15.748d
+			y: -10.023d
+		}
+		{
+			height: 0.117d
+			id: "482F9E6D3CC4F22B"
+			image: "nossa:textures/questpics/ctx_248.png"
+			order: -1
+			rotation: 180.0d
+			width: 2.889d
+			x: 15.746d
+			y: 4.8d
+		}
+		{
+			height: 0.117d
+			id: "153243B35A3BDD28"
+			image: "nossa:textures/questpics/ctx_248.png"
+			order: -1
+			rotation: 123.69d
+			width: 2.895d
+			x: 3.97d
+			y: 13.945d
+		}
+		{
+			height: 0.117d
+			id: "5A7A282B3ACC3730"
+			image: "nossa:textures/questpics/ctx_252.png"
+			order: -1
+			rotation: 56.31d
+			width: 2.945d
+			x: 6.042d
+			y: 13.962d
+		}
+		{
+			height: 0.117d
+			id: "71F253C97283908D"
+			image: "nossa:textures/questpics/ctx_248.png"
+			order: -1
+			rotation: 13.24d
+			width: 2.889d
+			x: -7.3d
+			y: 18.6d
+		}
+		{
+			height: 0.117d
+			id: "32A23907DF550927"
+			image: "nossa:textures/questpics/ctx_276.png"
+			order: -1
+			rotation: 15.52d
+			width: 3.223d
+			x: 0.421d
+			y: 19.106d
+		}
+		{
+			height: 0.82d
+			id: "6AFC60D44B9759F7"
+			image: "nossa:textures/questpics/rotulo_nt_goety_r0.png"
+			order: 1
+			rotation: 0.0d
+			width: 6.6d
+			x: 0.0d
+			y: -3.0d
+		}
+		{
+			height: 1.12d
+			id: "40BD4D519B75D0E6"
+			image: "nossa:textures/questpics/rotulo_nt_goety_r1.png"
+			order: 1
+			rotation: 0.0d
+			width: 3.45d
+			x: 14.6d
+			y: -14.4d
+		}
+		{
+			height: 0.82d
+			id: "1C6A65A111157E1C"
+			image: "nossa:textures/questpics/rotulo_nt_goety_r2.png"
+			order: 1
+			rotation: 0.0d
+			width: 2.85d
+			x: -20.4d
+			y: -3.0d
+		}
+		{
+			height: 0.82d
+			id: "3DE312B51DC1499F"
+			image: "nossa:textures/questpics/rotulo_nt_goety_r3.png"
+			order: 1
+			rotation: 0.0d
+			width: 10.05d
+			x: -20.0d
+			y: -14.8d
+		}
+		{
+			height: 0.82d
+			id: "5505EF8922B1237C"
+			image: "nossa:textures/questpics/rotulo_nt_goety_r4.png"
+			order: 1
+			rotation: 0.0d
+			width: 4.95d
+			x: -11.0d
+			y: 11.4d
+		}
+		{
+			height: 1.12d
+			id: "1FC87FEA4707EE1F"
+			image: "nossa:textures/questpics/rotulo_nt_goety_r5.png"
+			order: 1
+			rotation: 0.0d
+			width: 3.07d
+			x: -3.4d
+			y: 16.8d
+		}
+		{
+			height: 0.82d
+			id: "5790CE2150998FD1"
+			image: "nossa:textures/questpics/rotulo_nt_goety_r6.png"
+			order: 1
+			rotation: 0.0d
+			width: 8.25d
+			x: 14.4d
+			y: -4.6d
+		}
+		{
+			height: 1.4d
+			id: "4B8CD9719584F3EC"
+			image: "nossa:textures/questpics/cubo_soul_soil.png"
+			order: -1
+			rotation: 0.0d
+			width: 1.4d
+			x: -27.6d
+			y: 4.0d
+		}
+		{
+			height: 1.4d
+			id: "2B10B05180B1D33F"
+			image: "nossa:textures/questpics/cubo_crying_obsidian.png"
+			order: -1
+			rotation: 0.0d
+			width: 1.4d
+			x: 21.0d
+			y: 6.0d
+		}
+		{
+			height: 1.4d
+			id: "17F08D576B7167DE"
+			image: "nossa:textures/questpics/cubo_deepslate_tiles.png"
+			order: -1
+			rotation: 0.0d
+			width: 1.4d
+			x: -27.6d
+			y: -10.0d
+		}
+		{
+			height: 1.4d
+			id: "6C77A20F556537BC"
+			image: "nossa:textures/questpics/cubo_blackstone.png"
+			order: -1
+			rotation: 0.0d
+			width: 1.4d
+			x: 21.0d
+			y: -9.0d
+		}
+		{
+			height: 1.4d
+			id: "17DBA83D041D1A96"
+			image: "nossa:textures/questpics/cubo_obsidian.png"
+			order: -1
+			rotation: 0.0d
+			width: 1.4d
+			x: 6.8d
+			y: 23.0d
+		}
+		{
+			height: 2.77d
+			id: "69A89D578621275F"
+			image: "nossa:textures/questpics/titulo_nt_goety.png"
+			order: 1
+			rotation: 0.0d
+			width: 4.27d
+			x: -3.3d
+			y: -17.04d
+		}
+		{
+			height: 2.5d
+			id: "5CBED134FBB6EFF2"
+			image: "nossa:textures/questpics/cubo_obsidian.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.5d
+			x: -7.18d
+			y: -17.04d
+		}
+		{
+			height: 2.5d
+			id: "69E0E1BE3999DA5C"
+			image: "nossa:textures/questpics/cubo_crying_obsidian.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.5d
+			x: -9.7d
+			y: -17.04d
+		}
+		{
+			height: 2.5d
+			id: "372F46C3D75F7AEA"
+			image: "nossa:textures/questpics/cubo_soul_soil.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.5d
+			x: 0.58d
+			y: -17.04d
+		}
+		{
+			height: 2.5d
+			id: "394A3E39977796C1"
+			image: "nossa:textures/questpics/cubo_deepslate_tiles.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.5d
+			x: 3.1d
+			y: -17.04d
+		}
+		{
+			height: 1.9d
+			id: "7FCD71120E81A58B"
+			image: "nossa:textures/questpics/aro_porta.png"
+			order: -2
+			rotation: 0.0d
+			width: 1.9d
+			x: -10.8d
+			y: 0.0d
+		}
+		{
+			height: 1.9d
+			id: "6B763A4F443D92BE"
+			image: "nossa:textures/questpics/aro_porta.png"
+			order: -2
+			rotation: 0.0d
+			width: 1.9d
+			x: -14.0d
+			y: 0.0d
+		}
+		{
+			height: 1.9d
+			id: "487A938553848B1F"
+			image: "nossa:textures/questpics/aro_porta.png"
+			order: -2
+			rotation: 0.0d
+			width: 1.9d
+			x: -21.0d
+			y: 7.8d
+		}
+		{
+			height: 1.9d
+			id: "7CE16FFB5E5DABA6"
+			image: "nossa:textures/questpics/aro_porta.png"
+			order: -2
+			rotation: 0.0d
+			width: 1.9d
+			x: -14.0d
+			y: 9.6d
+		}
+		{
+			height: 1.9d
+			id: "1DA5FDDFF311DAA1"
+			image: "nossa:textures/questpics/aro_porta.png"
+			order: -2
+			rotation: 0.0d
+			width: 1.9d
+			x: -14.0d
+			y: -9.2d
+		}
+		{
+			height: 1.9d
+			id: "481471F1F1BBCBD4"
+			image: "nossa:textures/questpics/aro_porta.png"
+			order: -2
+			rotation: 0.0d
+			width: 1.9d
+			x: 17.6d
+			y: 4.8d
+		}
+		{
+			height: 1.9d
+			id: "6C88DAD5E9038B66"
+			image: "nossa:textures/questpics/aro_porta.png"
+			order: -2
+			rotation: 0.0d
+			width: 1.9d
+			x: 5.0d
+			y: 12.4d
+		}
+		{
+			height: 3.8d
+			id: "5C5BA0A7A06AB274"
+			image: "nossa:textures/questpics/halo_nt_goety.png"
+			order: -5
+			rotation: 0.0d
+			width: 3.8d
+			x: -4.0d
+			y: 6.9d
+		}
+		{
+			height: 4.4d
+			id: "4DBC825073FE0D97"
+			image: "nossa:textures/questpics/halo_nt_goety.png"
+			order: -5
+			rotation: 0.0d
+			width: 4.4d
+			x: 4.0d
+			y: 6.9d
+		}
+		{
+			height: 6.0d
+			id: "72EF4B25971A21B9"
+			image: "nossa:textures/questpics/halo_nt_goety.png"
+			order: -5
+			rotation: 0.0d
+			width: 6.0d
+			x: 0.0d
+			y: 0.6d
+		}
+		{
+			height: 4.4d
+			id: "36079BB1CB5ACBB4"
+			image: "nossa:textures/questpics/halo_nt_goety.png"
+			order: -5
+			rotation: 0.0d
+			width: 4.4d
+			x: -3.6d
+			y: 11.6d
+		}
+	]
+	order_index: 10
+	progression_mode: "flexible"
+	quest_links: [
+		{
+			id: "2953A40520BC4801"
+			linked_quest: "4A1A9C618E8B3336"
+			shape: "circle"
+			size: 1.25d
+			x: -10.8d
+			y: 0.0d
+		}
+		{
+			id: "5A5BB8E30A6327D3"
+			linked_quest: "4C927B4C3FF6F54D"
+			shape: "circle"
+			size: 1.25d
+			x: -14.0d
+			y: 0.0d
+		}
+		{
+			id: "4AD0E979D935D5B9"
+			linked_quest: "1A70953CDC3378F4"
+			shape: "circle"
+			size: 1.25d
+			x: -21.0d
+			y: 7.8d
+		}
+		{
+			id: "3CF343961776FCDC"
+			linked_quest: "3300B532EFC5753C"
+			shape: "circle"
+			size: 1.25d
+			x: -14.0d
+			y: 9.6d
+		}
+		{
+			id: "12313F5AB3798F06"
+			linked_quest: "2B268AD67E0CF1A1"
+			shape: "circle"
+			size: 1.25d
+			x: -14.0d
+			y: -9.2d
+		}
+		{
+			id: "373FCDCA642F31D6"
+			linked_quest: "6915C7051CED12C4"
+			shape: "circle"
+			size: 1.25d
+			x: 17.6d
+			y: 4.8d
+		}
+		{
+			id: "1FC9E2EF7ECD4CB4"
+			linked_quest: "14116E2EB81C7654"
+			shape: "circle"
+			size: 1.25d
+			x: 5.0d
+			y: 12.4d
+		}
+	]
+	quests: [
+		{
+			icon: {
+				id: "goety:black_iron_helmet"
+			}
+			id: "49EDFAFB5EABFC6E"
+			rewards: [{
+				auto: "enabled"
+				id: "7F75976E62AEDF76"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				advancement: "goety:goety/craft_black_iron_armor"
+				criterion: ""
+				id: "1F64D406E5528749"
+				type: "advancement"
+			}]
+			x: -4.0d
+			y: 6.9d
+		}
+		{
+			icon: {
+				id: "goety:telekinesis_focus"
+			}
+			id: "6D89E47AB86E0619"
+			rewards: [{
+				auto: "enabled"
+				id: "20D65E0F8217D2C0"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "square"
+			tasks: [{
+				advancement: "goety:goety/craft_telekinesis_focus"
+				criterion: ""
+				id: "2261087392560DE4"
+				type: "advancement"
+			}]
+			x: -6.9d
+			y: -4.0d
+		}
+		{
+			icon: {
+				id: "goety:grave_glove"
+			}
+			id: "47B9D28B32FAC63C"
+			rewards: [{
+				auto: "enabled"
+				id: "4B4A8AA3624FDE01"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "square"
+			tasks: [{
+				advancement: "goety:goety/craft_grave_gloves"
+				criterion: ""
+				id: "1896E2DDCA17B570"
+				type: "advancement"
+			}]
+			x: -6.9d
+			y: 4.0d
+		}
+		{
+			icon: {
+				id: "goety:ring_of_want"
+			}
+			id: "55F90C7807E88C2B"
+			rewards: [{
+				auto: "enabled"
+				id: "5FD8816F04818665"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "square"
+			tasks: [{
+				advancement: "goety:goety/craft_ring_of_want"
+				criterion: ""
+				id: "479238A78F069D86"
+				type: "advancement"
+			}]
+			x: -8.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "goety:frost_robe"
+			}
+			id: "72AD50F9D0F77FDA"
+			rewards: [{
+				auto: "enabled"
+				id: "76D4AA5A62C455DD"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "square"
+			tasks: [{
+				advancement: "goety:goety/craft_frost_robe"
+				criterion: ""
+				id: "6291A99CFC83294C"
+				type: "advancement"
+			}]
+			x: -4.0d
+			y: -6.9d
+		}
+		{
+			icon: {
+				id: "goety:wind_robe"
+			}
+			id: "576BBD3B5E359AF7"
+			rewards: [{
+				auto: "enabled"
+				id: "764872D432870566"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "square"
+			tasks: [{
+				advancement: "goety:goety/craft_wind_robe"
+				criterion: ""
+				id: "1B8386813C2DB095"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["576BBD3B5E359AF7"]
+			icon: {
+				id: "goety:storm_robe"
+			}
+			id: "12E02510E034B797"
+			rewards: [{
+				auto: "enabled"
+				id: "2C4CF91FB409193E"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "square"
+			tasks: [{
+				advancement: "goety:goety/craft_storm_robe"
+				criterion: ""
+				id: "1022545F31C777CE"
+				type: "advancement"
+			}]
+			x: 4.0d
+			y: -6.9d
+		}
+		{
+			icon: {
+				id: "goety:abyss_robe"
+			}
+			id: "1F0D22281F5A9A64"
+			rewards: [{
+				auto: "enabled"
+				id: "124C76D2C56A19D6"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "square"
+			tasks: [{
+				advancement: "goety:goety/craft_abyss_robe"
+				criterion: ""
+				id: "17E9586341A449F1"
+				type: "advancement"
+			}]
+			x: 6.9d
+			y: -4.0d
+		}
+		{
+			icon: {
+				id: "goety:overgrowth_focus"
+			}
+			id: "763E1F13F71437D1"
+			rewards: [{
+				auto: "enabled"
+				id: "6C8BE6B60FF204E1"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "square"
+			tasks: [{
+				advancement: "goety:goety/craft_overgrowth_focus"
+				criterion: ""
+				id: "6768FDFB154031F0"
+				type: "advancement"
+			}]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "goety:banish_focus"
+			}
+			id: "72F9813635F80067"
+			rewards: [{
+				auto: "enabled"
+				id: "3C48F93A1A2B4934"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "square"
+			tasks: [{
+				advancement: "goety:goety/craft_banish_focus"
+				criterion: ""
+				id: "2246365912D469FA"
+				type: "advancement"
+			}]
+			x: 6.9d
+			y: 4.0d
+		}
+		{
+			icon: {
+				id: "goety:infernal_tome"
+			}
+			id: "365BCA770E072CD9"
+			rewards: [{
+				auto: "enabled"
+				id: "69E67C227FC53FD4"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "octagon"
+			size: 1.9d
+			tasks: [{
+				id: "218FDE1D3162498C"
+				item: { count: 1, id: "goety:infernal_tome" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 6.9d
+		}
+		{
+			dependencies: ["1BD2BBA28100D89D"]
+			icon: {
+				id: "goety:blazing_cage"
+			}
+			id: "1EEE34C078D16603"
+			rewards: [{
+				auto: "enabled"
+				id: "153A16293A96A225"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "square"
+			tasks: [{
+				advancement: "goety:goety/craft_blazing_cage"
+				criterion: ""
+				id: "3514FC793CAA4D63"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 8.0d
+		}
+		{
+			icon: {
+				id: "goety:witch_cauldron"
+			}
+			id: "79AF3B6472824759"
+			rewards: [{
+				auto: "enabled"
+				id: "3C00AD3C28F8BF2C"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "octagon"
+			size: 2.5d
+			tasks: [{
+				advancement: "goety:goety/craft_witch_cauldron"
+				criterion: ""
+				id: "1EF3679B944821FC"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 0.6d
+		}
+		{
+			dependencies: [
+				"72AD50F9D0F77FDA"
+				"12E02510E034B797"
+				"1F0D22281F5A9A64"
+			]
+			icon: {
+				id: "goety:magic_fabric"
+			}
+			id: "50CC776B073E61BA"
+			optional: true
+			rewards: [{
+				auto: "enabled"
+				id: "151E1EB125C85891"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "diamond"
+			size: 0.9d
+			tasks: [{
+				advancement: "goety:goety/craft_all_robes"
+				criterion: ""
+				id: "5CB810493ADEE38D"
+				type: "advancement"
+			}]
+			x: 2.4d
+			y: -10.6d
+		}
+		{
+			icon: {
+				id: "goety:focus_pack"
+			}
+			id: "4BF0F506A1DE5E49"
+			optional: true
+			rewards: [{
+				auto: "enabled"
+				id: "1A236A339C4DC436"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "diamond"
+			size: 0.9d
+			tasks: [{
+				advancement: "goety:goety/craft_all_focus"
+				criterion: ""
+				id: "1ADB9EE9E3CAD3C5"
+				type: "advancement"
+			}]
+			x: 10.6d
+			y: -8.6d
+		}
+		{
+			icon: {
+				id: "goety:bonehead_hammer"
+			}
+			id: "4ACF204C3165C0A9"
+			rewards: [{
+				auto: "enabled"
+				id: "7B4D0747D819C1E3"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "square"
+			tasks: [{
+				advancement: "goety:goety/get_bonehead_hammer"
+				criterion: ""
+				id: "1549CD99B5964F74"
+				type: "advancement"
+			}]
+			x: 7.4d
+			y: -12.0d
+		}
+		{
+			icon: {
+				id: "goety:ring_of_the_dragon"
+			}
+			id: "3BAE5C57D3B7F1AA"
+			rewards: [{
+				auto: "enabled"
+				id: "6758716E03191BA4"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "square"
+			tasks: [{
+				advancement: "goety:goety/craft_ring_of_the_dragon"
+				criterion: ""
+				id: "3893D61CC29F6918"
+				type: "advancement"
+			}]
+			x: 10.8d
+			y: -12.8d
+		}
+		{
+			icon: {
+				id: "goety:star_amulet"
+			}
+			id: "343C213F542EF375"
+			rewards: [{
+				auto: "enabled"
+				id: "4D4A63F36BDECF43"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "square"
+			tasks: [{
+				advancement: "goety:goety/craft_star_amulet"
+				criterion: ""
+				id: "25CE3B18A289688A"
+				type: "advancement"
+			}]
+			x: 14.2d
+			y: -11.8d
+		}
+		{
+			icon: {
+				id: "goety:ectoplasm"
+			}
+			id: "73BAAC3CDB233CBF"
+			rewards: [{
+				auto: "enabled"
+				id: "6322C3C6F306B546"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "square"
+			tasks: [{
+				advancement: "goety:goety/summon_zombie"
+				criterion: ""
+				id: "2C5A847885242997"
+				type: "advancement"
+			}]
+			x: -17.4d
+			y: -3.0d
+		}
+		{
+			icon: {
+				id: "goety:ectoplasm"
+			}
+			id: "16D5C361A3072D13"
+			rewards: [{
+				auto: "enabled"
+				id: "4A8545D0622CE1F2"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "square"
+			tasks: [{
+				advancement: "goety:goety/summon_wraith"
+				criterion: ""
+				id: "4B08F50B35E2BEBB"
+				type: "advancement"
+			}]
+			x: -17.8d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "minecraft:phantom_membrane"
+			}
+			id: "5213C8F766FABE17"
+			optional: true
+			rewards: [{
+				auto: "enabled"
+				id: "50E6886F42A6F623"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "diamond"
+			size: 0.9d
+			tasks: [{
+				advancement: "goety:goety/summon_phantom"
+				criterion: ""
+				id: "22EA8D8264E1F98F"
+				type: "advancement"
+			}]
+			x: -17.4d
+			y: 3.0d
+		}
+		{
+			icon: {
+				id: "goety:vexing_focus"
+			}
+			id: "126DC7DAD5859986"
+			rewards: [{
+				auto: "enabled"
+				id: "1E93D6F5F6CAE2E2"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "square"
+			tasks: [{
+				advancement: "goety:goety/craft_vexing_focus"
+				criterion: ""
+				id: "1C95BBB4061F83FB"
+				type: "advancement"
+			}]
+			x: -16.6d
+			y: -5.8d
+		}
+		{
+			icon: {
+				id: "minecraft:emerald_block"
+			}
+			id: "384833E9D8225FBC"
+			optional: true
+			rewards: [{
+				auto: "enabled"
+				id: "141E57F6B7F962F8"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "diamond"
+			size: 0.9d
+			tasks: [{
+				advancement: "goety:goety/servant_raid_victory"
+				criterion: ""
+				id: "1F50648A461BE12D"
+				type: "advancement"
+			}]
+			x: -17.4d
+			y: 5.8d
+		}
+		{
+			icon: {
+				id: "goety:monstrous_core"
+			}
+			id: "38A525E5D1AAFE79"
+			optional: true
+			rewards: [{
+				auto: "enabled"
+				id: "122261C11A954624"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "diamond"
+			size: 0.9d
+			tasks: [{
+				advancement: "goety:goety/monstrosity_kill_boss"
+				criterion: ""
+				id: "110BA96B5A7C91C7"
+				type: "advancement"
+			}]
+			x: -21.0d
+			y: 4.6d
+		}
+		{
+			icon: {
+				id: "goety:necro_crown"
+			}
+			id: "19B9C51EF468A31C"
+			rewards: [{
+				auto: "enabled"
+				id: "16284457371E6E79"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "square"
+			tasks: [{
+				advancement: "goety:goety/craft_necro_set"
+				criterion: ""
+				id: "42408A15DE7BAD69"
+				type: "advancement"
+			}]
+			x: -10.4d
+			y: 5.0d
+		}
+		{
+			dependencies: ["19B9C51EF468A31C"]
+			icon: {
+				id: "goety:nameless_crown"
+			}
+			id: "56696C15198A96B7"
+			optional: true
+			rewards: [{
+				auto: "enabled"
+				id: "56B54790CAE5CE8B"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "diamond"
+			size: 0.9d
+			tasks: [{
+				advancement: "goety:goety/craft_nameless_set"
+				criterion: ""
+				id: "7A41740DC4143ABA"
+				type: "advancement"
+			}]
+			x: -11.4d
+			y: 8.2d
+		}
+		{
+			icon: {
+				id: "goety:shade_gravestone"
+			}
+			id: "6F5471F08DBF4848"
+			rewards: [{
+				auto: "enabled"
+				id: "3B44A97F3F600735"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "square"
+			tasks: [{
+				advancement: "goety:goety/craft_shade_gravestone"
+				criterion: ""
+				id: "217D9E9FF5B0A24F"
+				type: "advancement"
+			}]
+			x: -8.6d
+			y: 9.4d
+		}
+		{
+			icon: {
+				id: "goety:sculk_grower"
+			}
+			id: "3CF1F33BBF8184A1"
+			rewards: [{
+				auto: "enabled"
+				id: "1F3F811E55E1A507"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "square"
+			tasks: [{
+				advancement: "goety:goety/craft_sculk_grower"
+				criterion: ""
+				id: "181259994C9CDE55"
+				type: "advancement"
+			}]
+			x: -6.4d
+			y: 12.8d
+		}
+		{
+			icon: {
+				id: "goety:haunted_armor_stand"
+			}
+			id: "7DBAA7C14191DCA5"
+			rewards: [{
+				auto: "enabled"
+				id: "7C483187F3439492"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "square"
+			tasks: [{
+				advancement: "goety:goety/craft_haunted_armor_stand"
+				criterion: ""
+				id: "643BC42E09B864E8"
+				type: "advancement"
+			}]
+			x: -14.0d
+			y: 13.2d
+		}
+		{
+			dependencies: ["49EDFAFB5EABFC6E"]
+			icon: {
+				id: "goety:dark_helmet"
+			}
+			id: "1E187327837D2FA3"
+			rewards: [{
+				auto: "enabled"
+				id: "7F8DFCCAA78915C5"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "octagon"
+			size: 1.9d
+			tasks: [{
+				advancement: "goety:goety/craft_dark_armor"
+				criterion: ""
+				id: "166906963BB5E656"
+				type: "advancement"
+			}]
+			x: -3.6d
+			y: 11.6d
+		}
+		{
+			icon: {
+				id: "goety:mistral_scroll"
+			}
+			id: "77EBAAD52FE90DD0"
+			rewards: [{
+				auto: "enabled"
+				id: "3733BE26C10E18E1"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "square"
+			tasks: [{
+				advancement: "goety:goety/read_mistral_scroll"
+				criterion: ""
+				id: "1EC34EBDFCF268D2"
+				type: "advancement"
+			}]
+			x: -17.4d
+			y: -10.8d
+		}
+		{
+			dependencies: ["77EBAAD52FE90DD0"]
+			icon: {
+				id: "goety:resonance_crystal"
+			}
+			id: "7C2C10B38C88FD9E"
+			rewards: [{
+				auto: "enabled"
+				id: "4D777AF982FE246A"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "square"
+			tasks: [{
+				advancement: "goety:goety/craft_resonance_crystal"
+				criterion: ""
+				id: "58B25EEF72EF1E1F"
+				type: "advancement"
+			}]
+			x: -20.8d
+			y: -12.0d
+		}
+		{
+			dependencies: ["77EBAAD52FE90DD0"]
+			icon: {
+				id: "goety:jade_block"
+			}
+			id: "1DD56C0E18757377"
+			rewards: [{
+				auto: "enabled"
+				id: "5A69FD41E06442BD"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "square"
+			tasks: [{
+				advancement: "goety:goety/summon_squall_golem"
+				criterion: ""
+				id: "1DDC2448C315331A"
+				type: "advancement"
+			}]
+			x: -20.8d
+			y: -8.8d
+		}
+		{
+			dependencies: ["1DD56C0E18757377"]
+			icon: {
+				id: "minecraft:diamond_block"
+			}
+			id: "73E485EAA4B348FC"
+			optional: true
+			rewards: [{
+				auto: "enabled"
+				id: "1DC34BCD22808E8E"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "diamond"
+			size: 0.9d
+			tasks: [{
+				advancement: "goety:goety/summon_golems"
+				criterion: ""
+				id: "4BF3E83C5EC0C543"
+				type: "advancement"
+			}]
+			x: -24.2d
+			y: -8.4d
+		}
+		{
+			icon: {
+				id: "goety:floral_scroll"
+			}
+			id: "7913F220D85066EF"
+			rewards: [{
+				auto: "enabled"
+				id: "31DEDC41271762BC"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "square"
+			tasks: [{
+				advancement: "goety:goety/read_floral_scroll"
+				criterion: ""
+				id: "6F514F36AD5BFCC3"
+				type: "advancement"
+			}]
+			x: 12.6d
+			y: -2.6d
+		}
+		{
+			dependencies: ["7913F220D85066EF"]
+			icon: {
+				id: "minecraft:jungle_leaves"
+			}
+			id: "2DABA86608101CE0"
+			rewards: [{
+				auto: "enabled"
+				id: "1C2B3A34752028BE"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "square"
+			tasks: [{
+				advancement: "goety:goety/summon_leapleaf"
+				criterion: ""
+				id: "7D0BC8461ADB0BF4"
+				type: "advancement"
+			}]
+			x: 16.2d
+			y: -2.6d
+		}
+		{
+			icon: {
+				id: "goety:front_scroll"
+			}
+			id: "1041A33C37036EC3"
+			rewards: [{
+				auto: "enabled"
+				id: "60490A0509B4B181"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "square"
+			tasks: [{
+				advancement: "goety:goety/read_front_scroll"
+				criterion: ""
+				id: "27A599C4750EC9AE"
+				type: "advancement"
+			}]
+			x: 13.6d
+			y: 1.6d
+		}
+		{
+			icon: {
+				id: "goety:ravaging_scroll"
+			}
+			id: "64F9DE79D697B0DF"
+			rewards: [{
+				auto: "enabled"
+				id: "73077A483A6BA74E"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "square"
+			tasks: [{
+				advancement: "goety:goety/read_ravaging_scroll"
+				criterion: ""
+				id: "39DBE4B56D6C1DA6"
+				type: "advancement"
+			}]
+			x: 14.0d
+			y: 4.8d
+		}
+		{
+			icon: {
+				id: "goety:bygone_scroll"
+			}
+			id: "1BD2BBA28100D89D"
+			rewards: [{
+				auto: "enabled"
+				id: "70F69AB7DD5C63C5"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "square"
+			tasks: [{
+				advancement: "goety:goety/read_bygone_scroll"
+				criterion: ""
+				id: "6D457C33ED8CFF4C"
+				type: "advancement"
+			}]
+			x: 9.4d
+			y: 10.2d
+		}
+		{
+			dependencies: ["1BD2BBA28100D89D"]
+			icon: {
+				id: "minecraft:blaze_rod"
+			}
+			id: "31FC1D1DC4C9E5F2"
+			rewards: [{
+				auto: "enabled"
+				id: "10979DDC28B943D7"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "square"
+			tasks: [{
+				advancement: "goety:goety/summon_blaze"
+				criterion: ""
+				id: "28B6E32003050093"
+				type: "advancement"
+			}]
+			x: 13.0d
+			y: 10.8d
+		}
+		{
+			icon: {
+				id: "goety:philosophers_mace"
+			}
+			id: "385512B18B65EDF5"
+			rewards: [{
+				auto: "enabled"
+				id: "1417DEA3A390A232"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "square"
+			tasks: [{
+				advancement: "goety:goety/craft_philosophers_mace"
+				criterion: ""
+				id: "3EE92E9E2DF77756"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: 15.4d
+		}
+		{
+			icon: {
+				id: "goety:night_beacon"
+			}
+			id: "147616FEC00EF038"
+			optional: true
+			rewards: [{
+				auto: "enabled"
+				id: "742F94A9771BC442"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "diamond"
+			size: 0.9d
+			tasks: [{
+				advancement: "goety:goety/gain_night_beacon"
+				criterion: ""
+				id: "7AC921DCC1B87E07"
+				type: "advancement"
+			}]
+			x: 7.0d
+			y: 15.4d
+		}
+		{
+			icon: {
+				id: "goety:spider_sac"
+			}
+			id: "12EA758C47D1280B"
+			rewards: [{
+				auto: "enabled"
+				id: "4030987C7A6F0306"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "square"
+			tasks: [{
+				advancement: "goety:goety/find_spider_den"
+				criterion: ""
+				id: "4AD9A238C1FECBA9"
+				type: "advancement"
+			}]
+			x: -9.0d
+			y: 18.2d
+		}
+		{
+			icon: {
+				id: "minecraft:cobweb"
+			}
+			id: "64DB38A80C463B65"
+			rewards: [{
+				auto: "enabled"
+				id: "37AAFF9C13689E69"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "square"
+			tasks: [{
+				advancement: "goety:goety/kill_a_brood_mother"
+				criterion: ""
+				id: "5BF28C6CB759CABD"
+				type: "advancement"
+			}]
+			x: -5.6d
+			y: 19.0d
+		}
+		{
+			icon: {
+				id: "minecraft:blackstone"
+			}
+			id: "51F3A46B29B6246E"
+			rewards: [{
+				auto: "enabled"
+				id: "3BD82E682973AB56"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "square"
+			tasks: [{
+				advancement: "goety:goety/find_black_assembly"
+				criterion: ""
+				id: "5696CE45DE5ED513"
+				type: "advancement"
+			}]
+			x: -1.4d
+			y: 18.6d
+		}
+		{
+			icon: {
+				id: "goety:malefic_helm"
+			}
+			id: "60B645604888DEDF"
+			optional: true
+			rewards: [{
+				auto: "enabled"
+				id: "15B1C1C00EDAA6C9"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "diamond"
+			size: 0.9d
+			tasks: [{
+				advancement: "goety:goety/kill_a_heresiarch"
+				criterion: ""
+				id: "1390238511BD7F42"
+				type: "advancement"
+			}]
+			x: 2.2d
+			y: 19.6d
+		}
+		{
+			icon: {
+				id: "goety:shadow_essence"
+			}
+			id: "67F9A53D2A1E7C9E"
+			optional: true
+			rewards: [{
+				auto: "enabled"
+				id: "6AD4855836FD50EA"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "diamond"
+			size: 0.9d
+			tasks: [{
+				advancement: "goety:goety/kill_a_wight"
+				criterion: ""
+				id: "4E42403B5A6AAF74"
+				type: "advancement"
+			}]
+			x: -12.6d
+			y: 17.0d
+		}
+		{
+			icon: {
+				id: "goety:tall_skull"
+			}
+			id: "71C9E276D303F0AC"
+			optional: true
+			rewards: [{
+				auto: "enabled"
+				id: "7943230A8CB4BF44"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "diamond"
+			size: 0.9d
+			tasks: [{
+				advancement: "goety:goety/kill_hunting_illagers"
+				criterion: ""
+				id: "1E6C1EA4C9568E43"
+				type: "advancement"
+			}]
+			x: 12.0d
+			y: 15.8d
+		}
+	]
+}

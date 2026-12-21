@@ -1,0 +1,17 @@
+{
+  "criteria": {
+    "mochila": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "ironjetpacks:jetpack",
+            "components": {
+              "ironjetpacks:jetpack_id": "ironjetpacks:iron"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

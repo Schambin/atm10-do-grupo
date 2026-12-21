@@ -1,0 +1,13 @@
+name = "Kaffee's Dual Ride"
+filename = "Kaffee's_Dual_Ride-neoforge-mc1.20.6-1.21.1-1.2.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "5e033d4068d733bf9a6ad139cb8b565a9c971ec4"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9221825
+project-id = 683156

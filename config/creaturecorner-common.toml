@@ -1,0 +1,95 @@
+# Natural spawning for each mob. Spawn eggs, breeding and commands still work whatever you set here.
+# spawnRate is a multiplier, 1.0 is the normal amount. 2.0 gives you roughly twice as many and 0.5 roughly half.
+# Mobs that already spawned stay put. Reload the world or restart the server after changing anything.
+[spawning]
+
+	# Pigeons live in mountains and hills, and around villages
+	[spawning.pigeon]
+		enabled = true
+		# Default: 1.0
+		# Range: 0.0 ~ 10.0
+		spawnRate = 1.0
+
+	# Mourning doves live in taigas
+	[spawning.mourning_dove]
+		enabled = true
+		# Default: 1.0
+		# Range: 0.0 ~ 10.0
+		spawnRate = 1.0
+
+	# Endoves hang around end cities. The normal animal cap keeps their numbers down, so going above 1.0 won't do much
+	[spawning.endove]
+		enabled = true
+		# Default: 1.0
+		# Range: 0.0 ~ 10.0
+		spawnRate = 1.0
+
+	# Caracaras show up in badlands, savannas and deserts
+	[spawning.caracara]
+		enabled = true
+		# Default: 1.0
+		# Range: 0.0 ~ 10.0
+		spawnRate = 1.0
+
+	# Characaras soar over basalt deltas, soul sand valleys, warped forests and other Nether biomes floored with soul sand or soul soil
+	[spawning.characara]
+		enabled = true
+		# Default: 1.0
+		# Range: 0.0 ~ 10.0
+		spawnRate = 1.0
+
+	# Coyotes roam plains, savannas, badlands and windswept hills
+	[spawning.coyote]
+		enabled = true
+		# Default: 1.0
+		# Range: 0.0 ~ 10.0
+		spawnRate = 1.0
+
+	# Butterflies are most common in flower forests, meadows and other places with lots of flowers
+	[spawning.butterfly]
+		enabled = true
+		# Default: 1.0
+		# Range: 0.0 ~ 10.0
+		spawnRate = 1.0
+
+	# Choirflies flutter around chorus plants in the outer End
+	[spawning.choirfly]
+		enabled = true
+		# Default: 1.0
+		# Range: 0.0 ~ 10.0
+		spawnRate = 1.0
+
+	# Toucans live on Floral Isles
+	[spawning.toucan]
+		enabled = true
+		# Default: 1.0
+		# Range: 0.0 ~ 10.0
+		spawnRate = 1.0
+
+	# Beefles are rare and spawn buried on Floral Isles
+	[spawning.beefle]
+		enabled = true
+		# Default: 1.0
+		# Range: 0.0 ~ 10.0
+		spawnRate = 1.0
+
+	# Toads are rare. Warm toads turn up around desert and badlands hot springs, cold toads around hot springs in snowy mountains, regular toads asleep on the podzol floor of old growth taigas, and sulfur toads by the pools in sulfur caves (with Vanilla Backport)
+	[spawning.toad]
+		enabled = true
+		# Default: 1.0
+		# Range: 0.0 ~ 10.0
+		spawnRate = 1.0
+
+	# Great horned owls live in forests and taigas that aren't snowy. Barn owls live in dappled forests, in plains and wooded badlands wherever an oak has a hollow, sometimes in taigas and rarely in snowy taigas. Some nest in hollow logs, and this also scales how many hollow logs come with owls
+	[spawning.owl]
+		enabled = true
+		# Default: 1.0
+		# Range: 0.0 ~ 10.0
+		spawnRate = 1.0
+
+# Extra chest loot. This only changes chests that haven't been opened yet.
+[loot]
+	# Gallian eggs in jungle temple and shipwreck treasure chests
+	gallianEggs = true
+	# The Gallian Grotto music disc, found in the same chests
+	gallianGrottoDisc = true

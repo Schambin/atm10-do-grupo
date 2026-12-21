@@ -1,0 +1,13 @@
+name = "Crops Love Rain"
+filename = "cropsloverain-3.2.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "1b215d524d6100e853ced74f1f6c7e08460d173f"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9211695
+project-id = 580294

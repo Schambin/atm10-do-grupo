@@ -1,0 +1,13 @@
+name = "Grindstone Sharper Tools"
+filename = "grindstonesharpertools-1.21.1-4.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "f9dee705f1963c760638be3fa7e138dac7a81841"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9034110
+project-id = 347346

@@ -1,0 +1,13 @@
+name = "Danger Close"
+filename = "danger_close-merged-1.21.1-3.3.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "803d92e5689cb3fb942e29359029f9687f3afceb"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9426992
+project-id = 858922

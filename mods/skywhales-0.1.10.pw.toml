@@ -1,0 +1,13 @@
+name = "skywhales-0.1.10"
+filename = "skywhales-0.1.10.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/IielEDnJ/versions/JmUSsETe/skywhales-0.1.10.jar"
+hash-format = "sha512"
+hash = "2cb761ebae64a24ca143319a195793e41fff95b3b6e8b8c38c3d3e28fde74fcec99f06bf5d7a88ffffbd2b188beb2fcd3774d6138deaa7130117417533cc1843"
+
+[update]
+[update.modrinth]
+mod-id = "IielEDnJ"
+version = "JmUSsETe"

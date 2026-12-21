@@ -1,0 +1,116 @@
+{
+  "criteria": {
+    "tropical_island": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": "spawn:tropical_island"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "volcanic_island": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": "spawn:volcanic_island"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "dodo_island": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": "spawn:dodo_island"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "sandy_island": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": "spawn:sandy_island"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "cold_island": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": "spawn:cold_island"
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "tropical_island",
+      "volcanic_island",
+      "dodo_island",
+      "sandy_island"
+    ],
+    [
+      "tropical_island",
+      "volcanic_island",
+      "dodo_island",
+      "cold_island"
+    ],
+    [
+      "tropical_island",
+      "volcanic_island",
+      "sandy_island",
+      "cold_island"
+    ],
+    [
+      "tropical_island",
+      "dodo_island",
+      "sandy_island",
+      "cold_island"
+    ],
+    [
+      "volcanic_island",
+      "dodo_island",
+      "sandy_island",
+      "cold_island"
+    ]
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "criteria": {
+    "white": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "graveyard:white_bone_staff"
+          }
+        ]
+      }
+    },
+    "black": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "graveyard:black_bone_staff"
+          }
+        ]
+      }
+    },
+    "red": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "graveyard:red_bone_staff"
+          }
+        ]
+      }
+    },
+    "purple": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "graveyard:purple_bone_staff"
+          }
+        ]
+      }
+    },
+    "cyan": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "graveyard:cyan_bone_staff"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "white",
+      "black",
+      "red",
+      "purple",
+      "cyan"
+    ]
+  ]
+}

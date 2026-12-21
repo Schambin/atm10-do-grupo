@@ -1,0 +1,297 @@
+{
+  "criteria": {
+    "ancient_cities": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": "#repurposed_structures:collections/ancient_cities"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "bastions": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": "#repurposed_structures:collections/bastions"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "cities": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": "#repurposed_structures:collections/cities"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "fortresses": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": "#repurposed_structures:collections/fortresses"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "igloos": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": "#repurposed_structures:collections/igloos"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "mansions": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": "#repurposed_structures:collections/mansions"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "mineshafts": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": "#repurposed_structures:collections/mineshafts"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "monuments": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": "#repurposed_structures:collections/monuments"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "outposts": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": "#repurposed_structures:collections/outposts"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "pyramids": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": "#repurposed_structures:collections/pyramids"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "ruined_portals": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": "#repurposed_structures:collections/ruined_portals"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "ruins": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": "#repurposed_structures:collections/ruins"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "shipwrecks": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": "#repurposed_structures:collections/shipwrecks"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "strongholds": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": "#repurposed_structures:collections/strongholds"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "temples": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": "#repurposed_structures:collections/temples"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "villages": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": "#repurposed_structures:collections/villages"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "witch_huts": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": "#repurposed_structures:collections/witch_huts"
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "ancient_cities",
+      "bastions",
+      "cities",
+      "fortresses",
+      "igloos",
+      "mansions",
+      "mineshafts",
+      "monuments",
+      "outposts",
+      "pyramids",
+      "ruined_portals",
+      "ruins",
+      "shipwrecks",
+      "strongholds",
+      "temples",
+      "villages",
+      "witch_huts"
+    ]
+  ]
+}

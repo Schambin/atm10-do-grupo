@@ -1,0 +1,5 @@
+[stargazing]
+	#Raising a spyglass to the night sky opens the star view by itself.
+	#Off: the spyglass stays a plain spyglass; press the Star View key (Controls) while looking
+	#through it to open the star view. The key also closes it either way.
+	spyglassOpensView = true

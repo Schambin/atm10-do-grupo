@@ -1,0 +1,13 @@
+name = "Nearby Delight"
+filename = "nearbydelight-1.7.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "f23ae54d559939ad85fc3fc837d58f28b933d0c8"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9966888
+project-id = 1633042

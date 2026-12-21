@@ -1,0 +1,13 @@
+name = "Bouncier Beds"
+filename = "bouncierbeds-1.21.1-2.6.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "8601a03010bdcc5ef1669bea9d08a2e22ea89da2"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9034814
+project-id = 514725

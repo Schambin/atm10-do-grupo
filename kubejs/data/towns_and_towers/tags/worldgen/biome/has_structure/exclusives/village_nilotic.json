@@ -1,0 +1,17 @@
+{
+ "replace": false,
+ "values": [
+  {
+   "id": "biomesoplenty:floodplain",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:cypress_wetlands",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:bayou",
+   "required": false
+  }
+ ]
+}

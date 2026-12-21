@@ -1,0 +1,14 @@
+{
+  "criteria": {
+    "nivel": {
+      "trigger": "vampirism:faction",
+      "conditions": {
+        "type": "level",
+        "faction": {
+          "id": "vampirism:vampire"
+        },
+        "level": 7
+      }
+    }
+  }
+}

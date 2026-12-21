@@ -1,0 +1,76 @@
+{
+  "criteria": {
+    "village_ocean0": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": "joshie:village_ocean"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "village_ocean1": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": "towns_and_towers:village_ocean"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "village_ocean2": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": "repurposed_structures:village_ocean"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "underground_village3": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": "underground_villages:underground_village"
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "village_ocean0",
+      "village_ocean1",
+      "village_ocean2",
+      "underground_village3"
+    ]
+  ]
+}

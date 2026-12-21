@@ -1,0 +1,13 @@
+name = "Star_Struck"
+filename = "starstruck-1.1.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "87b8b90c40fe17871a45df17a4ab12161bb6eb61"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9744265
+project-id = 1808261

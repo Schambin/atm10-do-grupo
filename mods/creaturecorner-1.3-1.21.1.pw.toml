@@ -1,0 +1,13 @@
+name = "CreatureCorner"
+filename = "creaturecorner-1.3-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "84545b476a35e7413be217cefd64f1cf9ec29a39"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9338660
+project-id = 1266501

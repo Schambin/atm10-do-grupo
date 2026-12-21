@@ -1,0 +1,71 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:stick"
+    },
+    "title": "TESTE 1e: montou em vassoura que voa",
+    "description": "Enchanted (vassoura ENCANTADA, a do rito), Hexerei ou EvilCraft",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "enchanted": {
+      "trigger": "minecraft:started_riding",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "vehicle": {
+                "type": "enchanted:broomstick"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "hexerei": {
+      "trigger": "minecraft:started_riding",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "vehicle": {
+                "type": "hexerei:broom"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "evilcraft": {
+      "trigger": "minecraft:started_riding",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "vehicle": {
+                "type": "evilcraft:broom"
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "enchanted",
+      "hexerei",
+      "evilcraft"
+    ]
+  ],
+  "parent": "nossa:teste/raiz"
+}

@@ -1,0 +1,6 @@
+#Render the armor hud on the right side.
+"Right Aligned" = false
+#Additional Y offset of the armor hud
+"Y Offset" = 0
+#Additional X offset of the armor hud
+"X Offset" = 0

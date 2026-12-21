@@ -1,0 +1,1450 @@
+{
+	autofocus_id: "0F3D51FFD2FE8DCB"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "tr_f4_nether"
+	group: "2084F3F6FB861C5B"
+	icon: { id: "minecraft:netherrack" }
+	id: "663C97ADB1AD82B7"
+	images: [
+		{
+			height: 1.98d
+			id: "114B565EF4EA4D72"
+			image: "nossa:textures/questpics/piso_tr_f4_nether_trilha.png"
+			order: -3
+			rotation: 0.0d
+			width: 27.07d
+			x: 10.2d
+			y: 0.0d
+		}
+		{
+			height: 0.82d
+			id: "48919E048B337C90"
+			image: "atm:textures/questpics/helper_arrow.png"
+			rotation: 0.0d
+			width: 1.2d
+			x: -2.3d
+			y: 0.0d
+		}
+		{
+			height: 0.117d
+			id: "5C229273DFBBE93D"
+			image: "nossa:textures/questpics/ctx_638.png"
+			order: -1
+			rotation: 0.0d
+			width: 7.44d
+			x: 16.696d
+			y: 0.0d
+		}
+		{
+			height: 0.117d
+			id: "2CF2A7CECBDEDC66"
+			image: "nossa:textures/questpics/ctx_214.png"
+			order: -1
+			rotation: 49.97d
+			width: 2.498d
+			x: 8.516d
+			y: 1.209d
+		}
+		{
+			height: 0.117d
+			id: "35B645380A2F1D43"
+			image: "nossa:textures/questpics/ctx_189.png"
+			order: -1
+			rotation: -77.91d
+			width: 2.205d
+			x: 16.304d
+			y: -3.821d
+		}
+		{
+			height: 0.117d
+			id: "4E13F5D8B2AC6EE5"
+			image: "nossa:textures/questpics/ctx_213.png"
+			order: -1
+			rotation: 104.93d
+			width: 2.486d
+			x: 3.994d
+			y: 5.121d
+		}
+		{
+			height: 0.117d
+			id: "1570DB0370745BD9"
+			image: "nossa:textures/questpics/ctx_447.png"
+			order: -1
+			rotation: 10.49d
+			width: 5.221d
+			x: 7.1d
+			y: 4.1d
+		}
+		{
+			height: 0.117d
+			id: "479ADFF0F897670F"
+			image: "nossa:textures/questpics/ctx_176.png"
+			order: -1
+			rotation: 33.69d
+			width: 2.054d
+			x: 7.955d
+			y: 7.17d
+		}
+		{
+			height: 0.117d
+			id: "233393DD4464F981"
+			image: "nossa:textures/questpics/ctx_254.png"
+			order: -1
+			rotation: -30.47d
+			width: 2.966d
+			x: 12.134d
+			y: -6.502d
+		}
+		{
+			height: 0.117d
+			id: "2B46FBDE43C4F6CA"
+			image: "nossa:textures/questpics/ctx_261.png"
+			order: -1
+			rotation: -4.29d
+			width: 3.044d
+			x: 16.192d
+			y: -7.764d
+		}
+		{
+			height: 0.117d
+			id: "14C603E608D42019"
+			image: "nossa:textures/questpics/ctx_231.png"
+			order: -1
+			rotation: -47.12d
+			width: 2.697d
+			x: 15.395d
+			y: -9.102d
+		}
+		{
+			height: 0.117d
+			id: "577A550FF124BF16"
+			image: "nossa:textures/questpics/ctx_398.png"
+			order: -1
+			rotation: 41.99d
+			width: 4.643d
+			x: 2.457d
+			y: 8.671d
+		}
+		{
+			height: 0.117d
+			id: "66B6FD58D5B517AB"
+			image: "nossa:textures/questpics/ctx_303.png"
+			order: -1
+			rotation: 24.23d
+			width: 3.532d
+			x: 6.795d
+			y: 11.588d
+		}
+		{
+			height: 0.117d
+			id: "4940A039121834D9"
+			image: "nossa:textures/questpics/ctx_308.png"
+			order: -1
+			rotation: -25.35d
+			width: 3.595d
+			x: 14.852d
+			y: 8.123d
+		}
+		{
+			height: 0.117d
+			id: "1D9D2869DFE42F48"
+			image: "nossa:textures/questpics/ctx_335.png"
+			order: -1
+			rotation: 112.25d
+			width: 3.91d
+			x: -0.973d
+			y: 2.378d
+		}
+		{
+			height: 0.117d
+			id: "1F321620E02F84B1"
+			image: "nossa:textures/questpics/ctx_259.png"
+			order: -1
+			rotation: 123.69d
+			width: 3.02d
+			x: -2.8d
+			y: 5.9d
+		}
+		{
+			height: 0.117d
+			id: "3B0451A9EFDCCE5C"
+			image: "nossa:textures/questpics/ctx_238.png"
+			order: -1
+			rotation: -162.65d
+			width: 2.775d
+			x: -4.62d
+			y: -3.906d
+		}
+		{
+			height: 0.117d
+			id: "1B93D8C0E569FB78"
+			image: "nossa:textures/questpics/ctx_194.png"
+			order: -1
+			rotation: -74.05d
+			width: 2.261d
+			x: -2.594d
+			y: -4.821d
+		}
+		{
+			height: 0.117d
+			id: "390D16917F87A440"
+			image: "nossa:textures/questpics/ctx_422.png"
+			order: -1
+			rotation: -167.91d
+			width: 4.921d
+			x: -2.936d
+			y: -0.629d
+		}
+		{
+			height: 0.117d
+			id: "58874B4ACA7E64CF"
+			image: "nossa:textures/questpics/ctx_451.png"
+			order: -1
+			rotation: 164.58d
+			width: 5.259d
+			x: -3.034d
+			y: 0.837d
+		}
+		{
+			height: 0.117d
+			id: "12E2706AD28C5572"
+			image: "nossa:textures/questpics/ctx_193.png"
+			order: -1
+			rotation: -161.57d
+			width: 2.253d
+			x: -7.3d
+			y: 1.1d
+		}
+		{
+			height: 6.01d
+			id: "6D4486BE55B5D709"
+			image: "nossa:textures/questpics/painel_tr_f4_nether_g0.png"
+			order: -4
+			rotation: 0.0d
+			width: 9.22d
+			x: -8.75d
+			y: 8.43d
+		}
+		{
+			height: 1.12d
+			id: "255241B6B7861C74"
+			image: "nossa:textures/questpics/rotulo_tr_f4_nether_g0.png"
+			order: 1
+			rotation: 0.0d
+			width: 8.4d
+			x: -8.75d
+			y: 6.35d
+		}
+		{
+			height: 0.82d
+			id: "1DF79361725BDADF"
+			image: "nossa:textures/questpics/rotulo_tr_f4_nether_r0.png"
+			order: 1
+			rotation: 0.0d
+			width: 3.15d
+			x: 11.0d
+			y: -9.6d
+		}
+		{
+			height: 0.82d
+			id: "2996CC64542C5E15"
+			image: "nossa:textures/questpics/rotulo_tr_f4_nether_r1.png"
+			order: 1
+			rotation: 0.0d
+			width: 2.92d
+			x: 20.4d
+			y: -1.6d
+		}
+		{
+			height: 1.12d
+			id: "3AEB21EE272D0CF5"
+			image: "nossa:textures/questpics/rotulo_tr_f4_nether_r2.png"
+			order: 1
+			rotation: 0.0d
+			width: 7.35d
+			x: 12.6d
+			y: 12.6d
+		}
+		{
+			height: 1.12d
+			id: "590E87A183621499"
+			image: "nossa:textures/questpics/rotulo_tr_f4_nether_r3.png"
+			order: 1
+			rotation: 0.0d
+			width: 3.45d
+			x: -1.8d
+			y: 11.8d
+		}
+		{
+			height: 0.82d
+			id: "77211CFC3A584491"
+			image: "nossa:textures/questpics/rotulo_tr_f4_nether_r4.png"
+			order: 1
+			rotation: 0.0d
+			width: 2.92d
+			x: -6.4d
+			y: -6.6d
+		}
+		{
+			height: 2.4d
+			id: "59C2869800428209"
+			image: "atm:textures/questpics/allthemodium/bastion_remnant_1.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.09d
+			x: 0.8d
+			y: 13.2d
+		}
+		{
+			height: 2.8d
+			id: "6456344A633F81BB"
+			image: "atm:textures/questpics/basicarmor/armor_netherite.png"
+			order: -1
+			rotation: 0.0d
+			width: 1.61d
+			x: 19.6d
+			y: 10.0d
+		}
+		{
+			height: 3.0d
+			id: "62FDBAB19E06F697"
+			image: "atm:textures/questpics/wither.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.0d
+			x: 20.6d
+			y: -10.6d
+		}
+		{
+			height: 1.6d
+			id: "598DAF456CB53A49"
+			image: "nossa:textures/questpics/cubo_trial_spawner.png"
+			order: -1
+			rotation: 0.0d
+			width: 1.6d
+			x: -7.2d
+			y: 4.6d
+		}
+		{
+			height: 2.77d
+			id: "73D8FD694F2FB189"
+			image: "nossa:textures/questpics/titulo_tr_f4_nether.png"
+			order: 1
+			rotation: 0.0d
+			width: 5.17d
+			x: 4.65d
+			y: -13.77d
+		}
+		{
+			height: 2.5d
+			id: "346994248CEF9C5E"
+			image: "nossa:textures/questpics/cubo_ancient_debris.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.5d
+			x: 0.39d
+			y: -13.77d
+		}
+		{
+			height: 2.5d
+			id: "5044520D45BBB2D0"
+			image: "nossa:textures/questpics/cubo_netherrack.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.5d
+			x: -2.13d
+			y: -13.77d
+		}
+		{
+			height: 2.5d
+			id: "14E7A51CAFB6C37B"
+			image: "nossa:textures/questpics/cubo_gilded_blackstone.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.5d
+			x: 8.91d
+			y: -13.77d
+		}
+		{
+			height: 2.5d
+			id: "14F0EE75F66D8E4B"
+			image: "nossa:textures/questpics/cubo_soul_sand.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.5d
+			x: 11.43d
+			y: -13.77d
+		}
+		{
+			height: 1.9d
+			id: "1352E22F28E5136B"
+			image: "nossa:textures/questpics/aro_porta.png"
+			order: -2
+			rotation: 0.0d
+			width: 1.9d
+			x: 20.5d
+			y: 0.0d
+		}
+		{
+			height: 1.9d
+			id: "7D6BA1F22EB90E62"
+			image: "nossa:textures/questpics/aro_porta.png"
+			order: -2
+			rotation: 0.0d
+			width: 1.9d
+			x: 9.6d
+			y: 2.5d
+		}
+		{
+			height: 1.9d
+			id: "2B76EC50EB556121"
+			image: "nossa:textures/questpics/aro_porta.png"
+			order: -2
+			rotation: 0.0d
+			width: 1.9d
+			x: 16.6d
+			y: -10.4d
+		}
+		{
+			height: 1.9d
+			id: "6FF05A28ABDC8E6F"
+			image: "nossa:textures/questpics/aro_porta.png"
+			order: -2
+			rotation: 0.0d
+			width: 1.9d
+			x: 9.2d
+			y: 8.0d
+		}
+		{
+			height: 1.9d
+			id: "10DB3B988DDBB22B"
+			image: "nossa:textures/questpics/aro_porta.png"
+			order: -2
+			rotation: 0.0d
+			width: 1.9d
+			x: 16.8d
+			y: 7.2d
+		}
+		{
+			height: 1.9d
+			id: "19E9E9872008A1EB"
+			image: "nossa:textures/questpics/aro_porta.png"
+			order: -2
+			rotation: 0.0d
+			width: 1.9d
+			x: -5.6d
+			y: -1.2d
+		}
+		{
+			height: 1.9d
+			id: "3A15D66864FE8D6F"
+			image: "nossa:textures/questpics/aro_porta.png"
+			order: -2
+			rotation: 0.0d
+			width: 1.9d
+			x: -5.8d
+			y: 1.6d
+		}
+		{
+			height: 1.9d
+			id: "1F1B2DD09FED024A"
+			image: "nossa:textures/questpics/aro_porta.png"
+			order: -2
+			rotation: 0.0d
+			width: 1.9d
+			x: -8.8d
+			y: 0.6d
+		}
+		{
+			height: 1.9d
+			id: "1326F8A6B05BEE89"
+			image: "nossa:textures/questpics/aro_porta.png"
+			order: -2
+			rotation: 0.0d
+			width: 1.9d
+			x: -11.6d
+			y: 7.6d
+		}
+		{
+			height: 1.9d
+			id: "10BB0A2C5B6127D5"
+			image: "nossa:textures/questpics/aro_porta.png"
+			order: -2
+			rotation: 0.0d
+			width: 1.9d
+			x: -9.2d
+			y: 7.6d
+		}
+		{
+			height: 1.9d
+			id: "1906194457DAA4EB"
+			image: "nossa:textures/questpics/aro_porta.png"
+			order: -2
+			rotation: 0.0d
+			width: 1.9d
+			x: -11.6d
+			y: 10.0d
+		}
+		{
+			height: 1.9d
+			id: "306F8A9BC3AF28A6"
+			image: "nossa:textures/questpics/aro_porta.png"
+			order: -2
+			rotation: 0.0d
+			width: 1.9d
+			x: -9.2d
+			y: 10.0d
+		}
+		{
+			height: 1.9d
+			id: "48085D623C2FABF2"
+			image: "nossa:textures/questpics/aro_porta.png"
+			order: -2
+			rotation: 0.0d
+			width: 1.9d
+			x: -6.8d
+			y: 10.0d
+		}
+		{
+			height: 4.4d
+			id: "5A91DAAEF5A3E3C7"
+			image: "nossa:textures/questpics/halo_tr_f4_nether.png"
+			order: -5
+			rotation: 0.0d
+			width: 4.4d
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			height: 4.4d
+			id: "1B5B1FFABA27E241"
+			image: "nossa:textures/questpics/halo_tr_f4_nether.png"
+			order: -5
+			rotation: 0.0d
+			width: 4.4d
+			x: 14.0d
+			y: -7.6d
+		}
+		{
+			height: 4.4d
+			id: "4DEE85EE47526251"
+			image: "nossa:textures/questpics/halo_tr_f4_nether.png"
+			order: -5
+			rotation: 0.0d
+			width: 4.4d
+			x: 4.6d
+			y: 10.6d
+		}
+	]
+	order_index: 3
+	progression_mode: "flexible"
+	quest_links: [
+		{
+			id: "7AC4B02975543DFB"
+			linked_quest: "61C49BC2B384FB80"
+			shape: "circle"
+			size: 1.25d
+			x: 20.5d
+			y: 0.0d
+		}
+		{
+			id: "1E38609D3511F051"
+			linked_quest: "22232B5E3A906B77"
+			shape: "circle"
+			size: 1.25d
+			x: 9.6d
+			y: 2.5d
+		}
+		{
+			id: "12EF220D1298C749"
+			linked_quest: "696DA1252CDEF1A8"
+			shape: "circle"
+			size: 1.25d
+			x: 16.6d
+			y: -10.4d
+		}
+		{
+			id: "1834CD92620FA983"
+			linked_quest: "6C8755EF6EB74716"
+			shape: "circle"
+			size: 1.25d
+			x: 9.2d
+			y: 8.0d
+		}
+		{
+			id: "12C316BE9EB43B02"
+			linked_quest: "4B2146C9527C54E7"
+			shape: "circle"
+			size: 1.25d
+			x: 16.8d
+			y: 7.2d
+		}
+		{
+			id: "7A00B84F8C5497A4"
+			linked_quest: "57FBB84443757EA1"
+			shape: "circle"
+			size: 1.25d
+			x: -5.6d
+			y: -1.2d
+		}
+		{
+			id: "1434BB749A90253F"
+			linked_quest: "664E97307B32E00E"
+			shape: "circle"
+			size: 1.25d
+			x: -5.8d
+			y: 1.6d
+		}
+		{
+			id: "150294F85FD3E027"
+			linked_quest: "27F62C4B42B16015"
+			shape: "circle"
+			size: 1.25d
+			x: -8.8d
+			y: 0.6d
+		}
+		{
+			id: "733657B541E455F7"
+			linked_quest: "689F32883C4E9502"
+			shape: "circle"
+			size: 1.25d
+			x: -11.6d
+			y: 7.6d
+		}
+		{
+			id: "45E496ED2A7E3A39"
+			linked_quest: "30B0240543253EFB"
+			shape: "circle"
+			size: 1.25d
+			x: -9.2d
+			y: 7.6d
+		}
+		{
+			id: "133535648169B110"
+			linked_quest: "429785E8F64929CE"
+			shape: "circle"
+			size: 1.25d
+			x: -11.6d
+			y: 10.0d
+		}
+		{
+			id: "4EC3D572801EB43C"
+			linked_quest: "7C4E4793DA887DE4"
+			shape: "circle"
+			size: 1.25d
+			x: -9.2d
+			y: 10.0d
+		}
+		{
+			id: "77F4103C52BB3959"
+			linked_quest: "078B69E9362A5496"
+			shape: "circle"
+			size: 1.25d
+			x: -6.8d
+			y: 10.0d
+		}
+	]
+	quests: [
+		{
+			icon: { id: "minecraft:flint_and_steel" }
+			id: "0F3D51FFD2FE8DCB"
+			min_width: 300
+			rewards: [
+				{
+					auto: "enabled"
+					id: "158B788899F64D51"
+					type: "xp"
+					xp: 50
+				}
+				{
+					auto: "enabled"
+					id: "21C47F3507EB6DE4"
+					item: { count: 1, id: "minecraft:flint_and_steel" }
+					type: "item"
+				}
+				{
+					auto: "enabled"
+					id: "127F2A1FC847F0FE"
+					item: { count: 1, id: "minecraft:golden_boots" }
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 1.9d
+			tasks: [
+				{
+					advancement: "minecraft:story/enter_the_nether"
+					criterion: ""
+					id: "6FF63A559722919C"
+					type: "advancement"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0F3D51FFD2FE8DCB"]
+			id: "488D83653D3B5A48"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "5360A1249D0F9855"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "342DB81A92931709"
+					advancement: "minecraft:nether/find_fortress"
+					criterion: ""
+					type: "advancement"
+				}
+			]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["488D83653D3B5A48"]
+			id: "4DE15665F430B0C0"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "245FEE358A52A42B"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "1F99C7303A5C58F7"
+					advancement: "minecraft:nether/obtain_blaze_rod"
+					criterion: ""
+					type: "advancement"
+				}
+			]
+			x: 13.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4DE15665F430B0C0"]
+			id: "470F73FD60EEAD6C"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "478CFCA3221BD762"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "57307B9D60D845CA"
+					advancement: "minecraft:nether/brew_potion"
+					criterion: ""
+					type: "advancement"
+				}
+			]
+			x: 16.0d
+			y: -2.4d
+		}
+		{
+			dependencies: ["470F73FD60EEAD6C"]
+			icon: { id: "minecraft:brewing_stand" }
+			id: "47D1F8D293160309"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					id: "3D7EB25DE5A9A810"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "diamond"
+			size: 0.9d
+			tasks: [
+				{
+					advancement: "minecraft:nether/all_potions"
+					criterion: ""
+					id: "5072E4DF86B5D999"
+					type: "advancement"
+				}
+			]
+			x: 19.0d
+			y: -3.6d
+		}
+		{
+			icon: { id: "minecraft:golden_apple" }
+			id: "186B82E6AB4AB215"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					id: "410C7AB2BDB42BE0"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "diamond"
+			size: 0.9d
+			tasks: [
+				{
+					advancement: "minecraft:story/cure_zombie_villager"
+					criterion: ""
+					id: "55CD43107662ABE4"
+					type: "advancement"
+				}
+			]
+			x: 16.6d
+			y: -5.2d
+		}
+		{
+			dependencies: ["4DE15665F430B0C0"]
+			icon: { id: "minecraft:copper_bulb" }
+			id: "11A9810BA78D6B13"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					id: "2D4F1958A8F333D4"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "diamond"
+			size: 0.9d
+			tasks: [
+				{
+					id: "275B678E2303CF73"
+					item: { count: 1, id: "minecraft:copper_bulb" }
+					type: "item"
+				}
+			]
+			x: 11.8d
+			y: -2.6d
+		}
+		{
+			dependencies: ["4DE15665F430B0C0"]
+			icon: { id: "minecraft:ender_chest" }
+			id: "580747607BABF806"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "42131EF3BD0A048E"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "64F5E96A0750F6BC"
+					item: { count: 1, id: "minecraft:ender_chest" }
+					type: "item"
+				}
+			]
+			x: 14.6d
+			y: 2.6d
+		}
+		{
+			dependencies: ["580747607BABF806"]
+			icon: { id: "apothic_enchanting:library" }
+			id: "40420ADA0BBCE9F0"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					id: "1BE4D6E68DBB248D"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "diamond"
+			size: 0.9d
+			tasks: [
+				{
+					id: "43E86579CEC70A50"
+					item: { count: 1, id: "apothic_enchanting:library" }
+					type: "item"
+				}
+			]
+			x: 17.2d
+			y: 4.4d
+		}
+		{
+			dependencies: ["488D83653D3B5A48"]
+			id: "4A2C58C4E9D1B0E7"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "47E71D67CB940988"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "708ACF8934D85596"
+					item: { count: 1, id: "bhc:red_heart_canister" }
+					type: "item"
+				}
+				{
+					id: "485A59D6D2FE5CAA"
+					item: { count: 1, id: "bhc:heart_amulet" }
+					type: "item"
+				}
+			]
+			x: 4.2d
+			y: -2.7d
+		}
+		{
+			dependencies: ["488D83653D3B5A48"]
+			icon: { id: "minecraft:wither_skeleton_skull" }
+			id: "14A7B696A1836109"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "11065A79077F63ED"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					advancement: "minecraft:nether/get_wither_skull"
+					criterion: ""
+					id: "10215DF9E97938CF"
+					type: "advancement"
+				}
+			]
+			x: 8.4d
+			y: -3.2d
+		}
+		{
+			dependencies: ["14A7B696A1836109"]
+			icon: { id: "reliquary:alkahestry_tome" }
+			id: "2B1D983391D342E9"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					id: "737249A48429CD9C"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "diamond"
+			size: 0.9d
+			tasks: [
+				{
+					id: "78D012798B738DA7"
+					item: { count: 1, id: "reliquary:alkahestry_tome" }
+					type: "item"
+				}
+			]
+			x: 5.6d
+			y: -5.6d
+		}
+		{
+			dependencies: ["14A7B696A1836109"]
+			icon: { id: "minecraft:wither_skeleton_skull" }
+			id: "4A4C71C43519D5FE"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "1A37A2BF3126E6E1"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					count: 3L
+					id: "178C4C3288503A66"
+					item: { count: 1, id: "minecraft:wither_skeleton_skull" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "14C0350713AC4214"
+					item: { count: 1, id: "minecraft:soul_sand" }
+					type: "item"
+				}
+			]
+			x: 10.6d
+			y: -5.6d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:icon": "atm:textures/questpics/wither.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "69A517AB8A801939"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "2BB46E5A39972935"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "octagon"
+			size: 1.9d
+			tasks: [
+				{
+					advancement: "nossa:tronco/wither_derrotado"
+					criterion: ""
+					icon: { id: "minecraft:wither_skeleton_skull" }
+					id: "1C78E1BD2CA37C82"
+					type: "advancement"
+				}
+			]
+			x: 14.0d
+			y: -7.6d
+		}
+		{
+			icon: { id: "minecraft:beacon" }
+			id: "4EACC6B042663CCE"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "13CFDB22BD07254D"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					advancement: "minecraft:nether/create_beacon"
+					criterion: ""
+					id: "1F5939ABDEABFFFE"
+					type: "advancement"
+				}
+			]
+			x: 18.0d
+			y: -7.9d
+		}
+		{
+			dependencies: ["4EACC6B042663CCE"]
+			icon: { id: "minecraft:emerald_block" }
+			id: "436EBDC169B603EB"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					id: "60EFB5E03164D902"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "diamond"
+			size: 0.9d
+			tasks: [
+				{
+					advancement: "minecraft:nether/create_full_beacon"
+					criterion: ""
+					id: "7C8496ABD39D2D75"
+					type: "advancement"
+				}
+			]
+			x: 21.0d
+			y: -6.6d
+		}
+		{
+			dependencies: ["0F3D51FFD2FE8DCB"]
+			id: "68A18437EC160827"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "1F0FD9887DC771F6"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "401D0032547FB739"
+					advancement: "minecraft:nether/find_bastion"
+					criterion: ""
+					type: "advancement"
+				}
+			]
+			x: 4.4d
+			y: 3.6d
+		}
+		{
+			dependencies: ["68A18437EC160827"]
+			id: "1276ADBF35BC792F"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "125F05E4F75F035E"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "56837693016AB036"
+					advancement: "minecraft:nether/loot_bastion"
+					criterion: ""
+					type: "advancement"
+				}
+			]
+			x: 6.8d
+			y: 6.4d
+		}
+		{
+			icon: { id: "minecraft:gold_ingot" }
+			id: "6E9E26319ABF570E"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					id: "123619EA3938860F"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "diamond"
+			size: 0.9d
+			tasks: [
+				{
+					advancement: "minecraft:nether/distract_piglin"
+					criterion: ""
+					id: "1077ABE4D02735E9"
+					type: "advancement"
+				}
+			]
+			x: 3.6d
+			y: 6.6d
+		}
+		{
+			id: "1E1EB7DC19DDCFB7"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "24C9109AB9D14D43"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "363806ECF99CBE88"
+					item: { count: 1, id: "minecraft:netherite_upgrade_smithing_template" }
+					type: "item"
+				}
+			]
+			x: 9.8d
+			y: 4.6d
+		}
+		{
+			dependencies: ["0F3D51FFD2FE8DCB"]
+			icon: { id: "minecraft:ancient_debris" }
+			id: "24E634B32A102714"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "717183C487AF56F6"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					advancement: "minecraft:nether/obtain_ancient_debris"
+					criterion: ""
+					id: "7E0713EBF1D1147D"
+					type: "advancement"
+				}
+			]
+			x: 0.6d
+			y: 7.0d
+		}
+		{
+			id: "5E799B92358A8732"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "1605C9FD60098E34"
+					type: "xp"
+					xp: 100
+				}
+				{
+					auto: "enabled"
+					count: 4
+					id: "76368583A5CB24F8"
+					item: { count: 1, id: "minecraft:gold_ingot" }
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 1.9d
+			tasks: [
+				{
+					id: "4346DAC18183627E"
+					item: { count: 1, id: "minecraft:netherite_ingot" }
+					type: "item"
+				}
+			]
+			x: 4.6d
+			y: 10.6d
+		}
+		{
+			dependencies: ["1E1EB7DC19DDCFB7", "5E799B92358A8732", "2EC9668ED4EA47CB"]
+			id: "0F026D5A17CCCF51"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "1FFDCFFA049011D3"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "0AFA64F1025569A2"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(minecraft:netherite_shovel)item(minecraft:netherite_pickaxe)item(minecraft:netherite_axe)item(minecraft:netherite_hoe)item(minecraft:netherite_sword)item(minecraft:netherite_helmet)item(minecraft:netherite_chestplate)item(minecraft:netherite_leggings)item(minecraft:netherite_boots))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: 13.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["0F026D5A17CCCF51"]
+			id: "1919AB1FDAC13CDE"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					id: "7A047AC79C65CE03"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "diamond"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1D5B7CC94DD5C4F5"
+					advancement: "minecraft:nether/netherite_armor"
+					criterion: ""
+					type: "advancement"
+				}
+			]
+			x: 16.2d
+			y: 10.4d
+		}
+		{
+			icon: { id: "minecraft:lodestone" }
+			id: "3BC7A4A3A907B0CE"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					id: "265478A8318EB0E7"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "diamond"
+			size: 0.9d
+			tasks: [
+				{
+					advancement: "minecraft:nether/use_lodestone"
+					criterion: ""
+					id: "199EEA8BC2D1D0D9"
+					type: "advancement"
+				}
+			]
+			x: 8.6d
+			y: 12.4d
+		}
+		{
+			dependencies: ["0F3D51FFD2FE8DCB"]
+			icon: { id: "minecraft:ominous_trial_key" }
+			id: "723A6555EAEB1DEC"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "44ED1F0FFE7A4E02"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "square"
+			tasks: [
+				{ id: "3B277C21AF0B53C6", structure: "hellish_trials:nether_trial", type: "structure" }
+			]
+			x: -4.6d
+			y: 4.2d
+		}
+		{
+			icon: { id: "reliquary:molten_core" }
+			id: "416B51C2B7678539"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "15E99EF762965629"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "37290A7F992F693D"
+					item: { count: 1, id: "reliquary:molten_core" }
+					type: "item"
+				}
+			]
+			x: -1.8d
+			y: 4.4d
+		}
+		{
+			icon: { id: "reliquary:infernal_claws" }
+			id: "641BA80EDDCF4A32"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "33702E973AF773D9"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "2DAA307DEBEF98B5"
+					item: { count: 1, id: "reliquary:infernal_claws" }
+					type: "item"
+				}
+			]
+			x: -3.8d
+			y: 7.4d
+		}
+		{
+			dependencies: ["641BA80EDDCF4A32"]
+			icon: { id: "reliquary:infernal_chalice" }
+			id: "2A28BBFA7DB777E4"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					id: "770801ADEBFFE20A"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "diamond"
+			size: 0.9d
+			tasks: [
+				{
+					id: "4C844C8744A7B8F3"
+					item: { count: 1, id: "reliquary:infernal_chalice" }
+					type: "item"
+				}
+			]
+			x: -1.8d
+			y: 9.8d
+		}
+		{
+			dependencies: ["0F3D51FFD2FE8DCB"]
+			icon: { id: "minecraft:filled_map" }
+			id: "7DB35734351CDD25"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "4A41E6E29D957C0D"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					advancement: "minecraft:nether/fast_travel"
+					criterion: ""
+					id: "147E35910B9399AB"
+					type: "advancement"
+				}
+			]
+			x: -3.0d
+			y: -3.4d
+		}
+		{
+			icon: { id: "minecraft:warped_fungus_on_a_stick" }
+			id: "5806B8ED9EFB05E9"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					id: "30DC1BC5DD35007E"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "diamond"
+			size: 0.9d
+			tasks: [
+				{
+					advancement: "minecraft:nether/ride_strider"
+					criterion: ""
+					id: "4B87A4A3526AF79F"
+					type: "advancement"
+				}
+			]
+			x: -6.2d
+			y: -4.4d
+		}
+		{
+			icon: { id: "minecraft:respawn_anchor" }
+			id: "53A39FD281D94A50"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					id: "15B82093094F817E"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "diamond"
+			size: 0.9d
+			tasks: [
+				{
+					advancement: "minecraft:nether/charge_respawn_anchor"
+					criterion: ""
+					id: "5392168C678AC9E4"
+					type: "advancement"
+				}
+			]
+			x: -2.2d
+			y: -6.2d
+		}
+	]
+}

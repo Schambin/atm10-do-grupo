@@ -1,0 +1,12 @@
+{
+  "criteria": {
+    "venceu": {
+      "trigger": "vampirism:mother_win"
+    }
+  },
+  "requirements": [
+    [
+      "venceu"
+    ]
+  ]
+}

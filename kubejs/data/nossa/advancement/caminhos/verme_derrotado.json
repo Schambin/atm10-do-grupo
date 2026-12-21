@@ -1,0 +1,12 @@
+{
+  "criteria": {
+    "por_perto": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "por_perto"
+    ]
+  ]
+}

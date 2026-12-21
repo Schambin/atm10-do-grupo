@@ -1,0 +1,23 @@
+{
+ "type": "neoforge:add_features",
+ "biomes": {
+  "type": "neoforge:and",
+  "values": [
+   "#minecraft:is_overworld",
+   {
+    "type": "neoforge:not",
+    "value": "minecraft:dripstone_caves"
+   },
+   {
+    "type": "neoforge:not",
+    "value": "minecraft:lush_caves"
+   },
+   {
+    "type": "neoforge:not",
+    "value": "#trek:forest/oak/is_oak_forest"
+   }
+  ]
+ },
+ "features": "trekmr:upper/default",
+ "step": "underground_structures"
+}

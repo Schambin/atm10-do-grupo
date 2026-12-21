@@ -1,0 +1,1706 @@
+{
+	autofocus_id: "362080D6EC93883C"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "nt_enderio"
+	group: "2B51AC12041E3F89"
+	icon: { id: "enderio:soul_binder" }
+	id: "1C873BD487F6F033"
+	images: [
+		{
+			height: 1.98d
+			id: "5CA5A1F82ACC3CEB"
+			image: "nossa:textures/questpics/piso_nt_enderio_trilha.png"
+			order: -3
+			rotation: 0.0d
+			width: 24.15d
+			x: 8.95d
+			y: 0.0d
+		}
+		{
+			height: 0.82d
+			id: "777935A41FCB456C"
+			image: "atm:textures/questpics/helper_arrow.png"
+			rotation: 0.0d
+			width: 1.2d
+			x: -2.3d
+			y: 0.0d
+		}
+		{
+			height: 0.93d
+			id: "1D0EAAF43BCA87C1"
+			image: "nossa:textures/questpics/piso_nt_enderio_trilha_r0_0.png"
+			order: -3
+			rotation: 90.0d
+			width: 36.97d
+			x: 7.2d
+			y: 15.6d
+		}
+		{
+			height: 0.93d
+			id: "1513019580A5E0E3"
+			image: "nossa:textures/questpics/piso_nt_enderio_trilha_r1_0.png"
+			order: -3
+			rotation: -90.0d
+			width: 4.53d
+			x: 3.6d
+			y: -1.7d
+		}
+		{
+			height: 0.93d
+			id: "4599BEFD2D2CD30E"
+			image: "nossa:textures/questpics/piso_nt_enderio_trilha_r2_0.png"
+			order: -3
+			rotation: -90.0d
+			width: 4.53d
+			x: 14.4d
+			y: -1.7d
+		}
+		{
+			height: 0.93d
+			id: "3FBAC4336877918E"
+			image: "nossa:textures/questpics/piso_nt_enderio_trilha_r3_0.png"
+			order: -3
+			rotation: -90.0d
+			width: 8.49d
+			x: 0.0d
+			y: -3.4d
+		}
+		{
+			height: 0.93d
+			id: "3097124A0ACC041B"
+			image: "nossa:textures/questpics/piso_nt_enderio_trilha_r3_1.png"
+			order: -3
+			rotation: 0.0d
+			width: 4.76d
+			x: 1.8d
+			y: -6.8d
+		}
+		{
+			height: 0.93d
+			id: "6BA98B8B8DA1CCF7"
+			image: "nossa:textures/questpics/piso_nt_enderio_trilha_r4_0.png"
+			order: -3
+			rotation: 180.0d
+			width: 8.96d
+			x: -3.6d
+			y: -3.4d
+		}
+		{
+			height: 0.93d
+			id: "1180977825B2C018"
+			image: "nossa:textures/questpics/piso_nt_enderio_trilha_r5_0.png"
+			order: -3
+			rotation: -90.0d
+			width: 8.49d
+			x: -3.6d
+			y: -6.8d
+		}
+		{
+			height: 0.93d
+			id: "6A9761273266938B"
+			image: "nossa:textures/questpics/piso_nt_enderio_trilha_r5_1.png"
+			order: -3
+			rotation: 180.0d
+			width: 4.76d
+			x: -5.4d
+			y: -10.2d
+		}
+		{
+			height: 0.93d
+			id: "34FFD57F8008D15E"
+			image: "nossa:textures/questpics/piso_nt_enderio_trilha_r6_0.png"
+			order: -3
+			rotation: -90.0d
+			width: 4.53d
+			x: -3.6d
+			y: 5.1d
+		}
+		{
+			height: 0.93d
+			id: "6AEDACFF70293C96"
+			image: "nossa:textures/questpics/piso_nt_enderio_trilha_r6_1.png"
+			order: -3
+			rotation: 0.0d
+			width: 21.56d
+			x: 5.4d
+			y: 3.4d
+		}
+		{
+			height: 0.93d
+			id: "31A9D6757002227F"
+			image: "nossa:textures/questpics/piso_nt_enderio_trilha_r7_0.png"
+			order: -3
+			rotation: 0.0d
+			width: 13.16d
+			x: 9.0d
+			y: 6.8d
+		}
+		{
+			height: 0.93d
+			id: "2C567CAED3BF68F6"
+			image: "nossa:textures/questpics/piso_nt_enderio_trilha_r8_0.png"
+			order: -3
+			rotation: 90.0d
+			width: 4.53d
+			x: 10.8d
+			y: 8.5d
+		}
+		{
+			height: 0.93d
+			id: "4D37C606A9D897D4"
+			image: "nossa:textures/questpics/piso_nt_enderio_trilha_r8_1.png"
+			order: -3
+			rotation: 0.0d
+			width: 4.76d
+			x: 12.6d
+			y: 10.2d
+		}
+		{
+			height: 0.93d
+			id: "750F9A16EF67D0E2"
+			image: "nossa:textures/questpics/piso_nt_enderio_trilha_r9_0.png"
+			order: -3
+			rotation: 180.0d
+			width: 8.96d
+			x: 3.6d
+			y: 13.6d
+		}
+		{
+			height: 0.93d
+			id: "56487D0BDC909D6F"
+			image: "nossa:textures/questpics/piso_nt_enderio_trilha_r9_1.png"
+			order: -3
+			rotation: 90.0d
+			width: 16.43d
+			x: 0.0d
+			y: 20.4d
+		}
+		{
+			height: 0.93d
+			id: "55F95B6910BFAAF7"
+			image: "nossa:textures/questpics/piso_nt_enderio_trilha_r9_2.png"
+			order: -3
+			rotation: 0.0d
+			width: 8.96d
+			x: 3.6d
+			y: 27.2d
+		}
+		{
+			height: 0.93d
+			id: "680318F2A930DD33"
+			image: "nossa:textures/questpics/piso_nt_enderio_trilha_r10_0.png"
+			order: -3
+			rotation: 90.0d
+			width: 4.76d
+			x: 3.6d
+			y: 29.0d
+		}
+		{
+			height: 0.93d
+			id: "289EE729F1845349"
+			image: "nossa:textures/questpics/piso_nt_enderio_trilha_r11_0.png"
+			order: -3
+			rotation: 0.0d
+			width: 4.76d
+			x: 9.0d
+			y: 13.6d
+		}
+		{
+			height: 0.93d
+			id: "6E04496A07027393"
+			image: "nossa:textures/questpics/piso_nt_enderio_trilha_r11_1.png"
+			order: -3
+			rotation: 90.0d
+			width: 16.43d
+			x: 10.8d
+			y: 20.4d
+		}
+		{
+			height: 0.93d
+			id: "1081F50E4A508E66"
+			image: "nossa:textures/questpics/piso_nt_enderio_trilha_r11_2.png"
+			order: -3
+			rotation: 0.0d
+			width: 8.96d
+			x: 14.4d
+			y: 27.2d
+		}
+		{
+			height: 0.117d
+			id: "4FE99719E5B5CF43"
+			image: "nossa:textures/questpics/ctx_232.png"
+			order: -1
+			rotation: -90.0d
+			width: 2.706d
+			x: 14.4d
+			y: -1.625d
+		}
+		{
+			height: 0.117d
+			id: "1028202112ADA5F1"
+			image: "nossa:textures/questpics/ctx_248.png"
+			order: -1
+			rotation: 180.0d
+			width: 2.889d
+			x: -5.346d
+			y: -3.4d
+		}
+		{
+			height: 0.117d
+			id: "7451626ABF0626DC"
+			image: "nossa:textures/questpics/ctx_263.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.064d
+			x: 1.821d
+			y: -6.8d
+		}
+		{
+			height: 0.117d
+			id: "25F913D7C0FE6A6E"
+			image: "nossa:textures/questpics/ctx_398.png"
+			order: -1
+			rotation: 136.64d
+			width: 4.641d
+			x: -1.816d
+			y: 5.115d
+		}
+		{
+			height: 0.117d
+			id: "111B68AE6579BABF"
+			image: "nossa:textures/questpics/ctx_923.png"
+			order: -1
+			rotation: 90.0d
+			width: 10.765d
+			x: 0.0d
+			y: 22.121d
+		}
+		{
+			height: 0.117d
+			id: "6BB839DD337D9EAB"
+			image: "nossa:textures/questpics/ctx_684.png"
+			order: -1
+			rotation: 25.28d
+			width: 7.979d
+			x: 10.752d
+			y: 25.477d
+		}
+		{
+			height: 0.117d
+			id: "271B2E8082D57888"
+			image: "nossa:textures/questpics/ctx_252.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.939d
+			x: 16.275d
+			y: 27.2d
+		}
+		{
+			height: 7.18d
+			id: "33BC0BB35DEF4060"
+			image: "nossa:textures/questpics/painel_nt_enderio_g0.png"
+			order: -4
+			rotation: 0.0d
+			width: 10.97d
+			x: -3.6d
+			y: -5.48d
+		}
+		{
+			height: 1.12d
+			id: "16CDF2408A385BD5"
+			image: "nossa:textures/questpics/rotulo_nt_enderio_g0.png"
+			order: 1
+			rotation: 0.0d
+			width: 3.45d
+			x: -6.47d
+			y: -8.05d
+		}
+		{
+			height: 3.21d
+			id: "7E9F2CA1F7DCDEFE"
+			image: "nossa:textures/questpics/painel_nt_enderio_g1.png"
+			order: -4
+			rotation: 0.0d
+			width: 6.77d
+			x: -5.4d
+			y: -10.57d
+		}
+		{
+			height: 0.82d
+			id: "5EB15DE923E6734B"
+			image: "nossa:textures/questpics/rotulo_nt_enderio_g1.png"
+			order: 1
+			rotation: 0.0d
+			width: 2.77d
+			x: -6.76d
+			y: -11.45d
+		}
+		{
+			height: 7.18d
+			id: "594BBF0B6CE9271B"
+			image: "nossa:textures/questpics/painel_nt_enderio_g2.png"
+			order: -4
+			rotation: 0.0d
+			width: 15.17d
+			x: 9.0d
+			y: -2.08d
+		}
+		{
+			height: 0.82d
+			id: "384E2D0CDE82CE31"
+			image: "nossa:textures/questpics/rotulo_nt_enderio_g2.png"
+			order: 1
+			rotation: 0.0d
+			width: 3.0d
+			x: 4.14d
+			y: -4.65d
+		}
+		{
+			height: 7.18d
+			id: "20FD81E3FF557746"
+			image: "nossa:textures/questpics/painel_nt_enderio_g3.png"
+			order: -4
+			rotation: 0.0d
+			width: 6.77d
+			x: -1.8d
+			y: 4.72d
+		}
+		{
+			height: 1.12d
+			id: "3DB33CC81D3A6EF0"
+			image: "nossa:textures/questpics/rotulo_nt_enderio_g3.png"
+			order: 1
+			rotation: 0.0d
+			width: 3.82d
+			x: -2.71d
+			y: 2.15d
+		}
+		{
+			height: 11.14d
+			id: "74104E7CEFBFC083"
+			image: "nossa:textures/questpics/painel_nt_enderio_g4.png"
+			order: -4
+			rotation: 0.0d
+			width: 15.17d
+			x: 9.0d
+			y: 6.42d
+		}
+		{
+			height: 1.12d
+			id: "1DF4319011EF1C33"
+			image: "nossa:textures/questpics/rotulo_nt_enderio_g4.png"
+			order: 1
+			rotation: 0.0d
+			width: 3.45d
+			x: 4.33d
+			y: 2.15d
+		}
+		{
+			height: 24.1d
+			id: "7AA0365387027E8D"
+			image: "nossa:textures/questpics/painel_nt_enderio_g5.png"
+			order: -4
+			rotation: 0.0d
+			width: 15.17d
+			x: 12.6d
+			y: 22.77d
+		}
+		{
+			height: 0.82d
+			id: "6EE57AC3C4B33CED"
+			image: "nossa:textures/questpics/rotulo_nt_enderio_g5.png"
+			order: 1
+			rotation: 0.0d
+			width: 2.17d
+			x: 7.38d
+			y: 32.6d
+		}
+		{
+			height: 23.63d
+			id: "66719EAB5641A098"
+			image: "nossa:textures/questpics/painel_nt_enderio_g6.png"
+			order: -4
+			rotation: 0.0d
+			width: 6.77d
+			x: 1.8d
+			y: 22.58d
+		}
+		{
+			height: 0.82d
+			id: "10B963E57FA51E30"
+			image: "nossa:textures/questpics/rotulo_nt_enderio_g6.png"
+			order: 1
+			rotation: 0.0d
+			width: 2.55d
+			x: 0.34d
+			y: 32.2d
+		}
+		{
+			height: 1.4d
+			id: "647282529EE45C5D"
+			image: "nossa:textures/questpics/cubo_iron_block.png"
+			order: -1
+			rotation: 0.0d
+			width: 1.4d
+			x: -10.8d
+			y: -6.0d
+		}
+		{
+			height: 1.4d
+			id: "14B20DD375F52350"
+			image: "nossa:textures/questpics/cubo_soul_sand.png"
+			order: -1
+			rotation: 0.0d
+			width: 1.4d
+			x: 21.6d
+			y: -6.0d
+		}
+		{
+			height: 1.4d
+			id: "190AB5D5F421BE01"
+			image: "nossa:textures/questpics/cubo_purple_stained_glass.png"
+			order: -1
+			rotation: 0.0d
+			width: 1.4d
+			x: 21.6d
+			y: 14.0d
+		}
+		{
+			height: 1.4d
+			id: "5EB004C493DE97E4"
+			image: "nossa:textures/questpics/cubo_copper_block.png"
+			order: -1
+			rotation: 0.0d
+			width: 1.4d
+			x: -10.8d
+			y: 20.0d
+		}
+		{
+			height: 1.4d
+			id: "34FA407FF0534A1E"
+			image: "nossa:textures/questpics/cubo_end_stone.png"
+			order: -1
+			rotation: 0.0d
+			width: 1.4d
+			x: 21.6d
+			y: 30.0d
+		}
+		{
+			height: 2.77d
+			id: "29F2232F1CB6EF67"
+			image: "nossa:textures/questpics/titulo_nt_enderio.png"
+			order: 1
+			rotation: 0.0d
+			width: 6.67d
+			x: 5.4d
+			y: -13.83d
+		}
+		{
+			height: 2.5d
+			id: "74853073323D8285"
+			image: "nossa:textures/questpics/cubo_obsidian.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.5d
+			x: 0.5d
+			y: -13.83d
+		}
+		{
+			height: 2.5d
+			id: "7E814FB30E6B7651"
+			image: "nossa:textures/questpics/cubo_purpur_block.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.5d
+			x: -2.02d
+			y: -13.83d
+		}
+		{
+			height: 2.5d
+			id: "1CA46A37E9437049"
+			image: "nossa:textures/questpics/cubo_soul_sand.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.5d
+			x: 10.3d
+			y: -13.83d
+		}
+		{
+			height: 2.5d
+			id: "1057302C822B5DAC"
+			image: "nossa:textures/questpics/cubo_cut_copper.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.5d
+			x: 12.82d
+			y: -13.83d
+		}
+		{
+			height: 1.9d
+			id: "2C27E5E06D414887"
+			image: "nossa:textures/questpics/aro_porta.png"
+			order: -2
+			rotation: 0.0d
+			width: 1.9d
+			x: 14.4d
+			y: -3.4d
+		}
+		{
+			height: 1.9d
+			id: "1C008BD61D27F7DD"
+			image: "nossa:textures/questpics/aro_porta.png"
+			order: -2
+			rotation: 0.0d
+			width: 1.9d
+			x: -7.2d
+			y: -3.4d
+		}
+		{
+			height: 1.9d
+			id: "159477E5D79F40AB"
+			image: "nossa:textures/questpics/aro_porta.png"
+			order: -2
+			rotation: 0.0d
+			width: 1.9d
+			x: 7.2d
+			y: 6.8d
+		}
+		{
+			height: 1.9d
+			id: "23FA574DD6F3DCDC"
+			image: "nossa:textures/questpics/aro_porta.png"
+			order: -2
+			rotation: 0.0d
+			width: 1.9d
+			x: 14.4d
+			y: 27.2d
+		}
+		{
+			height: 3.8d
+			id: "70CB7ABF8A926D9E"
+			image: "nossa:textures/questpics/halo_nt_enderio.png"
+			order: -5
+			rotation: 0.0d
+			width: 3.8d
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			height: 4.4d
+			id: "229D2A81931F6A69"
+			image: "nossa:textures/questpics/halo_nt_enderio.png"
+			order: -5
+			rotation: 0.0d
+			width: 4.4d
+			x: 0.0d
+			y: -3.4d
+		}
+		{
+			height: 4.4d
+			id: "3C65AEFA526D047C"
+			image: "nossa:textures/questpics/halo_nt_enderio.png"
+			order: -5
+			rotation: 0.0d
+			width: 4.4d
+			x: 7.2d
+			y: 3.4d
+		}
+		{
+			height: 4.4d
+			id: "1A09CAE109CB237B"
+			image: "nossa:textures/questpics/halo_nt_enderio.png"
+			order: -5
+			rotation: 0.0d
+			width: 4.4d
+			x: 7.2d
+			y: 13.6d
+		}
+		{
+			height: 4.4d
+			id: "1BF050AB3032EE23"
+			image: "nossa:textures/questpics/halo_nt_enderio.png"
+			order: -5
+			rotation: 0.0d
+			width: 4.4d
+			x: 7.2d
+			y: 20.4d
+		}
+		{
+			height: 6.0d
+			id: "4F70A4DA371740F9"
+			image: "nossa:textures/questpics/halo_nt_enderio.png"
+			order: -5
+			rotation: 0.0d
+			width: 6.0d
+			x: 7.2d
+			y: 27.2d
+		}
+		{
+			height: 5.4d
+			id: "6C245870AE613E1E"
+			image: "nossa:textures/questpics/halo_nt_enderio.png"
+			order: -5
+			rotation: 0.0d
+			width: 5.4d
+			x: 7.2d
+			y: 31.2d
+		}
+	]
+	order_index: 60
+	progression_mode: "flexible"
+	quest_links: [
+		{
+			id: "16B7DE5735589944"
+			linked_quest: "22D5EBC0701C5E90"
+			shape: "circle"
+			size: 1.25d
+			x: 14.4d
+			y: -3.4d
+		}
+		{
+			id: "21DF06FC65F46A98"
+			linked_quest: "4AB0DD227471FDBF"
+			shape: "circle"
+			size: 1.25d
+			x: -7.2d
+			y: -3.4d
+		}
+		{
+			id: "477B6EA2A58DA819"
+			linked_quest: "4D7E7EA12DB2DEF2"
+			shape: "circle"
+			size: 1.25d
+			x: 7.2d
+			y: 6.8d
+		}
+		{
+			id: "3866054874E674F1"
+			linked_quest: "263860CADB3D76C6"
+			shape: "circle"
+			size: 1.25d
+			x: 14.4d
+			y: 27.2d
+		}
+	]
+	quests: [
+		{
+			icon: { id: "enderio:grains_of_infinity" }
+			id: "362080D6EC93883C"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "4B637E61DAFA91AD"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "48413F861E1AE1FD"
+					item: { count: 1, id: "enderio:grains_of_infinity" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["362080D6EC93883C"]
+			icon: { id: "enderio:basic_capacitor" }
+			id: "1A1C235081012547"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "527D3B9D69FBDFC5"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "676E2FEB38D2C026"
+					item: { count: 1, id: "enderio:basic_capacitor" }
+					type: "item"
+				}
+			]
+			x: 3.6d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1A1C235081012547", "6471D2FACC6D8726"]
+			icon: { id: "enderio:double_layer_capacitor" }
+			id: "13B0A0039D0222C4"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "7788F78C1E3DA846"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "7294E036D27695ED"
+					item: { count: 1, id: "enderio:double_layer_capacitor" }
+					type: "item"
+				}
+			]
+			x: 7.2d
+			y: 0.0d
+		}
+		{
+			dependencies: ["13B0A0039D0222C4", "42315F98444EDF33"]
+			icon: { id: "enderio:octadic_capacitor" }
+			id: "580B5CAB418BF0A3"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "1452A763368EDCDA"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "5309EDB08EAA54D9"
+					item: { count: 1, id: "enderio:octadic_capacitor" }
+					type: "item"
+				}
+			]
+			x: 10.8d
+			y: 0.0d
+		}
+		{
+			dependencies: ["580B5CAB418BF0A3"]
+			icon: { id: "enderio:vibrant_capacitor_bank" }
+			id: "11BB6F3064FD6737"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					id: "1AC3EC50FF5CC76E"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "diamond"
+			size: 0.9d
+			tasks: [
+				{
+					id: "4B9D9EF92C3354FA"
+					item: { count: 1, id: "enderio:vibrant_capacitor_bank" }
+					type: "item"
+				}
+			]
+			x: 14.4d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1A1C235081012547"]
+			icon: { id: "enderio:energetic_photovoltaic_module" }
+			id: "1F7D2A10E5D0A854"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "3C4D5B74CB4470AB"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "5108B11D21A87CDA"
+					item: { count: 1, id: "enderio:energetic_photovoltaic_module" }
+					type: "item"
+				}
+			]
+			x: 3.6d
+			y: -3.4d
+		}
+		{
+			dependencies: ["362080D6EC93883C"]
+			icon: { id: "enderio:void_chassis" }
+			id: "52B91AABAFFF216A"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "17318ADF003806FB"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "octagon"
+			size: 1.9d
+			tasks: [
+				{
+					id: "2B3FBC145697D7E6"
+					item: { count: 1, id: "enderio:void_chassis" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -3.4d
+		}
+		{
+			dependencies: ["52B91AABAFFF216A"]
+			icon: { id: "enderio:stirling_generator" }
+			id: "233E6A001A5F3489"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "2E6E247B90B03B08"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "29D46776C8EFCAF2"
+					item: { count: 1, id: "enderio:stirling_generator" }
+					type: "item"
+				}
+			]
+			x: -3.6d
+			y: -3.4d
+		}
+		{
+			dependencies: ["52B91AABAFFF216A"]
+			icon: { id: "enderio:sag_mill" }
+			id: "282A2EF2690DE11C"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "7A93A1340EBA2120"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "69EEE33AEFE43E09"
+					item: { count: 1, id: "enderio:sag_mill" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -6.8d
+		}
+		{
+			icon: { id: "enderio:dark_steel_grinding_ball" }
+			id: "3EB3AFA02F0CCF09"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					id: "1404750729C6E8FF"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "diamond"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1FA212E92519F1D9"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(enderio:conductive_alloy_grinding_ball)item(enderio:redstone_alloy_grinding_ball)item(enderio:energetic_alloy_grinding_ball)item(enderio:vibrant_alloy_grinding_ball)item(enderio:pulsating_alloy_grinding_ball)item(enderio:dark_steel_grinding_ball)item(enderio:soularium_grinding_ball)item(enderio:end_steel_grinding_ball))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: 3.6d
+			y: -6.8d
+		}
+		{
+			dependencies: ["52B91AABAFFF216A"]
+			icon: { id: "enderio:vat" }
+			id: "3D1A6EF152C55B32"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "3E9D2354BE748E3E"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "1379254FF6AFE561"
+					item: { count: 1, id: "enderio:vat" }
+					type: "item"
+				}
+			]
+			x: -3.6d
+			y: -10.2d
+		}
+		{
+			dependencies: ["3D1A6EF152C55B32"]
+			icon: { id: "enderio:rocket_fuel_bucket" }
+			id: "18D5264FC904A9FD"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					id: "1B534953501D37E2"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "diamond"
+			size: 0.9d
+			tasks: [
+				{
+					id: "5ED542AEE034ACEE"
+					item: { count: 1, id: "enderio:rocket_fuel_bucket" }
+					type: "item"
+				}
+			]
+			x: -7.2d
+			y: -10.2d
+		}
+		{
+			icon: { id: "enderio:conduit_binder" }
+			id: "1494E25E8546498E"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "11ADEE47E1F35A73"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "73626E50D936A310"
+					item: { count: 1, id: "enderio:conduit_binder" }
+					type: "item"
+				}
+			]
+			x: -3.6d
+			y: 3.4d
+		}
+		{
+			dependencies: ["1494E25E8546498E", "181D865A4A23509E"]
+			icon: { id: "enderio:conduit" }
+			id: "4A6B783201846BEB"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "3742C18D1FA6F201"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "2422EFDEE95820E1"
+					item: { count: 1, id: "enderio:conduit" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 3.4d
+		}
+		{
+			icon: { id: "enderio:basic_item_filter" }
+			id: "6003AD3471AB3D6B"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					id: "44BE7599324637CD"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "diamond"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1AE5324AC0C3151B"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(enderio:basic_item_filter)item(enderio:advanced_item_filter)item(enderio:big_item_filter)item(enderio:big_advanced_item_filter)item(enderio:limited_item_filter)item(enderio:basic_fluid_filter))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: -3.6d
+			y: 6.8d
+		}
+		{
+			dependencies: ["4D7E7EA12DB2DEF2"]
+			icon: { id: "enderio:conductive_alloy_ingot" }
+			id: "181D865A4A23509E"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "57E570A543C93764"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "2EAF092729F7BE00"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(enderio:conductive_alloy_ingot)item(enderio:redstone_alloy_ingot))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: 3.6d
+			y: 3.4d
+		}
+		{
+			dependencies: ["181D865A4A23509E"]
+			icon: { id: "enderio:energetic_alloy_ingot" }
+			id: "6471D2FACC6D8726"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "72739F8C0AD7B5AF"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "octagon"
+			size: 1.9d
+			tasks: [
+				{
+					id: "5A4D7F8C3B54722A"
+					item: { count: 1, id: "enderio:energetic_alloy_ingot" }
+					type: "item"
+				}
+			]
+			x: 7.2d
+			y: 3.4d
+		}
+		{
+			dependencies: ["6471D2FACC6D8726"]
+			icon: { id: "enderio:vibrant_alloy_ingot" }
+			id: "42315F98444EDF33"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "2B14C6764FA425BB"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "767C76D750DFE625"
+					item: { count: 1, id: "enderio:vibrant_alloy_ingot" }
+					type: "item"
+				}
+			]
+			x: 10.8d
+			y: 3.4d
+		}
+		{
+			dependencies: ["6DB3075EE02A299F"]
+			icon: { id: "enderio:enchanter" }
+			id: "774CD7D2F30BC896"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "12C1BD1184765F26"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "226B5D722EDAB23C"
+					item: { count: 1, id: "enderio:enchanter" }
+					type: "item"
+				}
+			]
+			x: 14.4d
+			y: 3.4d
+		}
+		{
+			dependencies: ["4D7E7EA12DB2DEF2"]
+			icon: { id: "minecraft:diamond_block" }
+			id: "18313BEBFFF90D9D"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					id: "460B6F6E742BBEDE"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "diamond"
+			size: 0.9d
+			tasks: [
+				{
+					advancement: "enderio:adventure/rich"
+					criterion: ""
+					id: "16C155C6D569A7F5"
+					type: "advancement"
+				}
+			]
+			x: 3.6d
+			y: 6.8d
+		}
+		{
+			dependencies: ["4D7E7EA12DB2DEF2"]
+			icon: { id: "enderio:dark_steel_ingot" }
+			id: "6DB3075EE02A299F"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "2244B9D4BBF70893"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "51AA9E0FE25D640C"
+					item: { count: 1, id: "enderio:dark_steel_ingot" }
+					type: "item"
+				}
+			]
+			x: 10.8d
+			y: 6.8d
+		}
+		{
+			dependencies: ["6DB3075EE02A299F"]
+			icon: { id: "enderio:end_steel_ingot" }
+			id: "4C00B7636D561AA8"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "404075B9D9E909C3"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "6534C904B78B526E"
+					item: { count: 1, id: "enderio:end_steel_ingot" }
+					type: "item"
+				}
+			]
+			x: 14.4d
+			y: 6.8d
+		}
+		{
+			dependencies: ["6DB3075EE02A299F"]
+			icon: { id: "enderio:glider" }
+			id: "5BF98BED9F2A18C8"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "74C9926514564043"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "5E5B58C7A1F99E20"
+					item: { count: 1, id: "enderio:glider" }
+					type: "item"
+				}
+			]
+			x: 10.8d
+			y: 10.2d
+		}
+		{
+			dependencies: ["6DB3075EE02A299F"]
+			icon: { id: "enderio:dark_steel_sword" }
+			id: "7894E1BC53CD6600"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					id: "33282DB034395A96"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "diamond"
+			size: 0.9d
+			tasks: [
+				{
+					id: "6C3EA05F0128B0A7"
+					item: { count: 1, id: "enderio:dark_steel_sword" }
+					type: "item"
+				}
+			]
+			x: 14.4d
+			y: 10.2d
+		}
+		{
+			dependencies: ["4D7E7EA12DB2DEF2"]
+			icon: { id: "enderio:soularium_ingot" }
+			id: "699DAE370B485357"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "47EE2E354286E5C9"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "octagon"
+			size: 1.9d
+			tasks: [
+				{
+					id: "674025862EEBD058"
+					item: { count: 1, id: "enderio:soularium_ingot" }
+					type: "item"
+				}
+			]
+			x: 7.2d
+			y: 13.6d
+		}
+		{
+			dependencies: ["699DAE370B485357"]
+			icon: { id: "enderio:soul_vial" }
+			id: "260D3391866E2C71"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "5DF191B3D319C3EE"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "3DB46B48999BD781"
+					item: { count: 1, id: "enderio:soul_vial" }
+					type: "item"
+				}
+			]
+			x: 10.8d
+			y: 13.6d
+		}
+		{
+			dependencies: ["699DAE370B485357"]
+			icon: { id: "enderio:ensouled_chassis" }
+			id: "632D75CD4A202D50"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "27874D7D0954AC21"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "686EFE5286566028"
+					item: { count: 1, id: "enderio:ensouled_chassis" }
+					type: "item"
+				}
+			]
+			x: 7.2d
+			y: 17.0d
+		}
+		{
+			dependencies: ["632D75CD4A202D50"]
+			icon: { id: "enderio:xp_obelisk" }
+			id: "2F95EA0C9ADBCD72"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "640C33C77BF954D3"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "197A8705DF3DB075"
+					item: { count: 1, id: "enderio:xp_obelisk" }
+					type: "item"
+				}
+			]
+			x: 10.8d
+			y: 17.0d
+		}
+		{
+			dependencies: ["632D75CD4A202D50"]
+			icon: { id: "enderio:slice_and_splice" }
+			id: "7A742A6AC9280011"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "6F64FD7A2F4FFCCF"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "octagon"
+			size: 1.9d
+			tasks: [
+				{
+					id: "454EC9CB5BE3FEA0"
+					item: { count: 1, id: "enderio:slice_and_splice" }
+					type: "item"
+				}
+			]
+			x: 7.2d
+			y: 20.4d
+		}
+		{
+			dependencies: ["632D75CD4A202D50"]
+			icon: { id: "enderio:aversion_obelisk" }
+			id: "45EC3B590B0DEB09"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "71505D37838D3AFA"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "539C672A1DF48599"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(enderio:attractor_obelisk)item(enderio:aversion_obelisk)item(enderio:relocator_obelisk)item(enderio:inhibitor_obelisk))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: 10.8d
+			y: 20.4d
+		}
+		{
+			dependencies: ["7A742A6AC9280011"]
+			icon: { id: "enderio:z_logic_controller" }
+			id: "7F06438B0C0F6DCC"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "2FFB1667EF16288B"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "1431C6C636B8455B"
+					item: { count: 1, id: "enderio:z_logic_controller" }
+					type: "item"
+				}
+			]
+			x: 7.2d
+			y: 23.8d
+		}
+		{
+			dependencies: ["7A742A6AC9280011"]
+			icon: { id: "enderio:soul_engine" }
+			id: "7B94441687A5493F"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "5A0AB2D78F3753AA"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "75C148D8BCA5F2D8"
+					item: { count: 1, id: "enderio:soul_engine" }
+					type: "item"
+				}
+			]
+			x: 10.8d
+			y: 23.8d
+		}
+		{
+			dependencies: ["7F06438B0C0F6DCC"]
+			icon: { id: "enderio:soul_binder" }
+			id: "7BFD5B6ACB3CA38F"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "58EEE3F7F8311D01"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "octagon"
+			size: 2.5d
+			tasks: [
+				{
+					id: "180E98643D05678C"
+					item: { count: 1, id: "enderio:soul_binder" }
+					type: "item"
+				}
+			]
+			x: 7.2d
+			y: 27.2d
+		}
+		{
+			dependencies: ["7F06438B0C0F6DCC"]
+			icon: { id: "enderio:farming_station" }
+			id: "7FB397178E9C119C"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "76AF36C3D6D1FADF"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "165353883AD75FD5"
+					item: { count: 1, id: "enderio:farming_station" }
+					type: "item"
+				}
+			]
+			x: 10.8d
+			y: 27.2d
+		}
+		{
+			icon: { id: "enderio:broken_spawner" }
+			id: "723E0FC180C57426"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					id: "74060DD752D951F7"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "diamond"
+			size: 0.9d
+			tasks: [
+				{
+					id: "23CBFD617D17FFBB"
+					item: { count: 1, id: "enderio:broken_spawner" }
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: 27.2d
+		}
+		{
+			dependencies: ["7BFD5B6ACB3CA38F"]
+			icon: { id: "enderio:sentient_ender" }
+			id: "7DA63C7E3F1062E7"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "1C4B829772973E3C"
+					type: "xp"
+					xp: 250
+				}
+				{
+					auto: "enabled"
+					count: 16
+					id: "13F22ED533C30927"
+					item: { count: 1, id: "enderio:grains_of_infinity" }
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "26E944FD6D9B6ED8"
+					item: { count: 1, id: "enderio:sentient_ender" }
+					type: "item"
+				}
+			]
+			x: 7.2d
+			y: 31.2d
+		}
+		{
+			dependencies: ["4D7E7EA12DB2DEF2"]
+			icon: { id: "enderio:pulsating_alloy_ingot" }
+			id: "2AB77D8180DE9F38"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "2789E3BFF39FAD83"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "3B09A1CB39964873"
+					item: { count: 1, id: "enderio:pulsating_alloy_ingot" }
+					type: "item"
+				}
+			]
+			x: 3.6d
+			y: 13.6d
+		}
+		{
+			dependencies: ["2AB77D8180DE9F38"]
+			icon: { id: "enderio:pulsating_crystal" }
+			id: "62D5BBB52845DC7C"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "1DC3930463E7E459"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "1AE0662DA52A96D6"
+					item: { count: 1, id: "enderio:pulsating_crystal" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 13.6d
+		}
+		{
+			dependencies: ["62D5BBB52845DC7C"]
+			icon: { id: "enderio:travel_anchor" }
+			id: "268EE414B70E9454"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "5038C747BB3AAA27"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "278785EADB8B8B5D"
+					item: { count: 1, id: "enderio:travel_anchor" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 17.0d
+		}
+		{
+			dependencies: ["7BFD5B6ACB3CA38F"]
+			icon: { id: "enderio:ender_crystal" }
+			id: "52CB20AFF4F9DAF0"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "7269382D4801424C"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "25FEA195DDC5BB76"
+					item: { count: 1, id: "enderio:ender_crystal" }
+					type: "item"
+				}
+			]
+			x: 3.6d
+			y: 27.2d
+		}
+		{
+			dependencies: ["52CB20AFF4F9DAF0"]
+			icon: { id: "enderio:staff_of_travelling" }
+			id: "3BFB3F18477F40EB"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					id: "697D69DEEFEC2ECA"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "diamond"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1080ADECA72258E0"
+					item: { count: 1, id: "enderio:staff_of_travelling" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 27.2d
+		}
+		{
+			dependencies: ["7BFD5B6ACB3CA38F"]
+			icon: { id: "enderio:staff_of_levity" }
+			id: "2C256730FC5DA116"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					id: "3FCBBAC090949BA8"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "diamond"
+			size: 0.9d
+			tasks: [
+				{
+					id: "3469B45F1CFB2FD5"
+					item: { count: 1, id: "enderio:staff_of_levity" }
+					type: "item"
+				}
+			]
+			x: 3.6d
+			y: 30.8d
+		}
+	]
+}

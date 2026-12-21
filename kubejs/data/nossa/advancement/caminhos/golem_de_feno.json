@@ -1,0 +1,23 @@
+{
+  "criteria": {
+    "invocou": {
+      "trigger": "minecraft:summoned_entity",
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "golemoverhaul:hay_golem"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "invocou"
+    ]
+  ]
+}

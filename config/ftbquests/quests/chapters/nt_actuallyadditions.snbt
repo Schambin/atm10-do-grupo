@@ -1,0 +1,1322 @@
+{
+	autofocus_id: "2C760487F126A252"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "nt_actuallyadditions"
+	group: "2B51AC12041E3F89"
+	icon: { id: "actuallyadditions:atomic_reconstructor" }
+	id: "4E3A3F807963A954"
+	images: [
+		{
+			height: 1.98d
+			id: "1B51830954C492CE"
+			image: "nossa:textures/questpics/piso_nt_actuallyadditions_trilha0.png"
+			order: -3
+			rotation: -90.0d
+			width: 5.39d
+			x: 0.0d
+			y: 12.6d
+		}
+		{
+			height: 1.98d
+			id: "4BEC15ECC6F021EC"
+			image: "nossa:textures/questpics/piso_nt_actuallyadditions_trilha1.png"
+			order: -3
+			rotation: -90.0d
+			width: 5.39d
+			x: 0.0d
+			y: 9.0d
+		}
+		{
+			height: 1.98d
+			id: "68A4F35750044836"
+			image: "nossa:textures/questpics/piso_nt_actuallyadditions_trilha2.png"
+			order: -3
+			rotation: -90.0d
+			width: 5.39d
+			x: 0.0d
+			y: 5.4d
+		}
+		{
+			height: 1.98d
+			id: "189F1B7F9F0E01DF"
+			image: "nossa:textures/questpics/piso_nt_actuallyadditions_trilha3.png"
+			order: -3
+			rotation: -90.0d
+			width: 5.39d
+			x: 0.0d
+			y: 1.8d
+		}
+		{
+			height: 1.98d
+			id: "6D7CF31C87898F8C"
+			image: "nossa:textures/questpics/piso_nt_actuallyadditions_trilha4.png"
+			order: -3
+			rotation: -90.0d
+			width: 5.39d
+			x: 0.0d
+			y: -1.8d
+		}
+		{
+			height: 1.98d
+			id: "71CADD6CBBB359C1"
+			image: "nossa:textures/questpics/piso_nt_actuallyadditions_trilha5.png"
+			order: -3
+			rotation: -90.0d
+			width: 5.39d
+			x: 0.0d
+			y: -5.4d
+		}
+		{
+			height: 1.98d
+			id: "46236B08B76F1105"
+			image: "nossa:textures/questpics/piso_nt_actuallyadditions_trilha6.png"
+			order: -3
+			rotation: -90.0d
+			width: 5.39d
+			x: 0.0d
+			y: -9.0d
+		}
+		{
+			height: 1.98d
+			id: "44BDE3C9677BD443"
+			image: "nossa:textures/questpics/piso_nt_actuallyadditions_trilha7.png"
+			order: -3
+			rotation: -90.0d
+			width: 5.39d
+			x: 0.0d
+			y: -12.6d
+		}
+		{
+			height: 0.53d
+			id: "18A98187C9B512BD"
+			image: "nossa:textures/questpics/piso_nt_actuallyadditions_trilha_r0_0.png"
+			order: -3
+			rotation: 0.0d
+			width: 17.12d
+			x: 7.2d
+			y: 0.0d
+		}
+		{
+			height: 0.53d
+			id: "1F9ACFC179E83892"
+			image: "nossa:textures/questpics/piso_nt_actuallyadditions_trilha_r1_0.png"
+			order: -3
+			rotation: -63.43d
+			width: 9.71d
+			x: 1.8d
+			y: -3.6d
+		}
+		{
+			height: 0.53d
+			id: "46037BC426784525"
+			image: "nossa:textures/questpics/piso_nt_actuallyadditions_trilha_r2_0.png"
+			order: -3
+			rotation: -135.0d
+			width: 12.2d
+			x: -3.6d
+			y: -3.6d
+		}
+		{
+			height: 0.53d
+			id: "67511773E9FF705A"
+			image: "nossa:textures/questpics/piso_nt_actuallyadditions_trilha_r3_0.png"
+			order: -3
+			rotation: 180.0d
+			width: 8.72d
+			x: -3.6d
+			y: 0.0d
+		}
+		{
+			height: 0.53d
+			id: "49D1ECF1DF5EDFD4"
+			image: "nossa:textures/questpics/piso_nt_actuallyadditions_trilha_r4_0.png"
+			order: -3
+			rotation: 135.0d
+			width: 12.2d
+			x: -3.6d
+			y: 3.6d
+		}
+		{
+			height: 0.53d
+			id: "1513138977049741"
+			image: "nossa:textures/questpics/piso_nt_actuallyadditions_trilha_r5_0.png"
+			order: -3
+			rotation: 41.12d
+			width: 19.83d
+			x: 6.3d
+			y: 5.5d
+		}
+		{
+			height: 0.117d
+			id: "1063E343FD8B2606"
+			image: "nossa:textures/questpics/ctx_226.png"
+			order: -1
+			rotation: -90.0d
+			width: 2.639d
+			x: 0.0d
+			y: 12.546d
+		}
+		{
+			height: 0.117d
+			id: "2F471C9EB3E27F57"
+			image: "nossa:textures/questpics/ctx_263.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.064d
+			x: -5.421d
+			y: 7.2d
+		}
+		{
+			height: 0.117d
+			id: "6A97AEAE41F61F92"
+			image: "nossa:textures/questpics/ctx_258.png"
+			order: -1
+			rotation: -90.0d
+			width: 3.014d
+			x: 0.0d
+			y: -9.0d
+		}
+		{
+			height: 0.117d
+			id: "617CAD5A658ABE9C"
+			image: "nossa:textures/questpics/ctx_248.png"
+			order: -1
+			rotation: -90.0d
+			width: 2.889d
+			x: 3.6d
+			y: 12.654d
+		}
+		{
+			height: 0.117d
+			id: "160458B69A81B168"
+			image: "nossa:textures/questpics/ctx_397.png"
+			order: -1
+			rotation: -45.0d
+			width: 4.629d
+			x: 5.362d
+			y: 12.638d
+		}
+		{
+			height: 0.117d
+			id: "7F850C69B83AC92B"
+			image: "nossa:textures/questpics/ctx_301.png"
+			order: -1
+			rotation: 26.57d
+			width: 3.51d
+			x: 7.2d
+			y: 8.1d
+		}
+		{
+			height: 0.117d
+			id: "4B60237FC3F31F3E"
+			image: "nossa:textures/questpics/ctx_310.png"
+			order: -1
+			rotation: 29.05d
+			width: 3.619d
+			x: 10.8d
+			y: 10.0d
+		}
+		{
+			height: 0.82d
+			id: "1E531371BD8568A8"
+			image: "nossa:textures/questpics/rotulo_nt_actuallyadditions_r0.png"
+			order: 1
+			rotation: 0.0d
+			width: 4.65d
+			x: 7.2d
+			y: -10.0d
+		}
+		{
+			height: 0.82d
+			id: "1398D9E080FBBF98"
+			image: "nossa:textures/questpics/rotulo_nt_actuallyadditions_r1.png"
+			order: 1
+			rotation: 0.0d
+			width: 2.4d
+			x: 14.4d
+			y: -1.6d
+		}
+		{
+			height: 0.82d
+			id: "413FD2BF2B1CC729"
+			image: "nossa:textures/questpics/rotulo_nt_actuallyadditions_r2.png"
+			order: 1
+			rotation: 0.0d
+			width: 2.62d
+			x: 13.4d
+			y: 8.4d
+		}
+		{
+			height: 0.82d
+			id: "379E8A565F25BD40"
+			image: "nossa:textures/questpics/rotulo_nt_actuallyadditions_r3.png"
+			order: 1
+			rotation: 0.0d
+			width: 2.7d
+			x: 5.4d
+			y: 17.0d
+		}
+		{
+			height: 1.12d
+			id: "3A0158D5525F9FA2"
+			image: "nossa:textures/questpics/rotulo_nt_actuallyadditions_r4.png"
+			order: 1
+			rotation: 0.0d
+			width: 3.45d
+			x: -11.0d
+			y: 5.4d
+		}
+		{
+			height: 0.75d
+			id: "55691E2C8D2F3DC0"
+			image: "nossa:textures/questpics/cubo_redstone_block.png"
+			order: -1
+			rotation: 0.0d
+			width: 0.75d
+			x: -1.71d
+			y: -0.71d
+		}
+		{
+			height: 0.75d
+			id: "5AE77536A12BA815"
+			image: "nossa:textures/questpics/cubo_lapis_block.png"
+			order: -1
+			rotation: 0.0d
+			width: 0.75d
+			x: -0.71d
+			y: -1.71d
+		}
+		{
+			height: 0.75d
+			id: "46D1E807A741C08E"
+			image: "nossa:textures/questpics/cubo_diamond_block.png"
+			order: -1
+			rotation: 0.0d
+			width: 0.75d
+			x: 0.71d
+			y: -1.71d
+		}
+		{
+			height: 0.75d
+			id: "194E03B1D1BBC627"
+			image: "nossa:textures/questpics/cubo_coal_block.png"
+			order: -1
+			rotation: 0.0d
+			width: 0.75d
+			x: 1.71d
+			y: -0.71d
+		}
+		{
+			height: 0.75d
+			id: "2F11BE01D699D7FF"
+			image: "nossa:textures/questpics/cubo_emerald_block.png"
+			order: -1
+			rotation: 0.0d
+			width: 0.75d
+			x: 1.71d
+			y: 0.71d
+		}
+		{
+			height: 0.75d
+			id: "7E51FD64600F649E"
+			image: "nossa:textures/questpics/cubo_quartz_bricks.png"
+			order: -1
+			rotation: 0.0d
+			width: 0.75d
+			x: -1.71d
+			y: 0.71d
+		}
+		{
+			height: 2.77d
+			id: "30AB4BA021EB6182"
+			image: "nossa:textures/questpics/titulo_nt_actuallyadditions.png"
+			order: 1
+			rotation: 0.0d
+			width: 13.28d
+			x: 1.48d
+			y: -17.29d
+		}
+		{
+			height: 2.5d
+			id: "62929048B48A804F"
+			image: "nossa:textures/questpics/cubo_diamond_block.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.5d
+			x: -6.23d
+			y: -17.29d
+		}
+		{
+			height: 2.5d
+			id: "10E4375B8A7E86E0"
+			image: "nossa:textures/questpics/cubo_lapis_block.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.5d
+			x: -8.76d
+			y: -17.29d
+		}
+		{
+			height: 2.5d
+			id: "17F5089E10930883"
+			image: "nossa:textures/questpics/cubo_redstone_block.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.5d
+			x: -11.28d
+			y: -17.29d
+		}
+		{
+			height: 2.5d
+			id: "4B6009CB8D39427D"
+			image: "nossa:textures/questpics/cubo_coal_block.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.5d
+			x: 9.18d
+			y: -17.29d
+		}
+		{
+			height: 2.5d
+			id: "1BB652D33C62FFDD"
+			image: "nossa:textures/questpics/cubo_emerald_block.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.5d
+			x: 11.71d
+			y: -17.29d
+		}
+		{
+			height: 2.5d
+			id: "3189605C65240339"
+			image: "nossa:textures/questpics/cubo_quartz_bricks.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.5d
+			x: 14.23d
+			y: -17.29d
+		}
+		{
+			height: 1.9d
+			id: "1BB1CB83742183D9"
+			image: "nossa:textures/questpics/aro_porta.png"
+			order: -2
+			rotation: 0.0d
+			width: 1.9d
+			x: 0.0d
+			y: 10.8d
+		}
+		{
+			height: 1.9d
+			id: "3ADC7E8450F0DE6B"
+			image: "nossa:textures/questpics/aro_porta.png"
+			order: -2
+			rotation: 0.0d
+			width: 1.9d
+			x: -3.6d
+			y: -10.8d
+		}
+		{
+			height: 1.9d
+			id: "38485D1DFA4DB8BF"
+			image: "nossa:textures/questpics/aro_porta.png"
+			order: -2
+			rotation: 0.0d
+			width: 1.9d
+			x: 3.6d
+			y: -10.8d
+		}
+		{
+			height: 1.9d
+			id: "308F8DEBC59E4978"
+			image: "nossa:textures/questpics/aro_porta.png"
+			order: -2
+			rotation: 0.0d
+			width: 1.9d
+			x: 3.6d
+			y: 10.8d
+		}
+		{
+			height: 1.9d
+			id: "320D70916B7C50B1"
+			image: "nossa:textures/questpics/aro_porta.png"
+			order: -2
+			rotation: 0.0d
+			width: 1.9d
+			x: 7.2d
+			y: 10.8d
+		}
+		{
+			height: 3.8d
+			id: "6B8AA9A7F3C84D3D"
+			image: "nossa:textures/questpics/halo_nt_actuallyadditions.png"
+			order: -5
+			rotation: 0.0d
+			width: 3.8d
+			x: 0.0d
+			y: 14.4d
+		}
+		{
+			height: 4.4d
+			id: "6EA9EF75ADA4D42D"
+			image: "nossa:textures/questpics/halo_nt_actuallyadditions.png"
+			order: -5
+			rotation: 0.0d
+			width: 4.4d
+			x: 0.0d
+			y: 7.2d
+		}
+		{
+			height: 6.0d
+			id: "7EF042F4CA6E499F"
+			image: "nossa:textures/questpics/halo_nt_actuallyadditions.png"
+			order: -5
+			rotation: 0.0d
+			width: 6.0d
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			height: 4.4d
+			id: "4613C4AF1081C09B"
+			image: "nossa:textures/questpics/halo_nt_actuallyadditions.png"
+			order: -5
+			rotation: 0.0d
+			width: 4.4d
+			x: 0.0d
+			y: -3.6d
+		}
+		{
+			height: 5.4d
+			id: "1035FD8CDE5F3019"
+			image: "nossa:textures/questpics/halo_nt_actuallyadditions.png"
+			order: -5
+			rotation: 0.0d
+			width: 5.4d
+			x: 0.0d
+			y: -14.4d
+		}
+	]
+	order_index: 61
+	progression_mode: "flexible"
+	quest_links: [
+		{
+			id: "2765EE31E1B22F6C"
+			linked_quest: "635BA2C17458E9E6"
+			shape: "circle"
+			size: 1.25d
+			x: 0.0d
+			y: 10.8d
+		}
+		{
+			id: "362FA9C08AF86F11"
+			linked_quest: "69A517AB8A801939"
+			shape: "circle"
+			size: 1.25d
+			x: -3.6d
+			y: -10.8d
+		}
+		{
+			id: "1459452EEFBB19A4"
+			linked_quest: "1004FB9C06553080"
+			shape: "circle"
+			size: 1.25d
+			x: 3.6d
+			y: -10.8d
+		}
+		{
+			id: "4DB951CEC2301878"
+			linked_quest: "3D755073C56274BE"
+			shape: "circle"
+			size: 1.25d
+			x: 3.6d
+			y: 10.8d
+		}
+		{
+			id: "688F850EB594EBDD"
+			linked_quest: "71B72958B9F80355"
+			shape: "circle"
+			size: 1.25d
+			x: 7.2d
+			y: 10.8d
+		}
+	]
+	quests: [
+		{
+			icon: { id: "actuallyadditions:black_quartz" }
+			id: "2C760487F126A252"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "2B7D1228D2B51CCA"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "1ABC481FD041D416"
+					item: { count: 1, id: "actuallyadditions:black_quartz" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 14.4d
+		}
+		{
+			dependencies: ["635BA2C17458E9E6"]
+			icon: { id: "actuallyadditions:restonia_crystal" }
+			id: "5A33B5C625F6AD01"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "5677C22924BEE6D3"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "octagon"
+			size: 1.9d
+			tasks: [
+				{
+					advancement: "actuallyadditions:make_first_crystal"
+					criterion: ""
+					id: "1371750542403528"
+					type: "advancement"
+				}
+			]
+			x: 0.0d
+			y: 7.2d
+		}
+		{
+			dependencies: ["5A33B5C625F6AD01"]
+			icon: { id: "actuallyadditions:advanced_coil" }
+			id: "3ADA3C3E64E30D6F"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "1EFFC86A760FBE6C"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "7A88CB00833D9BCC"
+					item: { count: 1, id: "actuallyadditions:advanced_coil" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 3.6d
+		}
+		{
+			dependencies: ["3ADA3C3E64E30D6F"]
+			icon: { id: "actuallyadditions:empowerer" }
+			id: "51EDC5734D4B61DB"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "1494924B998C125C"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "octagon"
+			size: 2.5d
+			tasks: [
+				{
+					advancement: "actuallyadditions:craft_empowerer"
+					criterion: ""
+					id: "6A066135AA33262A"
+					type: "advancement"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["51EDC5734D4B61DB"]
+			icon: { id: "actuallyadditions:empowered_restonia_crystal" }
+			id: "153F33AD062E5912"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "1585BD1E2B009CD1"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "octagon"
+			size: 1.9d
+			tasks: [
+				{
+					id: "162CF4ACF44C4282"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(actuallyadditions:empowered_restonia_crystal)item(actuallyadditions:empowered_palis_crystal)item(actuallyadditions:empowered_diamatine_crystal)item(actuallyadditions:empowered_void_crystal)item(actuallyadditions:empowered_emeradic_crystal)item(actuallyadditions:empowered_enori_crystal))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -3.6d
+		}
+		{
+			dependencies: ["153F33AD062E5912"]
+			icon: { id: "actuallyadditions:phantom_itemface" }
+			id: "1EC1F727D59C999D"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "18ECFA09885890EB"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					advancement: "actuallyadditions:craft_phantom_face"
+					criterion: ""
+					id: "56BE2CA6E97260B2"
+					type: "advancement"
+				}
+			]
+			x: 0.0d
+			y: -7.2d
+		}
+		{
+			dependencies: ["69A517AB8A801939", "1004FB9C06553080"]
+			icon: { id: "actuallyadditions:ender_star" }
+			id: "749BF378F114A37B"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "57C8FA76447B95E0"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "7E010F7C53075802"
+					item: { count: 1, id: "actuallyadditions:ender_star" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -10.8d
+		}
+		{
+			icon: { id: "actuallyadditions:bats_wing" }
+			id: "4B6FDD4AD35B3645"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					id: "7AB9B7DD69985A1C"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "diamond"
+			size: 0.9d
+			tasks: [
+				{
+					id: "74602B1689CFB7FD"
+					item: { count: 1, id: "actuallyadditions:bats_wing" }
+					type: "item"
+				}
+			]
+			x: -3.6d
+			y: -14.4d
+		}
+		{
+			dependencies: ["749BF378F114A37B", "4B6FDD4AD35B3645"]
+			icon: { id: "actuallyadditions:wings_of_the_bats" }
+			id: "5EB6F3C52B52CBC9"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "123A67AB2B5FDEC2"
+					type: "xp"
+					xp: 250
+				}
+				{
+					auto: "enabled"
+					count: 16
+					id: "3431E89F7EA6A621"
+					item: { count: 1, id: "actuallyadditions:black_quartz" }
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "7A44EB030A850D38"
+					item: { count: 1, id: "actuallyadditions:wings_of_the_bats" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -14.4d
+		}
+		{
+			dependencies: ["153F33AD062E5912"]
+			icon: { id: "actuallyadditions:teleport_staff" }
+			id: "44038EB076C2952C"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "1AC2C7C86CC6A333"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "251AEC5926C4287D"
+					item: { count: 1, id: "actuallyadditions:teleport_staff" }
+					type: "item"
+				}
+			]
+			x: 3.6d
+			y: -3.6d
+		}
+		{
+			dependencies: ["153F33AD062E5912"]
+			icon: { id: "actuallyadditions:vertical_digger" }
+			id: "37103BD92DDEBEBF"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					id: "1AA362A32D9E92E0"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "diamond"
+			size: 0.9d
+			tasks: [
+				{
+					id: "6681F3EE8E367FD1"
+					item: { count: 1, id: "actuallyadditions:vertical_digger" }
+					type: "item"
+				}
+			]
+			x: 3.6d
+			y: -7.2d
+		}
+		{
+			dependencies: ["153F33AD062E5912"]
+			icon: { id: "actuallyadditions:xp_solidifier" }
+			id: "7301026F7BC26240"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					id: "49491F119CE282AF"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "diamond"
+			size: 0.9d
+			tasks: [
+				{
+					id: "22BA2741991EACBB"
+					item: { count: 1, id: "actuallyadditions:xp_solidifier" }
+					type: "item"
+				}
+			]
+			x: -3.6d
+			y: -7.2d
+		}
+		{
+			dependencies: ["153F33AD062E5912"]
+			icon: { id: "actuallyadditions:leaf_generator" }
+			id: "120559581D7E5AF9"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					id: "17A19B65370B03F1"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "diamond"
+			size: 0.9d
+			tasks: [
+				{
+					advancement: "actuallyadditions:craft_leaf_generator"
+					criterion: ""
+					id: "57DC7A5B0ACB4028"
+					type: "advancement"
+				}
+			]
+			x: -3.6d
+			y: -3.6d
+		}
+		{
+			dependencies: ["153F33AD062E5912"]
+			icon: { id: "actuallyadditions:ring_of_growth" }
+			id: "27151E03478EC941"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					id: "45EE233C3A304E9F"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "diamond"
+			size: 0.9d
+			tasks: [
+				{
+					id: "2B3C38CE0BF7EDBA"
+					item: { count: 1, id: "actuallyadditions:ring_of_growth" }
+					type: "item"
+				}
+			]
+			x: -7.2d
+			y: -7.2d
+		}
+		{
+			dependencies: ["3ADA3C3E64E30D6F"]
+			icon: { id: "actuallyadditions:laser_relay" }
+			id: "52AC3B41DE1B2A47"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "4F8EE85EAF6E3441"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					advancement: "actuallyadditions:craft_laser_relay"
+					criterion: ""
+					id: "4F59D0948D01D573"
+					type: "advancement"
+				}
+			]
+			x: 3.6d
+			y: 0.0d
+		}
+		{
+			dependencies: ["52AC3B41DE1B2A47"]
+			icon: { id: "actuallyadditions:laser_relay_advanced" }
+			id: "2CA5F1015E252522"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "1446201C66E30DEF"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					advancement: "actuallyadditions:craft_laser_relay_advanced"
+					criterion: ""
+					id: "75543313F1F9F7D1"
+					type: "advancement"
+				}
+			]
+			x: 7.2d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2CA5F1015E252522"]
+			icon: { id: "actuallyadditions:laser_relay_extreme" }
+			id: "1C304D2A3A02B1A6"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					id: "1BFB651E89188A6B"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "diamond"
+			size: 0.9d
+			tasks: [
+				{
+					advancement: "actuallyadditions:craft_laser_relay_extreme"
+					criterion: ""
+					id: "24B88570C0E04B53"
+					type: "advancement"
+				}
+			]
+			x: 10.8d
+			y: 0.0d
+		}
+		{
+			dependencies: ["52AC3B41DE1B2A47"]
+			icon: { id: "actuallyadditions:laser_relay_item" }
+			id: "722F95E1EEEBD01B"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "270759FE4A88645C"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					advancement: "actuallyadditions:craft_laser_relay_item"
+					criterion: ""
+					id: "74951F63B1867FD3"
+					type: "advancement"
+				}
+			]
+			x: 3.6d
+			y: 3.6d
+		}
+		{
+			dependencies: ["3ADA3C3E64E30D6F"]
+			icon: { id: "actuallyadditions:canola_press" }
+			id: "5A4DB94D304CC2FD"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "20B885B9B3BAEB3B"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "484B222858F261E0"
+					item: { count: 1, id: "actuallyadditions:canola_press" }
+					type: "item"
+				}
+			]
+			x: 5.4d
+			y: 7.2d
+		}
+		{
+			icon: { id: "actuallyadditions:fermenting_barrel" }
+			id: "1BC485B3FCAB5BB8"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "54D5D5DCA6455C2F"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "534A2902D537A6A8"
+					item: { count: 1, id: "actuallyadditions:fermenting_barrel" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 9.0d
+		}
+		{
+			icon: { id: "actuallyadditions:oil_generator" }
+			id: "325A04318CEFC92E"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "6ADA9992152C6E22"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "1B8AFDB568A536A3"
+					item: { count: 1, id: "actuallyadditions:oil_generator" }
+					type: "item"
+				}
+			]
+			x: 12.6d
+			y: 11.0d
+		}
+		{
+			dependencies: ["2C760487F126A252"]
+			icon: { id: "actuallyadditions:lens" }
+			id: "1C03AA7E0E22584E"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "55B6D388B8487E5B"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "62443C31BF7B9159"
+					item: { count: 1, id: "actuallyadditions:lens" }
+					type: "item"
+				}
+			]
+			x: 3.6d
+			y: 14.4d
+		}
+		{
+			dependencies: ["3ADA3C3E64E30D6F"]
+			icon: { id: "actuallyadditions:single_battery" }
+			id: "4960699E483867D2"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "4C93D77AA0BB5DC8"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "3477F9C2737B9E1A"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(actuallyadditions:single_battery)item(actuallyadditions:double_battery)item(actuallyadditions:triple_battery)item(actuallyadditions:quadruple_battery)item(actuallyadditions:quintuple_battery))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: -3.6d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3ADA3C3E64E30D6F"]
+			icon: { id: "actuallyadditions:drill_light_blue" }
+			id: "3C16FD2B85F5B05B"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					id: "1846F582C7038B23"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "diamond"
+			size: 0.9d
+			tasks: [
+				{
+					id: "5975D31DD1DBB4B1"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(actuallyadditions:drill_white)item(actuallyadditions:drill_orange)item(actuallyadditions:drill_magenta)item(actuallyadditions:drill_light_blue)item(actuallyadditions:drill_yellow)item(actuallyadditions:drill_lime)item(actuallyadditions:drill_pink)item(actuallyadditions:drill_gray)item(actuallyadditions:drill_light_gray)item(actuallyadditions:drill_cyan)item(actuallyadditions:drill_purple)item(actuallyadditions:drill_blue)item(actuallyadditions:drill_brown)item(actuallyadditions:drill_green)item(actuallyadditions:drill_red)item(actuallyadditions:drill_black))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: -6.3d
+			y: 1.2d
+		}
+		{
+			dependencies: ["5A33B5C625F6AD01"]
+			icon: { id: "actuallyadditions:crusher" }
+			id: "63B177DCFBB096E5"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "72D1BD7F9A00EB99"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					advancement: "actuallyadditions:craft_crusher"
+					criterion: ""
+					id: "10B69C14E857C6F0"
+					type: "advancement"
+				}
+			]
+			x: -3.6d
+			y: 3.6d
+		}
+		{
+			dependencies: ["63B177DCFBB096E5"]
+			icon: { id: "actuallyadditions:crusher_double" }
+			id: "21C45EBA3556C641"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					id: "2CCE008ADA28C4D9"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "diamond"
+			size: 0.9d
+			tasks: [
+				{
+					advancement: "actuallyadditions:craft_double_crusher"
+					criterion: ""
+					id: "5F5FDD7F1C79F3A0"
+					type: "advancement"
+				}
+			]
+			x: -7.2d
+			y: 3.6d
+		}
+		{
+			dependencies: ["5A33B5C625F6AD01"]
+			icon: { id: "actuallyadditions:coffee_machine" }
+			id: "77F9BF24522630A9"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "48D49F17922FF91A"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					advancement: "actuallyadditions:craft_coffee_machine"
+					criterion: ""
+					id: "3501FA7DEB8E334D"
+					type: "advancement"
+				}
+			]
+			x: -3.6d
+			y: 7.2d
+		}
+		{
+			icon: { id: "actuallyadditions:coffee_beans" }
+			id: "4BD23568B4D9ED60"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					id: "1B2A6761BC29440A"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "diamond"
+			size: 0.9d
+			tasks: [
+				{
+					advancement: "actuallyadditions:pickup_coffee"
+					criterion: ""
+					id: "4EB85EA82409BD53"
+					type: "advancement"
+				}
+			]
+			x: -7.2d
+			y: 7.2d
+		}
+		{
+			dependencies: ["5A33B5C625F6AD01"]
+			icon: { id: "actuallyadditions:travelers_sack" }
+			id: "1927CB084424A726"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "29DAFD7615746618"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "3E8A7D2E157E5E85"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(actuallyadditions:travelers_sack)item(actuallyadditions:void_sack))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: -3.6d
+			y: 10.8d
+		}
+		{
+			dependencies: ["5A33B5C625F6AD01"]
+			icon: { id: "actuallyadditions:farmer" }
+			id: "5908737504A8F5A5"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "21751463EF4ADF2C"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "16AEBAFB74852278"
+					item: { count: 1, id: "actuallyadditions:farmer" }
+					type: "item"
+				}
+			]
+			x: -6.2d
+			y: 9.6d
+		}
+		{
+			dependencies: ["2C760487F126A252"]
+			icon: { id: "actuallyadditions:coal_generator" }
+			id: "3916B6C9BD4EDB2E"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "4B59B60614ED89EE"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					advancement: "actuallyadditions:craft_coal_generator"
+					criterion: ""
+					id: "13FA0DC5FF598111"
+					type: "advancement"
+				}
+			]
+			x: -3.6d
+			y: 14.4d
+		}
+	]
+}

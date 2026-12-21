@@ -64,6 +64,9 @@
     "show_owner": false,
     "bound_machine": true
   },
+  "champions": {
+    "enable_affix_compact": true
+  },
   "jade_access": {
     "held_item": true,
     "sign": true,
@@ -190,14 +193,6 @@
     "painting": true,
     "chiseled_bookshelf": true
   },
-  "tempad": {
-    "chronon": true,
-    "rudimentary": true,
-    "anchor": true,
-    "metronome": true,
-    "workstation": true,
-    "timedoor": true
-  },
   "modularbees": {
     "grid_node_state": true,
     "power_storage": true
@@ -207,9 +202,6 @@
   },
   "hostilenetworks": {
     "io_port_mode": true
-  },
-  "entangled": {
-    "entangled_block_component": true
   },
   "ftbquests": {
     "barrier": true
@@ -262,10 +254,6 @@
   "treetap": {
     "tap": true
   },
-  "framedblocks": {
-    "framed_item_frame": true,
-    "framed_block_generic": true
-  },
   "tombstone": {
     "decorative_graves": true,
     "player_graves": true
@@ -286,9 +274,6 @@
     "solitary_nest": true,
     "canvas_beehive": true,
     "bee_attributes": true
-  },
-  "modularrouters": {
-    "router": true
   },
   "spawn": {
     "stickbug_as_item": true

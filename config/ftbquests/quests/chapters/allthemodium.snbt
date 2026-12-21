@@ -126,7 +126,7 @@
 			y: -7.5d
 		}
 	]
-	order_index: 10
+	order_index: 6
 	quest_links: [ ]
 	quests: [
 		{
@@ -1515,6 +1515,49 @@
 			}]
 			x: 9.0d
 			y: -3.5d
+		}
+		{
+			id: "6EDAB29FBD3C60A3"
+			rewards: [{
+				auto: "enabled"
+				id: "74709C920F94568E"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "square"
+			tasks: [{
+				biome: "minecraft:deep_dark"
+				icon: {
+					id: "minecraft:sculk"
+				}
+				id: "1D48B6FC70F5C745"
+				type: "biome"
+			}]
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["6EDAB29FBD3C60A3"]
+			id: "6D09511D64DDC282"
+			rewards: [{
+				auto: "enabled"
+				id: "782111BABFD41516"
+				type: "xp"
+				xp: 250
+			}]
+			shape: "octagon"
+			size: 1.9d
+			tasks: [{
+				advancement: "nossa:tronco/warden_derrotado"
+				criterion: ""
+				icon: {
+					id: "minecraft:sculk_shrieker"
+				}
+				id: "3CE7EE7C2F5814A5"
+				type: "advancement"
+			}]
+			x: 2.0d
+			y: 4.0d
 		}
 	]
 }

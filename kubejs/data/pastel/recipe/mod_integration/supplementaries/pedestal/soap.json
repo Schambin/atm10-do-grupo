@@ -1,0 +1,32 @@
+{
+  "type": "pastel:pedestal_shapeless",
+  "time": 50,
+  "tier": "basic",
+  "experience": 0.25,
+  "ingredients": [
+    "minecraft:water_bucket",
+    "pastel:ash_flakes",
+    "pastel:ash_flakes",
+    "pastel:ash_flakes",
+    "pastel:ash_flakes",
+    "minecraft:porkchop"
+  ],
+  "result": {
+    "id": "supplementaries:soap",
+    "count": 6
+  },
+  "required_advancement": "pastel:hidden/collect_ash",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "supplementaries"
+    }
+  ],
+  "colors": {
+    "pastel:cyan": 0,
+    "pastel:magenta": 0,
+    "pastel:yellow": 0,
+    "pastel:white": 0,
+    "pastel:black": 0
+  }
+}

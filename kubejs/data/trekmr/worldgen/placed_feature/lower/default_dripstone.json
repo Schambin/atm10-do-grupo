@@ -1,0 +1,31 @@
+{
+ "feature": "trek:monster_room/lower/default",
+ "placement": [
+  {
+   "type": "minecraft:count",
+   "count": 4
+  },
+  {
+   "type": "minecraft:rarity_filter",
+   "chance": 8800
+  },
+  {
+   "type": "minecraft:in_square"
+  },
+  {
+   "type": "minecraft:height_range",
+   "height": {
+    "type": "minecraft:uniform",
+    "max_inclusive": {
+     "absolute": 15
+    },
+    "min_inclusive": {
+     "above_bottom": 34
+    }
+   }
+  },
+  {
+   "type": "minecraft:biome"
+  }
+ ]
+}

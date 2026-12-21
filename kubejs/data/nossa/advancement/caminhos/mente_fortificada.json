@@ -1,0 +1,17 @@
+{
+  "criteria": {
+    "efeito": {
+      "trigger": "minecraft:effects_changed",
+      "conditions": {
+        "effects": {
+          "frightsdelight:fortified_mind": {}
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "efeito"
+    ]
+  ]
+}

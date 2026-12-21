@@ -1,0 +1,1 @@
+{"criteria":{"golpe_final":{"trigger":"minecraft:player_killed_entity","conditions":{"entity":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"type":"deep_aether:eots_controller"}}]}},"por_perto":{"trigger":"minecraft:impossible"}},"requirements":[["golpe_final","por_perto"]]}

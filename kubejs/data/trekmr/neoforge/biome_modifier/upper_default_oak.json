@@ -1,0 +1,6 @@
+{
+ "type": "neoforge:add_features",
+ "biomes": "#trek:forest/oak/is_oak_forest",
+ "features": "trekmr:upper/default_oak",
+ "step": "underground_structures"
+}

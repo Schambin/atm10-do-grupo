@@ -1,0 +1,13 @@
+name = "Wetland Whimsy"
+filename = "wetland_whimsy-2.1.2-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "fea9722d831a5d6b92e927edc7155cc1e7d98852"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10281957
+project-id = 1164728

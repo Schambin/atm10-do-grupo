@@ -42,7 +42,14 @@
     "com.github.alexthe666.alexsmobs.client.gui.GUIAnimalDictionary": true,
     "hellfirepvp.astralsorcery.client.screen.tome.TomePagesScreen": true,
     "hellfirepvp.astralsorcery.client.screen.tome.TomeResearchScreen": true,
-    "hellfirepvp.astralsorcery.client.screen.container.ScreenContainerTomePapers": true
+    "hellfirepvp.astralsorcery.client.screen.container.ScreenContainerTomePapers": true,
+    "net.p3pp3rf1y.sophisticatedbackpacks.client.gui.BackpackScreen": true,
+    "net.p3pp3rf1y.sophisticatedbackpacks.client.gui.BackpackSettingsScreen": true,
+    "net.joefoxe.hexerei.screen.BookOfShadowsScreen": true,
+    "it.hurts.sskirillss.relics.client.screen.description.research.AbilityResearchScreen": true,
+    "cy.jdkdigital.trophymanager.client.gui.TrophyScreen": true,
+    "com.hollingsworth.arsnouveau.client.gui.documentation.IndexScreen": true,
+    "com.chaosthedude.naturescompass.gui.NaturesCompassScreen": true
   },
   "hideBackground": {
     "dev.ftb.mods.ftblibrary.ui.ScreenWrapper": true,
@@ -67,6 +74,12 @@
     "com.github.alexthe666.alexsmobs.client.gui.GUIAnimalDictionary": true,
     "hellfirepvp.astralsorcery.client.screen.tome.TomePagesScreen": true,
     "hellfirepvp.astralsorcery.client.screen.tome.TomeResearchScreen": true,
-    "hellfirepvp.astralsorcery.client.screen.container.ScreenContainerTomePapers": true
+    "hellfirepvp.astralsorcery.client.screen.container.ScreenContainerTomePapers": true,
+    "net.p3pp3rf1y.sophisticatedbackpacks.client.gui.BackpackScreen": true,
+    "net.p3pp3rf1y.sophisticatedbackpacks.client.gui.BackpackSettingsScreen": true,
+    "net.joefoxe.hexerei.screen.BookOfShadowsScreen": true,
+    "it.hurts.sskirillss.relics.client.screen.description.research.AbilityResearchScreen": true,
+    "cy.jdkdigital.trophymanager.client.gui.TrophyScreen": true,
+    "com.hollingsworth.arsnouveau.client.gui.documentation.IndexScreen": true
   }
 }

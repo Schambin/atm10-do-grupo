@@ -1,0 +1,74 @@
+{
+  "criteria": {
+    "engineer": {
+      "trigger": "minecraft:villager_trade",
+      "conditions": {
+        "villager": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "nbt": "{VillagerData:{profession:\"immersiveengineering:engineer\"}}"
+            }
+          }
+        ]
+      }
+    },
+    "fluix_researcher": {
+      "trigger": "minecraft:villager_trade",
+      "conditions": {
+        "villager": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "nbt": "{VillagerData:{profession:\"ae2:fluix_researcher\"}}"
+            }
+          }
+        ]
+      }
+    },
+    "jeweler": {
+      "trigger": "minecraft:villager_trade",
+      "conditions": {
+        "villager": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "nbt": "{VillagerData:{profession:\"irons_jewelry:jeweler\"}}"
+            }
+          }
+        ]
+      }
+    },
+    "mechanic": {
+      "trigger": "minecraft:villager_trade",
+      "conditions": {
+        "villager": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "nbt": "{VillagerData:{profession:\"pneumaticcraft:mechanic\"}}"
+            }
+          }
+        ]
+      }
+    },
+    "beekeeper": {
+      "trigger": "minecraft:villager_trade",
+      "conditions": {
+        "villager": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "nbt": "{VillagerData:{profession:\"productivebees:beekeeper\"}}"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

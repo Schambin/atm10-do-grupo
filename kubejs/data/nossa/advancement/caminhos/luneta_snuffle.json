@@ -1,0 +1,15 @@
+{
+  "criteria": {
+    "entrada": {
+      "trigger": "fieldguide:entry_unlocked",
+      "conditions": {
+        "entry": "entity:snuffles/snuffle"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "entrada"
+    ]
+  ]
+}

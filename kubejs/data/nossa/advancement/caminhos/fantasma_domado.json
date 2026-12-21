@@ -1,0 +1,38 @@
+{
+  "criteria": {
+    "grande": {
+      "trigger": "minecraft:tame_animal",
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "ghosts:ghost"
+            }
+          }
+        ]
+      }
+    },
+    "pequeno": {
+      "trigger": "minecraft:tame_animal",
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "ghosts:small_ghost"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "grande",
+      "pequeno"
+    ]
+  ]
+}

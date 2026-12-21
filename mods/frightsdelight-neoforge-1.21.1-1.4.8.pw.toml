@@ -1,0 +1,13 @@
+name = "Fright's Delight"
+filename = "frightsdelight-neoforge-1.21.1-1.4.8.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "fe92b14b28156efce31d1e3691de52acc46d266e"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8058022
+project-id = 927591

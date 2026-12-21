@@ -1,0 +1,13 @@
+name = "Death Knell"
+filename = "deathknell-neoforge-1.21.1-21.1.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "959167605e4182f1da8ea7a66b5994e30ddab4d8"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7132107
+project-id = 538316

@@ -1,0 +1,13 @@
+name = "Giant Spawn"
+filename = "giantspawn-1.21.1-5.6.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "16a2f7acc433b559ab889ba95a6491d6fac50c7b"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9265104
+project-id = 347921

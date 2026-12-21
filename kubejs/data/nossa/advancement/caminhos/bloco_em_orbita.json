@@ -1,0 +1,20 @@
+{
+  "criteria": {
+    "colocou": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "dimension": "ad_astra:earth_orbit"
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,13 @@
+name = "BetterVannilaFishes-1.21.1-1.1.4"
+filename = "BetterVannilaFishes-1.21.1-1.1.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/UxfA1SOf/versions/kPcXsYaH/BetterVannilaFishes-1.21.1-1.1.4.jar"
+hash-format = "sha512"
+hash = "7458ab098f5fa118c6525ee7425446775b3f63a7d086e6dc25076cd3bce71b78f8f73daf3fa96cfc140ed3d84cbb82761dccc49db14f9d457939e922a50a5400"
+
+[update]
+[update.modrinth]
+mod-id = "UxfA1SOf"
+version = "kPcXsYaH"

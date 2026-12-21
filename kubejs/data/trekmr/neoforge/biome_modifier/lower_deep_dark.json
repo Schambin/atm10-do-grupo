@@ -1,0 +1,6 @@
+{
+ "type": "neoforge:add_features",
+ "biomes": "minecraft:deep_dark",
+ "features": "trekmr:lower/deep_dark",
+ "step": "underground_structures"
+}

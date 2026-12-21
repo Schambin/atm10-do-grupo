@@ -1,0 +1,15 @@
+{
+	"//": "These settings are easier to change in-game! Mod List -> Spiders Produce Webs -> Config",
+	"Enable Spiders Produce Webs": {
+		"//": "Whether Spiders Produce Webs is enabled. When disabled, none of its features run and its other settings are hidden. Takes effect after a restart.",
+		"value": true
+	},
+	"maxDistanceToSpiderBlocks": {
+		"//": "The maximum distance in blocks the player can be away from a spider in order for the it to produce a web periodically. min: 1, max: 256",
+		"value": 32
+	},
+	"spiderWebProduceDelayTicks": {
+		"//": "The delay in between spiders producing a web in ticks (1 second = 20 ticks). min: 1, max: 72,000",
+		"value": 12000
+	}
+}

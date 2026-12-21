@@ -1,0 +1,93 @@
+{
+  "criteria": {
+    "lone_citadel0": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": "nova_structures:lone_citadel"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "toxic_lair1": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": "nova_structures:toxic_lair"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "witch_villa2": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": "nova_structures:witch_villa"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "trident_trial_monument3": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": "nova_structures:trident_trial_monument"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "illager_manor4": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": "nova_structures:illager_manor"
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "lone_citadel0",
+      "toxic_lair1",
+      "witch_villa2",
+      "trident_trial_monument3",
+      "illager_manor4"
+    ]
+  ]
+}
