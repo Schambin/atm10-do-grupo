@@ -4,6 +4,10 @@ Pack do grupo: ATM10 8.6 (Minecraft 1.21.1, NeoForge 21.1.266) mais os nossos ex
 Ele está no formato [packwiz](https://packwiz.infra.link/), e o [Prism Launcher](https://prismlauncher.org/)
 de cada jogador lê este repositório e se atualiza sozinho ao abrir o jogo.
 
+## Atualização de 21/12/2026
+
+A [revisão f28b434](https://github.com/Schambin/atm10-do-grupo/commit/f28b434cb4c8923723626802713ad99c685e0097) ajustou a geração da vila piglin, da torre oceânica e das masmorras pequenas do Nether. No End, ajustou o terreno de sete navios e quatro estruturas terrestres. Essa revisão não mudou os mods nem as quests.
+
 ## Pra jogar (só na primeira vez)
 
 1. Instale o [Prism Launcher](https://prismlauncher.org/) e entre com a conta Microsoft.
@@ -25,9 +29,17 @@ confere este repositório e baixa só o que mudou. Se nada mudou, ela some em 1�
    ```powershell
    python pack/montar_packwiz.py "$env:USERPROFILE\curseforge\minecraft\Instances\All the Mods 10 - ATM10"
    ```
-3. Subir:
+3. Confira o que mudou antes de publicar. Revise o índice do packwiz, os arquivos gerados e as alterações locais. Se houver mudanças de quests, valide-as antes de incluí-las. Com a publicação aprovada, adicione somente os arquivos revisados:
    ```powershell
-   cd packwiz-pack; git add -A; git commit -m "o que mudou"; git push
+   Set-Location packwiz-pack
+   git status --short
+   git add -p
+   # Para arquivos novos, use git add -- seguido dos caminhos aprovados.
+   git diff --cached --stat
+   git diff --cached
+   # Confirme que todos os arquivos referenciados pelo índice estão incluídos.
+   git commit -m "o que mudou"
+   git push
    ```
 
 ### O que acontece em cada tipo de mudança
