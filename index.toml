@@ -2810,7 +2810,7 @@ hash = "bee127c63e3d54f22375133a793c8a9e2ed838c121dd3f4108d3bddd4d2b4c52"
 
 [[files]]
 file = "config/betterdungeons-neoforge-1_21.toml"
-hash = "b03069c030f940550b4436d2f7c3dab582efa2fcc32b221ac30dbcb0617eab7f"
+hash = "ff23be0a22142371d4cdee81772a0e76b3055f78c9cb177e65e21cb9980d9d33"
 
 [[files]]
 file = "config/betterendisland-neoforge-1_21.toml"
@@ -10152,6 +10152,62 @@ hash = "d5f0ed8390618c769d9cb40a77df04779b7bbe636343b753c1ed6f92d325ae2b"
 [[files]]
 file = "config/openloader/options.json"
 hash = "aecd2d223c33257182654d3e8d5286c414508706fa0f0f33b868d4c1c9b7b786"
+
+[[files]]
+file = "config/openloader/packs/atm10g-end-terreno/data/mes/worldgen/structure/enderkeep_courtyard.json"
+hash = "909c6e5207e28b87f626e295731591edf4bf294958904e281134036af1195787"
+
+[[files]]
+file = "config/openloader/packs/atm10g-end-terreno/data/mes/worldgen/structure/manuscript_shrine.json"
+hash = "8f773edba4b6513a524e19b58479d837530b7e7005f3096c656f54bac696892f"
+
+[[files]]
+file = "config/openloader/packs/atm10g-end-terreno/data/mes/worldgen/structure/mega_ship.json"
+hash = "6f9a04767210d9196e41cc81fa39520d0f9f6213f433f085e9f1eee74644a606"
+
+[[files]]
+file = "config/openloader/packs/atm10g-end-terreno/data/mes/worldgen/structure/mega_ship_crashed.json"
+hash = "e02080769e16e08fe831f276e93d8823105563ae62ae8d4bce116822a14b483e"
+
+[[files]]
+file = "config/openloader/packs/atm10g-end-terreno/data/mes/worldgen/structure/mega_ship_crashed_2.json"
+hash = "75d9454a8e3d55d20223f1cc8a42a1a138d50906ef37b67a42ef799d6d7b507b"
+
+[[files]]
+file = "config/openloader/packs/atm10g-end-terreno/data/mes/worldgen/structure/mega_ship_crashed_deepslate.json"
+hash = "04cf14263c1d5c9f51ac719f78936377d79a55416ed6e20ea441f3254725f89c"
+
+[[files]]
+file = "config/openloader/packs/atm10g-end-terreno/data/mes/worldgen/structure/mega_ship_deepslate.json"
+hash = "dd47e4cc217157d19f4f977f5ea101c0cf354da7837745137fadf982798f5eb0"
+
+[[files]]
+file = "config/openloader/packs/atm10g-end-terreno/data/mes/worldgen/structure/mega_ship_deepslate_2.json"
+hash = "a6797b132d72c9f157a5fb476931ae99b4899763d0a3561d2b9f57b95d37e533"
+
+[[files]]
+file = "config/openloader/packs/atm10g-end-terreno/data/mes/worldgen/structure/mega_ship_deepslate_3.json"
+hash = "859a6aadf121a943bb42913341d3486d34adfa290f8137aae94080a3de40af1e"
+
+[[files]]
+file = "config/openloader/packs/atm10g-end-terreno/data/mes/worldgen/structure/mystical_archway.json"
+hash = "592ad6a896cfb74f5108475526868e88e8af0079b1d1479378d6d46c1361f110"
+
+[[files]]
+file = "config/openloader/packs/atm10g-end-terreno/data/repurposed_structures/worldgen/structure/outpost_end.json"
+hash = "a71a09c6e3122f49f30b99578b39e428366558e72777f93545a088d4afd76f8c"
+
+[[files]]
+file = "config/openloader/packs/atm10g-end-terreno/pack.mcmeta"
+hash = "d3eaca6f87c43f18c9adf3c63ab41953e65d62a2c0b56f5c403d1e44a7c56f18"
+
+[[files]]
+file = "config/openloader/packs/atm10g-vila-piglin/data/towns_and_towers/tags/worldgen/biome/has_structure/exclusives/village_piglin.json"
+hash = "3e355c4f8ec00a16af6296390c296e1d50fbbb2990aa5dea0319a4a3b928ed0b"
+
+[[files]]
+file = "config/openloader/packs/atm10g-vila-piglin/pack.mcmeta"
+hash = "c818d26d58cc2718cf8471f2de6fbd6eec136a92e45c86e0225b9ab32a99e549"
 
 [[files]]
 file = "config/oritech-client.toml"
@@ -25468,6 +25524,10 @@ file = "kubejs/data/atm10/tags/worldgen/biome/vibranium_spawnable.json"
 hash = "182a550e7712549c352408cde10cd35bba8171ae116c59fb8d62e875976ef464"
 
 [[files]]
+file = "kubejs/data/betterdungeons/worldgen/structure_set/small_nether_dungeons.json"
+hash = "8aaec91a77fa2b346ae7daf79586e191b61e6e86a30368028e1cbf4c888b631e"
+
+[[files]]
 file = "kubejs/data/bigreactors/neoforge/biome_modifier/yellorite.json"
 hash = "da39e549e359779ae5963a707ac26b8b5e6201af5fb9b009288286d4ed190cd0"
 
@@ -26618,6 +26678,10 @@ hash = "1d21e4064f27cd375fb76a5e6a9a9ba5f50521a0cc2d77abf77f391d00f3727f"
 [[files]]
 file = "kubejs/data/modularbees/kubejs/recipe_schema/treater_food.json"
 hash = "27ca063854d950dfc2392586e578dfc050030cdd68d39fc020bd1b078325771a"
+
+[[files]]
+file = "kubejs/data/mvs/worldgen/structure/ocean_tower.json"
+hash = "55dfa056e2e48a177556f1011476a205bd07e82a9a3e224619b9b39e0aafc949"
 
 [[files]]
 file = "kubejs/data/mysticalagriculture/recipe/seed/hop_graphite.json"

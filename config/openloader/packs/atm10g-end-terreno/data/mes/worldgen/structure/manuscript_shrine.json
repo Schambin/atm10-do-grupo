@@ -1,0 +1,18 @@
+{
+ "type": "moogs_structures:moogs_structures_generic_jigsaw_structure",
+ "start_pool": "mes:manuscript_shrine_start_pool",
+ "size": 1,
+ "biomes": "#mes:has_structure/end_biomes",
+ "project_start_to_heightmap": "WORLD_SURFACE_WG",
+ "terrain_height_radius_check": 1,
+ "allowed_terrain_height_range": 96,
+ "y_allowance": {
+  "min_y_allowed": 2
+ },
+ "step": "surface_structures",
+ "terrain_adaptation": "beard_thin",
+ "start_height": {
+  "absolute": 0
+ },
+ "spawn_overrides": {}
+}
