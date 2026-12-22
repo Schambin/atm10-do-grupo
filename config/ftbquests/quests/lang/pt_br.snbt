@@ -26567,4 +26567,26 @@
 	chapter.683B9136A2EE293F.chapter_subtitle: [
 		"O céu do Astral em cima, o abismo do Pastel embaixo"
 	]
+	task.3250BEF9C4DC9CB0.title: "Um bicho do Species"
+	quest.411DEBAF9ACF4DDC.quest_desc: [
+		"&eComo fazer:&r escaneie o bicho olhando pra ele com a &6luneta&r e mate em até &c10 segundos&r. O golpe final tem que ser seu."
+		"&7Melhor com um bicho que você ainda não tenha escaneado."
+	]
+	quest.3CAFA463D14EF442.quest_desc: [
+		"&eComo fazer:&r olhe com a &6luneta&r pra um bicho em chamas até o escaneamento fechar."
+		"&7Zumbi pegando fogo no sol da manhã resolve."
+	]
+	quest.22BB05E00354DBF5.quest_desc: [
+		"A quest sai quando você faz o &6capuz de falcoaria&r: couro e uma pena de papa-léguas."
+		"É com o capuz que dá pra dirigir a águia."
+	]
+	quest.51593490FAE1F5BA.quest_desc: [
+		"&eComo fazer:&r botão direito no Cruncher com &6carne ou bolo&r, até ele matar a fome."
+	]
+	quest.4C77797406516CFE.quest_desc: [
+		"&eComo fazer:&r dome o Springling com &amuda de árvore&r, monte nele e use a tecla de esticar até o pescoço chegar no máximo."
+	]
+	quest.409293E080BDABD0.quest_desc: [
+		"&eComo fazer:&r botão direito no Treeper com um &6isqueiro&r. Queimado, ele para de andar."
+	]
 }

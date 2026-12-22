@@ -1,0 +1,18 @@
+// O atalho de "O Livro das Feras" desenha o ícone da quest do Laviatã, que alternava entre as duas tarefas.
+// Aqui o ícone da quest fica fixo no Laviatã (no atalho e no capítulo de origem, que são a mesma quest).
+[29A04C06405D854F]
+icon: item:alexsmobs:tab_icon 1 0 {"minecraft:custom_data":{DisplayEntityType:"alexsmobs:laviathan"}}
+
+// O próprio atalho também, para qualquer tela que use o ícone dele.
+[555039BD46039D85]
+icon: item:alexsmobs:tab_icon 1 0 {"minecraft:custom_data":{DisplayEntityType:"alexsmobs:laviathan"}}
+
+// O tema desce da quest para as tarefas e a recompensa dela; "none" devolve a cada uma o ícone próprio.
+[75677B9013545878]
+icon: none
+
+[62D9ED3F4BA0A48D]
+icon: none
+
+[17A3F96157E005D9]
+icon: none

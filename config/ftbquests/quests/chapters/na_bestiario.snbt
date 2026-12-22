@@ -8,1654 +8,2154 @@
 	id: "101E8DB3280A42F7"
 	images: [
 		{
-			height: 1.63d
+			height: 0.47d
 			id: "71A5D0DB35AF7EFE"
 			image: "nossa:textures/questpics/piso_na_bestiario_trilha_r0_0.png"
 			order: -3
-			rotation: 90.0d
-			width: 4.48d
-			x: 0.0d
-			y: 2.4d
+			rotation: -172.57d
+			width: 5.69d
+			x: -3.9d
+			y: -0.3d
 		}
 		{
-			height: 1.63d
+			height: 0.47d
 			id: "364020F6F3F7C016"
-			image: "nossa:textures/questpics/piso_na_bestiario_trilha_r0_1.png"
+			image: "nossa:textures/questpics/piso_na_bestiario_trilha_r1_0.png"
 			order: -3
-			rotation: 36.43d
-			width: 7.07d
-			x: 2.1d
-			y: 5.45d
+			rotation: -126.87d
+			width: 4.95d
+			x: -7.4d
+			y: -2.2d
 		}
 		{
-			height: 1.63d
+			height: 0.47d
 			id: "33B86BBABCDC8FA1"
-			image: "nossa:textures/questpics/piso_na_bestiario_trilha_r0_2.png"
+			image: "nossa:textures/questpics/piso_na_bestiario_trilha_r1_1.png"
 			order: -3
-			rotation: 47.49d
-			width: 4.78d
-			x: 5.3d
-			y: 8.2d
+			rotation: -141.34d
+			width: 3.27d
+			x: -9.6d
+			y: -4.6d
 		}
 		{
-			height: 0.117d
+			height: 0.47d
 			id: "1BD9A71B3D17CCA4"
-			image: "nossa:textures/questpics/ctx_138.png"
-			order: -1
-			rotation: 90.0d
-			width: 1.614d
-			x: 0.0d
-			y: 2.314d
+			image: "nossa:textures/questpics/piso_na_bestiario_trilha_r2_0.png"
+			order: -3
+			rotation: -103.24d
+			width: 4.36d
+			x: -9.0d
+			y: -5.5d
 		}
 		{
-			height: 0.117d
+			height: 0.47d
 			id: "18AD0F7DF4A5BDD6"
-			image: "nossa:textures/questpics/ctx_382.png"
-			order: -1
-			rotation: 36.43d
-			width: 4.454d
-			x: 2.255d
-			y: 5.565d
+			image: "nossa:textures/questpics/piso_na_bestiario_trilha_r2_1.png"
+			order: -3
+			rotation: -75.96d
+			width: 6.05d
+			x: -8.8d
+			y: -9.6d
 		}
 		{
-			height: 0.117d
+			height: 0.47d
 			id: "38DC8A7AD5696510"
-			image: "nossa:textures/questpics/ctx_204.png"
-			order: -1
-			rotation: 180.0d
-			width: 2.381d
-			x: -1.914d
-			y: 3.9d
+			image: "nossa:textures/questpics/piso_na_bestiario_trilha_r3_0.png"
+			order: -3
+			rotation: -115.2d
+			width: 4.66d
+			x: -10.2d
+			y: -8.9d
 		}
 		{
-			height: 0.117d
+			height: 0.47d
 			id: "7E5DFAD1D1A3546F"
-			image: "nossa:textures/questpics/ctx_204.png"
-			order: -1
-			rotation: 0.0d
-			width: 2.381d
-			x: 1.914d
-			y: 3.9d
+			image: "nossa:textures/questpics/piso_na_bestiario_trilha_r3_1.png"
+			order: -3
+			rotation: -164.88d
+			width: 9.22d
+			x: -14.7d
+			y: -11.6d
 		}
 		{
-			height: 0.117d
+			height: 0.47d
 			id: "4CCBD25D706C9E36"
-			image: "nossa:textures/questpics/ctx_521.png"
-			order: -1
-			rotation: 166.81d
-			width: 6.084d
-			x: -3.409d
-			y: 4.699d
+			image: "nossa:textures/questpics/piso_na_bestiario_trilha_r4_0.png"
+			order: -3
+			rotation: -175.36d
+			width: 8.94d
+			x: -9.9d
+			y: -0.9d
 		}
 		{
-			height: 0.117d
+			height: 0.47d
 			id: "72AC20C551FF3554"
-			image: "nossa:textures/questpics/ctx_228.png"
-			order: -1
-			rotation: 47.49d
-			width: 2.662d
-			x: 5.314d
-			y: 8.216d
+			image: "nossa:textures/questpics/piso_na_bestiario_trilha_r4_1.png"
+			order: -3
+			rotation: -169.51d
+			width: 6.69d
+			x: -16.3d
+			y: -1.7d
 		}
 		{
-			height: 0.117d
+			height: 0.47d
 			id: "498295488F56A716"
-			image: "nossa:textures/questpics/ctx_172.png"
-			order: -1
-			rotation: 90.0d
-			width: 2.006d
-			x: 6.4d
-			y: 10.725d
-		}
-		{
-			height: 0.117d
-			id: "688329DCEAE3501B"
-			image: "nossa:textures/questpics/ctx_198.png"
-			order: -1
-			rotation: 90.0d
-			width: 2.314d
-			x: -15.4d
-			y: -15.5d
-		}
-		{
-			height: 0.117d
-			id: "311F192B9B92E3D7"
-			image: "nossa:textures/questpics/ctx_309.png"
-			order: -1
-			rotation: 43.03d
-			width: 3.602d
-			x: -32.9d
-			y: -7.6d
-		}
-		{
-			height: 0.117d
-			id: "7034CECBA4963E12"
-			image: "nossa:textures/questpics/ctx_438.png"
-			order: -1
-			rotation: 0.0d
-			width: 5.114d
-			x: -31.7d
-			y: -9.0d
-		}
-		{
-			height: 0.117d
-			id: "29AFAC818554FC4C"
-			image: "nossa:textures/questpics/ctx_237.png"
-			order: -1
-			rotation: 55.49d
-			width: 2.77d
-			x: -11.821d
-			y: -7.285d
-		}
-		{
-			height: 0.117d
-			id: "149A8D1C35B02FB2"
-			image: "nossa:textures/questpics/ctx_110.png"
-			order: -1
-			rotation: -4.4d
-			width: 1.281d
-			x: -11.561d
-			y: -9.111d
-		}
-		{
-			height: 0.117d
-			id: "49BBF802A09D28F5"
-			image: "nossa:textures/questpics/ctx_258.png"
-			order: -1
-			rotation: 90.0d
-			width: 3.014d
-			x: -21.4d
-			y: -7.2d
-		}
-		{
-			height: 0.117d
-			id: "201200508F1DB543"
-			image: "nossa:textures/questpics/ctx_198.png"
-			order: -1
-			rotation: 0.0d
-			width: 2.314d
-			x: -17.1d
-			y: -2.4d
-		}
-		{
-			height: 0.117d
-			id: "49837AE8F3D6966D"
-			image: "nossa:textures/questpics/ctx_228.png"
-			order: -1
+			image: "nossa:textures/questpics/piso_na_bestiario_trilha_r4_2.png"
+			order: -3
 			rotation: -165.96d
-			width: 2.662d
-			x: -33.8d
-			y: 6.6d
+			width: 3.17d
+			x: -20.2d
+			y: -2.5d
 		}
 		{
-			height: 0.117d
+			height: 0.47d
+			id: "688329DCEAE3501B"
+			image: "nossa:textures/questpics/piso_na_bestiario_trilha_r5_0.png"
+			order: -3
+			rotation: 132.71d
+			width: 2.34d
+			x: -6.8d
+			y: 0.05d
+		}
+		{
+			height: 0.47d
+			id: "311F192B9B92E3D7"
+			image: "nossa:textures/questpics/piso_na_bestiario_trilha_r5_1.png"
+			order: -3
+			rotation: 176.42d
+			width: 5.89d
+			x: -9.8d
+			y: 0.85d
+		}
+		{
+			height: 0.47d
+			id: "7034CECBA4963E12"
+			image: "nossa:textures/questpics/piso_na_bestiario_trilha_r6_0.png"
+			order: -3
+			rotation: 115.6d
+			width: 6.49d
+			x: -7.35d
+			y: 1.8d
+		}
+		{
+			height: 0.47d
+			id: "29AFAC818554FC4C"
+			image: "nossa:textures/questpics/piso_na_bestiario_trilha_r6_1.png"
+			order: -3
+			rotation: 96.12d
+			width: 3.57d
+			x: -8.65d
+			y: 5.6d
+		}
+		{
+			height: 0.47d
+			id: "149A8D1C35B02FB2"
+			image: "nossa:textures/questpics/piso_na_bestiario_trilha_r6_2.png"
+			order: -3
+			rotation: 122.47d
+			width: 1.8d
+			x: -9.15d
+			y: 7.55d
+		}
+		{
+			height: 0.47d
+			id: "49BBF802A09D28F5"
+			image: "nossa:textures/questpics/piso_na_bestiario_trilha_r6_3.png"
+			order: -3
+			rotation: 174.47d
+			width: 3.91d
+			x: -11.05d
+			y: 8.25d
+		}
+		{
+			height: 0.47d
+			id: "201200508F1DB543"
+			image: "nossa:textures/questpics/piso_na_bestiario_trilha_r6_4.png"
+			order: -3
+			rotation: 162.85d
+			width: 5.23d
+			x: -14.62d
+			y: 9.03d
+		}
+		{
+			height: 0.47d
+			id: "49837AE8F3D6966D"
+			image: "nossa:textures/questpics/piso_na_bestiario_trilha_r6_5.png"
+			order: -3
+			rotation: 114.59d
+			width: 4.07d
+			x: -17.32d
+			y: 11.12d
+		}
+		{
+			height: 0.47d
 			id: "1743C7E93DE1B791"
-			image: "nossa:textures/questpics/ctx_166.png"
-			order: -1
-			rotation: 168.69d
-			width: 1.933d
-			x: -34.111d
-			y: 10.062d
+			image: "nossa:textures/questpics/piso_na_bestiario_trilha_r7_0.png"
+			order: -3
+			rotation: -171.03d
+			width: 4.77d
+			x: -15.5d
+			y: -1.5d
 		}
 		{
-			height: 0.117d
+			height: 0.47d
 			id: "2C808FD162A8A49A"
-			image: "nossa:textures/questpics/ctx_190.png"
-			order: -1
-			rotation: -169.38d
-			width: 2.212d
-			x: -37.611d
-			y: 10.061d
+			image: "nossa:textures/questpics/piso_na_bestiario_trilha_r7_1.png"
+			order: -3
+			rotation: 108.43d
+			width: 6.18d
+			x: -18.2d
+			y: 0.6d
 		}
 		{
-			height: 0.117d
+			height: 0.47d
 			id: "197D78B49D79C955"
-			image: "nossa:textures/questpics/ctx_302.png"
-			order: -1
-			rotation: 59.97d
-			width: 3.527d
-			x: -28.989d
-			y: 6.549d
+			image: "nossa:textures/questpics/piso_na_bestiario_trilha_r7_2.png"
+			order: -3
+			rotation: 145.92d
+			width: 5.07d
+			x: -20.7d
+			y: 4.15d
 		}
 		{
-			height: 0.117d
+			height: 0.47d
 			id: "4325FFAA09421DC1"
-			image: "nossa:textures/questpics/ctx_443.png"
-			order: -1
-			rotation: 94.99d
-			width: 5.165d
-			x: -30.237d
-			y: 7.511d
+			image: "nossa:textures/questpics/piso_na_bestiario_trilha_r7_3.png"
+			order: -3
+			rotation: 140.19d
+			width: 2.1d
+			x: -23.0d
+			y: 5.8d
 		}
 		{
-			height: 0.117d
+			height: 0.47d
 			id: "6C62E347400D8E3B"
-			image: "nossa:textures/questpics/ctx_663.png"
-			order: -1
-			rotation: 71.99d
-			width: 7.734d
-			x: -28.818d
-			y: 8.435d
+			image: "nossa:textures/questpics/piso_na_bestiario_trilha_r8_0.png"
+			order: -3
+			rotation: 84.29d
+			width: 4.97d
+			x: -12.4d
+			y: 10.4d
 		}
 		{
-			height: 0.117d
+			height: 0.47d
 			id: "7CEF3CAF44F14D52"
-			image: "nossa:textures/questpics/ctx_502.png"
-			order: -1
-			rotation: 45.0d
-			width: 5.86d
-			x: -27.865d
-			y: 6.935d
+			image: "nossa:textures/questpics/piso_na_bestiario_trilha_r8_1.png"
+			order: -3
+			rotation: 17.1d
+			width: 3.45d
+			x: -10.9d
+			y: 12.8d
 		}
 		{
-			height: 0.117d
+			height: 0.47d
 			id: "69FB9815618D9850"
-			image: "nossa:textures/questpics/ctx_198.png"
-			order: -1
+			image: "nossa:textures/questpics/piso_na_bestiario_trilha_r9_0.png"
+			order: -3
 			rotation: 0.0d
-			width: 2.314d
-			x: -18.9d
-			y: 4.8d
+			width: 4.01d
+			x: 0.0d
+			y: 0.0d
 		}
 		{
-			height: 0.117d
+			height: 0.47d
 			id: "44CA667C255CC0EB"
-			image: "nossa:textures/questpics/ctx_208.png"
-			order: -1
-			rotation: 3.58d
-			width: 2.43d
-			x: -15.853d
-			y: 18.897d
+			image: "nossa:textures/questpics/piso_na_bestiario_trilha_r9_1.png"
+			order: -3
+			rotation: 0.95d
+			width: 7.28d
+			x: 4.6d
+			y: 0.05d
 		}
 		{
-			height: 0.117d
+			height: 0.47d
 			id: "2CF21C7AACFBCE22"
-			image: "nossa:textures/questpics/ctx_178.png"
-			order: -1
-			rotation: 90.0d
-			width: 2.081d
-			x: -20.4d
-			y: 6.2d
+			image: "nossa:textures/questpics/piso_na_bestiario_trilha_r10_0.png"
+			order: -3
+			rotation: -38.5d
+			width: 6.84d
+			x: 9.8d
+			y: -1.65d
 		}
 		{
-			height: 0.117d
+			height: 0.47d
 			id: "1A73B37C0D58BA06"
-			image: "nossa:textures/questpics/ctx_178.png"
-			order: -1
-			rotation: 90.0d
-			width: 2.081d
-			x: -20.4d
-			y: 9.0d
+			image: "nossa:textures/questpics/piso_na_bestiario_trilha_r10_1.png"
+			order: -3
+			rotation: -90.0d
+			width: 9.61d
+			x: 12.0d
+			y: -7.4d
 		}
 		{
-			height: 0.117d
+			height: 0.47d
 			id: "242C8C6612ED8097"
-			image: "nossa:textures/questpics/ctx_178.png"
-			order: -1
-			rotation: 90.0d
-			width: 2.081d
-			x: -20.4d
-			y: 11.8d
+			image: "nossa:textures/questpics/piso_na_bestiario_trilha_r11_0.png"
+			order: -3
+			rotation: -9.26d
+			width: 11.16d
+			x: 12.2d
+			y: -0.65d
 		}
 		{
-			height: 0.117d
+			height: 0.47d
 			id: "4D9927AC6B8FA591"
-			image: "nossa:textures/questpics/ctx_178.png"
-			order: -1
-			rotation: 90.0d
-			width: 2.081d
-			x: -20.4d
-			y: 14.6d
+			image: "nossa:textures/questpics/piso_na_bestiario_trilha_r11_1.png"
+			order: -3
+			rotation: -52.43d
+			width: 4.11d
+			x: 17.8d
+			y: -2.7d
 		}
 		{
-			height: 0.117d
+			height: 0.47d
 			id: "4F4CB58FF5073F97"
-			image: "nossa:textures/questpics/ctx_178.png"
-			order: -1
-			rotation: 90.0d
-			width: 2.081d
-			x: -20.4d
-			y: 17.4d
+			image: "nossa:textures/questpics/piso_na_bestiario_trilha_r11_2.png"
+			order: -3
+			rotation: -82.57d
+			width: 5.69d
+			x: 19.1d
+			y: -6.3d
 		}
 		{
-			height: 0.117d
+			height: 0.47d
 			id: "74830E770BF52A61"
-			image: "nossa:textures/questpics/ctx_168.png"
-			order: -1
-			rotation: -90.0d
-			width: 1.964d
-			x: 24.3d
-			y: -12.95d
+			image: "nossa:textures/questpics/piso_na_bestiario_trilha_r11_3.png"
+			order: -3
+			rotation: -43.45d
+			width: 6.39d
+			x: 21.3d
+			y: -10.4d
 		}
 		{
-			height: 0.117d
+			height: 0.47d
 			id: "7FC075409F47AC96"
-			image: "nossa:textures/questpics/ctx_198.png"
-			order: -1
-			rotation: -90.0d
-			width: 2.314d
-			x: 23.0d
-			y: 0.1d
+			image: "nossa:textures/questpics/piso_na_bestiario_trilha_r12_0.png"
+			order: -3
+			rotation: -1.34d
+			width: 15.22d
+			x: 14.0d
+			y: -0.05d
 		}
 		{
-			height: 0.117d
+			height: 0.47d
 			id: "73D3680BB1803FFD"
-			image: "nossa:textures/questpics/ctx_198.png"
-			order: -1
-			rotation: 0.0d
-			width: 2.314d
-			x: 24.5d
-			y: -1.4d
+			image: "nossa:textures/questpics/piso_na_bestiario_trilha_r12_1.png"
+			order: -3
+			rotation: 8.13d
+			width: 6.88d
+			x: 23.2d
+			y: 0.2d
 		}
 		{
-			height: 0.117d
+			height: 0.47d
 			id: "63E3055080394CC3"
-			image: "nossa:textures/questpics/ctx_929.png"
-			order: -1
-			rotation: 161.92d
-			width: 10.843d
-			x: 18.1d
-			y: 3.2d
+			image: "nossa:textures/questpics/piso_na_bestiario_trilha_r13_0.png"
+			order: -3
+			rotation: 34.99d
+			width: 10.25d
+			x: 11.1d
+			y: 2.55d
 		}
 		{
-			height: 0.117d
+			height: 0.47d
 			id: "79229C7F4C09A1F9"
-			image: "nossa:textures/questpics/ctx_222.png"
-			order: -1
-			rotation: 98.88d
-			width: 2.593d
-			x: 22.75d
-			y: 3.2d
+			image: "nossa:textures/questpics/piso_na_bestiario_trilha_r13_1.png"
+			order: -3
+			rotation: 39.81d
+			width: 7.57d
+			x: 17.0d
+			y: 7.0d
 		}
 		{
-			height: 0.117d
+			height: 0.47d
 			id: "544494D162D7B152"
-			image: "nossa:textures/questpics/ctx_709.png"
-			order: -1
-			rotation: 23.24d
-			width: 8.274d
-			x: 26.725d
-			y: 3.2d
+			image: "nossa:textures/questpics/piso_na_bestiario_trilha_r13_2.png"
+			order: -3
+			rotation: 90.0d
+			width: 5.65d
+			x: 19.4d
+			y: 11.3d
 		}
 		{
 			height: 0.117d
 			id: "3E203824169CB894"
-			image: "nossa:textures/questpics/ctx_1218.png"
+			image: "nossa:textures/questpics/ctx_158.png"
 			order: -1
-			rotation: 14.04d
-			width: 14.209d
-			x: 29.4d
-			y: 3.2d
+			rotation: 0.0d
+			width: 1.847d
+			x: -0.086d
+			y: 0.0d
 		}
 		{
 			height: 0.117d
 			id: "3CC653EC5D01652C"
-			image: "nossa:textures/questpics/ctx_256.png"
+			image: "nossa:textures/questpics/ctx_157.png"
 			order: -1
-			rotation: 113.63d
-			width: 2.989d
-			x: -2.1d
-			y: 9.0d
+			rotation: 122.62d
+			width: 1.827d
+			x: 0.696d
+			y: 1.412d
 		}
 		{
 			height: 0.117d
 			id: "5529277CCECD03B3"
-			image: "nossa:textures/questpics/ctx_187.png"
+			image: "nossa:textures/questpics/ctx_157.png"
 			order: -1
-			rotation: 0.0d
-			width: 2.181d
-			x: -1.4d
-			y: 10.6d
+			rotation: 82.15d
+			width: 1.829d
+			x: 1.829d
+			y: 1.662d
 		}
 		{
 			height: 0.117d
 			id: "5265422C5EA4C2FD"
-			image: "nossa:textures/questpics/ctx_187.png"
+			image: "nossa:textures/questpics/ctx_203.png"
 			order: -1
-			rotation: 0.0d
-			width: 2.181d
-			x: 1.4d
-			y: 10.6d
+			rotation: 45.0d
+			width: 2.374d
+			x: 2.951d
+			y: 1.351d
 		}
 		{
 			height: 0.117d
 			id: "3226C5D77B0EEF1D"
-			image: "nossa:textures/questpics/ctx_198.png"
+			image: "nossa:textures/questpics/ctx_377.png"
 			order: -1
-			rotation: 0.0d
-			width: 2.314d
-			x: -1.5d
-			y: -16.0d
+			rotation: 69.44d
+			width: 4.395d
+			x: 2.575d
+			y: 2.601d
 		}
 		{
 			height: 0.117d
 			id: "5AC810E49FDFAB40"
-			image: "nossa:textures/questpics/ctx_198.png"
+			image: "nossa:textures/questpics/ctx_126.png"
 			order: -1
-			rotation: 0.0d
-			width: 2.314d
-			x: -4.5d
-			y: -13.0d
+			rotation: 153.43d
+			width: 1.472d
+			x: -1.019d
+			y: 3.01d
 		}
 		{
 			height: 0.117d
 			id: "29BE09DDB8F7D23F"
-			image: "nossa:textures/questpics/ctx_207.png"
+			image: "nossa:textures/questpics/ctx_108.png"
 			order: -1
-			rotation: 0.0d
-			width: 2.414d
-			x: 1.5d
-			y: -13.0d
+			rotation: -166.61d
+			width: 1.257d
+			x: -2.977d
+			y: 3.267d
 		}
 		{
 			height: 0.117d
 			id: "670AADCC175BBCDD"
-			image: "nossa:textures/questpics/ctx_198.png"
+			image: "nossa:textures/questpics/ctx_126.png"
 			order: -1
-			rotation: -90.0d
-			width: 2.314d
-			x: -6.0d
-			y: -14.5d
+			rotation: 74.74d
+			width: 1.474d
+			x: -3.9d
+			y: -11.6d
 		}
 		{
 			height: 0.117d
 			id: "4F403FC8927546FD"
-			image: "nossa:textures/questpics/ctx_168.png"
+			image: "nossa:textures/questpics/ctx_130.png"
 			order: -1
-			rotation: 0.0d
-			width: 1.964d
-			x: 31.65d
-			y: -2.4d
+			rotation: 82.57d
+			width: 1.52d
+			x: -12.05d
+			y: 2.15d
 		}
 		{
 			height: 0.117d
 			id: "13E9F791DB64AC19"
-			image: "nossa:textures/questpics/ctx_168.png"
+			image: "nossa:textures/questpics/ctx_155.png"
 			order: -1
-			rotation: 0.0d
-			width: 1.964d
-			x: 34.35d
-			y: -2.4d
+			rotation: 20.56d
+			width: 1.804d
+			x: -11.0d
+			y: 1.45d
 		}
 		{
 			height: 0.117d
 			id: "1500A208020CA9F9"
-			image: "nossa:textures/questpics/ctx_173.png"
+			image: "nossa:textures/questpics/ctx_113.png"
 			order: -1
-			rotation: 0.0d
-			width: 2.014d
-			x: 37.071d
-			y: -2.4d
+			rotation: 150.52d
+			width: 1.321d
+			x: -26.271d
+			y: -12.881d
 		}
 		{
 			height: 0.117d
 			id: "7021BDB50D8E4F9A"
-			image: "nossa:textures/questpics/ctx_873.png"
+			image: "nossa:textures/questpics/ctx_88.png"
 			order: -1
-			rotation: 0.0d
-			width: 10.19d
-			x: 19.425d
-			y: -17.0d
+			rotation: -146.98d
+			width: 1.022d
+			x: -26.117d
+			y: -14.326d
 		}
 		{
 			height: 0.117d
 			id: "4B98EC79DDC4D92A"
-			image: "nossa:textures/questpics/ctx_903.png"
+			image: "nossa:textures/questpics/ctx_136.png"
 			order: -1
-			rotation: 0.0d
-			width: 10.54d
-			x: 29.325d
-			y: -17.0d
+			rotation: 104.62d
+			width: 1.587d
+			x: -18.7d
+			y: -11.45d
 		}
 		{
 			height: 0.117d
 			id: "30D0C436E5474BD2"
-			image: "nossa:textures/questpics/ctx_385.png"
+			image: "nossa:textures/questpics/ctx_122.png"
 			order: -1
-			rotation: 146.31d
-			width: 4.493d
-			x: 12.525d
-			y: -15.65d
+			rotation: -169.7d
+			width: 1.422d
+			x: -25.5d
+			y: -9.9d
 		}
 		{
 			height: 0.117d
 			id: "57CCC9252B848E8A"
-			image: "nossa:textures/questpics/ctx_173.png"
+			image: "nossa:textures/questpics/ctx_129.png"
 			order: -1
-			rotation: 90.0d
-			width: 2.014d
-			x: 10.5d
-			y: -10.271d
+			rotation: 175.03d
+			width: 1.507d
+			x: -19.15d
+			y: 15.1d
 		}
 		{
 			height: 0.117d
 			id: "16D3C1B88A019D4C"
-			image: "nossa:textures/questpics/ctx_173.png"
+			image: "nossa:textures/questpics/ctx_119.png"
 			order: -1
-			rotation: 90.0d
-			width: 2.014d
-			x: 10.5d
-			y: -7.529d
+			rotation: -15.64d
+			width: 1.393d
+			x: -16.536d
+			y: 16.902d
 		}
 		{
 			height: 0.117d
 			id: "11F9917FD5AF6783"
-			image: "nossa:textures/questpics/ctx_204.png"
+			image: "nossa:textures/questpics/ctx_88.png"
 			order: -1
-			rotation: 116.57d
-			width: 2.386d
-			x: 13.865d
-			y: -15.631d
+			rotation: 26.57d
+			width: 1.022d
+			x: -13.908d
+			y: 17.096d
 		}
 		{
 			height: 0.117d
 			id: "530DCE717039C847"
-			image: "nossa:textures/questpics/ctx_173.png"
+			image: "nossa:textures/questpics/ctx_183.png"
 			order: -1
-			rotation: 90.0d
-			width: 2.014d
-			x: 13.2d
-			y: -12.971d
+			rotation: -175.91d
+			width: 2.139d
+			x: -19.421d
+			y: 12.498d
 		}
 		{
 			height: 0.117d
 			id: "4C6FF5917D02F953"
-			image: "nossa:textures/questpics/ctx_168.png"
+			image: "nossa:textures/questpics/ctx_214.png"
 			order: -1
-			rotation: 90.0d
-			width: 1.964d
-			x: 13.2d
-			y: -10.25d
+			rotation: -135.0d
+			width: 2.494d
+			x: -19.115d
+			y: 11.485d
 		}
 		{
 			height: 0.117d
 			id: "1CFA237950CC504D"
-			image: "nossa:textures/questpics/ctx_200.png"
+			image: "nossa:textures/questpics/ctx_203.png"
 			order: -1
-			rotation: 63.43d
-			width: 2.336d
-			x: 15.225d
-			y: -15.65d
+			rotation: -91.91d
+			width: 2.366d
+			x: -18.051d
+			y: 11.079d
 		}
 		{
 			height: 0.117d
 			id: "2790F8401C609149"
-			image: "nossa:textures/questpics/ctx_173.png"
+			image: "nossa:textures/questpics/ctx_214.png"
 			order: -1
-			rotation: 90.0d
-			width: 2.014d
-			x: 15.9d
-			y: -12.929d
+			rotation: -47.6d
+			width: 2.497d
+			x: -16.936d
+			y: 11.434d
 		}
 		{
 			height: 0.117d
 			id: "4C2424F1ADA2EB50"
-			image: "nossa:textures/questpics/ctx_173.png"
+			image: "nossa:textures/questpics/ctx_109.png"
 			order: -1
-			rotation: 90.0d
-			width: 2.014d
-			x: 15.9d
-			y: -10.271d
+			rotation: -115.35d
+			width: 1.266d
+			x: -10.05d
+			y: 12.25d
 		}
 		{
 			height: 0.117d
 			id: "679C7F41DD4C42A7"
-			image: "nossa:textures/questpics/ctx_385.png"
+			image: "nossa:textures/questpics/ctx_90.png"
 			order: -1
-			rotation: 33.69d
-			width: 4.493d
-			x: 16.575d
-			y: -15.65d
+			rotation: 43.15d
+			width: 1.047d
+			x: 3.023d
+			y: 17.772d
 		}
 		{
 			height: 0.117d
 			id: "59E7248D937CFA08"
-			image: "nossa:textures/questpics/ctx_168.png"
+			image: "nossa:textures/questpics/ctx_145.png"
 			order: -1
-			rotation: 90.0d
-			width: 1.964d
-			x: 18.6d
-			y: -12.95d
+			rotation: -21.37d
+			width: 1.695d
+			x: -8.45d
+			y: 12.75d
 		}
 		{
 			height: 0.117d
 			id: "4138D7CAD648B5F6"
-			image: "nossa:textures/questpics/ctx_168.png"
+			image: "nossa:textures/questpics/ctx_151.png"
 			order: -1
-			rotation: 90.0d
-			width: 1.964d
-			x: 18.6d
-			y: -10.25d
+			rotation: -9.09d
+			width: 1.768d
+			x: -6.05d
+			y: 12.1d
 		}
 		{
 			height: 0.117d
 			id: "1495C3B3E5C279D6"
-			image: "nossa:textures/questpics/ctx_280.png"
+			image: "nossa:textures/questpics/ctx_161.png"
 			order: -1
-			rotation: 135.0d
-			width: 3.269d
-			x: 22.95d
-			y: -15.65d
+			rotation: 8.75d
+			width: 1.883d
+			x: -3.5d
+			y: 12.1d
 		}
 		{
 			height: 0.117d
 			id: "26FEFA91D486383C"
 			image: "nossa:textures/questpics/ctx_158.png"
 			order: -1
-			rotation: 90.0d
-			width: 1.839d
-			x: 21.6d
-			y: -13.004d
+			rotation: 22.62d
+			width: 1.847d
+			x: -1.0d
+			y: 12.8d
 		}
 		{
 			height: 0.117d
 			id: "1EB76E615D69AD61"
-			image: "nossa:textures/questpics/ctx_168.png"
+			image: "nossa:textures/questpics/ctx_156.png"
 			order: -1
-			rotation: 90.0d
-			width: 1.964d
-			x: 24.3d
-			y: -15.65d
+			rotation: 35.54d
+			width: 1.825d
+			x: 1.25d
+			y: 14.05d
 		}
 		{
 			height: 0.117d
 			id: "2610113B5D4FB1DA"
-			image: "nossa:textures/questpics/ctx_178.png"
+			image: "nossa:textures/questpics/ctx_99.png"
 			order: -1
-			rotation: 90.0d
-			width: 2.072d
-			x: 24.3d
-			y: -10.204d
+			rotation: -71.11d
+			width: 1.156d
+			x: 25.475d
+			y: -13.95d
 		}
 		{
 			height: 0.117d
 			id: "15E45A9DB254F687"
-			image: "nossa:textures/questpics/ctx_280.png"
+			image: "nossa:textures/questpics/ctx_164.png"
 			order: -1
-			rotation: 45.0d
-			width: 3.269d
-			x: 25.65d
-			y: -15.65d
+			rotation: -119.98d
+			width: 1.916d
+			x: 18.564d
+			y: 12.152d
 		}
 		{
 			height: 0.117d
 			id: "1AD68515BC224013"
-			image: "nossa:textures/questpics/ctx_168.png"
+			image: "nossa:textures/questpics/ctx_208.png"
 			order: -1
-			rotation: 90.0d
-			width: 1.964d
-			x: 27.0d
-			y: -12.95d
+			rotation: -1.85d
+			width: 2.432d
+			x: 19.45d
+			y: 10.95d
 		}
 		{
 			height: 0.117d
 			id: "1955CD619CBFA5FF"
-			image: "nossa:textures/questpics/ctx_385.png"
+			image: "nossa:textures/questpics/ctx_669.png"
 			order: -1
-			rotation: 146.31d
-			width: 4.493d
-			x: 32.325d
-			y: -15.65d
+			rotation: 175.82d
+			width: 7.807d
+			x: 15.215d
+			y: 13.906d
 		}
 		{
 			height: 0.117d
 			id: "180EE26C1B7B941A"
-			image: "nossa:textures/questpics/ctx_168.png"
+			image: "nossa:textures/questpics/ctx_376.png"
 			order: -1
-			rotation: 90.0d
-			width: 1.964d
-			x: 30.3d
-			y: -12.95d
+			rotation: 79.11d
+			width: 4.392d
+			x: 19.916d
+			y: 16.284d
 		}
 		{
 			height: 0.117d
 			id: "10EB9BB4D07AAAE6"
-			image: "nossa:textures/questpics/ctx_168.png"
+			image: "nossa:textures/questpics/ctx_667.png"
 			order: -1
-			rotation: 90.0d
-			width: 1.964d
-			x: 30.3d
-			y: -10.25d
+			rotation: 1.4d
+			width: 7.784d
+			x: 23.586d
+			y: 13.702d
 		}
 		{
 			height: 0.117d
 			id: "3281619CDF0A4EAF"
-			image: "nossa:textures/questpics/ctx_168.png"
+			image: "nossa:textures/questpics/ctx_568.png"
 			order: -1
-			rotation: 90.0d
-			width: 1.964d
-			x: 30.3d
-			y: -7.55d
+			rotation: 123.69d
+			width: 6.628d
+			x: 17.352d
+			y: 16.671d
 		}
 		{
 			height: 0.117d
 			id: "4C4BCAC54813B4E6"
-			image: "nossa:textures/questpics/ctx_200.png"
+			image: "nossa:textures/questpics/ctx_137.png"
 			order: -1
-			rotation: 116.57d
-			width: 2.336d
-			x: 33.675d
-			y: -15.65d
+			rotation: -87.51d
+			width: 1.6d
+			x: 3.05d
+			y: -4.15d
 		}
 		{
 			height: 0.117d
 			id: "32D30A83736F4406"
-			image: "nossa:textures/questpics/ctx_168.png"
+			image: "nossa:textures/questpics/ctx_113.png"
 			order: -1
-			rotation: 90.0d
-			width: 1.964d
-			x: 33.0d
-			y: -12.95d
+			rotation: -165.96d
+			width: 1.319d
+			x: 2.1d
+			y: -5.55d
 		}
 		{
 			height: 0.117d
 			id: "5D36BD54D28F47B8"
-			image: "nossa:textures/questpics/ctx_168.png"
+			image: "nossa:textures/questpics/ctx_92.png"
 			order: -1
-			rotation: 90.0d
-			width: 1.964d
-			x: 33.0d
-			y: -10.25d
+			rotation: 165.96d
+			width: 1.069d
+			x: 0.204d
+			y: -5.576d
 		}
 		{
 			height: 0.117d
 			id: "12C21D2112AF1FE3"
-			image: "nossa:textures/questpics/ctx_168.png"
+			image: "nossa:textures/questpics/ctx_103.png"
 			order: -1
-			rotation: 90.0d
-			width: 1.964d
-			x: 33.0d
-			y: -7.55d
+			rotation: -161.57d
+			width: 1.196d
+			x: -26.469d
+			y: -3.423d
 		}
 		{
 			height: 0.117d
 			id: "2F6CA2467C98E7BA"
-			image: "nossa:textures/questpics/ctx_200.png"
+			image: "nossa:textures/questpics/ctx_110.png"
 			order: -1
-			rotation: 63.43d
-			width: 2.336d
-			x: 35.025d
-			y: -15.65d
+			rotation: 98.13d
+			width: 1.289d
+			x: -21.55d
+			y: -1.75d
 		}
 		{
 			height: 0.117d
 			id: "3B5891EAEBC61606"
-			image: "nossa:textures/questpics/ctx_168.png"
+			image: "nossa:textures/questpics/ctx_118.png"
 			order: -1
-			rotation: 90.0d
-			width: 1.964d
-			x: 35.7d
-			y: -12.95d
+			rotation: 174.56d
+			width: 1.375d
+			x: -25.35d
+			y: -0.9d
 		}
 		{
 			height: 0.117d
 			id: "1F89883EFCC705C2"
-			image: "nossa:textures/questpics/ctx_168.png"
+			image: "nossa:textures/questpics/ctx_114.png"
 			order: -1
-			rotation: 90.0d
-			width: 1.964d
-			x: 35.7d
-			y: -10.25d
+			rotation: -158.2d
+			width: 1.327d
+			x: -22.4d
+			y: -3.2d
 		}
 		{
 			height: 0.117d
 			id: "72274162B05369A8"
-			image: "nossa:textures/questpics/ctx_168.png"
+			image: "nossa:textures/questpics/ctx_114.png"
 			order: -1
-			rotation: 90.0d
-			width: 1.964d
-			x: 35.7d
-			y: -7.55d
+			rotation: -158.2d
+			width: 1.327d
+			x: -24.6d
+			y: 5.9d
 		}
 		{
 			height: 0.117d
 			id: "729F912D1F961362"
-			image: "nossa:textures/questpics/ctx_385.png"
+			image: "nossa:textures/questpics/ctx_118.png"
 			order: -1
-			rotation: 33.69d
-			width: 4.493d
-			x: 36.375d
-			y: -15.65d
+			rotation: 180.0d
+			width: 1.38d
+			x: -26.7d
+			y: 5.5d
 		}
 		{
 			height: 0.117d
 			id: "643B521912C690D7"
-			image: "nossa:textures/questpics/ctx_168.png"
+			image: "nossa:textures/questpics/ctx_110.png"
 			order: -1
-			rotation: 90.0d
-			width: 1.964d
-			x: 38.4d
-			y: -12.95d
+			rotation: 156.8d
+			width: 1.279d
+			x: -28.771d
+			y: 5.916d
 		}
 		{
 			height: 0.117d
 			id: "5B7B42F24242B65E"
-			image: "nossa:textures/questpics/ctx_158.png"
+			image: "nossa:textures/questpics/ctx_74.png"
 			order: -1
-			rotation: 90.0d
-			width: 1.839d
-			x: 38.4d
-			y: -10.304d
+			rotation: 154.65d
+			width: 0.866d
+			x: 10.895d
+			y: -12.077d
 		}
 		{
 			height: 0.117d
 			id: "50933478A9CEDE8E"
-			image: "nossa:textures/questpics/ctx_158.png"
+			image: "nossa:textures/questpics/ctx_93.png"
 			order: -1
-			rotation: 90.0d
-			width: 1.839d
-			x: 38.4d
-			y: -7.496d
+			rotation: 119.93d
+			width: 1.085d
+			x: 8.086d
+			y: -10.244d
 		}
 		{
 			height: 0.117d
 			id: "28A5C5CB1C5B45E6"
-			image: "nossa:textures/questpics/ctx_280.png"
+			image: "nossa:textures/questpics/ctx_89.png"
 			order: -1
-			rotation: 135.0d
-			width: 3.269d
-			x: 11.85d
-			y: 6.15d
+			rotation: 96.01d
+			width: 1.043d
+			x: 7.5d
+			y: -8.45d
 		}
 		{
 			height: 0.117d
 			id: "3382E141F68B74FF"
-			image: "nossa:textures/questpics/ctx_168.png"
+			image: "nossa:textures/questpics/ctx_89.png"
 			order: -1
-			rotation: 90.0d
-			width: 1.964d
-			x: 10.5d
-			y: 8.85d
+			rotation: 83.99d
+			width: 1.043d
+			x: 7.5d
+			y: -6.55d
 		}
 		{
 			height: 0.117d
 			id: "67C839E8A1B7B6BF"
-			image: "nossa:textures/questpics/ctx_168.png"
+			image: "nossa:textures/questpics/ctx_95.png"
 			order: -1
-			rotation: 90.0d
-			width: 1.964d
-			x: 10.5d
-			y: 11.55d
+			rotation: 65.43d
+			width: 1.109d
+			x: 8.009d
+			y: -4.706d
 		}
 		{
 			height: 0.117d
 			id: "13679B5B9F47E1D9"
-			image: "nossa:textures/questpics/ctx_168.png"
+			image: "nossa:textures/questpics/ctx_74.png"
 			order: -1
-			rotation: 90.0d
-			width: 1.964d
-			x: 10.5d
-			y: 14.25d
+			rotation: 25.35d
+			width: 0.866d
+			x: 13.105d
+			y: -12.077d
 		}
 		{
 			height: 0.117d
 			id: "10398EFF53262CDE"
-			image: "nossa:textures/questpics/ctx_168.png"
+			image: "nossa:textures/questpics/ctx_93.png"
 			order: -1
-			rotation: 90.0d
-			width: 1.964d
-			x: 13.2d
-			y: 6.15d
+			rotation: 60.07d
+			width: 1.085d
+			x: 15.914d
+			y: -10.244d
 		}
 		{
 			height: 0.117d
 			id: "30B90F30F7178E4F"
-			image: "nossa:textures/questpics/ctx_168.png"
+			image: "nossa:textures/questpics/ctx_89.png"
 			order: -1
-			rotation: 90.0d
-			width: 1.964d
-			x: 13.2d
-			y: 8.85d
+			rotation: 83.99d
+			width: 1.043d
+			x: 16.5d
+			y: -8.45d
 		}
 		{
 			height: 0.117d
 			id: "1A8206306879162A"
-			image: "nossa:textures/questpics/ctx_168.png"
+			image: "nossa:textures/questpics/ctx_89.png"
 			order: -1
-			rotation: 90.0d
-			width: 1.964d
-			x: 13.2d
-			y: 11.55d
+			rotation: 96.01d
+			width: 1.043d
+			x: 16.5d
+			y: -6.55d
 		}
 		{
 			height: 0.117d
 			id: "1E7C4C71A875B203"
-			image: "nossa:textures/questpics/ctx_168.png"
+			image: "nossa:textures/questpics/ctx_91.png"
 			order: -1
-			rotation: 90.0d
-			width: 1.964d
-			x: 13.2d
-			y: 14.25d
+			rotation: 114.57d
+			width: 1.059d
+			x: 16.0d
+			y: -4.725d
 		}
 		{
 			height: 0.117d
 			id: "7853E2D7B151F0F1"
-			image: "nossa:textures/questpics/ctx_280.png"
+			image: "nossa:textures/questpics/ctx_75.png"
 			order: -1
-			rotation: 45.0d
-			width: 3.269d
-			x: 14.55d
-			y: 6.15d
+			rotation: -157.69d
+			width: 0.873d
+			x: 22.066d
+			y: -12.665d
 		}
 		{
 			height: 0.117d
 			id: "44372B3F9BFC483F"
-			image: "nossa:textures/questpics/ctx_168.png"
+			image: "nossa:textures/questpics/ctx_99.png"
 			order: -1
-			rotation: 90.0d
-			width: 1.964d
-			x: 15.9d
-			y: 8.85d
+			rotation: -108.89d
+			width: 1.156d
+			x: 20.925d
+			y: -13.95d
 		}
 		{
 			height: 0.117d
 			id: "1A6C95774B6F5556"
-			image: "nossa:textures/questpics/ctx_168.png"
+			image: "nossa:textures/questpics/ctx_92.png"
 			order: -1
-			rotation: 90.0d
-			width: 1.964d
-			x: 15.9d
-			y: 11.55d
+			rotation: -107.1d
+			width: 1.069d
+			x: 20.316d
+			y: -15.824d
 		}
 		{
 			height: 0.117d
 			id: "104E7435F333060E"
-			image: "nossa:textures/questpics/ctx_280.png"
+			image: "nossa:textures/questpics/ctx_252.png"
 			order: -1
-			rotation: 135.0d
-			width: 3.269d
-			x: 21.15d
-			y: 6.15d
+			rotation: -31.36d
+			width: 2.936d
+			x: 21.6d
+			y: -17.825d
 		}
 		{
 			height: 0.117d
 			id: "1C2312D0BA2ADAB6"
-			image: "nossa:textures/questpics/ctx_168.png"
+			image: "nossa:textures/questpics/ctx_528.png"
 			order: -1
-			rotation: 90.0d
-			width: 1.964d
-			x: 19.8d
-			y: 8.85d
+			rotation: 0.0d
+			width: 6.156d
+			x: 23.254d
+			y: -16.85d
 		}
 		{
 			height: 0.117d
 			id: "282B8CFEE44E822E"
-			image: "nossa:textures/questpics/ctx_168.png"
+			image: "nossa:textures/questpics/ctx_75.png"
 			order: -1
-			rotation: 90.0d
-			width: 1.964d
-			x: 19.8d
-			y: 11.55d
+			rotation: -22.31d
+			width: 0.873d
+			x: 24.334d
+			y: -12.665d
 		}
 		{
 			height: 0.117d
 			id: "7B762E7BF0867F9D"
-			image: "nossa:textures/questpics/ctx_168.png"
+			image: "nossa:textures/questpics/ctx_102.png"
 			order: -1
-			rotation: 90.0d
-			width: 1.964d
-			x: 22.5d
-			y: 6.15d
+			rotation: -72.9d
+			width: 1.194d
+			x: 26.1d
+			y: -15.875d
 		}
 		{
 			height: 0.117d
 			id: "6F18541879C00248"
-			image: "nossa:textures/questpics/ctx_168.png"
+			image: "nossa:textures/questpics/ctx_262.png"
 			order: -1
-			rotation: 90.0d
-			width: 1.964d
-			x: 22.5d
-			y: 8.85d
+			rotation: -148.64d
+			width: 3.061d
+			x: 24.846d
+			y: -17.797d
 		}
 		{
 			height: 0.117d
 			id: "4B11C1E388C1FC40"
-			image: "nossa:textures/questpics/ctx_168.png"
+			image: "nossa:textures/questpics/ctx_147.png"
 			order: -1
-			rotation: 90.0d
-			width: 1.964d
-			x: 22.5d
-			y: 11.55d
+			rotation: -135.0d
+			width: 1.714d
+			x: 24.879d
+			y: -0.521d
 		}
 		{
 			height: 0.117d
 			id: "15D4B445F0C8BDD3"
-			image: "nossa:textures/questpics/ctx_280.png"
+			image: "nossa:textures/questpics/ctx_79.png"
 			order: -1
-			rotation: 45.0d
-			width: 3.269d
-			x: 23.85d
-			y: 6.15d
+			rotation: -173.66d
+			width: 0.927d
+			x: 23.1d
+			y: -1.5d
 		}
 		{
 			height: 0.117d
 			id: "12CD3824BA5B53E5"
-			image: "nossa:textures/questpics/ctx_168.png"
+			image: "nossa:textures/questpics/ctx_82.png"
 			order: -1
-			rotation: 90.0d
-			width: 1.964d
-			x: 25.2d
-			y: 8.85d
+			rotation: -60.64d
+			width: 0.955d
+			x: 22.65d
+			y: -2.4d
 		}
 		{
 			height: 0.117d
 			id: "3850F8747FEB503B"
-			image: "nossa:textures/questpics/ctx_200.png"
+			image: "nossa:textures/questpics/ctx_147.png"
 			order: -1
-			rotation: 116.57d
-			width: 2.336d
-			x: 29.775d
-			y: 6.15d
+			rotation: -45.0d
+			width: 1.714d
+			x: 27.121d
+			y: -0.521d
 		}
 		{
 			height: 0.117d
 			id: "1DBCA05732691C4A"
-			image: "nossa:textures/questpics/ctx_168.png"
+			image: "nossa:textures/questpics/ctx_79.png"
 			order: -1
-			rotation: 90.0d
-			width: 1.964d
-			x: 29.1d
-			y: 8.85d
+			rotation: -6.34d
+			width: 0.927d
+			x: 28.9d
+			y: -1.5d
 		}
 		{
 			height: 0.117d
 			id: "3FBC5ED658E1F766"
-			image: "nossa:textures/questpics/ctx_168.png"
+			image: "nossa:textures/questpics/ctx_82.png"
 			order: -1
-			rotation: 90.0d
-			width: 1.964d
-			x: 29.1d
-			y: 11.55d
+			rotation: -119.36d
+			width: 0.955d
+			x: 29.35d
+			y: -2.4d
 		}
 		{
 			height: 0.117d
 			id: "666721F861F160D1"
-			image: "nossa:textures/questpics/ctx_200.png"
+			image: "nossa:textures/questpics/ctx_164.png"
 			order: -1
-			rotation: 63.43d
-			width: 2.336d
-			x: 31.125d
-			y: 6.15d
+			rotation: 90.0d
+			width: 1.914d
+			x: 26.0d
+			y: 2.271d
 		}
 		{
 			height: 0.117d
 			id: "1AEE077776E18A93"
-			image: "nossa:textures/questpics/ctx_168.png"
+			image: "nossa:textures/questpics/ctx_90.png"
 			order: -1
-			rotation: 90.0d
-			width: 1.964d
-			x: 31.8d
-			y: 8.85d
+			rotation: -172.5d
+			width: 1.049d
+			x: 25.05d
+			y: 3.475d
 		}
 		{
 			height: 0.117d
 			id: "1C7156D65590FECD"
-			image: "nossa:textures/questpics/ctx_168.png"
+			image: "nossa:textures/questpics/ctx_84.png"
 			order: -1
-			rotation: 90.0d
-			width: 1.964d
-			x: 35.8d
-			y: 6.15d
+			rotation: -156.19d
+			width: 0.981d
+			x: 23.25d
+			y: 2.975d
 		}
 		{
 			height: 0.117d
 			id: "59DF149BA1A35A1B"
-			image: "nossa:textures/questpics/ctx_183.png"
+			image: "nossa:textures/questpics/ctx_89.png"
 			order: -1
-			rotation: 90.0d
-			width: 2.131d
-			x: 35.8d
-			y: 8.921d
+			rotation: -137.12d
+			width: 1.043d
+			x: 21.7d
+			y: 1.95d
 		}
 		{
 			height: 0.117d
 			id: "55BD80A012A2B27A"
-			image: "nossa:textures/questpics/ctx_284.png"
+			image: "nossa:textures/questpics/ctx_90.png"
 			order: -1
-			rotation: 45.0d
-			width: 3.319d
-			x: 37.165d
-			y: 6.165d
+			rotation: -7.5d
+			width: 1.049d
+			x: 26.95d
+			y: 3.475d
+		}
+		{
+			height: 0.117d
+			id: "1751C5EFAA10555E"
+			image: "nossa:textures/questpics/ctx_73.png"
+			order: -1
+			rotation: -23.81d
+			width: 0.856d
+			x: 28.701d
+			y: 2.997d
+		}
+		{
+			height: 0.117d
+			id: "34537EC8F567970A"
+			image: "nossa:textures/questpics/ctx_79.png"
+			order: -1
+			rotation: -42.88d
+			width: 0.918d
+			x: 30.339d
+			y: 1.914d
+		}
+		{
+			height: 0.117d
+			id: "680EFFB87D72EFEF"
+			image: "nossa:textures/questpics/ctx_102.png"
+			order: -1
+			rotation: 117.82d
+			width: 1.188d
+			x: 25.525d
+			y: 4.5d
+		}
+		{
+			height: 0.117d
+			id: "6745D8AC6F1E8E92"
+			image: "nossa:textures/questpics/ctx_102.png"
+			order: -1
+			rotation: 62.18d
+			width: 1.188d
+			x: 26.475d
+			y: 4.5d
+		}
+		{
+			height: 0.117d
+			id: "1766EB78674D9E97"
+			image: "nossa:textures/questpics/ctx_93.png"
+			order: -1
+			rotation: 60.8d
+			width: 1.086d
+			x: 25.525d
+			y: 6.25d
+		}
+		{
+			height: 0.117d
+			id: "18A74C0028928EB0"
+			image: "nossa:textures/questpics/ctx_110.png"
+			order: -1
+			rotation: -156.8d
+			width: 1.279d
+			x: 10.071d
+			y: 13.716d
+		}
+		{
+			height: 0.117d
+			id: "5EB8144F9F458CEF"
+			image: "nossa:textures/questpics/ctx_120.png"
+			order: -1
+			rotation: -144.16d
+			width: 1.404d
+			x: 8.2d
+			y: 12.65d
+		}
+		{
+			height: 0.117d
+			id: "3168610B446189DE"
+			image: "nossa:textures/questpics/ctx_115.png"
+			order: -1
+			rotation: -56.31d
+			width: 1.338d
+			x: 7.9d
+			y: 11.1d
+		}
+		{
+			height: 0.117d
+			id: "5D68D0BBA61C9739"
+			image: "nossa:textures/questpics/ctx_110.png"
+			order: -1
+			rotation: -23.2d
+			width: 1.279d
+			x: 12.329d
+			y: 13.716d
+		}
+		{
+			height: 0.117d
+			id: "54859410D1ABF3E2"
+			image: "nossa:textures/questpics/ctx_120.png"
+			order: -1
+			rotation: -35.84d
+			width: 1.404d
+			x: 14.2d
+			y: 12.65d
+		}
+		{
+			height: 0.117d
+			id: "1E25B7826B11BC83"
+			image: "nossa:textures/questpics/ctx_115.png"
+			order: -1
+			rotation: -123.69d
+			width: 1.338d
+			x: 14.5d
+			y: 11.1d
+		}
+		{
+			height: 0.117d
+			id: "1C44C46F871A0BB2"
+			image: "nossa:textures/questpics/ctx_174.png"
+			order: -1
+			rotation: -109.98d
+			width: 2.028d
+			x: 10.671d
+			y: 12.744d
+		}
+		{
+			height: 0.117d
+			id: "1ADA9CEA89B19E52"
+			image: "nossa:textures/questpics/ctx_138.png"
+			order: -1
+			rotation: -54.32d
+			width: 1.614d
+			x: 10.9d
+			y: 10.475d
+		}
+		{
+			height: 0.117d
+			id: "136ABCAEF67EA6F4"
+			image: "nossa:textures/questpics/ctx_163.png"
+			order: -1
+			rotation: -67.07d
+			width: 1.907d
+			x: 11.783d
+			y: 12.821d
+		}
+		{
+			height: 0.117d
+			id: "1A8484AEA3B01DFD"
+			image: "nossa:textures/questpics/ctx_71.png"
+			order: -1
+			rotation: 90.0d
+			width: 0.83d
+			x: 11.2d
+			y: 15.236d
+		}
+		{
+			height: 0.117d
+			id: "53258F26F373A9AA"
+			image: "nossa:textures/questpics/ctx_88.png"
+			order: -1
+			rotation: 90.0d
+			width: 1.03d
+			x: 11.2d
+			y: 17.05d
+		}
+		{
+			height: 0.117d
+			id: "689F0253E4EC6AE5"
+			image: "nossa:textures/questpics/ctx_111.png"
+			order: -1
+			rotation: -90.0d
+			width: 1.297d
+			x: 27.6d
+			y: 12.564d
+		}
+		{
+			height: 0.117d
+			id: "32E3568F8C5562B0"
+			image: "nossa:textures/questpics/ctx_111.png"
+			order: -1
+			rotation: -17.96d
+			width: 1.3d
+			x: 28.777d
+			y: 13.419d
+		}
+		{
+			height: 0.117d
+			id: "6D2A68059931670D"
+			image: "nossa:textures/questpics/ctx_111.png"
+			order: -1
+			rotation: 54.03d
+			width: 1.295d
+			x: 28.325d
+			y: 14.799d
+		}
+		{
+			height: 0.117d
+			id: "704C8C910803A9E9"
+			image: "nossa:textures/questpics/ctx_111.png"
+			order: -1
+			rotation: 125.97d
+			width: 1.295d
+			x: 26.875d
+			y: 14.799d
+		}
+		{
+			height: 0.117d
+			id: "1BDA9AFAE97DD578"
+			image: "nossa:textures/questpics/ctx_111.png"
+			order: -1
+			rotation: -162.04d
+			width: 1.3d
+			x: 26.423d
+			y: 13.419d
+		}
+		{
+			height: 0.117d
+			id: "3A9802012F39D22A"
+			image: "nossa:textures/questpics/ctx_74.png"
+			order: -1
+			rotation: -27.9d
+			width: 0.858d
+			x: 21.326d
+			y: 18.31d
+		}
+		{
+			height: 0.117d
+			id: "16D6FE92FC0D2DC1"
+			image: "nossa:textures/questpics/ctx_96.png"
+			order: -1
+			rotation: 30.47d
+			width: 1.115d
+			x: 22.95d
+			y: 18.4d
+		}
+		{
+			height: 0.117d
+			id: "161F00339F4067B6"
+			image: "nossa:textures/questpics/ctx_96.png"
+			order: -1
+			rotation: -30.47d
+			width: 1.115d
+			x: 24.65d
+			y: 18.4d
+		}
+		{
+			height: 0.117d
+			id: "53A5A291B0A123A6"
+			image: "nossa:textures/questpics/ctx_96.png"
+			order: -1
+			rotation: 30.47d
+			width: 1.115d
+			x: 26.35d
+			y: 18.4d
+		}
+		{
+			height: 0.117d
+			id: "3917DB0998D2FC83"
+			image: "nossa:textures/questpics/ctx_102.png"
+			order: -1
+			rotation: 84.81d
+			width: 1.191d
+			x: 20.508d
+			y: 19.985d
+		}
+		{
+			height: 0.117d
+			id: "4D87E8B0C48DD7A0"
+			image: "nossa:textures/questpics/ctx_91.png"
+			order: -1
+			rotation: 27.9d
+			width: 1.058d
+			x: 21.45d
+			y: 21.45d
+		}
+		{
+			height: 0.117d
+			id: "187681D619691A2D"
+			image: "nossa:textures/questpics/ctx_91.png"
+			order: -1
+			rotation: -27.9d
+			width: 1.058d
+			x: 23.15d
+			y: 21.45d
+		}
+		{
+			height: 0.117d
+			id: "7E498BD9C256503F"
+			image: "nossa:textures/questpics/ctx_91.png"
+			order: -1
+			rotation: 27.9d
+			width: 1.058d
+			x: 24.85d
+			y: 21.45d
+		}
+		{
+			height: 0.117d
+			id: "11807AA96F54CAB2"
+			image: "nossa:textures/questpics/ctx_111.png"
+			order: -1
+			rotation: 145.62d
+			width: 1.3d
+			x: 14.379d
+			y: 20.298d
+		}
+		{
+			height: 0.117d
+			id: "587EB569EF65FBD9"
+			image: "nossa:textures/questpics/ctx_135.png"
+			order: -1
+			rotation: 90.0d
+			width: 1.58d
+			x: 15.4d
+			y: 20.957d
+		}
+		{
+			height: 0.117d
+			id: "11DFF94B5E430E72"
+			image: "nossa:textures/questpics/ctx_116.png"
+			order: -1
+			rotation: 34.38d
+			width: 1.35d
+			x: 16.438d
+			y: 20.31d
+		}
+		{
+			height: 3.0d
+			id: "4ABF657ACB9B5F92"
+			image: "nossa:textures/questpics/halo_entrada_na_bestiario.png"
+			order: -5
+			rotation: 0.0d
+			width: 3.0d
+			x: -1.6d
+			y: 0.0d
 		}
 		{
 			height: 0.82d
-			id: "1751C5EFAA10555E"
+			id: "43D4E25709266C05"
 			image: "nossa:textures/questpics/rotulo_na_bestiario_r0.png"
 			order: 1
 			rotation: 0.0d
-			width: 4.65d
-			x: -4.6d
-			y: 2.7d
+			width: 3.67d
+			x: -13.75d
+			y: -9.45d
 		}
 		{
-			height: 0.82d
-			id: "34537EC8F567970A"
+			height: 1.12d
+			id: "3D05911E9FC3DE2A"
 			image: "nossa:textures/questpics/rotulo_na_bestiario_r1.png"
 			order: 1
 			rotation: 0.0d
-			width: 4.88d
-			x: -33.0d
-			y: -18.8d
+			width: 5.33d
+			x: -4.95d
+			y: -15.55d
 		}
 		{
-			height: 1.12d
-			id: "680EFFB87D72EFEF"
+			height: 0.82d
+			id: "3ACB9D7590C318D0"
 			image: "nossa:textures/questpics/rotulo_na_bestiario_r2.png"
 			order: 1
 			rotation: 0.0d
-			width: 6.52d
-			x: -16.9d
-			y: -18.8d
+			width: 8.1d
+			x: -22.85d
+			y: -16.35d
 		}
 		{
 			height: 0.82d
-			id: "6745D8AC6F1E8E92"
+			id: "333B548395DE0AAE"
 			image: "nossa:textures/questpics/rotulo_na_bestiario_r3.png"
 			order: 1
 			rotation: 0.0d
-			width: 9.3d
-			x: -33.0d
-			y: -10.8d
-		}
-		{
-			height: 0.82d
-			id: "1766EB78674D9E97"
-			image: "nossa:textures/questpics/rotulo_na_bestiario_r4.png"
-			order: 1
-			rotation: 0.0d
-			width: 9.3d
-			x: -16.4d
-			y: -10.8d
-		}
-		{
-			height: 1.12d
-			id: "18A74C0028928EB0"
-			image: "nossa:textures/questpics/rotulo_na_bestiario_r5.png"
-			order: 1
-			rotation: 0.0d
-			width: 10.05d
-			x: -33.0d
-			y: 3.0d
-		}
-		{
-			height: 1.12d
-			id: "5EB8144F9F458CEF"
-			image: "nossa:textures/questpics/rotulo_na_bestiario_r6.png"
-			order: 1
-			rotation: 0.0d
-			width: 13.57d
-			x: -16.9d
-			y: 3.0d
-		}
-		{
-			height: 0.82d
-			id: "3168610B446189DE"
-			image: "nossa:textures/questpics/rotulo_na_bestiario_r7.png"
-			order: 1
-			rotation: 0.0d
-			width: 4.95d
-			x: 14.55d
-			y: -18.8d
-		}
-		{
-			height: 0.82d
-			id: "5D68D0BBA61C9739"
-			image: "nossa:textures/questpics/rotulo_na_bestiario_r8.png"
-			order: 1
-			rotation: 0.0d
-			width: 6.83d
-			x: 24.3d
-			y: -18.8d
-		}
-		{
-			height: 0.82d
-			id: "54859410D1ABF3E2"
-			image: "nossa:textures/questpics/rotulo_na_bestiario_r9.png"
-			order: 1
-			rotation: 0.0d
-			width: 9.6d
-			x: 34.35d
-			y: -18.8d
-		}
-		{
-			height: 0.82d
-			id: "1E25B7826B11BC83"
-			image: "nossa:textures/questpics/rotulo_na_bestiario_r10.png"
-			order: 1
-			rotation: 0.0d
-			width: 7.95d
-			x: 15.0d
-			y: -1.4d
-		}
-		{
-			height: 1.12d
-			id: "1C44C46F871A0BB2"
-			image: "nossa:textures/questpics/rotulo_na_bestiario_r11.png"
-			order: 1
-			rotation: 0.0d
-			width: 2.55d
-			x: 0.0d
+			width: 8.85d
+			x: -24.5d
 			y: -5.25d
 		}
 		{
 			height: 0.82d
-			id: "1ADA9CEA89B19E52"
+			id: "291D32A5A06EBB26"
+			image: "nossa:textures/questpics/rotulo_na_bestiario_r4.png"
+			order: 1
+			rotation: 0.0d
+			width: 8.1d
+			x: -12.65d
+			y: -0.05d
+		}
+		{
+			height: 1.12d
+			id: "1DA57EF622DF5592"
+			image: "nossa:textures/questpics/rotulo_na_bestiario_r5.png"
+			order: 1
+			rotation: 0.0d
+			width: 8.85d
+			x: -19.1d
+			y: 8.15d
+		}
+		{
+			height: 0.82d
+			id: "1E7A6E7FF2C9CACE"
+			image: "nossa:textures/questpics/rotulo_na_bestiario_r6.png"
+			order: 1
+			rotation: 0.0d
+			width: 6.6d
+			x: -26.75d
+			y: 4.05d
+		}
+		{
+			height: 1.12d
+			id: "64EDC5B886231535"
+			image: "nossa:textures/questpics/rotulo_na_bestiario_r7.png"
+			order: 1
+			rotation: 0.0d
+			width: 9.22d
+			x: -3.05d
+			y: 6.35d
+		}
+		{
+			height: 0.82d
+			id: "5E9A9753C737668D"
+			image: "nossa:textures/questpics/rotulo_na_bestiario_r8.png"
+			order: 1
+			rotation: 0.0d
+			width: 3.75d
+			x: 12.0d
+			y: -15.5d
+		}
+		{
+			height: 0.82d
+			id: "6602AC3BC931F869"
+			image: "nossa:textures/questpics/rotulo_na_bestiario_r9.png"
+			order: 1
+			rotation: 0.0d
+			width: 5.62d
+			x: 23.2d
+			y: -20.25d
+		}
+		{
+			height: 0.82d
+			id: "6BE3C6649D428434"
+			image: "nossa:textures/questpics/rotulo_na_bestiario_r10.png"
+			order: 1
+			rotation: 0.0d
+			width: 7.95d
+			x: 26.0d
+			y: -4.65d
+		}
+		{
+			height: 0.82d
+			id: "18458D7190BF9D10"
+			image: "nossa:textures/questpics/rotulo_na_bestiario_r11.png"
+			order: 1
+			rotation: 0.0d
+			width: 3.45d
+			x: -0.35d
+			y: -7.25d
+		}
+		{
+			height: 0.82d
+			id: "18612277B56EC455"
 			image: "nossa:textures/questpics/rotulo_na_bestiario_r12.png"
 			order: 1
 			rotation: 0.0d
-			width: 9.38d
-			x: -5.3d
-			y: -3.9d
+			width: 6.3d
+			x: 24.8d
+			y: 9.2d
 		}
 		{
-			height: 1.12d
-			id: "136ABCAEF67EA6F4"
+			height: 0.82d
+			id: "675A55D711F8B47D"
 			image: "nossa:textures/questpics/rotulo_na_bestiario_r13.png"
 			order: 1
 			rotation: 0.0d
-			width: 11.03d
-			x: 5.8d
-			y: -3.9d
+			width: 4.8d
+			x: -2.6d
+			y: 1.7d
 		}
 		{
-			height: 0.82d
-			id: "1A8484AEA3B01DFD"
-			image: "nossa:textures/questpics/rotulo_na_bestiario_r14.png"
-			order: 1
-			rotation: 0.0d
-			width: 4.42d
-			x: -8.1d
-			y: -2.5d
-		}
-		{
-			height: 1.12d
-			id: "53258F26F373A9AA"
-			image: "nossa:textures/questpics/rotulo_na_bestiario_r15.png"
-			order: 1
-			rotation: 0.0d
-			width: 3.97d
-			x: -2.9d
-			y: -2.5d
-		}
-		{
-			height: 0.82d
-			id: "689F0253E4EC6AE5"
-			image: "nossa:textures/questpics/rotulo_na_bestiario_r16.png"
-			order: 1
-			rotation: 0.0d
-			width: 3.9d
-			x: -8.1d
-			y: -1.25d
-		}
-		{
-			height: 0.82d
-			id: "32E3568F8C5562B0"
-			image: "nossa:textures/questpics/rotulo_na_bestiario_r17.png"
-			order: 1
-			rotation: 0.0d
-			width: 5.47d
-			x: -2.9d
-			y: -1.25d
-		}
-		{
-			height: 1.12d
-			id: "6D2A68059931670D"
-			image: "nossa:textures/questpics/rotulo_na_bestiario_r18.png"
-			order: 1
-			rotation: 0.0d
-			width: 4.65d
-			x: -8.1d
-			y: 0.0d
-		}
-		{
-			height: 1.12d
-			id: "704C8C910803A9E9"
-			image: "nossa:textures/questpics/rotulo_na_bestiario_r19.png"
-			order: 1
-			rotation: 0.0d
-			width: 2.92d
-			x: -2.9d
-			y: 0.0d
-		}
-		{
-			height: 0.82d
-			id: "1BDA9AFAE97DD578"
-			image: "nossa:textures/questpics/rotulo_na_bestiario_r20.png"
-			order: 1
-			rotation: 0.0d
-			width: 4.5d
-			x: 3.0d
-			y: -2.5d
-		}
-		{
-			height: 0.82d
-			id: "3A9802012F39D22A"
-			image: "nossa:textures/questpics/rotulo_na_bestiario_r21.png"
-			order: 1
-			rotation: 0.0d
-			width: 2.92d
-			x: 8.0d
-			y: -2.5d
-		}
-		{
-			height: 0.82d
-			id: "16D6FE92FC0D2DC1"
-			image: "nossa:textures/questpics/rotulo_na_bestiario_r22.png"
-			order: 1
-			rotation: 0.0d
-			width: 4.35d
-			x: 3.0d
-			y: -1.25d
-		}
-		{
-			height: 0.82d
-			id: "161F00339F4067B6"
-			image: "nossa:textures/questpics/rotulo_na_bestiario_r23.png"
-			order: 1
-			rotation: 0.0d
-			width: 7.5d
-			x: 4.45d
-			y: 0.0d
-		}
-		{
-			height: 0.82d
-			id: "53A5A291B0A123A6"
-			image: "nossa:textures/questpics/rotulo_na_bestiario_r24.png"
-			order: 1
-			rotation: 0.0d
-			width: 4.95d
-			x: -3.6d
-			y: 1.25d
-		}
-		{
-			height: 0.82d
-			id: "3917DB0998D2FC83"
-			image: "nossa:textures/questpics/rotulo_na_bestiario_r25.png"
-			order: 1
-			rotation: 0.0d
-			width: 4.65d
-			x: 3.5d
-			y: 1.25d
-		}
-		{
-			height: 0.82d
-			id: "4D87E8B0C48DD7A0"
-			image: "nossa:textures/questpics/rotulo_na_bestiario_r26.png"
-			order: 1
-			rotation: 0.0d
-			width: 10.5d
-			x: -3.0d
-			y: -17.9d
-		}
-		{
-			height: 0.82d
-			id: "187681D619691A2D"
-			image: "nossa:textures/questpics/rotulo_na_bestiario_r27.png"
-			order: 1
-			rotation: 0.0d
-			width: 8.25d
-			x: 34.35d
-			y: -4.6d
-		}
-		{
-			height: 2.0d
-			id: "7E498BD9C256503F"
-			image: "nossa:textures/questpics/cubo_moss_block.png"
+			height: 1.15d
+			id: "3E77C65B650D5984"
+			image: "alexsmobs:textures/item/falconry_glove.png"
 			order: -1
 			rotation: 0.0d
-			width: 2.0d
-			x: -41.5d
-			y: -18.6d
+			width: 1.15d
+			x: -16.16d
+			y: -9.45d
 		}
 		{
-			height: 1.8d
-			id: "11807AA96F54CAB2"
-			image: "nossa:textures/questpics/cubo_red_sand.png"
+			height: 1.15d
+			id: "6568AB76086A09C8"
+			image: "alexsmobs:textures/item/falconry_hood.png"
 			order: -1
 			rotation: 0.0d
-			width: 1.8d
-			x: -41.0d
-			y: 4.5d
+			width: 1.15d
+			x: -11.34d
+			y: -9.45d
 		}
 		{
-			height: 2.0d
-			id: "587EB569EF65FBD9"
-			image: "nossa:textures/questpics/cubo_blue_ice.png"
+			height: 1.15d
+			id: "36F5727FC1F9F610"
+			image: "alexsmobs:textures/item/gongylidia.png"
 			order: -1
 			rotation: 0.0d
-			width: 2.0d
-			x: 41.0d
-			y: -3.0d
+			width: 1.15d
+			x: -8.07d
+			y: -15.55d
 		}
 		{
-			height: 1.8d
-			id: "11DFF94B5E430E72"
-			image: "nossa:textures/questpics/cubo_mossy_cobblestone.png"
+			height: 1.15d
+			id: "451BB00BB0152A36"
+			image: "alexsmobs:textures/item/leafcutter_ant_pupa.png"
 			order: -1
 			rotation: 0.0d
-			width: 1.8d
-			x: -9.0d
-			y: 18.0d
+			width: 1.15d
+			x: -1.83d
+			y: -15.55d
 		}
 		{
-			height: 1.8d
-			id: "4ABF657ACB9B5F92"
-			image: "nossa:textures/questpics/cubo_prismarine.png"
+			height: 1.15d
+			id: "13A0987DE8AEB2C2"
+			image: "alexsmobs:textures/item/cachalot_whale_tooth.png"
 			order: -1
 			rotation: 0.0d
-			width: 1.8d
-			x: 41.0d
-			y: 14.5d
+			width: 1.15d
+			x: -27.14d
+			y: -16.35d
 		}
 		{
-			height: 1.8d
-			id: "43D4E25709266C05"
-			image: "nossa:textures/questpics/cubo_moss_block.png"
+			height: 1.15d
+			id: "216EDE8C15E77447"
+			image: "alexsmobs:textures/item/lost_tentacle.png"
 			order: -1
 			rotation: 0.0d
-			width: 1.8d
-			x: 9.0d
-			y: 20.0d
+			width: 1.15d
+			x: -18.56d
+			y: -16.35d
+		}
+		{
+			height: 1.15d
+			id: "6CE57381E79B3C47"
+			image: "creaturecorner:textures/item/net.png"
+			order: -1
+			rotation: 0.0d
+			width: 1.15d
+			x: -29.11d
+			y: -5.25d
+		}
+		{
+			height: 1.15d
+			id: "471CAA7111A7D07F"
+			image: "creaturecorner:textures/item/ember_feather.png"
+			order: -1
+			rotation: 0.0d
+			width: 1.15d
+			x: -19.89d
+			y: -5.25d
+		}
+		{
+			height: 1.15d
+			id: "49F107258892B3B1"
+			image: "alexsmobs:textures/item/rattlesnake_rattle.png"
+			order: -1
+			rotation: 0.0d
+			width: 1.15d
+			x: -16.94d
+			y: -0.05d
+		}
+		{
+			height: 1.15d
+			id: "2800D87966100CC5"
+			image: "alexsmobs:textures/item/maraca.png"
+			order: -1
+			rotation: 0.0d
+			width: 1.15d
+			x: -8.36d
+			y: -0.05d
+		}
+		{
+			height: 1.15d
+			id: "46AEC562903CB3C2"
+			image: "species:textures/item/cruncher_egg.png"
+			order: -1
+			rotation: 0.0d
+			width: 1.15d
+			x: -23.71d
+			y: 8.15d
+		}
+		{
+			height: 1.15d
+			id: "2E77D2C40E3D44F3"
+			image: "species:textures/item/springling_egg.png"
+			order: -1
+			rotation: 0.0d
+			width: 1.15d
+			x: -14.49d
+			y: 8.15d
+		}
+		{
+			height: 1.15d
+			id: "21828EF10D00FFCC"
+			image: "golemoverhaul:textures/item/coal_golem.png"
+			order: -1
+			rotation: 0.0d
+			width: 1.15d
+			x: -30.41d
+			y: 4.05d
+		}
+		{
+			height: 1.15d
+			id: "1A7DCEBEF0B58242"
+			image: "golemoverhaul:textures/item/honey_blob.png"
+			order: -1
+			rotation: 0.0d
+			width: 1.15d
+			x: -23.09d
+			y: 4.05d
+		}
+		{
+			height: 1.15d
+			id: "29A8399A0872FE66"
+			image: "alexsmobs:textures/item/crocodile_scute.png"
+			order: -1
+			rotation: 0.0d
+			width: 1.15d
+			x: -7.82d
+			y: 6.35d
+		}
+		{
+			height: 1.15d
+			id: "284D24A1298B9AC5"
+			image: "alexsmobs:textures/item/rocky_shell.png"
+			order: -1
+			rotation: 0.0d
+			width: 1.15d
+			x: 1.72d
+			y: 6.35d
+		}
+		{
+			height: 1.15d
+			id: "3EC999F7C5F3D519"
+			image: "minecraft:textures/item/saddle.png"
+			order: -1
+			rotation: 0.0d
+			width: 1.15d
+			x: 9.56d
+			y: -15.5d
+		}
+		{
+			height: 1.15d
+			id: "4192065F36B48F11"
+			image: "alexsmobs:textures/item/straddle_saddle.png"
+			order: -1
+			rotation: 0.0d
+			width: 1.15d
+			x: 14.44d
+			y: -15.5d
+		}
+		{
+			height: 1.15d
+			id: "5DAF8BE568CBA20E"
+			image: "minecraft:textures/item/water_bucket.png"
+			order: -1
+			rotation: 0.0d
+			width: 1.15d
+			x: 19.96d
+			y: -20.25d
+		}
+		{
+			height: 1.15d
+			id: "39E9194A84F802EB"
+			image: "alexsmobs:textures/item/lobster_bucket.png"
+			order: -1
+			rotation: 0.0d
+			width: 1.15d
+			x: 26.44d
+			y: -20.25d
+		}
+		{
+			height: 1.15d
+			id: "1708215A8D81E169"
+			image: "alexsmobs:textures/item/novelty_hat.png"
+			order: -1
+			rotation: 0.0d
+			width: 1.15d
+			x: 21.77d
+			y: -4.65d
+		}
+		{
+			height: 1.15d
+			id: "35695F69E63F292E"
+			image: "alexsmobs:textures/item/fedora.png"
+			order: -1
+			rotation: 0.0d
+			width: 1.15d
+			x: 30.23d
+			y: -4.65d
+		}
+		{
+			height: 1.15d
+			id: "6C2EAA9AD55421EE"
+			image: "minecraft:textures/item/spyglass.png"
+			order: -1
+			rotation: 0.0d
+			width: 1.15d
+			x: -2.67d
+			y: -7.25d
+		}
+		{
+			height: 1.15d
+			id: "3C410601BC42688C"
+			image: "alexsmobs:textures/item/animal_dictionary.png"
+			order: -1
+			rotation: 0.0d
+			width: 1.15d
+			x: 1.97d
+			y: -7.25d
+		}
+		{
+			height: 1.15d
+			id: "72922F5A321B8001"
+			image: "alexsmobs:textures/item/emu_feather.png"
+			order: -1
+			rotation: 0.0d
+			width: 1.15d
+			x: 21.27d
+			y: 9.2d
+		}
+		{
+			height: 1.15d
+			id: "75093ACAEEC35DE5"
+			image: "alexsmobs:textures/item/bison_fur.png"
+			order: -1
+			rotation: 0.0d
+			width: 1.15d
+			x: 28.33d
+			y: 9.2d
+		}
+		{
+			height: 5.0d
+			id: "64E01710F18D919C"
+			image: "nossa:textures/questpics/legenda_mapa_colecao.png"
+			order: -1
+			rotation: 0.0d
+			width: 5.55d
+			x: -27.0d
+			y: 19.0d
 		}
 		{
 			height: 2.77d
-			id: "3D05911E9FC3DE2A"
+			id: "786E98176FF53ACA"
 			image: "nossa:textures/questpics/titulo_na_bestiario.png"
 			order: 1
 			rotation: 0.0d
 			width: 13.88d
-			x: -0.25d
-			y: -21.34d
+			x: 0.55d
+			y: -22.63d
 		}
 		{
 			height: 2.5d
-			id: "3ACB9D7590C318D0"
-			image: "nossa:textures/questpics/cubo_mossy_cobblestone.png"
+			id: "63F3B98D0780F45F"
+			image: "minecraft:textures/item/spyglass.png"
 			order: -1
 			rotation: 0.0d
 			width: 2.5d
-			x: -8.21d
-			y: -21.34d
+			x: -7.41d
+			y: -22.63d
 		}
 		{
 			height: 2.5d
-			id: "333B548395DE0AAE"
-			image: "nossa:textures/questpics/cubo_moss_block.png"
+			id: "1D7DA743E06CE167"
+			image: "alexsmobs:textures/item/animal_dictionary.png"
 			order: -1
 			rotation: 0.0d
 			width: 2.5d
-			x: -10.74d
-			y: -21.34d
+			x: -9.94d
+			y: -22.63d
 		}
 		{
 			height: 2.5d
-			id: "291D32A5A06EBB26"
-			image: "nossa:textures/questpics/cubo_red_sand.png"
+			id: "5677BB65EDD69E97"
+			image: "alexsmobs:textures/item/falconry_glove.png"
 			order: -1
 			rotation: 0.0d
 			width: 2.5d
-			x: 7.71d
-			y: -21.34d
+			x: 8.51d
+			y: -22.63d
 		}
 		{
 			height: 2.5d
-			id: "1DA57EF622DF5592"
-			image: "nossa:textures/questpics/cubo_blue_ice.png"
+			id: "1FCA685F660A2591"
+			image: "minecraft:textures/item/saddle.png"
 			order: -1
 			rotation: 0.0d
 			width: 2.5d
-			x: 10.24d
-			y: -21.34d
+			x: 11.04d
+			y: -22.63d
 		}
 		{
-			height: 1.9d
-			id: "1E7A6E7FF2C9CACE"
+			height: 3.36d
+			id: "60500713170A572D"
+			image: "nossa:textures/questpics/halo_na_bestiario_bu.png"
+			order: -5
+			rotation: 0.0d
+			width: 3.36d
+			x: -27.6d
+			y: -3.8d
+		}
+		{
+			height: 2.4d
+			id: "506FF158D49550E2"
+			image: "nossa:textures/questpics/halo_na_bestiario_s0.png"
+			order: -5
+			rotation: 0.0d
+			width: 2.4d
+			x: -18.0d
+			y: 12.6d
+		}
+		{
+			height: 4.32d
+			id: "7C3EB1E9D4A31DE6"
+			image: "nossa:textures/questpics/halo_na_bestiario_mo.png"
+			order: -5
+			rotation: 0.0d
+			width: 4.32d
+			x: 12.0d
+			y: -12.6d
+		}
+		{
+			height: 4.32d
+			id: "13181962092700D4"
+			image: "nossa:textures/questpics/halo_na_bestiario_ba.png"
+			order: -5
+			rotation: 0.0d
+			width: 4.32d
+			x: 23.2d
+			y: -12.2d
+		}
+		{
+			height: 4.32d
+			id: "7DEDAC0F794E2811"
+			image: "nossa:textures/questpics/halo_na_bestiario_ca.png"
+			order: -5
+			rotation: 0.0d
+			width: 4.32d
+			x: 26.0d
+			y: 0.6d
+		}
+		{
+			height: 4.32d
+			id: "393E5345C592EF86"
+			image: "nossa:textures/questpics/halo_na_bestiario_fa.png"
+			order: -5
+			rotation: 0.0d
+			width: 4.32d
+			x: 19.4d
+			y: 13.6d
+		}
+		{
+			height: 3.36d
+			id: "4810FBB0716578B0"
+			image: "nossa:textures/questpics/halo_na_bestiario_ff.png"
+			order: -5
+			rotation: 0.0d
+			width: 3.36d
+			x: 11.2d
+			y: 14.2d
+		}
+		{
+			height: 3.36d
+			id: "1BAB77CF9C8A2874"
+			image: "nossa:textures/questpics/halo_na_bestiario_fw.png"
+			order: -5
+			rotation: 0.0d
+			width: 3.36d
+			x: 20.4d
+			y: 18.8d
+		}
+		{
+			height: 3.36d
+			id: "7DBA68EDD6C14E60"
+			image: "nossa:textures/questpics/halo_na_bestiario_fq.png"
+			order: -5
+			rotation: 0.0d
+			width: 3.36d
+			x: 27.6d
+			y: 13.8d
+		}
+		{
+			height: 3.36d
+			id: "2D613A8E08E0480D"
+			image: "nossa:textures/questpics/halo_na_bestiario_fc.png"
+			order: -5
+			rotation: 0.0d
+			width: 3.36d
+			x: 15.4d
+			y: 19.6d
+		}
+		{
+			height: 1.52d
+			id: "2A0B015DDACE2931"
 			image: "nossa:textures/questpics/aro_porta.png"
 			order: -2
 			rotation: 0.0d
-			width: 1.9d
-			x: 6.4d
-			y: 12.2d
+			width: 1.52d
+			x: -4.1d
+			y: 3.0d
 		}
 		{
-			height: 1.9d
-			id: "64EDC5B886231535"
+			height: 1.52d
+			id: "297DB9D496AFF94E"
 			image: "nossa:textures/questpics/aro_porta.png"
 			order: -2
 			rotation: 0.0d
-			width: 1.9d
-			x: -15.8d
-			y: -9.0d
+			width: 1.52d
+			x: -22.6d
+			y: -13.0d
 		}
 		{
-			height: 1.9d
-			id: "5E9A9753C737668D"
+			height: 1.52d
+			id: "3BCA6A85DD20DB27"
 			image: "nossa:textures/questpics/aro_porta.png"
 			order: -2
 			rotation: 0.0d
-			width: 1.9d
-			x: -10.4d
-			y: -9.2d
+			width: 1.52d
+			x: -27.0d
+			y: -14.9d
 		}
 		{
-			height: 1.9d
-			id: "6602AC3BC931F869"
+			height: 1.52d
+			id: "484E913D520498AB"
 			image: "nossa:textures/questpics/aro_porta.png"
 			order: -2
 			rotation: 0.0d
-			width: 1.9d
-			x: -10.8d
-			y: -5.8d
+			width: 1.52d
+			x: -27.3d
+			y: -12.3d
 		}
 		{
-			height: 1.9d
-			id: "6BE3C6649D428434"
+			height: 1.52d
+			id: "3EC90ABAFD38A20A"
 			image: "nossa:textures/questpics/aro_porta.png"
 			order: -2
 			rotation: 0.0d
-			width: 1.9d
-			x: -14.2d
-			y: 19.0d
+			width: 1.52d
+			x: 3.8d
+			y: 18.5d
 		}
 		{
-			height: 1.9d
-			id: "18458D7190BF9D10"
+			height: 1.52d
+			id: "18974BBC1EFC99C4"
 			image: "nossa:textures/questpics/aro_porta.png"
 			order: -2
 			rotation: 0.0d
-			width: 1.9d
-			x: 21.6d
-			y: -11.6d
+			width: 1.52d
+			x: 20.0d
+			y: -16.85d
 		}
 		{
-			height: 1.9d
-			id: "18612277B56EC455"
+			height: 1.52d
+			id: "55511D44218D7CC1"
 			image: "nossa:textures/questpics/aro_porta.png"
 			order: -2
 			rotation: 0.0d
-			width: 1.9d
-			x: 24.3d
-			y: -8.7d
+			width: 1.52d
+			x: 23.2d
+			y: -18.8d
 		}
 		{
-			height: 1.9d
-			id: "675A55D711F8B47D"
+			height: 1.52d
+			id: "27E25831CE1F4CEB"
 			image: "nossa:textures/questpics/aro_porta.png"
 			order: -2
 			rotation: 0.0d
-			width: 1.9d
-			x: 38.4d
-			y: -8.9d
+			width: 1.52d
+			x: 29.6d
+			y: 2.6d
 		}
 		{
 			height: 3.8d
-			id: "3E77C65B650D5984"
+			id: "672F54C9A1142D33"
 			image: "nossa:textures/questpics/halo_na_bestiario.png"
 			order: -5
 			rotation: 0.0d
 			width: 3.8d
-			x: 0.0d
-			y: 0.9d
+			x: -1.6d
+			y: 0.0d
 		}
 		{
 			height: 4.4d
-			id: "6568AB76086A09C8"
+			id: "684D08C4274B2680"
 			image: "nossa:textures/questpics/halo_na_bestiario.png"
 			order: -5
 			rotation: 0.0d
 			width: 4.4d
-			x: 0.0d
-			y: 3.9d
+			x: 1.6d
+			y: 0.0d
 		}
 		{
 			height: 4.4d
-			id: "36F5727FC1F9F610"
+			id: "18F87CB4D5ADCCD1"
 			image: "nossa:textures/questpics/halo_na_bestiario.png"
 			order: -5
 			rotation: 0.0d
 			width: 4.4d
-			x: -28.5d
-			y: -17.0d
+			x: -16.9d
+			y: -7.6d
 		}
 		{
 			height: 4.4d
-			id: "451BB00BB0152A36"
+			id: "239A3F2A2A1DBCD0"
 			image: "nossa:textures/questpics/halo_na_bestiario.png"
 			order: -5
 			rotation: 0.0d
 			width: 4.4d
-			x: -12.4d
-			y: -17.0d
+			x: -1.7d
+			y: -13.6d
 		}
 		{
 			height: 4.4d
-			id: "13A0987DE8AEB2C2"
+			id: "4793944849CE3CF4"
 			image: "nossa:textures/questpics/halo_na_bestiario.png"
 			order: -5
 			rotation: 0.0d
 			width: 4.4d
-			x: -31.4d
-			y: -3.4d
+			x: -12.1d
+			y: 5.9d
 		}
 		{
 			height: 4.4d
-			id: "216EDE8C15E77447"
+			id: "22F8FD84120D4017"
 			image: "nossa:textures/questpics/halo_na_bestiario.png"
 			order: -5
 			rotation: 0.0d
 			width: 4.4d
-			x: -13.0d
-			y: -9.0d
+			x: -25.0d
+			y: -13.6d
 		}
 		{
 			height: 4.4d
-			id: "6CE57381E79B3C47"
+			id: "59FEB19C0CC42DAE"
 			image: "nossa:textures/questpics/halo_na_bestiario.png"
 			order: -5
 			rotation: 0.0d
 			width: 4.4d
-			x: -35.8d
-			y: 10.4d
+			x: -15.1d
+			y: 16.5d
 		}
 	]
 	order_index: 10
@@ -1665,65 +2165,65 @@
 			id: "555039BD46039D85"
 			linked_quest: "29A04C06405D854F"
 			shape: "circle"
-			size: 1.25d
-			x: 6.4d
-			y: 12.2d
+			size: 1.0d
+			x: -4.1d
+			y: 3.0d
 		}
 		{
 			id: "1902CB2A4162C882"
 			linked_quest: "1BF888EBB170CE16"
 			shape: "circle"
-			size: 1.25d
-			x: -15.8d
-			y: -9.0d
+			size: 1.0d
+			x: -22.6d
+			y: -13.0d
 		}
 		{
 			id: "4107449C07BF3724"
 			linked_quest: "3F2512DBC1D948F3"
 			shape: "circle"
-			size: 1.25d
-			x: -10.4d
-			y: -9.2d
+			size: 1.0d
+			x: -27.0d
+			y: -14.9d
 		}
 		{
 			id: "6829B91A2E74457A"
 			linked_quest: "59DEB84ED86C949F"
 			shape: "circle"
-			size: 1.25d
-			x: -10.8d
-			y: -5.8d
+			size: 1.0d
+			x: -27.3d
+			y: -12.3d
 		}
 		{
 			id: "559650D062EFAD83"
 			linked_quest: "1452E1BD5C4E57AB"
 			shape: "circle"
-			size: 1.25d
-			x: -14.2d
-			y: 19.0d
+			size: 1.0d
+			x: 3.8d
+			y: 18.5d
 		}
 		{
 			id: "5916379A06EE4E15"
 			linked_quest: "1AC35A6CD2A27AE3"
 			shape: "circle"
-			size: 1.25d
-			x: 21.6d
-			y: -11.6d
+			size: 1.0d
+			x: 20.0d
+			y: -16.85d
 		}
 		{
 			id: "5B3BA9AFA81721DD"
 			linked_quest: "7A5E5FE61CA8E1F6"
 			shape: "circle"
-			size: 1.25d
-			x: 24.3d
-			y: -8.7d
+			size: 1.0d
+			x: 23.2d
+			y: -18.8d
 		}
 		{
 			id: "3D96ED8C076A50B0"
 			linked_quest: "2BD054A26A4C03BE"
 			shape: "circle"
-			size: 1.25d
-			x: 38.4d
-			y: -8.9d
+			size: 1.0d
+			x: 29.6d
+			y: 2.6d
 		}
 	]
 	quests: [
@@ -1747,8 +2247,8 @@
 					type: "advancement"
 				}
 			]
-			x: 0.0d
-			y: 0.9d
+			x: -1.6d
+			y: 0.0d
 		}
 		{
 			id: "7DA960B397430B8C"
@@ -1770,8 +2270,8 @@
 					type: "advancement"
 				}
 			]
-			x: 0.0d
-			y: 3.9d
+			x: 1.6d
+			y: 0.0d
 		}
 		{
 			id: "411DEBAF9ACF4DDC"
@@ -1794,8 +2294,8 @@
 					type: "advancement"
 				}
 			]
-			x: -3.4d
-			y: 3.9d
+			x: 2.0d
+			y: 2.9d
 		}
 		{
 			id: "3CAFA463D14EF442"
@@ -1818,8 +2318,8 @@
 					type: "advancement"
 				}
 			]
-			x: 3.4d
-			y: 3.9d
+			x: 4.0d
+			y: 2.4d
 		}
 		{
 			id: "308BED30C24AE1E7"
@@ -1842,8 +2342,8 @@
 					type: "advancement"
 				}
 			]
-			x: -6.4d
-			y: 5.4d
+			x: 3.4d
+			y: 4.8d
 		}
 		{
 			dependencies: ["7DA960B397430B8C"]
@@ -1865,8 +2365,8 @@
 					type: "advancement"
 				}
 			]
-			x: -4.2d
-			y: 7.0d
+			x: 0.8d
+			y: -2.9d
 		}
 		{
 			dependencies: ["7DA960B397430B8C"]
@@ -1891,8 +2391,8 @@
 					type: "advancement"
 				}
 			]
-			x: -1.4d
-			y: 7.4d
+			x: 3.0d
+			y: -3.0d
 		}
 		{
 			dependencies: ["7DA960B397430B8C"]
@@ -1917,11 +2417,11 @@
 					type: "advancement"
 				}
 			]
-			x: 1.4d
-			y: 7.4d
+			x: 4.6d
+			y: -1.7d
 		}
 		{
-			icon: { id: "alexsmobs:fancy_item" }
+			icon: { id: "alexsmobs:bison_fur" }
 			id: "7310D0DA9CB544CF"
 			rewards: [
 				{
@@ -1940,8 +2440,8 @@
 					type: "advancement"
 				}
 			]
-			x: 4.2d
-			y: 7.0d
+			x: 0.0d
+			y: 2.5d
 		}
 		{
 			icon: { id: "alexsmobs:froststalker_horn" }
@@ -1965,8 +2465,8 @@
 					type: "advancement"
 				}
 			]
-			x: 6.4d
-			y: 9.4d
+			x: -2.0d
+			y: 3.5d
 		}
 		{
 			icon: { id: "snuffles:snuffle_spawn_egg" }
@@ -1990,8 +2490,8 @@
 					type: "advancement"
 				}
 			]
-			x: -2.8d
-			y: 10.6d
+			x: 3.1d
+			y: -5.3d
 		}
 		{
 			icon: { id: "creaturecorner:butterfly_spawn_egg" }
@@ -2015,8 +2515,8 @@
 					type: "advancement"
 				}
 			]
-			x: 0.0d
-			y: 10.6d
+			x: 1.1d
+			y: -5.8d
 		}
 		{
 			icon: { id: "minecraft:feather" }
@@ -2031,7 +2531,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 0.9d
+			size: 1.4d
 			tasks: [
 				{
 					advancement: "nossa:caminhos/luneta_pombo"
@@ -2040,8 +2540,8 @@
 					type: "advancement"
 				}
 			]
-			x: 2.8d
-			y: 10.6d
+			x: -0.9d
+			y: -5.3d
 		}
 		{
 			icon: { id: "creaturecorner:net" }
@@ -2062,8 +2562,8 @@
 					type: "item"
 				}
 			]
-			x: -6.0d
-			y: -16.0d
+			x: -23.4d
+			y: -3.6d
 		}
 		{
 			dependencies: ["140B09E96852D80B"]
@@ -2086,8 +2586,8 @@
 					type: "advancement"
 				}
 			]
-			x: -3.0d
-			y: -16.0d
+			x: -25.5d
+			y: -3.1d
 		}
 		{
 			icon: { id: "creaturecorner:butterfly_spawn_egg" }
@@ -2095,11 +2595,12 @@
 			optional: true
 			rewards: [ ]
 			shape: "gear"
+			size: 1.4d
 			tasks: [
 				{ id: "1BF629D373060B93", type: "checkmark" }
 			]
-			x: 0.0d
-			y: -16.0d
+			x: -27.6d
+			y: -3.8d
 		}
 		{
 			icon: { id: "creaturecorner:toucan_egg" }
@@ -2121,8 +2622,8 @@
 					type: "advancement"
 				}
 			]
-			x: -6.0d
-			y: -13.0d
+			x: -21.4d
+			y: -2.8d
 		}
 		{
 			icon: { id: "creaturecorner:hollow_log_jacaranda" }
@@ -2144,8 +2645,8 @@
 					type: "advancement"
 				}
 			]
-			x: -3.0d
-			y: -13.0d
+			x: -21.7d
+			y: -0.7d
 		}
 		{
 			icon: { id: "creaturecorner:jacaranda_sapling" }
@@ -2169,8 +2670,8 @@
 					type: "advancement"
 				}
 			]
-			x: 0.0d
-			y: -13.0d
+			x: -24.3d
+			y: -1.0d
 		}
 		{
 			icon: { id: "creaturecorner:beefle_spawn_egg" }
@@ -2194,8 +2695,8 @@
 					type: "advancement"
 				}
 			]
-			x: 3.0d
-			y: -13.0d
+			x: -26.4d
+			y: -0.8d
 		}
 		{
 			id: "139CD564A9D777CC"
@@ -2216,8 +2717,8 @@
 					type: "advancement"
 				}
 			]
-			x: -37.5d
-			y: -17.0d
+			x: -10.6d
+			y: -5.4d
 		}
 		{
 			dependencies: ["139CD564A9D777CC"]
@@ -2239,8 +2740,8 @@
 					type: "advancement"
 				}
 			]
-			x: -34.5d
-			y: -17.0d
+			x: -12.6d
+			y: -6.5d
 		}
 		{
 			dependencies: ["1836019A683ACD16"]
@@ -2262,8 +2763,8 @@
 					type: "advancement"
 				}
 			]
-			x: -31.5d
-			y: -17.0d
+			x: -14.7d
+			y: -6.3d
 		}
 		{
 			dependencies: ["22BB05E00354DBF5"]
@@ -2287,8 +2788,8 @@
 					type: "advancement"
 				}
 			]
-			x: -28.5d
-			y: -17.0d
+			x: -16.9d
+			y: -7.6d
 		}
 		{
 			icon: { id: "minecraft:rooted_dirt" }
@@ -2310,8 +2811,8 @@
 					type: "advancement"
 				}
 			]
-			x: -21.4d
-			y: -17.0d
+			x: -8.2d
+			y: -12.0d
 		}
 		{
 			dependencies: ["5C9D3605674AC475"]
@@ -2334,8 +2835,8 @@
 					type: "advancement"
 				}
 			]
-			x: -18.4d
-			y: -17.0d
+			x: -6.3d
+			y: -13.3d
 		}
 		{
 			dependencies: ["2E143FA6454F7EA0"]
@@ -2358,8 +2859,8 @@
 					type: "advancement"
 				}
 			]
-			x: -15.4d
-			y: -17.0d
+			x: -4.2d
+			y: -12.7d
 		}
 		{
 			dependencies: ["40E518E58839E2D9"]
@@ -2383,8 +2884,8 @@
 					type: "advancement"
 				}
 			]
-			x: -12.4d
-			y: -17.0d
+			x: -1.7d
+			y: -13.6d
 		}
 		{
 			icon: { id: "spawn:ant_pupa" }
@@ -2406,8 +2907,8 @@
 					type: "advancement"
 				}
 			]
-			x: -15.4d
-			y: -14.0d
+			x: -3.6d
+			y: -10.5d
 		}
 		{
 			dependencies: ["17871790E77491FC"]
@@ -2429,8 +2930,8 @@
 					type: "advancement"
 				}
 			]
-			x: -18.4d
-			y: -14.0d
+			x: -5.5d
+			y: -9.4d
 		}
 		{
 			dependencies: ["770E0AB2E576F321"]
@@ -2452,8 +2953,8 @@
 					type: "advancement"
 				}
 			]
-			x: -21.4d
-			y: -14.0d
+			x: -7.6d
+			y: -9.9d
 		}
 		{
 			icon: { id: "minecraft:sand" }
@@ -2475,8 +2976,8 @@
 					type: "advancement"
 				}
 			]
-			x: -34.4d
-			y: -9.0d
+			x: -12.2d
+			y: 1.0d
 		}
 		{
 			dependencies: ["26C017319EC3FD08"]
@@ -2499,8 +3000,8 @@
 					type: "advancement"
 				}
 			]
-			x: -36.0d
-			y: -6.2d
+			x: -14.3d
+			y: 2.2d
 		}
 		{
 			dependencies: ["445DBC5DE419DA28"]
@@ -2524,8 +3025,8 @@
 					type: "advancement"
 				}
 			]
-			x: -37.0d
-			y: -3.2d
+			x: -15.1d
+			y: 4.4d
 		}
 		{
 			icon: { id: "minecraft:dead_bush" }
@@ -2547,8 +3048,8 @@
 					type: "advancement"
 				}
 			]
-			x: -31.4d
-			y: -6.2d
+			x: -11.9d
+			y: 3.3d
 		}
 		{
 			dependencies: ["73DF2ABD34E5B91D"]
@@ -2572,12 +3073,12 @@
 					type: "advancement"
 				}
 			]
-			x: -31.4d
-			y: -3.4d
+			x: -12.1d
+			y: 5.9d
 		}
 		{
 			dependencies: ["1328349A705C3D25"]
-			icon: { id: "alexsmobs:fancy_item" }
+			icon: { id: "alexsmobs:pocket_sand" }
 			id: "5F9CC258D99DD67B"
 			optional: true
 			rewards: [
@@ -2598,8 +3099,8 @@
 					type: "advancement"
 				}
 			]
-			x: -31.4d
-			y: -0.6d
+			x: -10.0d
+			y: 7.0d
 		}
 		{
 			id: "43AC88B7FFA15436"
@@ -2620,8 +3121,8 @@
 					type: "advancement"
 				}
 			]
-			x: -29.0d
-			y: -9.0d
+			x: -9.8d
+			y: 1.9d
 		}
 		{
 			id: "156C1CE38C321AE5"
@@ -2642,8 +3143,8 @@
 					type: "advancement"
 				}
 			]
-			x: -21.4d
-			y: -9.0d
+			x: -18.4d
+			y: -12.6d
 		}
 		{
 			dependencies: ["156C1CE38C321AE5"]
@@ -2665,8 +3166,8 @@
 					type: "advancement"
 				}
 			]
-			x: -18.6d
-			y: -9.0d
+			x: -20.5d
+			y: -13.4d
 		}
 		{
 			dependencies: ["1BF888EBB170CE16"]
@@ -2690,8 +3191,8 @@
 					type: "advancement"
 				}
 			]
-			x: -13.0d
-			y: -9.0d
+			x: -25.0d
+			y: -13.6d
 		}
 		{
 			icon: { id: "alexsmobs:lost_tentacle" }
@@ -2713,8 +3214,8 @@
 					type: "advancement"
 				}
 			]
-			x: -21.4d
-			y: -5.4d
+			x: -19.0d
+			y: -10.3d
 		}
 		{
 			dependencies: ["105A6F83137A593F"]
@@ -2737,8 +3238,8 @@
 					type: "advancement"
 				}
 			]
-			x: -18.6d
-			y: -5.4d
+			x: -21.0d
+			y: -9.5d
 		}
 		{
 			icon: { id: "spawn:mucus" }
@@ -2760,8 +3261,8 @@
 					type: "advancement"
 				}
 			]
-			x: -18.6d
-			y: -2.4d
+			x: -24.4d
+			y: -9.7d
 		}
 		{
 			dependencies: ["1DBD22632C824E0B"]
@@ -2786,8 +3287,8 @@
 					type: "advancement"
 				}
 			]
-			x: -21.4d
-			y: -2.4d
+			x: -23.3d
+			y: -7.7d
 		}
 		{
 			dependencies: ["1DBD22632C824E0B"]
@@ -2812,8 +3313,8 @@
 					type: "advancement"
 				}
 			]
-			x: -18.6d
-			y: 0.4d
+			x: -25.7d
+			y: -7.8d
 		}
 		{
 			id: "3D53131D1E9978A7"
@@ -2834,8 +3335,8 @@
 					type: "advancement"
 				}
 			]
-			x: -15.6d
-			y: -2.4d
+			x: -26.6d
+			y: -10.1d
 		}
 		{
 			id: "791E20351C45ACC1"
@@ -2851,13 +3352,14 @@
 			tasks: [
 				{
 					id: "3250BEF9C4DC9CB0"
-					advancement: "species:species/root"
+					advancement: "nossa:feras/bicho_do_species"
 					criterion: ""
+					icon: { id: "species:tab" }
 					type: "advancement"
 				}
 			]
-			x: -30.0d
-			y: 4.8d
+			x: -18.0d
+			y: 12.6d
 		}
 		{
 			dependencies: ["791E20351C45ACC1"]
@@ -2879,8 +3381,8 @@
 					type: "advancement"
 				}
 			]
-			x: -32.2d
-			y: 7.0d
+			x: -18.0d
+			y: 15.0d
 		}
 		{
 			dependencies: ["1EF3B420390A3323"]
@@ -2902,8 +3404,8 @@
 					type: "advancement"
 				}
 			]
-			x: -32.8d
-			y: 9.8d
+			x: -17.6d
+			y: 17.2d
 		}
 		{
 			dependencies: ["1267104227723891"]
@@ -2931,8 +3433,8 @@
 					type: "item"
 				}
 			]
-			x: -32.8d
-			y: 12.8d
+			x: -18.0d
+			y: 19.5d
 		}
 		{
 			dependencies: ["181015B2EBF4F17D"]
@@ -2946,6 +3448,7 @@
 				}
 			]
 			shape: "square"
+			size: 1.4d
 			tasks: [
 				{
 					id: "6C64ED49D9BBAAA5"
@@ -2954,8 +3457,8 @@
 					type: "advancement"
 				}
 			]
-			x: -36.0d
-			y: 13.6d
+			x: -20.1d
+			y: 20.5d
 		}
 		{
 			dependencies: ["181015B2EBF4F17D"]
@@ -2969,6 +3472,7 @@
 				}
 			]
 			shape: "square"
+			size: 1.4d
 			tasks: [
 				{
 					id: "2751203F9F1526F8"
@@ -2977,8 +3481,8 @@
 					type: "advancement"
 				}
 			]
-			x: -29.6d
-			y: 13.4d
+			x: -15.9d
+			y: 20.7d
 		}
 		{
 			id: "698E2D4F2549DC96"
@@ -3000,8 +3504,8 @@
 					type: "advancement"
 				}
 			]
-			x: -35.8d
-			y: 10.4d
+			x: -15.1d
+			y: 16.5d
 		}
 		{
 			id: "3B89E3ACD3200302"
@@ -3022,8 +3526,8 @@
 					type: "advancement"
 				}
 			]
-			x: -35.4d
-			y: 6.2d
+			x: -20.3d
+			y: 15.2d
 		}
 		{
 			dependencies: ["3B89E3ACD3200302"]
@@ -3045,8 +3549,8 @@
 					type: "advancement"
 				}
 			]
-			x: -38.4d
-			y: 6.8d
+			x: -21.9d
+			y: 16.6d
 		}
 		{
 			icon: { id: "minecraft:clock" }
@@ -3070,8 +3574,8 @@
 					type: "advancement"
 				}
 			]
-			x: -39.0d
-			y: 9.8d
+			x: -13.1d
+			y: 17.5d
 		}
 		{
 			id: "190F995BFF84BC15"
@@ -3094,8 +3598,8 @@
 					type: "advancement"
 				}
 			]
-			x: -28.0d
-			y: 8.26d
+			x: -20.8d
+			y: 12.4d
 		}
 		{
 			id: "409293E080BDABD0"
@@ -3118,8 +3622,8 @@
 					type: "advancement"
 				}
 			]
-			x: -30.47d
-			y: 10.18d
+			x: -20.2d
+			y: 10.4d
 		}
 		{
 			id: "2EEEEF3156C6B05F"
@@ -3142,8 +3646,8 @@
 					type: "advancement"
 				}
 			]
-			x: -27.65d
-			y: 12.03d
+			x: -18.1d
+			y: 9.6d
 		}
 		{
 			id: "4A439AF476BE19E2"
@@ -3166,8 +3670,8 @@
 					type: "advancement"
 				}
 			]
-			x: -25.76d
-			y: 9.04d
+			x: -15.9d
+			y: 10.3d
 		}
 		{
 			dependencies: ["791E20351C45ACC1"]
@@ -3191,8 +3695,8 @@
 					type: "advancement"
 				}
 			]
-			x: -28.47d
-			y: 15.69d
+			x: -15.1d
+			y: 12.3d
 		}
 		{
 			id: "7079F266759BB6A5"
@@ -3213,8 +3717,8 @@
 					type: "advancement"
 				}
 			]
-			x: -20.4d
-			y: 4.8d
+			x: -9.6d
+			y: 13.2d
 		}
 		{
 			icon: { id: "alexsmobs:crocodile_egg" }
@@ -3236,8 +3740,8 @@
 					type: "advancement"
 				}
 			]
-			x: -17.4d
-			y: 4.8d
+			x: -10.5d
+			y: 11.3d
 		}
 		{
 			dependencies: ["3573898B5B336828"]
@@ -3252,6 +3756,7 @@
 				}
 			]
 			shape: "square"
+			size: 1.4d
 			tasks: [
 				{
 					advancement: "alexsmobs:alexsmobs/crocodile_chestplate"
@@ -3260,8 +3765,8 @@
 					type: "advancement"
 				}
 			]
-			x: -14.4d
-			y: 4.8d
+			x: -10.6d
+			y: 9.2d
 		}
 		{
 			icon: { id: "alexsmobs:spiked_scute" }
@@ -3283,8 +3788,8 @@
 					type: "advancement"
 				}
 			]
-			x: -20.4d
-			y: 7.6d
+			x: -7.3d
+			y: 12.3d
 		}
 		{
 			dependencies: ["17526674ED0D73F5"]
@@ -3307,8 +3812,8 @@
 					type: "advancement"
 				}
 			]
-			x: -17.4d
-			y: 7.6d
+			x: -7.7d
+			y: 14.5d
 		}
 		{
 			dependencies: ["6CD511B1F8119768"]
@@ -3323,6 +3828,7 @@
 				}
 			]
 			shape: "square"
+			size: 1.4d
 			tasks: [
 				{
 					advancement: "alexsmobs:alexsmobs/spiked_turtle_shell"
@@ -3331,8 +3837,8 @@
 					type: "advancement"
 				}
 			]
-			x: -14.4d
-			y: 7.6d
+			x: -8.6d
+			y: 16.5d
 		}
 		{
 			id: "29BE2ADD373174DE"
@@ -3353,8 +3859,8 @@
 					type: "advancement"
 				}
 			]
-			x: -20.4d
-			y: 10.4d
+			x: -4.8d
+			y: 11.9d
 		}
 		{
 			dependencies: ["29BE2ADD373174DE"]
@@ -3377,8 +3883,8 @@
 					type: "advancement"
 				}
 			]
-			x: -17.4d
-			y: 10.4d
+			x: -4.8d
+			y: 9.7d
 		}
 		{
 			dependencies: ["49F1B1A81613EA42"]
@@ -3393,6 +3899,7 @@
 				}
 			]
 			shape: "square"
+			size: 1.4d
 			tasks: [
 				{
 					advancement: "alexsmobs:alexsmobs/rocky_chestplate"
@@ -3401,8 +3908,8 @@
 					type: "advancement"
 				}
 			]
-			x: -14.4d
-			y: 10.4d
+			x: -4.0d
+			y: 7.8d
 		}
 		{
 			icon: { id: "alexsmobs:froststalker_horn" }
@@ -3424,8 +3931,8 @@
 					type: "advancement"
 				}
 			]
-			x: -20.4d
-			y: 13.2d
+			x: -2.2d
+			y: 12.3d
 		}
 		{
 			dependencies: ["493343D242AE90C7"]
@@ -3448,8 +3955,8 @@
 					type: "advancement"
 				}
 			]
-			x: -17.4d
-			y: 13.2d
+			x: -1.7d
+			y: 14.5d
 		}
 		{
 			dependencies: ["1DC2590B6D6F451D"]
@@ -3465,7 +3972,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 0.9d
+			size: 1.4d
 			tasks: [
 				{
 					advancement: "alexsmobs:alexsmobs/breed_froststalker"
@@ -3474,8 +3981,8 @@
 					type: "advancement"
 				}
 			]
-			x: -14.4d
-			y: 13.2d
+			x: -2.1d
+			y: 16.7d
 		}
 		{
 			id: "585BDBC797AA7253"
@@ -3496,8 +4003,8 @@
 					type: "advancement"
 				}
 			]
-			x: -20.4d
-			y: 16.0d
+			x: 0.2d
+			y: 13.3d
 		}
 		{
 			dependencies: ["585BDBC797AA7253"]
@@ -3520,8 +4027,8 @@
 					type: "advancement"
 				}
 			]
-			x: -17.4d
-			y: 16.0d
+			x: 1.2d
+			y: 11.3d
 		}
 		{
 			dependencies: ["27BA4B7A40A12914"]
@@ -3537,7 +4044,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 0.9d
+			size: 1.4d
 			tasks: [
 				{
 					advancement: "alexsmobs:alexsmobs/stink_ray"
@@ -3546,8 +4053,8 @@
 					type: "advancement"
 				}
 			]
-			x: -14.4d
-			y: 16.0d
+			x: 2.9d
+			y: 9.9d
 		}
 		{
 			icon: { id: "alexsmobs:straddle_saddle" }
@@ -3569,8 +4076,8 @@
 					type: "advancement"
 				}
 			]
-			x: -20.4d
-			y: 18.8d
+			x: 2.3d
+			y: 14.8d
 		}
 		{
 			dependencies: ["42028F424930D0BC"]
@@ -3585,6 +4092,7 @@
 				}
 			]
 			shape: "square"
+			size: 1.4d
 			tasks: [
 				{
 					advancement: "alexsmobs:alexsmobs/straddle_saddle"
@@ -3593,8 +4101,8 @@
 					type: "advancement"
 				}
 			]
-			x: -17.4d
-			y: 18.8d
+			x: 2.2d
+			y: 17.0d
 		}
 		{
 			icon: { id: "minecraft:saddle" }
@@ -3602,11 +4110,12 @@
 			optional: true
 			rewards: [ ]
 			shape: "gear"
+			size: 1.8d
 			tasks: [
 				{ id: "6F46EBE40AD8DB55", type: "checkmark" }
 			]
-			x: 14.55d
-			y: -17.0d
+			x: 12.0d
+			y: -12.6d
 		}
 		{
 			id: "49F360BFF890ADDD"
@@ -3627,8 +4136,8 @@
 					type: "advancement"
 				}
 			]
-			x: 10.5d
-			y: -14.3d
+			x: 10.1d
+			y: -11.7d
 		}
 		{
 			dependencies: ["49F360BFF890ADDD"]
@@ -3652,8 +4161,8 @@
 					type: "advancement"
 				}
 			]
-			x: 13.2d
-			y: -14.3d
+			x: 8.55d
+			y: -11.05d
 		}
 		{
 			id: "41E3AF8F9DE4A732"
@@ -3674,8 +4183,8 @@
 					type: "advancement"
 				}
 			]
-			x: 15.9d
-			y: -14.3d
+			x: 7.6d
+			y: -9.4d
 		}
 		{
 			id: "497500ACC493734B"
@@ -3696,8 +4205,8 @@
 					type: "advancement"
 				}
 			]
-			x: 18.6d
-			y: -14.3d
+			x: 7.4d
+			y: -7.5d
 		}
 		{
 			dependencies: ["49F360BFF890ADDD"]
@@ -3721,8 +4230,8 @@
 					type: "advancement"
 				}
 			]
-			x: 10.5d
-			y: -11.6d
+			x: 9.2d
+			y: -14.05d
 		}
 		{
 			id: "290F071A0BF65C8E"
@@ -3743,8 +4252,8 @@
 					type: "advancement"
 				}
 			]
-			x: 13.2d
-			y: -11.6d
+			x: 13.9d
+			y: -11.7d
 		}
 		{
 			dependencies: ["290F071A0BF65C8E"]
@@ -3768,8 +4277,8 @@
 					type: "advancement"
 				}
 			]
-			x: 15.9d
-			y: -11.6d
+			x: 15.45d
+			y: -11.05d
 		}
 		{
 			id: "1769512744F2AF19"
@@ -3790,8 +4299,8 @@
 					type: "advancement"
 				}
 			]
-			x: 18.6d
-			y: -11.6d
+			x: 16.4d
+			y: -9.4d
 		}
 		{
 			id: "566D03B163495172"
@@ -3812,8 +4321,8 @@
 					type: "advancement"
 				}
 			]
-			x: 10.5d
-			y: -8.9d
+			x: 16.6d
+			y: -7.5d
 		}
 		{
 			id: "6D7CEEADDE7F87AA"
@@ -3834,8 +4343,8 @@
 					type: "advancement"
 				}
 			]
-			x: 13.2d
-			y: -8.9d
+			x: 16.4d
+			y: -5.6d
 		}
 		{
 			id: "4E7D4E708D800DDA"
@@ -3856,8 +4365,8 @@
 					type: "advancement"
 				}
 			]
-			x: 15.9d
-			y: -8.9d
+			x: 15.6d
+			y: -3.85d
 		}
 		{
 			id: "428DF28A5BB5832C"
@@ -3878,8 +4387,8 @@
 					type: "advancement"
 				}
 			]
-			x: 18.6d
-			y: -8.9d
+			x: 7.6d
+			y: -5.6d
 		}
 		{
 			icon: { id: "ghosts:ghost_spawn_egg" }
@@ -3903,8 +4412,8 @@
 					type: "advancement"
 				}
 			]
-			x: 10.5d
-			y: -6.2d
+			x: 8.4d
+			y: -3.85d
 		}
 		{
 			icon: { id: "minecraft:water_bucket" }
@@ -3912,11 +4421,12 @@
 			optional: true
 			rewards: [ ]
 			shape: "gear"
+			size: 1.8d
 			tasks: [
 				{ id: "6865BBF9204F7DF0", type: "checkmark" }
 			]
-			x: 24.3d
-			y: -17.0d
+			x: 23.2d
+			y: -12.2d
 		}
 		{
 			icon: { id: "minecraft:water_bucket" }
@@ -3938,8 +4448,8 @@
 					type: "advancement"
 				}
 			]
-			x: 21.6d
-			y: -14.3d
+			x: 21.25d
+			y: -13.0d
 		}
 		{
 			icon: { id: "minecraft:water_bucket" }
@@ -3961,8 +4471,8 @@
 					type: "advancement"
 				}
 			]
-			x: 24.3d
-			y: -14.3d
+			x: 25.8d
+			y: -14.9d
 		}
 		{
 			id: "62AEFCD77DC45FF9"
@@ -3983,8 +4493,8 @@
 					type: "advancement"
 				}
 			]
-			x: 27.0d
-			y: -14.3d
+			x: 20.6d
+			y: -14.9d
 		}
 		{
 			id: "1D77EC1E06ABF9E9"
@@ -4005,8 +4515,8 @@
 					type: "advancement"
 				}
 			]
-			x: 24.3d
-			y: -11.6d
+			x: 25.15d
+			y: -13.0d
 		}
 		{
 			id: "39E5165C2928B3FE"
@@ -4027,8 +4537,8 @@
 					type: "advancement"
 				}
 			]
-			x: 27.0d
-			y: -11.6d
+			x: 26.4d
+			y: -16.85d
 		}
 		{
 			icon: { id: "minecraft:painting" }
@@ -4036,11 +4546,12 @@
 			optional: true
 			rewards: [ ]
 			shape: "gear"
+			size: 1.8d
 			tasks: [
 				{ id: "454446EB7EC1E51D", type: "checkmark" }
 			]
-			x: 34.35d
-			y: -17.0d
+			x: 26.0d
+			y: 0.6d
 		}
 		{
 			id: "1985C1F17E3C0C4A"
@@ -4061,8 +4572,8 @@
 					type: "advancement"
 				}
 			]
-			x: 30.3d
-			y: -14.3d
+			x: 24.0d
+			y: -1.4d
 		}
 		{
 			id: "1036922B23C116C9"
@@ -4083,8 +4594,8 @@
 					type: "advancement"
 				}
 			]
-			x: 33.0d
-			y: -14.3d
+			x: 22.2d
+			y: -1.6d
 		}
 		{
 			id: "3ED77BA5C445159E"
@@ -4105,8 +4616,8 @@
 					type: "advancement"
 				}
 			]
-			x: 35.7d
-			y: -14.3d
+			x: 23.1d
+			y: -3.2d
 		}
 		{
 			id: "639664348CDF5767"
@@ -4127,8 +4638,8 @@
 					type: "advancement"
 				}
 			]
-			x: 38.4d
-			y: -14.3d
+			x: 28.0d
+			y: -1.4d
 		}
 		{
 			id: "121291CAC63392F9"
@@ -4149,8 +4660,8 @@
 					type: "advancement"
 				}
 			]
-			x: 30.3d
-			y: -11.6d
+			x: 29.8d
+			y: -1.6d
 		}
 		{
 			id: "2F0C319B11D1A51F"
@@ -4171,8 +4682,8 @@
 					type: "advancement"
 				}
 			]
-			x: 33.0d
-			y: -11.6d
+			x: 28.9d
+			y: -3.2d
 		}
 		{
 			id: "41D3780AD16C7303"
@@ -4193,10 +4704,11 @@
 					type: "advancement"
 				}
 			]
-			x: 35.7d
-			y: -11.6d
+			x: 26.0d
+			y: 3.6d
 		}
 		{
+			icon: { id: "minecraft:glow_ink_sac" }
 			id: "19CD37DC24F24610"
 			rewards: [
 				{
@@ -4239,8 +4751,8 @@
 					type: "advancement"
 				}
 			]
-			x: 38.4d
-			y: -11.6d
+			x: 24.1d
+			y: 3.35d
 		}
 		{
 			id: "6D02E1489E4A4716"
@@ -4261,8 +4773,8 @@
 					type: "advancement"
 				}
 			]
-			x: 30.3d
-			y: -8.9d
+			x: 22.4d
+			y: 2.6d
 		}
 		{
 			id: "188057D5EB237C79"
@@ -4283,8 +4795,8 @@
 					type: "advancement"
 				}
 			]
-			x: 33.0d
-			y: -8.9d
+			x: 21.0d
+			y: 1.3d
 		}
 		{
 			id: "7F0F4DE66F77D8F2"
@@ -4305,8 +4817,8 @@
 					type: "advancement"
 				}
 			]
-			x: 35.7d
-			y: -8.9d
+			x: 27.9d
+			y: 3.35d
 		}
 		{
 			id: "37549C49E3A544D0"
@@ -4327,8 +4839,8 @@
 					type: "advancement"
 				}
 			]
-			x: 30.3d
-			y: -6.2d
+			x: 31.0d
+			y: 1.3d
 		}
 		{
 			id: "1619FD25FF755B38"
@@ -4349,8 +4861,8 @@
 					type: "advancement"
 				}
 			]
-			x: 33.0d
-			y: -6.2d
+			x: 25.05d
+			y: 5.4d
 		}
 		{
 			id: "7FE6CC8FB5C6A0AF"
@@ -4371,8 +4883,8 @@
 					type: "advancement"
 				}
 			]
-			x: 35.7d
-			y: -6.2d
+			x: 26.95d
+			y: 5.4d
 		}
 		{
 			id: "3393AEE1EFB6C02C"
@@ -4393,8 +4905,8 @@
 					type: "advancement"
 				}
 			]
-			x: 38.4d
-			y: -6.2d
+			x: 26.0d
+			y: 7.1d
 		}
 		{
 			icon: { id: "minecraft:hay_block" }
@@ -4416,8 +4928,8 @@
 					type: "advancement"
 				}
 			]
-			x: 30.3d
-			y: -2.4d
+			x: -23.6d
+			y: 6.3d
 		}
 		{
 			icon: { id: "minecraft:dried_kelp_block" }
@@ -4439,8 +4951,8 @@
 					type: "advancement"
 				}
 			]
-			x: 33.0d
-			y: -2.4d
+			x: -25.6d
+			y: 5.5d
 		}
 		{
 			icon: { id: "minecraft:coal_block" }
@@ -4462,8 +4974,8 @@
 					type: "advancement"
 				}
 			]
-			x: 35.7d
-			y: -2.4d
+			x: -27.8d
+			y: 5.5d
 		}
 		{
 			icon: { id: "minecraft:netherite_block" }
@@ -4478,7 +4990,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 0.9d
+			size: 1.4d
 			tasks: [
 				{
 					advancement: "nossa:caminhos/golem_de_netherita"
@@ -4487,8 +4999,8 @@
 					type: "advancement"
 				}
 			]
-			x: 38.4d
-			y: -2.4d
+			x: -29.9d
+			y: 6.4d
 		}
 		{
 			icon: { id: "minecraft:oak_sapling" }
@@ -4496,11 +5008,12 @@
 			optional: true
 			rewards: [ ]
 			shape: "gear"
+			size: 1.8d
 			tasks: [
 				{ id: "2353936165D6492A", type: "checkmark" }
 			]
-			x: 23.0d
-			y: 1.6d
+			x: 19.4d
+			y: 13.6d
 		}
 		{
 			id: "7E675047FA77F76D"
@@ -4520,8 +5033,8 @@
 					type: "item"
 				}
 			]
-			x: 23.0d
-			y: -1.4d
+			x: 17.9d
+			y: 11.0d
 		}
 		{
 			id: "10267FB239386898"
@@ -4541,8 +5054,8 @@
 					type: "item"
 				}
 			]
-			x: 26.0d
-			y: -1.4d
+			x: 21.0d
+			y: 10.9d
 		}
 		{
 			icon: { id: "minecraft:oak_leaves" }
@@ -4550,11 +5063,12 @@
 			optional: true
 			rewards: [ ]
 			shape: "gear"
+			size: 1.4d
 			tasks: [
 				{ id: "1C427D7142C9572A", type: "checkmark" }
 			]
-			x: 13.2d
-			y: 4.8d
+			x: 11.2d
+			y: 14.2d
 		}
 		{
 			icon: { id: "crittersandcompanions:red_panda_spawn_egg" }
@@ -4578,8 +5092,8 @@
 					type: "observation"
 				}
 			]
-			x: 10.5d
-			y: 7.5d
+			x: 9.1d
+			y: 13.3d
 		}
 		{
 			icon: { id: "crittersandcompanions:ferret_spawn_egg" }
@@ -4603,8 +5117,8 @@
 					type: "observation"
 				}
 			]
-			x: 13.2d
-			y: 7.5d
+			x: 7.3d
+			y: 12.0d
 		}
 		{
 			icon: { id: "wildernature:raccoon_spawn_egg" }
@@ -4628,8 +5142,8 @@
 					type: "observation"
 				}
 			]
-			x: 15.9d
-			y: 7.5d
+			x: 8.5d
+			y: 10.2d
 		}
 		{
 			icon: { id: "wildernature:hedgehog_spawn_egg" }
@@ -4653,8 +5167,8 @@
 					type: "observation"
 				}
 			]
-			x: 10.5d
-			y: 10.2d
+			x: 13.3d
+			y: 13.3d
 		}
 		{
 			icon: { id: "enderzoology:owl_spawn_egg" }
@@ -4678,8 +5192,8 @@
 					type: "observation"
 				}
 			]
-			x: 13.2d
-			y: 10.2d
+			x: 15.1d
+			y: 12.0d
 		}
 		{
 			icon: { id: "ecologics:squirrel_spawn_egg" }
@@ -4703,7 +5217,7 @@
 					type: "observation"
 				}
 			]
-			x: 15.9d
+			x: 13.9d
 			y: 10.2d
 		}
 		{
@@ -4725,8 +5239,8 @@
 					type: "advancement"
 				}
 			]
-			x: 10.5d
-			y: 12.9d
+			x: 10.2d
+			y: 11.45d
 		}
 		{
 			id: "1F33495B86C3ADD3"
@@ -4747,8 +5261,8 @@
 					type: "advancement"
 				}
 			]
-			x: 13.2d
-			y: 12.9d
+			x: 11.6d
+			y: 9.5d
 		}
 		{
 			icon: { id: "livingthings:koala_spawn_egg" }
@@ -4772,8 +5286,8 @@
 					type: "observation"
 				}
 			]
-			x: 15.9d
-			y: 12.9d
+			x: 12.3d
+			y: 11.6d
 		}
 		{
 			icon: { id: "livingthings:peacock_spawn_egg" }
@@ -4797,8 +5311,8 @@
 					type: "observation"
 				}
 			]
-			x: 10.5d
-			y: 15.6d
+			x: 11.2d
+			y: 16.1d
 		}
 		{
 			icon: { id: "livingthings:shroomie_spawn_egg" }
@@ -4822,8 +5336,8 @@
 					type: "observation"
 				}
 			]
-			x: 13.2d
-			y: 15.6d
+			x: 11.2d
+			y: 18.0d
 		}
 		{
 			icon: { id: "minecraft:kelp" }
@@ -4831,11 +5345,12 @@
 			optional: true
 			rewards: [ ]
 			shape: "gear"
+			size: 1.4d
 			tasks: [
 				{ id: "735EAF16B6BBC72F", type: "checkmark" }
 			]
-			x: 22.5d
-			y: 4.8d
+			x: 20.4d
+			y: 18.8d
 		}
 		{
 			icon: { id: "crittersandcompanions:otter_spawn_egg" }
@@ -4859,8 +5374,8 @@
 					type: "observation"
 				}
 			]
-			x: 19.8d
-			y: 7.5d
+			x: 22.1d
+			y: 17.9d
 		}
 		{
 			icon: { id: "crittersandcompanions:dumbo_octopus_spawn_egg" }
@@ -4884,8 +5399,8 @@
 					type: "observation"
 				}
 			]
-			x: 22.5d
-			y: 7.5d
+			x: 23.8d
+			y: 18.9d
 		}
 		{
 			icon: { id: "livingthings:seahorse_spawn_egg" }
@@ -4909,8 +5424,8 @@
 					type: "observation"
 				}
 			]
-			x: 25.2d
-			y: 7.5d
+			x: 25.5d
+			y: 17.9d
 		}
 		{
 			icon: { id: "livingthings:mantaray_spawn_egg" }
@@ -4934,8 +5449,8 @@
 					type: "observation"
 				}
 			]
-			x: 19.8d
-			y: 10.2d
+			x: 27.2d
+			y: 18.9d
 		}
 		{
 			icon: { id: "livingthings:flamingo_spawn_egg" }
@@ -4959,8 +5474,8 @@
 					type: "observation"
 				}
 			]
-			x: 22.5d
-			y: 10.2d
+			x: 20.6d
+			y: 21.0d
 		}
 		{
 			icon: { id: "ribbits:ribbit_merchant_spawn_egg" }
@@ -4984,8 +5499,8 @@
 					type: "observation"
 				}
 			]
-			x: 25.2d
-			y: 10.2d
+			x: 22.3d
+			y: 21.9d
 		}
 		{
 			icon: { id: "promenade:duck_spawn_egg" }
@@ -5009,8 +5524,8 @@
 					type: "observation"
 				}
 			]
-			x: 19.8d
-			y: 12.9d
+			x: 24.0d
+			y: 21.0d
 		}
 		{
 			id: "7A5ED49CF50FA84B"
@@ -5031,8 +5546,8 @@
 					type: "advancement"
 				}
 			]
-			x: 22.5d
-			y: 12.9d
+			x: 25.7d
+			y: 21.9d
 		}
 		{
 			icon: { id: "minecraft:sand" }
@@ -5040,11 +5555,12 @@
 			optional: true
 			rewards: [ ]
 			shape: "gear"
+			size: 1.4d
 			tasks: [
 				{ id: "22414749D2F11388", type: "checkmark" }
 			]
-			x: 30.45d
-			y: 4.8d
+			x: 27.6d
+			y: 13.8d
 		}
 		{
 			id: "3FBBDEBA4BEA45B5"
@@ -5065,8 +5581,8 @@
 					type: "advancement"
 				}
 			]
-			x: 29.1d
-			y: 7.5d
+			x: 27.6d
+			y: 11.5d
 		}
 		{
 			icon: { id: "livingthings:ostrich_spawn_egg" }
@@ -5090,8 +5606,8 @@
 					type: "observation"
 				}
 			]
-			x: 31.8d
-			y: 7.5d
+			x: 29.79d
+			y: 13.09d
 		}
 		{
 			icon: { id: "promenade:capybara_spawn_egg" }
@@ -5115,8 +5631,8 @@
 					type: "observation"
 				}
 			]
-			x: 29.1d
-			y: 10.2d
+			x: 28.95d
+			y: 15.66d
 		}
 		{
 			icon: { id: "ecologics:coconut_crab_spawn_egg" }
@@ -5140,8 +5656,8 @@
 					type: "observation"
 				}
 			]
-			x: 31.8d
-			y: 10.2d
+			x: 26.25d
+			y: 15.66d
 		}
 		{
 			icon: { id: "wildernature:bison_spawn_egg" }
@@ -5165,8 +5681,8 @@
 					type: "observation"
 				}
 			]
-			x: 29.1d
-			y: 12.9d
+			x: 25.41d
+			y: 13.09d
 		}
 		{
 			icon: { id: "minecraft:snowball" }
@@ -5174,11 +5690,12 @@
 			optional: true
 			rewards: [ ]
 			shape: "gear"
+			size: 1.4d
 			tasks: [
 				{ id: "705189EDDF07A762", type: "checkmark" }
 			]
-			x: 35.8d
-			y: 4.8d
+			x: 15.4d
+			y: 19.6d
 		}
 		{
 			id: "10E9E80EDCE6D858"
@@ -5199,8 +5716,8 @@
 					type: "advancement"
 				}
 			]
-			x: 35.8d
-			y: 7.5d
+			x: 13.5d
+			y: 20.9d
 		}
 		{
 			icon: { id: "minecraft:shears" }
@@ -5224,8 +5741,8 @@
 					type: "advancement"
 				}
 			]
-			x: 38.5d
-			y: 7.5d
+			x: 15.4d
+			y: 22.1d
 		}
 		{
 			icon: { id: "snuffles:snuffle_fluff" }
@@ -5249,8 +5766,8 @@
 					type: "advancement"
 				}
 			]
-			x: 35.8d
-			y: 10.3d
+			x: 17.3d
+			y: 20.9d
 		}
 	]
 }

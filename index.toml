@@ -4834,7 +4834,7 @@ hash = "346aa11d63b6efc63fbee5cd72e3a2acd3063178bd3988a08656dfd96bdc29ff"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/na_bestiario.snbt"
-hash = "ded429587ffa3201cadbd1bcd6f19590453e5a750893702837c0d8830c02acaf"
+hash = "c598c48eb60d9c45019cafb48ac1bc703cff97b14ca43549016b1faa31e0423f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/na_bruxaria.snbt"
@@ -5030,7 +5030,7 @@ hash = "6bd501bab5da4a5e1e6fe453bccbc596312bd614fca062c742b9f9dc0ebf0ae2"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "e30df59f21dd545585fa2bcbb0b753bda75d269dcaee1843f90388929abebb73"
+hash = "e933f08d085dc6d0786c79831c76e9435b9c572df7f810f505d4273169b8a0e3"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapter.snbt_merged"
@@ -7034,7 +7034,7 @@ hash = "0966302d481432352108bb2083b9f546c62014927e18939722d3b97751d00752"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br.snbt"
-hash = "6e0170ec3e54412e67cc41b53e09345947b8bade092e829df764f1ac5a462d33"
+hash = "b06c15cb15e3120c95ddf36ec0c3ad5de650f9cb50679043e6f9ef52a78cbfba"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br/chapter.snbt_merged"
@@ -17304,6 +17304,10 @@ file = "kubejs/assets/ftblibrary/lang/pt_br.json"
 hash = "86d074fab529cce7a8fdcabc2285e3855fff54df1ea7950522dd8916185c7dd6"
 
 [[files]]
+file = "kubejs/assets/ftbquests/ftb_quests_theme.txt"
+hash = "d56bc30b0f69c74b45d905900298cf2162931c4a85d47c934e2274e5fa29e3b1"
+
+[[files]]
 file = "kubejs/assets/ftbquests/lang/pt_br.json"
 hash = "bef8f7ab985ed1acfe22acd3df83b37bd95313a58659caa261062b6b6394a942"
 
@@ -19452,6 +19456,10 @@ file = "kubejs/assets/nossa/textures/questpics/ctx_1028.png"
 hash = "0aa35b8686d05da8e14c9a1cce4a12f6e7fe88280cee5c2dc9196fdf56315879"
 
 [[files]]
+file = "kubejs/assets/nossa/textures/questpics/ctx_103.png"
+hash = "d7c47b7be1224e4dc20db86a844a5e23a47178b9e2f563ed5c5c85e52a35b0f5"
+
+[[files]]
 file = "kubejs/assets/nossa/textures/questpics/ctx_1030.png"
 hash = "5ec9abb35883a7abb63ed6efd83181a007cce27af3ffaf0ea7742c867f0b828e"
 
@@ -19476,20 +19484,56 @@ file = "kubejs/assets/nossa/textures/questpics/ctx_1056.png"
 hash = "96e38d7fb95c738b8f341578ee8b07b9739b1f82ab6473889b3454bdca395b26"
 
 [[files]]
+file = "kubejs/assets/nossa/textures/questpics/ctx_108.png"
+hash = "7b82e06e4331dfca33c157e1b2c1d9f470856558a904736f13cb558cb0058c2b"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/ctx_109.png"
+hash = "714d13cdc239d84145e40b9feec9733c38b7e8dc2a071a9f33ccb725dc971801"
+
+[[files]]
 file = "kubejs/assets/nossa/textures/questpics/ctx_110.png"
 hash = "714d13cdc239d84145e40b9feec9733c38b7e8dc2a071a9f33ccb725dc971801"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/ctx_111.png"
+hash = "6525cdfa9c786d5ba46e369c73521941c966fce032f89ce5f7b023044c74dc64"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/ctx_113.png"
+hash = "6525cdfa9c786d5ba46e369c73521941c966fce032f89ce5f7b023044c74dc64"
 
 [[files]]
 file = "kubejs/assets/nossa/textures/questpics/ctx_114.png"
 hash = "6525cdfa9c786d5ba46e369c73521941c966fce032f89ce5f7b023044c74dc64"
 
 [[files]]
+file = "kubejs/assets/nossa/textures/questpics/ctx_115.png"
+hash = "3cec48ac9b78e45d66ab8658b18cd0b2ab0802b5dd83af910c46ba87171d47ec"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/ctx_116.png"
+hash = "3cec48ac9b78e45d66ab8658b18cd0b2ab0802b5dd83af910c46ba87171d47ec"
+
+[[files]]
 file = "kubejs/assets/nossa/textures/questpics/ctx_1164.png"
 hash = "3a79d046740d811b4307f47fb14b16b0c12b494c4440bd5efdae035685067777"
 
 [[files]]
+file = "kubejs/assets/nossa/textures/questpics/ctx_118.png"
+hash = "b9d7ce890e14fe7df2b42375d68671fcd2ecd53eafe2864a897c174de22c5ebd"
+
+[[files]]
 file = "kubejs/assets/nossa/textures/questpics/ctx_1181.png"
 hash = "e4ad90d2906a3a19c9314d59cdfd766800e543c3f02b1f0b792b7f746a839835"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/ctx_119.png"
+hash = "b9d7ce890e14fe7df2b42375d68671fcd2ecd53eafe2864a897c174de22c5ebd"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/ctx_120.png"
+hash = "0e9f238e334c73d24cd83724e7ddc5a10465a0e0845d44fc16528f2f974c69b0"
 
 [[files]]
 file = "kubejs/assets/nossa/textures/questpics/ctx_121.png"
@@ -19500,8 +19544,24 @@ file = "kubejs/assets/nossa/textures/questpics/ctx_1218.png"
 hash = "765064bd8b830e8324b9a69b752fd7f3b8f5c9c8bac336bf9e3bff6fec9655ed"
 
 [[files]]
+file = "kubejs/assets/nossa/textures/questpics/ctx_122.png"
+hash = "0e9f238e334c73d24cd83724e7ddc5a10465a0e0845d44fc16528f2f974c69b0"
+
+[[files]]
 file = "kubejs/assets/nossa/textures/questpics/ctx_1241.png"
 hash = "344c1523556524f05969cfcea8226d70b7f5d397355c8596adf4e17967998943"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/ctx_126.png"
+hash = "ffeb54f8354a9d97beb04182090e5d211fb7ad7f3c82228ba5efaad90fb5c064"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/ctx_129.png"
+hash = "c4c9bac709dafcb769e2a3f889c42aff1dfc5add61c5abe56b28d381d48fb085"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/ctx_130.png"
+hash = "93f442bc9363410e201aa2a8bf2f3d1f341cc8ecda9dcc99a60f72da0a59329d"
 
 [[files]]
 file = "kubejs/assets/nossa/textures/questpics/ctx_131.png"
@@ -19518,6 +19578,10 @@ hash = "9daaf64c119c71a3301ec30d52e8cd2c5f2b2806f6049cec686b9f2e804bda7f"
 [[files]]
 file = "kubejs/assets/nossa/textures/questpics/ctx_1363.png"
 hash = "e2c8d83b4bbce379f6987b8ec7871156564878d9aacb30c098b6336db18ae934"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/ctx_137.png"
+hash = "9daaf64c119c71a3301ec30d52e8cd2c5f2b2806f6049cec686b9f2e804bda7f"
 
 [[files]]
 file = "kubejs/assets/nossa/textures/questpics/ctx_138.png"
@@ -19544,6 +19608,10 @@ file = "kubejs/assets/nossa/textures/questpics/ctx_1460.png"
 hash = "8cdfa7ffacfa5ec53920cbd1c36ddec7645ab37dc072f57315a2b351429a1522"
 
 [[files]]
+file = "kubejs/assets/nossa/textures/questpics/ctx_147.png"
+hash = "5c213b7b102bebe94b72a41d4ce5a330074254c8a84cb036e97b986aeac5e705"
+
+[[files]]
 file = "kubejs/assets/nossa/textures/questpics/ctx_148.png"
 hash = "5c213b7b102bebe94b72a41d4ce5a330074254c8a84cb036e97b986aeac5e705"
 
@@ -19565,6 +19633,10 @@ hash = "26c38693bf12e372db2727aaea57b37ca8690952e0b91fa426808e67070b9625"
 
 [[files]]
 file = "kubejs/assets/nossa/textures/questpics/ctx_154.png"
+hash = "26c38693bf12e372db2727aaea57b37ca8690952e0b91fa426808e67070b9625"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/ctx_155.png"
 hash = "26c38693bf12e372db2727aaea57b37ca8690952e0b91fa426808e67070b9625"
 
 [[files]]
@@ -20792,6 +20864,10 @@ file = "kubejs/assets/nossa/textures/questpics/ctx_567.png"
 hash = "253faf7f961a661c8cf6e79a29c17b499bb8ac5a5d881db4235e6d14b11f48fe"
 
 [[files]]
+file = "kubejs/assets/nossa/textures/questpics/ctx_568.png"
+hash = "39934b3fd4f80fc5dbcef48ccc5ebbf0f875bb96ade2df94c5a6fecdd6a78a7d"
+
+[[files]]
 file = "kubejs/assets/nossa/textures/questpics/ctx_569.png"
 hash = "39934b3fd4f80fc5dbcef48ccc5ebbf0f875bb96ade2df94c5a6fecdd6a78a7d"
 
@@ -20916,6 +20992,10 @@ file = "kubejs/assets/nossa/textures/questpics/ctx_667.png"
 hash = "5c0aa4357d2bdd086b51bb36470f2dae0be4ef10dd4fac9b9a786d8d7383539c"
 
 [[files]]
+file = "kubejs/assets/nossa/textures/questpics/ctx_669.png"
+hash = "daec9e02df55f7880408afd983bf036ce70d9c69b2dd229835c5532207d44f3b"
+
+[[files]]
 file = "kubejs/assets/nossa/textures/questpics/ctx_670.png"
 hash = "daec9e02df55f7880408afd983bf036ce70d9c69b2dd229835c5532207d44f3b"
 
@@ -20952,6 +21032,10 @@ file = "kubejs/assets/nossa/textures/questpics/ctx_709.png"
 hash = "878c8f27177ff5a6c86f439a1d05b2a5a73671d68291ef8c5738fa4bde3b46d6"
 
 [[files]]
+file = "kubejs/assets/nossa/textures/questpics/ctx_71.png"
+hash = "bf47843dc734292f8177ec48e6cb756aa78eb5b9668643faf95cb12ed01bc8fc"
+
+[[files]]
 file = "kubejs/assets/nossa/textures/questpics/ctx_718.png"
 hash = "83dae829c91682ece157e50b9268e19b8f14f2fac7f0b33cdb9369adb26878ce"
 
@@ -20964,12 +21048,24 @@ file = "kubejs/assets/nossa/textures/questpics/ctx_728.png"
 hash = "67d4496d01ac2224b8f250a62925b577d8dbfdb47b402eecbe8848fdc9412bf8"
 
 [[files]]
+file = "kubejs/assets/nossa/textures/questpics/ctx_73.png"
+hash = "bf47843dc734292f8177ec48e6cb756aa78eb5b9668643faf95cb12ed01bc8fc"
+
+[[files]]
 file = "kubejs/assets/nossa/textures/questpics/ctx_733.png"
 hash = "70ea8fbb61757ffc5ccaa96695270359075779e86810255aec2efc9b746ef9b9"
 
 [[files]]
+file = "kubejs/assets/nossa/textures/questpics/ctx_74.png"
+hash = "4fd9675a61469efd5914247ac363d83fb4ced923b67e4d4309068ec9ac727f64"
+
+[[files]]
 file = "kubejs/assets/nossa/textures/questpics/ctx_743.png"
 hash = "b6fd6a13f24d2d0dc455d70d89cef73a7131140915220169fb7b27063cb20c8f"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/ctx_75.png"
+hash = "4fd9675a61469efd5914247ac363d83fb4ced923b67e4d4309068ec9ac727f64"
 
 [[files]]
 file = "kubejs/assets/nossa/textures/questpics/ctx_752.png"
@@ -20992,6 +21088,10 @@ file = "kubejs/assets/nossa/textures/questpics/ctx_782.png"
 hash = "a33c99cc1c22a20ad2af5bb9c0e490800eb57f6755b91ec4f6c1f99c9768d30e"
 
 [[files]]
+file = "kubejs/assets/nossa/textures/questpics/ctx_79.png"
+hash = "5d45966be61c632ea59be5f2587d2d8a78d4167633b1083dc7fe57d96e7f5810"
+
+[[files]]
 file = "kubejs/assets/nossa/textures/questpics/ctx_793.png"
 hash = "b88f98411e7654d801fff517a95d58dbffc2649214f4dd822a58b8ac1fc71e8c"
 
@@ -21006,6 +21106,10 @@ hash = "90190d2a66cf594756936f0f16f583468f54dbbb5dc60527301c3d6326f2e10c"
 [[files]]
 file = "kubejs/assets/nossa/textures/questpics/ctx_815.png"
 hash = "e5c312c044291cc9462016f1ffd79ef33dc1f5d9e6d72fd4e1f9af1aa4bf77da"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/ctx_82.png"
+hash = "fe7adf32621e18b63b81d8c8ba8b1c9e6f77aca2a2c03e66064cd8c7f923c772"
 
 [[files]]
 file = "kubejs/assets/nossa/textures/questpics/ctx_821.png"
@@ -21028,6 +21132,10 @@ file = "kubejs/assets/nossa/textures/questpics/ctx_835.png"
 hash = "9cc8c3c1e5c1b3e53c25964dc68705aac718c38bb31565301e2ab0537d3cfa00"
 
 [[files]]
+file = "kubejs/assets/nossa/textures/questpics/ctx_84.png"
+hash = "e6df314191af9a807aad0906653df170fd8b1c8d036e5331a505379ab5b0de49"
+
+[[files]]
 file = "kubejs/assets/nossa/textures/questpics/ctx_842.png"
 hash = "c1643de8e73e6d9bf520d5d940a3d42a96a54af380607b29c796a9999ffb768a"
 
@@ -21048,6 +21156,10 @@ file = "kubejs/assets/nossa/textures/questpics/ctx_88.png"
 hash = "de467db81a4096613451f0cfdfb15855259f1efbe40698608763a03579eca1da"
 
 [[files]]
+file = "kubejs/assets/nossa/textures/questpics/ctx_89.png"
+hash = "0df668d9c74e3c95ee33a6d1a1430f89f155b52627a3824a5144621a8ad7118e"
+
+[[files]]
 file = "kubejs/assets/nossa/textures/questpics/ctx_891.png"
 hash = "cae3ba93f3bb9ba55e2bdb0c686aa3bd1efe553a81fdcd10ab008a1c54e5f18d"
 
@@ -21060,8 +21172,16 @@ file = "kubejs/assets/nossa/textures/questpics/ctx_896.png"
 hash = "e8bf17b6b4d1aa05a3f09cdc9eb00c1dbbbef61cb23286c186c4f055a9286f24"
 
 [[files]]
+file = "kubejs/assets/nossa/textures/questpics/ctx_90.png"
+hash = "0df668d9c74e3c95ee33a6d1a1430f89f155b52627a3824a5144621a8ad7118e"
+
+[[files]]
 file = "kubejs/assets/nossa/textures/questpics/ctx_903.png"
 hash = "1770984ebca6a02ef290712a3a9ac57f0d8293ee78a8f7d1a6ca083b0e20e3f3"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/ctx_91.png"
+hash = "0df668d9c74e3c95ee33a6d1a1430f89f155b52627a3824a5144621a8ad7118e"
 
 [[files]]
 file = "kubejs/assets/nossa/textures/questpics/ctx_913.png"
@@ -21070,6 +21190,10 @@ hash = "570f69d374f322ad6406331b957a3f115ec32e65aa14f38b22fcf386cfe3b4d0"
 [[files]]
 file = "kubejs/assets/nossa/textures/questpics/ctx_914.png"
 hash = "570f69d374f322ad6406331b957a3f115ec32e65aa14f38b22fcf386cfe3b4d0"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/ctx_92.png"
+hash = "0df668d9c74e3c95ee33a6d1a1430f89f155b52627a3824a5144621a8ad7118e"
 
 [[files]]
 file = "kubejs/assets/nossa/textures/questpics/ctx_921.png"
@@ -21084,6 +21208,10 @@ file = "kubejs/assets/nossa/textures/questpics/ctx_929.png"
 hash = "60cf4cffcb2a74f1fb3ee1a011e9574573a41efd620b60590d376e0b6ae48249"
 
 [[files]]
+file = "kubejs/assets/nossa/textures/questpics/ctx_93.png"
+hash = "ec48726dab571f2c20ee7c5b215b84fcfb00b51c447b416fec188d0c95670bb3"
+
+[[files]]
 file = "kubejs/assets/nossa/textures/questpics/ctx_930.png"
 hash = "2f0d08c7156c34dcab824627cc7c7ae68bfa60201f6e30236cdfdb8f359c38a6"
 
@@ -21092,8 +21220,16 @@ file = "kubejs/assets/nossa/textures/questpics/ctx_949.png"
 hash = "dc4aa1e6efc02a533f7c2a0de151644c201ddd70dfca8303e8d6fc7663fd5c57"
 
 [[files]]
+file = "kubejs/assets/nossa/textures/questpics/ctx_95.png"
+hash = "ec48726dab571f2c20ee7c5b215b84fcfb00b51c447b416fec188d0c95670bb3"
+
+[[files]]
 file = "kubejs/assets/nossa/textures/questpics/ctx_953.png"
 hash = "df0a10a3a63d2557c699b2b5888934b6e646b861d75dc55ff757e1b81d26804c"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/ctx_96.png"
+hash = "bb2b2ec2f74508ee946317bfc43a75d0b6709ba855920c9051dcf4d0971ea565"
 
 [[files]]
 file = "kubejs/assets/nossa/textures/questpics/ctx_967.png"
@@ -21110,6 +21246,10 @@ hash = "762370e47294e2ffaaca0781998c9d8861e4c3ea2dd7fc6c51c843375e29bbe8"
 [[files]]
 file = "kubejs/assets/nossa/textures/questpics/ctx_987.png"
 hash = "99b96c36714dbcdf40b953c35377874a1992466cf403b7c9e64eb0a1b1950b5c"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/ctx_99.png"
+hash = "7de432203f2c501b1f1775e1cf2f050a38184480e7ccf5874d70a7a09e574c7a"
 
 [[files]]
 file = "kubejs/assets/nossa/textures/questpics/ctx_999.png"
@@ -21520,6 +21660,10 @@ file = "kubejs/assets/nossa/textures/questpics/cubo_yellow_terracotta.png"
 hash = "8f53150a24904833de6f990422ad5857566b4763fc64a66888fb2a5ba23f0f24"
 
 [[files]]
+file = "kubejs/assets/nossa/textures/questpics/halo_entrada_na_bestiario.png"
+hash = "7e9aec765ac555dc329587690d5196a9b4890a1fbd48b70db2f174f16f457f86"
+
+[[files]]
 file = "kubejs/assets/nossa/textures/questpics/halo_mainquestline_part_1.png"
 hash = "3ac2e320c8cacee1c9f923161b50c3111c98dd457cb2933b3028697b2c967bda"
 
@@ -21530,6 +21674,46 @@ hash = "fdb02755beafcb65760098eb8e2cfbad1b98cafcb3566a4a03031a81855bd817"
 [[files]]
 file = "kubejs/assets/nossa/textures/questpics/halo_na_bestiario.png"
 hash = "df96e3c54ba259ef8898614886d354adb715d0414b1393b090db13c0a5fe0e2c"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/halo_na_bestiario_ba.png"
+hash = "706f98fafe981bde347db33e8b81631ccdd7cd44f349b11d2e41f89bd6d34c03"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/halo_na_bestiario_bu.png"
+hash = "706f98fafe981bde347db33e8b81631ccdd7cd44f349b11d2e41f89bd6d34c03"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/halo_na_bestiario_ca.png"
+hash = "4ea8c7c1c02e73c4531b22f524ad30d48a0f2c3d5442c28daf8f2ab7626ce0f5"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/halo_na_bestiario_fa.png"
+hash = "638ae8f4ae1b389e42f78f371bdf01cf28b6f4baa624e4c510d3bc4f152ffe7f"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/halo_na_bestiario_fc.png"
+hash = "8b08d8335c765e860b366ba3b17409426ed231cb42860b45108beebff34bd7ce"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/halo_na_bestiario_ff.png"
+hash = "b56870d0cd55db767b8ba0fb7bd494a3a47a7f6e34cea510cfecb70ce80c7aeb"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/halo_na_bestiario_fq.png"
+hash = "141c0a39df96d0041952d2ed1c93617c584be4d1cd7a68a67781e671ef973147"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/halo_na_bestiario_fw.png"
+hash = "706f98fafe981bde347db33e8b81631ccdd7cd44f349b11d2e41f89bd6d34c03"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/halo_na_bestiario_mo.png"
+hash = "b56870d0cd55db767b8ba0fb7bd494a3a47a7f6e34cea510cfecb70ce80c7aeb"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/halo_na_bestiario_s0.png"
+hash = "b56870d0cd55db767b8ba0fb7bd494a3a47a7f6e34cea510cfecb70ce80c7aeb"
 
 [[files]]
 file = "kubejs/assets/nossa/textures/questpics/halo_na_bruxaria.png"
@@ -21734,6 +21918,10 @@ hash = "181dead0284e6ca0d34c82f0921f1d64cea036e85249d201671c196462abcb37"
 [[files]]
 file = "kubejs/assets/nossa/textures/questpics/lab_trilha_236.png"
 hash = "1856bc30792906d60492df3763b0370ad44a1579140bfb09d2ba2023dbfa3dd1"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/legenda_mapa_colecao.png"
+hash = "b3f08e618c8ee6554b3f31cded14174b05ba8371965897a505d70298a03f0129"
 
 [[files]]
 file = "kubejs/assets/nossa/textures/questpics/painel_mainquestline_part_1_b0.png"
@@ -22333,7 +22521,7 @@ hash = "02cd540d1829e4079cb683d771af6ee079ae405f43731bb3d023d262540ec3a5"
 
 [[files]]
 file = "kubejs/assets/nossa/textures/questpics/piso_na_bestiario_trilha_r0_0.png"
-hash = "bde4ecfd2d4ec7a85f65e2db06c1b98c76ee200d84446cdab8f9beca3e4aa4d1"
+hash = "ce537a853b479f917b86b51b25e7409fc70e1f3a992d93e1536bbcd439b3ba9d"
 
 [[files]]
 file = "kubejs/assets/nossa/textures/questpics/piso_na_bestiario_trilha_r0_1.png"
@@ -22342,6 +22530,150 @@ hash = "f7cd5328d8c758bf1951091ef73f109b33a2b2eb29c894ba8a7f97f73889d67d"
 [[files]]
 file = "kubejs/assets/nossa/textures/questpics/piso_na_bestiario_trilha_r0_2.png"
 hash = "324193ef46bb77966118d05f0d9c0640ade5c552faddf17f50d4f42a8de1628f"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/piso_na_bestiario_trilha_r10_0.png"
+hash = "cfc46dd85055210116668c034574d7b9d9ff5251932e9004150b9e33ff884132"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/piso_na_bestiario_trilha_r10_1.png"
+hash = "7ff2c4f22eef78e4683097b7bd75da5064cd3822f12f682952ce9018aa03d724"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/piso_na_bestiario_trilha_r11_0.png"
+hash = "42c9a85b40d6fb606f0acda459c5840aa78bddcf501004d614df5455ab19dd04"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/piso_na_bestiario_trilha_r11_1.png"
+hash = "80b7d3ced119ad7d3c757ef5024f22509750a55878e55d2c89c496f018bc7ef9"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/piso_na_bestiario_trilha_r11_2.png"
+hash = "90dfff1b4a24e3f2c45125d266f8fc14143ec99ff7a0ef52a58841d6cec3cfd9"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/piso_na_bestiario_trilha_r11_3.png"
+hash = "3eb6f0ce6c0c4e934bc65d6310dc0d95ad2410e893198d8ac1cd2488d16ba66b"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/piso_na_bestiario_trilha_r12_0.png"
+hash = "63ab0c014e5340ba17da6ca531900d58ad2798b815e0b4d48540894c3fecb0d3"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/piso_na_bestiario_trilha_r12_1.png"
+hash = "7ce23a8a7639273da59a1c438ac1f2cadf3104feeab63098f13f1c03ed4fb597"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/piso_na_bestiario_trilha_r13_0.png"
+hash = "ce2fb2c435af03a08eeb10c9d042ff641cf3c8b2a246ca77cda9382f90bfc61f"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/piso_na_bestiario_trilha_r13_1.png"
+hash = "cf0c3ed42e8770cb1c7913d055fe2ea33bcd0816bef38f4b078a73d86780b299"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/piso_na_bestiario_trilha_r13_2.png"
+hash = "f07ac89d553f2a84c1ba0d890cc5d6f47998bf489c7ab7cf6f735325e082c13b"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/piso_na_bestiario_trilha_r1_0.png"
+hash = "876abe969d6905ce6798fa30fb8a7ee37293a205aa42369813188076e9458fd1"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/piso_na_bestiario_trilha_r1_1.png"
+hash = "d6536b3b037dc8060967dc23297e7e3a266bf4ef42f3970ac8d03d3fd9c25d47"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/piso_na_bestiario_trilha_r2_0.png"
+hash = "d6c1d9965f516834c074898f7f3858c1395c4a4d337a0979021952b1f7bee76f"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/piso_na_bestiario_trilha_r2_1.png"
+hash = "33f61c4bd64b2e8ea593eeff61f1b614e5648eeaa3dbc149a8fb8205fba64a51"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/piso_na_bestiario_trilha_r3_0.png"
+hash = "74d47ffc6cf89c3b9862df058ec53f62085ab1bac325c055dfe84affe9794c11"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/piso_na_bestiario_trilha_r3_1.png"
+hash = "f33842276a673de7834bfd7fcc65818fbdd220c625676be863d27cb29e7156dd"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/piso_na_bestiario_trilha_r4_0.png"
+hash = "19195f8ba03a5c7e6e6a3801c723f8d1cbf3e3d8f9ff719155ea890aea6bbe47"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/piso_na_bestiario_trilha_r4_1.png"
+hash = "d998ef7a42af082041bd04fc4d955113b0a51a6a3ef0db015db86163df84a5be"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/piso_na_bestiario_trilha_r4_2.png"
+hash = "93ddd3aabeb291542691a18008aa47b8168e9364e8d53bb3ca35a48f685ae52d"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/piso_na_bestiario_trilha_r5_0.png"
+hash = "9db6a40033c9562513e6dd2bbf77b4553a31aaa8d6ab2baa15bcf843e20b8ba6"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/piso_na_bestiario_trilha_r5_1.png"
+hash = "459e1709210e6f26595b8b93b09b2b109bdcebf3e10bba02c6099202c153f4c5"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/piso_na_bestiario_trilha_r6_0.png"
+hash = "132b4ea5b76c2bbbee2696a492d9a4e11988b698f3aff3ed8182c9c816869f08"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/piso_na_bestiario_trilha_r6_1.png"
+hash = "821221e1f70e5b84cc00430d2c4552bb26c862b3d64b46dd14b6bc109b2bd17c"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/piso_na_bestiario_trilha_r6_2.png"
+hash = "3e4bab4dcbaef431339d49d400b180c8dae2bf5946a213d8b6fdf9b6d9a9db7f"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/piso_na_bestiario_trilha_r6_3.png"
+hash = "9ffe6b4dc283269622bbaf7b1851c379cc3d8aa2a904add9951a99028c5cac21"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/piso_na_bestiario_trilha_r6_4.png"
+hash = "3c10c67c759c2401e76c2ea1f9e54c6c2c2f7827dc24575f0d4f7ac77222594b"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/piso_na_bestiario_trilha_r6_5.png"
+hash = "6f4e0bba1b02c8f008e24da63d069325f1dda39ba5f8c358f07f04d77e208b2b"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/piso_na_bestiario_trilha_r7_0.png"
+hash = "83a7daaf241d0267567ef1432b0a81e8ddc6ce65bca09c09e418d08a3e7c1f0b"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/piso_na_bestiario_trilha_r7_1.png"
+hash = "e5ebbc06596c6bb399b6b081634d9bcad3e660f7d4c0e82d69731b40821ec3f2"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/piso_na_bestiario_trilha_r7_2.png"
+hash = "8057d7c743aa08fc108f8c3d0410a699b875693700f53cc1cb6e88d8c581995e"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/piso_na_bestiario_trilha_r7_3.png"
+hash = "be2cafe911432110a94fd2e94ddc29da8db89f2ebdd527e957c2eefc1f4bf9ca"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/piso_na_bestiario_trilha_r8_0.png"
+hash = "876abe969d6905ce6798fa30fb8a7ee37293a205aa42369813188076e9458fd1"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/piso_na_bestiario_trilha_r8_1.png"
+hash = "99624e391a62c08be319963d92d9bc73a2367b731544c6840c4d59592d66496b"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/piso_na_bestiario_trilha_r9_0.png"
+hash = "17a102481f65383ca09421f73d7c63f903d02ee58aec36d45d585f4649d5e77e"
+
+[[files]]
+file = "kubejs/assets/nossa/textures/questpics/piso_na_bestiario_trilha_r9_1.png"
+hash = "565999ddf372122da22427d3a8d930ba6fd92abb38cd59f2d37a00e6bb9928a1"
 
 [[files]]
 file = "kubejs/assets/nossa/textures/questpics/piso_na_bruxaria_trilha_r0_0.png"
@@ -23537,27 +23869,27 @@ hash = "f1c644ab84e8834b7a2a5129485808d1f3817c84e039b40b34a121e9abcd0992"
 
 [[files]]
 file = "kubejs/assets/nossa/textures/questpics/rotulo_na_bestiario_r0.png"
-hash = "1481935cc3077934bbfa037ab1d091998813b4d7c9deebce48e64035695ecea7"
+hash = "2f8bc2ba376612beeebf3ee95b138f568e5cc850c9be8eaca00fb21b2f773a67"
 
 [[files]]
 file = "kubejs/assets/nossa/textures/questpics/rotulo_na_bestiario_r1.png"
-hash = "c89fc3be3dd8f84fca7be78f1e8fd227a62a85109cc3489edc55a783bb7653fb"
+hash = "5019fec3ff2bc0f18997b559d596e000a07827dea21bd6f3af840569e11bee07"
 
 [[files]]
 file = "kubejs/assets/nossa/textures/questpics/rotulo_na_bestiario_r10.png"
-hash = "4f8a7591802008c370249446379ade8629c2972df3c4bd9442ac82ee2d5865e9"
+hash = "e0dc4e2beafdba1cee6a4c5b41d9ef1a14ebbac40d5ea3a7a2fa1daa0dbe8e3f"
 
 [[files]]
 file = "kubejs/assets/nossa/textures/questpics/rotulo_na_bestiario_r11.png"
-hash = "bbb0694b0d4278c4dc2c89c74bf3d781fdb64607fb6242b3310a353ad77b2229"
+hash = "1c3e9b3854bf722f24a3bc92941371babe1566c12bd09d304a58a463db50a20b"
 
 [[files]]
 file = "kubejs/assets/nossa/textures/questpics/rotulo_na_bestiario_r12.png"
-hash = "ebf08a19b276dc4e73518899e0f4d9635143401a5fd5fb3841f9af3981c0a1ee"
+hash = "e97e5608c3b853de32895b6b718ea99a9041db0e710a85ee9f7fbacb933a681b"
 
 [[files]]
 file = "kubejs/assets/nossa/textures/questpics/rotulo_na_bestiario_r13.png"
-hash = "615269f13710a5fcfde1b1a8d27b61cae3e7e9c0292f0f0d3d9e9e10924519c6"
+hash = "95a5d580d2c441ac73da23feff7d7d9a1ebf53868173869026e210be0ff5e246"
 
 [[files]]
 file = "kubejs/assets/nossa/textures/questpics/rotulo_na_bestiario_r14.png"
@@ -23585,7 +23917,7 @@ hash = "ef147f8bbda285c5e7bfd55e4079aec36e0fdfeff0ff22894ed831bb24f74d9a"
 
 [[files]]
 file = "kubejs/assets/nossa/textures/questpics/rotulo_na_bestiario_r2.png"
-hash = "9dd1cba41d818b2a5c7f463fc93a0f0ac2589cd391174c2287c66136c24713b2"
+hash = "3052ff4fb2b3a1fc5d985e6707962fa9d02884f1b77edf4a91aab74ff134fca5"
 
 [[files]]
 file = "kubejs/assets/nossa/textures/questpics/rotulo_na_bestiario_r20.png"
@@ -23621,31 +23953,31 @@ hash = "26940a835a651e366d9a433fce86f407b6e94ecf495cafdf176b6ce93a584704"
 
 [[files]]
 file = "kubejs/assets/nossa/textures/questpics/rotulo_na_bestiario_r3.png"
-hash = "e1a3c52293629e820e5830c66af5eeb825d5a366293c502c0795d6b397190709"
+hash = "ffd39c7d2136d55e413452dd5f1968e5975692da9b76d0012c0676ccc0aadbe5"
 
 [[files]]
 file = "kubejs/assets/nossa/textures/questpics/rotulo_na_bestiario_r4.png"
-hash = "a13265ccc0a81a11b21295793a16dc88bd4c010b70d8856f722adf126da241a9"
+hash = "2aae5b12f9c57bfdd3d18d71c2377f64308940fe419a652c7a16a57ded40dafb"
 
 [[files]]
 file = "kubejs/assets/nossa/textures/questpics/rotulo_na_bestiario_r5.png"
-hash = "e7fad1474bc17e50b0dfb1dfeb6e540d7da720b26e74a2bb4f7f863e133693f2"
+hash = "347160e7031e455ce1b3837591504eae886dd2f4f3fa80e8e7ca1a3a7bef0c15"
 
 [[files]]
 file = "kubejs/assets/nossa/textures/questpics/rotulo_na_bestiario_r6.png"
-hash = "7bd1a5e00433a6fdf6d694b1e3651d942dcd4bc05ca406add6ea4c444bbbf8ee"
+hash = "eda0ebf5987630e3c1643791a844df386039d4b0567e1cd95df11a6d62da32c7"
 
 [[files]]
 file = "kubejs/assets/nossa/textures/questpics/rotulo_na_bestiario_r7.png"
-hash = "709e62d2d70b001588a2aea14eb43f03b1702ec3e53ff247d7bfdb8731a6c83f"
+hash = "0aae12350fdf9a38262c4f4a9237cbf770edf3a4e16e06d980e63e040d748270"
 
 [[files]]
 file = "kubejs/assets/nossa/textures/questpics/rotulo_na_bestiario_r8.png"
-hash = "39ca8aaad6f2e7048ff84051ea98b59fa4ded59fbf7c60b2b702704c645bed68"
+hash = "b568e7b74347f2d454edc82a5ee1a2e4452880746b3baa04e4279f51a73422ae"
 
 [[files]]
 file = "kubejs/assets/nossa/textures/questpics/rotulo_na_bestiario_r9.png"
-hash = "13528879a9bc84c05d72b75d92877035d944bf85a5f6e982db9ac41284750d20"
+hash = "d4c692bb26e17b1c84234a8606d577096ce056f13d54f1f6a6fc6edbcc99ba54"
 
 [[files]]
 file = "kubejs/assets/nossa/textures/questpics/rotulo_na_bruxaria_0.png"
@@ -27224,6 +27556,10 @@ file = "kubejs/data/nossa/advancement/caminhos/zumbi_mutante_abatido.json"
 hash = "17436f0a472e23bdfb1d6001e5e3b7cca3f47dfaf6b6f819fc206041cbd7952c"
 
 [[files]]
+file = "kubejs/data/nossa/advancement/feras/bicho_do_species.json"
+hash = "e53b07d52db84e5df3526fbfe5215ba7acd254a79f1f411d97a10c9242a58c66"
+
+[[files]]
 file = "kubejs/data/nossa/advancement/teste/raiz.json"
 hash = "c19673c1a881f190c64f9f94ed8dd7bc64818da8322f44b9882fe909fa3d3ed4"
 
@@ -27270,6 +27606,10 @@ hash = "69d78bb55673761d710fd2b71e711e1e4b80c3857c6b4e1f4ffd0f5addba1414"
 [[files]]
 file = "kubejs/data/nossa/advancement/tronco/wither_derrotado.json"
 hash = "554ad92325c38b414058790015fc5fbbd7d2ad5ba71c39e2359e78bd05fd61d3"
+
+[[files]]
+file = "kubejs/data/nossa/tags/entity_type/species_bichos.json"
+hash = "63646e60aaa400af00f877715290d2f3561b86dd17dc76afbbf59ef375f8d2b5"
 
 [[files]]
 file = "kubejs/data/null_presence/function/features/from_the_fog_tick.mcfunction"
