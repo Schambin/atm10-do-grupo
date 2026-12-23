@@ -31492,6 +31492,10 @@ hash = "ed334bd8ff25757d72ac569a854f0a846b786d7704c2c36ebd95c00b97c7a6fe"
 metafile = true
 
 [[files]]
+file = "mods/mobsseguro-0.1.0.jar"
+hash = "438b29a47da5048680cf78d7d8ae3d14b141b8924693a1945ceb5acc178f054c"
+
+[[files]]
 file = "mods/modelfix-1.21-1.10.pw.toml"
 hash = "0f697b680492ec68f4db792705f84f27fa54afacba3c92a578e2c1b821bc894f"
 metafile = true
