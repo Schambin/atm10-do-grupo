@@ -30819,6 +30819,11 @@ hash = "0ceabd7de59439a728fd002d127932e14a4c4d5c0a88cf29bccf32558e599450"
 metafile = true
 
 [[files]]
+file = "mods/exposure-neoforge-1.21.1-1.9.21.pw.toml"
+hash = "cbaccf0728c0bc71f65e18c7c3a08080840ac6734a5c0ca93b1a0d27ee3b0f1d"
+metafile = true
+
+[[files]]
 file = "mods/extended-industrialization-1.16.5-1.21.1.pw.toml"
 hash = "c73ba8ebeae1ea1092d724e4c30fc6d78471729be7a7aab097729842fb8285b9"
 metafile = true
@@ -32097,8 +32102,8 @@ hash = "5595180841498e564236e26c66a5d7d790a2fcd52da68707f0c8ac15fd03e3a2"
 metafile = true
 
 [[files]]
-file = "mods/sophisticatedinventoryinteractions-1.21.1-0.1.16.239.pw.toml"
-hash = "bf5152fb29e59008894a044da036bfdab23ea55570886f195a2ae4159611a300"
+file = "mods/sophisticatedinventoryinteractions-1.21.1-0.1.15.233.pw.toml"
+hash = "091dc33c5e99df52034d107cce29855ab5194b13ecde20c03c379c600d39adbd"
 metafile = true
 
 [[files]]
