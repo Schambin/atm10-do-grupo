@@ -30461,6 +30461,10 @@ hash = "d69fa75ffcd25e60fb1e5a7a2f915e8d5f3ee3fbfd8db8b86928eace4d58ae04"
 metafile = true
 
 [[files]]
+file = "mods/chapeusquietos-0.1.0.jar"
+hash = "930492e5c5e14f5a0374a0b3393b65215aa84c7e4d726d21d31d6452854f9918"
+
+[[files]]
 file = "mods/charginggadgets-1.14.1.pw.toml"
 hash = "a471ec05d756850dfea0763087dbd1852727e0c00ab06dcd2a3ae8e38e76f8e0"
 metafile = true
@@ -31962,6 +31966,10 @@ hash = "985a99f7465b68e43b98f3dbe1081b7113d957c7926a8caab163503528910f42"
 metafile = true
 
 [[files]]
+file = "mods/roda.jar"
+hash = "1a06c24d3818772676527a806494e52adf1cda66102f749e141e12bc6d029f38"
+
+[[files]]
 file = "mods/rottencreatures-neoforge-1.21.1-1.1.2.pw.toml"
 hash = "909e61e9dcf8c5d4a414d624f6a7a7bf04d61350c831b9386bb4a196f33aee8e"
 metafile = true
@@ -32368,6 +32376,10 @@ metafile = true
 file = "mods/torchmaster-neoforge-1.21.1-21.1.13.pw.toml"
 hash = "de4baeea541da736247e11bb8a90c66cee56e29e0b999af5ecb9fd82391c166f"
 metafile = true
+
+[[files]]
+file = "mods/torrecogumelo.jar"
+hash = "acf5c0bb17fdfadf5c7fdd49c1b1305e46fc7538592e65a1dcc5afea9cc1a211"
 
 [[files]]
 file = "mods/transfer_labels-0.1.9.pw.toml"
