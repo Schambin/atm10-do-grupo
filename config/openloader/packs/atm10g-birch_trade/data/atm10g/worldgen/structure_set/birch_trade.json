@@ -1,0 +1,18 @@
+{
+  "structures": [
+    {
+      "structure": "trek:overworld/medium/birch_trade",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 48,
+    "separation": 24,
+    "salt": 71203003,
+    "exclusion_zone": {
+      "other_set": "minecraft:shipwrecks",
+      "chunk_count": 8
+    }
+  }
+}

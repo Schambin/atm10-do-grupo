@@ -10154,6 +10154,14 @@ file = "config/openloader/options.json"
 hash = "aecd2d223c33257182654d3e8d5286c414508706fa0f0f33b868d4c1c9b7b786"
 
 [[files]]
+file = "config/openloader/packs/atm10g-birch_trade/data/atm10g/worldgen/structure_set/birch_trade.json"
+hash = "74a2f07b69e90a1295fe64178fd477c1f87e845f52b32407aa02dfe429b7c2a3"
+
+[[files]]
+file = "config/openloader/packs/atm10g-birch_trade/pack.mcmeta"
+hash = "e7edcd94a6c7d9beb97317b92d0983897c45418044f7916cbd5435e9f15a779e"
+
+[[files]]
 file = "config/openloader/packs/atm10g-end-terreno/data/mes/worldgen/structure/enderkeep_courtyard.json"
 hash = "909c6e5207e28b87f626e295731591edf4bf294958904e281134036af1195787"
 
@@ -10200,6 +10208,54 @@ hash = "a71a09c6e3122f49f30b99578b39e428366558e72777f93545a088d4afd76f8c"
 [[files]]
 file = "config/openloader/packs/atm10g-end-terreno/pack.mcmeta"
 hash = "d3eaca6f87c43f18c9adf3c63ab41953e65d62a2c0b56f5c403d1e44a7c56f18"
+
+[[files]]
+file = "config/openloader/packs/atm10g-end_city/data/atm10g/worldgen/structure_set/end_city.json"
+hash = "67a36b3b36dad6ec12918ed3ee72d6a60f5c2ce2f90ccad94608221e8c245d96"
+
+[[files]]
+file = "config/openloader/packs/atm10g-end_city/pack.mcmeta"
+hash = "f2f6f38d555cb7ba6a42ba041901a59569f2e9ab2c351bc44861334ef35d71f8"
+
+[[files]]
+file = "config/openloader/packs/atm10g-mining_system/data/atm10g/worldgen/structure_set/mining_system.json"
+hash = "b15baa6d1be99817e7e8c81b844730af34ffdc77d651b1245c2999a294ab5136"
+
+[[files]]
+file = "config/openloader/packs/atm10g-mining_system/pack.mcmeta"
+hash = "259bbf6c2c4dacfad626ba918e8c223bcf83692e1c58e370a9b0c7119a7edfe8"
+
+[[files]]
+file = "config/openloader/packs/atm10g-mushroom_tower/data/atm10g/worldgen/structure_set/mushroom_tower.json"
+hash = "a2e0b2bc521cd06d3a2248d9f0b2b6cbf46740f40d1d31734587d52c4b6ad156"
+
+[[files]]
+file = "config/openloader/packs/atm10g-mushroom_tower/pack.mcmeta"
+hash = "d02d3f86a8c12a6a06eb56ba78626971d2b2f3df49948e06bb9eb9a2642f10e3"
+
+[[files]]
+file = "config/openloader/packs/atm10g-nether_pillar/data/atm10g/worldgen/structure_set/nether_pillar.json"
+hash = "f3dcd15d621965d269820a6f506cbf4c21ba608772a073cdf9dff112f7f43f6d"
+
+[[files]]
+file = "config/openloader/packs/atm10g-nether_pillar/pack.mcmeta"
+hash = "342a1ef117ea45e88821046741050e24d6b80d610c4fbc74be5eb488206043b3"
+
+[[files]]
+file = "config/openloader/packs/atm10g-overworld_leak_1/data/atm10g/worldgen/structure_set/overworld_leak_1.json"
+hash = "21a87343652dd0a937154eed87bec0d108c3a76e1a5870fbd065dba60d14c302"
+
+[[files]]
+file = "config/openloader/packs/atm10g-overworld_leak_1/pack.mcmeta"
+hash = "bec6f6623883d8d2e846e22dac6bfeae08f1a932600950c7b224925a229b4272"
+
+[[files]]
+file = "config/openloader/packs/atm10g-overworld_leak_2/data/atm10g/worldgen/structure_set/overworld_leak_2.json"
+hash = "86ca99593d5363edc19716feb044c6837a41ff4f41396c6c58e8c99ec5aaab5c"
+
+[[files]]
+file = "config/openloader/packs/atm10g-overworld_leak_2/pack.mcmeta"
+hash = "f631ff37d5fdb88d2bf0857d437fe72866fb1d343ca3269419ea497e0323fbd4"
 
 [[files]]
 file = "config/openloader/packs/atm10g-vila-piglin/data/towns_and_towers/tags/worldgen/biome/has_structure/exclusives/village_piglin.json"
