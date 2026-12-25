@@ -1,0 +1,10 @@
+Origem dos arquivos deste pacote
+
+data/variantsandventures/structure/trial_chambers/spawner/slow_ranged/murk.nbt e verdant.nbt
+  Feitos por nos a partir do molde do jogo base data/minecraft/structure/trial_chambers/spawner/slow_ranged/skeleton.nbt
+  (Minecraft 1.21.1), trocando so o bicho do spawner. Nao sao copia de arquivo do Variants & Ventures.
+
+data/pneumaticcraft/structure/villages/mechanic_house_desert.nbt e mechanic_house_snowy.nbt
+  Copias sem alteracao de data/pneumaticcraft/structure/village/mechanic_house_desert.nbt e _snowy.nbt
+  do PneumaticCraft: Repressurized 8.2.24 (licenca GNU GPLv3, https://github.com/TeamPneumatic/pnc-repressurized).
+  Continuam sob a GPLv3.

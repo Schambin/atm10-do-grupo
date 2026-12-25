@@ -10286,6 +10286,30 @@ file = "config/openloader/packs/atm10g-overworld_leak_2/pack.mcmeta"
 hash = "f631ff37d5fdb88d2bf0857d437fe72866fb1d343ca3269419ea497e0323fbd4"
 
 [[files]]
+file = "config/openloader/packs/atm10g-pools-mortos/ORIGEM-E-LICENCA.txt"
+hash = "0673858783a2b2dcb3760b68f6cb1a2864e9931e0326fba7f5668a56c8a173a6"
+
+[[files]]
+file = "config/openloader/packs/atm10g-pools-mortos/data/pneumaticcraft/structure/villages/mechanic_house_desert.nbt"
+hash = "a6cb1300c08ff6568821ce01e0b1354a052e5ca7d64968aee78b35ad2f74d28f"
+
+[[files]]
+file = "config/openloader/packs/atm10g-pools-mortos/data/pneumaticcraft/structure/villages/mechanic_house_snowy.nbt"
+hash = "f3ea3ce70129f052c7b07bc1408cc2cac84517799727c5570c495e17a8c43efc"
+
+[[files]]
+file = "config/openloader/packs/atm10g-pools-mortos/data/variantsandventures/structure/trial_chambers/spawner/slow_ranged/murk.nbt"
+hash = "647637e6a90a7cd0eedbb417d9a031dc09fab5e4707a54d28f75de1995314767"
+
+[[files]]
+file = "config/openloader/packs/atm10g-pools-mortos/data/variantsandventures/structure/trial_chambers/spawner/slow_ranged/verdant.nbt"
+hash = "d200c1df08dcfd1720387c7eb966555e856f33541baba842ff541ce5b4c845aa"
+
+[[files]]
+file = "config/openloader/packs/atm10g-pools-mortos/pack.mcmeta"
+hash = "d0a3abed6dcc1fd10b672e92684fb1d06bef5ef133c6000e213f05cf393f159f"
+
+[[files]]
 file = "config/openloader/packs/atm10g-vila-cogumelo/data/atm10g/worldgen/structure_set/village_mushroom.json"
 hash = "09b147a17267d62ac9caa8a3b4d60a8d6dcc970d28cd0ce0c9830cda98890467"
 
