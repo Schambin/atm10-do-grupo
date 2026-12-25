@@ -141,10 +141,20 @@ function Copiar-Estatisticas {
     $nome = $dat.Directory.Name
     if ($nome.Length -gt 16) { $nome = $nome.Substring(0, 16).TrimEnd(' ', '.') }
     $sub = "estatisticas\$(Semente $dat.FullName)\$nome"
-    foreach ($pasta in 'stats', 'ftbquests') {
+    foreach ($pasta in 'stats', 'ftbquests', 'advancements') {
         Get-ChildItem -LiteralPath (Join-Path $dat.Directory.FullName $pasta) -File -ErrorAction SilentlyContinue |
             Where-Object { $_.Extension -in '.json', '.snbt' } |
             ForEach-Object { Copiar $_ "$sub\$pasta" }
+    }
+    # contador de telas e dimensões (medidor_uso.js). É binário: copia sem passar pelo Copiar, que trata como texto
+    $contador = Join-Path $dat.Directory.FullName 'kubejs_persistent_data.nbt'
+    if (Test-Path -LiteralPath $contador) {
+        try {
+            $destino = Join-Path $tmp $sub
+            New-Item -ItemType Directory $destino -Force | Out-Null
+            Copy-Item -LiteralPath $contador -Destination $destino -ErrorAction Stop
+            $script:n++
+        } catch { Write-Host "  não consegui ler o contador de uso: $($_.Exception.Message)" }
     }
 }
 
@@ -354,7 +364,7 @@ if (-not $leve) {
     Recentes 'logs\crash_assistant' '*' 7 | ForEach-Object { Copiar $_ 'crash_assistant' }
 }
 
-if ($mp.papel -eq 'hospedando') {
+if ($mp.papel -ne 'entrando') {
     try { Copiar-Estatisticas } catch { Write-Host "  estatísticas do mundo não foram: $($_.Exception.Message)" }
 }
 

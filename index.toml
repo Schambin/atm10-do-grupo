@@ -10226,6 +10226,34 @@ file = "config/openloader/packs/atm10g-mining_system/pack.mcmeta"
 hash = "259bbf6c2c4dacfad626ba918e8c223bcf83692e1c58e370a9b0c7119a7edfe8"
 
 [[files]]
+file = "config/openloader/packs/atm10g-moldes-ruinas/data/explorations/worldgen/template_pool/underground_temple/start.json"
+hash = "d6d8126dd39c133d1579939ca0d2fa8a8c862d801849d4c7ee897a98769c7116"
+
+[[files]]
+file = "config/openloader/packs/atm10g-moldes-ruinas/data/philipsruins/worldgen/template_pool/ancient_dungeon.json"
+hash = "d45a11a0a5bba679ea025aa85da612d72ca07c8341d521ba6e48cbc5704571d5"
+
+[[files]]
+file = "config/openloader/packs/atm10g-moldes-ruinas/data/philipsruins/worldgen/template_pool/ancient_ruins.json"
+hash = "9c58fa687a98109384188ec4a4b628583b26b09f41dfaa05aab797cb177a8b29"
+
+[[files]]
+file = "config/openloader/packs/atm10g-moldes-ruinas/data/philipsruins/worldgen/template_pool/level_two_ruins.json"
+hash = "5573e520b2b35e78ec2705f82b992be62ae96e74dad1d19a5f925b58fbeea38a"
+
+[[files]]
+file = "config/openloader/packs/atm10g-moldes-ruinas/data/philipsruins/worldgen/template_pool/level_two_ruins_pool.json"
+hash = "75ce935011d06f627d23e191389500f574684a32d26dec1ad28abf4925abc875"
+
+[[files]]
+file = "config/openloader/packs/atm10g-moldes-ruinas/data/philipsruins/worldgen/template_pool/underground_structures.json"
+hash = "9ad26a70dfb1c5db839343bde373c0d07dbcf49d7f8254440edb9265d9eacf86"
+
+[[files]]
+file = "config/openloader/packs/atm10g-moldes-ruinas/pack.mcmeta"
+hash = "63c5c821735a15a89dae288fae43bb1aa01e5505c9eb206471af289cbd695a06"
+
+[[files]]
 file = "config/openloader/packs/atm10g-mushroom_tower/data/atm10g/worldgen/structure_set/mushroom_tower.json"
 hash = "a2e0b2bc521cd06d3a2248d9f0b2b6cbf46740f40d1d31734587d52c4b6ad156"
 
@@ -10258,12 +10286,72 @@ file = "config/openloader/packs/atm10g-overworld_leak_2/pack.mcmeta"
 hash = "f631ff37d5fdb88d2bf0857d437fe72866fb1d343ca3269419ea497e0323fbd4"
 
 [[files]]
+file = "config/openloader/packs/atm10g-vila-cogumelo/data/atm10g/worldgen/structure_set/village_mushroom.json"
+hash = "09b147a17267d62ac9caa8a3b4d60a8d6dcc970d28cd0ce0c9830cda98890467"
+
+[[files]]
+file = "config/openloader/packs/atm10g-vila-cogumelo/data/minecraft/worldgen/template_pool/village/mushroom/cats.json"
+hash = "09cdc354ecdd324ddcb86510287939d58efd55607f5be6f896492959b60ba75f"
+
+[[files]]
+file = "config/openloader/packs/atm10g-vila-cogumelo/data/minecraft/worldgen/template_pool/village/mushroom/center_1/down.json"
+hash = "96d74d2607dbb317ab0afc71e308de55ad6d7b9457a13bb53e4fc0c623c1a7a6"
+
+[[files]]
+file = "config/openloader/packs/atm10g-vila-cogumelo/data/minecraft/worldgen/template_pool/village/mushroom/cows.json"
+hash = "18bd574f908cf57476efaeaa6dc84e09043060ed85cf815964e787c07efc9b64"
+
+[[files]]
+file = "config/openloader/packs/atm10g-vila-cogumelo/data/minecraft/worldgen/template_pool/village/mushroom/decor.json"
+hash = "c2d85aa4a19079fce70ce9d7e4991ee13d90587b8f15419b0bff754271903471"
+
+[[files]]
+file = "config/openloader/packs/atm10g-vila-cogumelo/data/minecraft/worldgen/template_pool/village/mushroom/golem.json"
+hash = "0f427145b1a01bc92a419fbff82e9a602acbd87ba99b3078ba5a75da1d0e9121"
+
+[[files]]
+file = "config/openloader/packs/atm10g-vila-cogumelo/data/minecraft/worldgen/template_pool/village/mushroom/houses.json"
+hash = "9bb60d38a65cec566bb484b64952d2696275dac827d8a9ca50d15b7a8c57f146"
+
+[[files]]
+file = "config/openloader/packs/atm10g-vila-cogumelo/data/minecraft/worldgen/template_pool/village/mushroom/sheeps.json"
+hash = "ad7a99e30d9fe888ebf2edc0e18f4425d1cbf40b9ce2937b78c2697b8c650446"
+
+[[files]]
+file = "config/openloader/packs/atm10g-vila-cogumelo/data/minecraft/worldgen/template_pool/village/mushroom/streets.json"
+hash = "52b99fb54fe8b971a04c52edb002bb56eb5a14e93710e6f9d5e6bec283bc5f2b"
+
+[[files]]
+file = "config/openloader/packs/atm10g-vila-cogumelo/data/minecraft/worldgen/template_pool/village/mushroom/villagers.json"
+hash = "7468783992126c6c99deaecaa10b126caf97ecabdd32a71ac5eafd224d79713e"
+
+[[files]]
+file = "config/openloader/packs/atm10g-vila-cogumelo/pack.mcmeta"
+hash = "bc2ba3597320c22992a81f4c1c4c1426a9079930d8a59024d0973b0ba8a0f1a5"
+
+[[files]]
 file = "config/openloader/packs/atm10g-vila-piglin/data/towns_and_towers/tags/worldgen/biome/has_structure/exclusives/village_piglin.json"
 hash = "3e355c4f8ec00a16af6296390c296e1d50fbbb2990aa5dea0319a4a3b928ed0b"
 
 [[files]]
 file = "config/openloader/packs/atm10g-vila-piglin/pack.mcmeta"
 hash = "c818d26d58cc2718cf8471f2de6fbd6eec136a92e45c86e0225b9ab32a99e549"
+
+[[files]]
+file = "config/openloader/packs/atm10g-whale_fall/data/hybrid_aquatic/structure/whale_fall_1.nbt"
+hash = "cd6d2eac2b3dc6bec188a8e60ace63720f1214a5b3196a228d190c5ad76182af"
+
+[[files]]
+file = "config/openloader/packs/atm10g-whale_fall/data/hybrid_aquatic/structure/whale_fall_2.nbt"
+hash = "50455794754b74f295210250689f25859ffacae4687e80ee7b5216214567d723"
+
+[[files]]
+file = "config/openloader/packs/atm10g-whale_fall/data/hybrid_aquatic/structure/whale_fall_3.nbt"
+hash = "ec131f0aca20b28923784f2520552389df313ef57b3f4a549c90b1e94e03fa0e"
+
+[[files]]
+file = "config/openloader/packs/atm10g-whale_fall/pack.mcmeta"
+hash = "3dc37293e1c23b3c9eda7c6a3b409d98e1f2838031a2251d57fbd9418bda1d1c"
 
 [[files]]
 file = "config/oritech-client.toml"
@@ -11613,7 +11701,7 @@ hash = "b7af3dcd21b25a166fa429e6fdff9a2c37e7dbff36af9e4cf3086be6c9221735"
 
 [[files]]
 file = "enviar-logs.ps1"
-hash = "bc95630fb7635dee67a9068fcd0ab796e4c357c88194e58a1809bd8d6aac9661"
+hash = "483ff759e89224919dd74a154e0af13462ae8ba1e7b5108a51f4d97d1691117d"
 
 [[files]]
 file = "kubejs/README.txt"
@@ -28404,6 +28492,10 @@ file = "kubejs/server_scripts/fix_vida_zerada.js"
 hash = "b23b64639703de3d03a11d9f7803ee1ae4e85fbf78a609f7cc21d74882138879"
 
 [[files]]
+file = "kubejs/server_scripts/medidor_uso.js"
+hash = "32d8edf4067b1e7cf1ff78602ce27211c6754b5e0318140c9ca4228274175b8b"
+
+[[files]]
 file = "kubejs/server_scripts/medir_tempo_fim.js"
 hash = "19c0ba77c125e86636fcc3cd8529f83cebfc8b88f39bcddc4480c1018af6f7aa"
 
@@ -30560,8 +30652,8 @@ hash = "89340330d49ebf646a46af0da4cd457c98e0dca4337490981421d86bfcd2fd94"
 metafile = true
 
 [[files]]
-file = "mods/consertos-0.33.0.jar"
-hash = "518953b5afd8b4afeb7f7cc20dfaaf5946a324bffcb1105d8ddca09d130ae91f"
+file = "mods/consertos-0.36.0.jar"
+hash = "067c1d58f121b2ba70332ab30e16af1377cc6dad021cc2b1c16e9bce735413dd"
 
 [[files]]
 file = "mods/constantmusic-1.1.5-neoforge+1.21.1.pw.toml"
@@ -32325,8 +32417,8 @@ hash = "f909ef0be750564936dc5e9f5990db8c69daee0f7b220c869592531ccdad8e44"
 metafile = true
 
 [[files]]
-file = "mods/threadwatch-0.9.3.jar"
-hash = "ce8bbb898b170b413c720a2d50800fdaef55ab9286bca224beec63320caa38f6"
+file = "mods/threadwatch-0.9.4.jar"
+hash = "c9f32b6a006239b8e629855e1bdfacd178ea9538c3dfa392f0c838f51b2f02f4"
 
 [[files]]
 file = "mods/tia-neoforge-1.21-1.2.1.pw.toml"
