@@ -1,0 +1,13 @@
+{
+ "replace": false,
+ "values": [
+  {
+   "id": "biomesoplenty:scrubland",
+   "required": false
+  },
+  {
+   "id": "#biomeswevegone:savanna",
+   "required": false
+  }
+ ]
+}

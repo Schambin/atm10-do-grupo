@@ -10338,6 +10338,30 @@ file = "config/openloader/packs/atm10g-vila-piglin/pack.mcmeta"
 hash = "c818d26d58cc2718cf8471f2de6fbd6eec136a92e45c86e0225b9ab32a99e549"
 
 [[files]]
+file = "config/openloader/packs/atm10g-vilas-biomas/data/minecraft/tags/worldgen/biome/has_structure/village_desert.json"
+hash = "2d56aff11e05fdf4733f7b3dce8834b8beb4cecfca7c50a07ca887023f8424f8"
+
+[[files]]
+file = "config/openloader/packs/atm10g-vilas-biomas/data/minecraft/tags/worldgen/biome/has_structure/village_plains.json"
+hash = "c782580f32effa0bdf2c37a4b1933a9cd2e41f2055ab9fb2463cdb18e0c8ff4f"
+
+[[files]]
+file = "config/openloader/packs/atm10g-vilas-biomas/data/minecraft/tags/worldgen/biome/has_structure/village_savanna.json"
+hash = "35a92deb501710ce0e843e3a5f1b9fd048a9d8b45810808ce042dfc3eee4d339"
+
+[[files]]
+file = "config/openloader/packs/atm10g-vilas-biomas/data/minecraft/tags/worldgen/biome/has_structure/village_snowy.json"
+hash = "588dd69155019624e7d35471bf4dedd54ea2a2f0e311b3dd4dc15ea592dbfc9c"
+
+[[files]]
+file = "config/openloader/packs/atm10g-vilas-biomas/data/minecraft/tags/worldgen/biome/has_structure/village_taiga.json"
+hash = "6a6cb5c8b089a7208c5529e20ffb92bfab515f4b4bb51ba1ef7e8a8fa65bf49e"
+
+[[files]]
+file = "config/openloader/packs/atm10g-vilas-biomas/pack.mcmeta"
+hash = "e063613f8fcde2fe282ec47e9731eaf31e0d61eec64568536a126fb78b4886cc"
+
+[[files]]
 file = "config/openloader/packs/atm10g-whale_fall/data/hybrid_aquatic/structure/whale_fall_1.nbt"
 hash = "cd6d2eac2b3dc6bec188a8e60ace63720f1214a5b3196a228d190c5ad76182af"
 

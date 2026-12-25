@@ -1,0 +1,13 @@
+{
+ "replace": false,
+ "values": [
+  {
+   "id": "biomeswevegone:eroded_borealis",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:frosted_taiga",
+   "required": false
+  }
+ ]
+}

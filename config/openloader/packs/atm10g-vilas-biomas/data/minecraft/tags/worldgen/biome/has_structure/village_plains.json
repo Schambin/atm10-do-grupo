@@ -1,0 +1,25 @@
+{
+ "replace": false,
+ "values": [
+  {
+   "id": "biomesoplenty:mediterranean_forest",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:shrubland",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:orchard",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:overgrowth_woodlands",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:temperate_grove",
+   "required": false
+  }
+ ]
+}

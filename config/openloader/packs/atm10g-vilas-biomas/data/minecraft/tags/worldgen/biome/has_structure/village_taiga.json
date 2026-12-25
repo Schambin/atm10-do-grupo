@@ -1,0 +1,37 @@
+{
+ "replace": false,
+ "values": [
+  {
+   "id": "biomesoplenty:field",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:snowy_coniferous_forest",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:tundra",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:aspen_boreal",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:black_forest",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:coniferous_forest",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:maple_taiga",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:rose_fields",
+   "required": false
+  }
+ ]
+}

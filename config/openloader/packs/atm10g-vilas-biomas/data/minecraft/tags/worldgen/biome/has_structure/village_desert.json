@@ -1,0 +1,17 @@
+{
+ "replace": false,
+ "values": [
+  {
+   "id": "biomesoplenty:dryland",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:mojave_desert",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:rugged_badlands",
+   "required": false
+  }
+ ]
+}
